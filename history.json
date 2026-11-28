@@ -5513,7 +5513,15 @@
     "f0fc6ea6ec944899": "2026-11-28T17:00:41.699404+00:00",
     "ce1ce695476c532a": "2026-11-28T17:00:41.699404+00:00",
     "328045be054eb533": "2026-11-28T17:00:41.699404+00:00",
-    "519aff35c1f93941": "2026-11-28T17:00:41.699404+00:00"
+    "519aff35c1f93941": "2026-11-28T17:00:41.699404+00:00",
+    "bbc1fe20d71ff5e8": "2026-11-28T17:15:30.388905+00:00",
+    "f081583be8f64e73": "2026-11-28T17:15:30.388905+00:00",
+    "1702f8482dae0839": "2026-11-28T17:15:30.388905+00:00",
+    "ada61cc3bb018049": "2026-11-28T17:15:30.388905+00:00",
+    "c9c0fa00919f1f8a": "2026-11-28T17:15:30.388905+00:00",
+    "67b23b7219d938a4": "2026-11-28T17:15:30.388905+00:00",
+    "74911a922ce775a0": "2026-11-28T17:15:30.388905+00:00",
+    "2631e0cd86cdea5e": "2026-11-28T17:15:30.388905+00:00"
   },
   "published_stories": [
     {
@@ -9378,7 +9386,39 @@
       "sources": [
         "Al Jazeera"
       ]
+    },
+    {
+      "published_at": "2026-11-28T17:15:32.952890+00:00",
+      "headline_az": "Zelenskidən Krım körpüsü ilə bağlı sərt göstəriş",
+      "summary_az": "Ukrayna Prezidenti Volodimir Zelenski hərbçilərə Krım körpüsünün avtomobil hissəsinin dağıdılmasından sonra salamat qalan digər hissəsinin də tamamilə məhv edilməsi barədə əmr verib.",
+      "topic_key": "zelensky-crimea-bridge-order",
+      "sources": [
+        "Oxu.az"
+      ]
     }
   ],
-  "pending_queue": []
+  "pending_queue": [
+    {
+      "headline_az": "Türkiyə iqtisadiyyatında yeni mərhələ: Qara dəniz qazı istifadəyə verilir",
+      "summary_az": "Türkiyənin energetika və təbii sərvətlər naziri Fatih Dönmez bəyan edib ki, \"Osman Gazi Yüzer Üretim Platformu\" dekabr ayı ərzində Qara dənizdə ilk qazı yandırmaqla fəaliyyətə başlayacaq. Bu addım ölkənin enerji təhlükəsizliyində mühüm rol oynayacaq.",
+      "category": "İqtisadiyyat",
+      "region": "tr",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "turkey-osman-gazi-gas-platform",
+      "source_indices": [
+        6
+      ],
+      "sources": [
+        {
+          "name": "CNN Türk",
+          "url": "https://www.cnnturk.com/ekonomi/bakan-bayraktar-duyurdu-osman-gazi-yuzer-uretim-platformunu-aralik-ayi-icerisinde-devreye-alacagiz-3499182"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-11-28T17:15:30.376607+00:00"
+    }
+  ]
 }
