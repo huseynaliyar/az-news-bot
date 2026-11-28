@@ -5485,7 +5485,15 @@
     "6f80898f73015e5e": "2026-11-28T16:15:28.372556+00:00",
     "5c7fc2445ad5274a": "2026-11-28T16:15:28.372556+00:00",
     "2bc6a70b72d97233": "2026-11-28T16:15:28.372556+00:00",
-    "e1b87e54e0b19aa0": "2026-11-28T16:15:28.372556+00:00"
+    "e1b87e54e0b19aa0": "2026-11-28T16:15:28.372556+00:00",
+    "d3d11042a90f2bc2": "2026-11-28T16:31:06.299885+00:00",
+    "51680c64996724cf": "2026-11-28T16:31:06.299885+00:00",
+    "4711d19d06af401a": "2026-11-28T16:31:06.299885+00:00",
+    "7d7af113764278bb": "2026-11-28T16:31:06.299885+00:00",
+    "698289c4fd25f55d": "2026-11-28T16:31:06.299885+00:00",
+    "1b048277ea5c615d": "2026-11-28T16:31:06.299885+00:00",
+    "118eb9f4eb8533a0": "2026-11-28T16:31:06.299885+00:00",
+    "63daa387b98711b9": "2026-11-28T16:31:06.299885+00:00"
   },
   "published_stories": [
     {
@@ -9340,6 +9348,15 @@
       "topic_key": "gta-6-criminal-profile-rpg",
       "sources": [
         "IGN"
+      ]
+    },
+    {
+      "published_at": "2026-11-28T16:31:06.721961+00:00",
+      "headline_az": "Myanmarda toy mərasiminə hava zərbəsi: 21 nəfər həlak olub",
+      "summary_az": "Hüquq müdafiə təşkilatlarının yaydığı məlumata görə, Myanmir hərbi qüvvələrinin toy mərasiminin keçirildiyi əraziyə endirdiyi zərbə nəticəsində ən azı 21 dinc sakin həyatını itirib. Facisə ilə bağlı beynəlxalq aləmdə narahatlıq artır.",
+      "topic_key": "myanmar-wedding-airstrike-tragedy",
+      "sources": [
+        "Al Jazeera"
       ]
     }
   ],
