@@ -5449,7 +5449,14 @@
     "a9ff546547419222": "2026-11-28T15:00:39.053813+00:00",
     "a305b6e371d74e4e": "2026-11-28T15:00:39.053813+00:00",
     "54457fd003469715": "2026-11-28T15:00:39.053813+00:00",
-    "f32e1a796040b8fd": "2026-11-28T15:00:39.053813+00:00"
+    "f32e1a796040b8fd": "2026-11-28T15:00:39.053813+00:00",
+    "81bdbf64799377d9": "2026-11-28T15:15:32.727541+00:00",
+    "601568a1c82349f7": "2026-11-28T15:15:32.727541+00:00",
+    "1ed95635f72b0227": "2026-11-28T15:15:32.727541+00:00",
+    "d21b1cf6659b7a49": "2026-11-28T15:15:32.727541+00:00",
+    "0e02b30924b5871a": "2026-11-28T15:15:32.727541+00:00",
+    "469411d75b6164c9": "2026-11-28T15:15:32.727541+00:00",
+    "72ba102ed08aa572": "2026-11-28T15:15:32.727541+00:00"
   },
   "published_stories": [
     {
@@ -9295,6 +9302,15 @@
       "topic_key": "new-cholesterol-pill-science",
       "sources": [
         "ScienceDaily"
+      ]
+    },
+    {
+      "published_at": "2026-11-28T15:15:33.650951+00:00",
+      "headline_az": "GTA 6-nın cinayət profili əsl RPG sinif sistemi olacaq",
+      "summary_az": "Oyun dünyasının səbirsizliklə gözlədiyi GTA 6-da törədilən cinayətlər sadəcə cəza sistemi deyil, oyun tərzini formalaşdıran yeni nəsil RPG sinif mexanikası kimi işləyəcək. Bu yenilik oyunçulara tamamilə fərqli təcrübə bəxş edəcək.",
+      "topic_key": "gta-6-criminal-profile-rpg",
+      "sources": [
+        "IGN"
       ]
     }
   ],
