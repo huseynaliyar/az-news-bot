@@ -5562,7 +5562,18 @@
     "a17902a1e0f052c9": "2026-11-28T18:30:56.629154+00:00",
     "1c91660bbcc5f1b0": "2026-11-28T18:30:56.629154+00:00",
     "8c6c206da28d3e8e": "2026-11-28T18:30:56.629154+00:00",
-    "c6644893ef2781f5": "2026-11-28T18:30:56.629154+00:00"
+    "c6644893ef2781f5": "2026-11-28T18:30:56.629154+00:00",
+    "ed9757ac59fcaf21": "2026-11-28T18:45:28.265565+00:00",
+    "24108c0808bc20a3": "2026-11-28T18:45:28.265565+00:00",
+    "5638b1e6506e00cc": "2026-11-28T18:45:28.265565+00:00",
+    "daeef289720c9201": "2026-11-28T18:45:28.265565+00:00",
+    "179f51c4cb1f96c8": "2026-11-28T18:45:28.265565+00:00",
+    "5cb5da1db79d6ed5": "2026-11-28T18:45:28.265565+00:00",
+    "275785846d0a6500": "2026-11-28T18:45:28.265565+00:00",
+    "63b2af494091e3c9": "2026-11-28T18:45:28.265565+00:00",
+    "3ad6d3fe5121f7fd": "2026-11-28T18:45:28.265565+00:00",
+    "7da2bef5ce71c0c2": "2026-11-28T18:45:28.265565+00:00",
+    "bb82737ab79b1208": "2026-11-28T18:45:28.265565+00:00"
   },
   "published_stories": [
     {
@@ -9453,6 +9464,15 @@
       "topic_key": "netanyahu-coalition-offer",
       "sources": [
         "NTV Dünya"
+      ]
+    },
+    {
+      "published_at": "2026-11-28T18:45:29.162100+00:00",
+      "headline_az": "Google və SpaceX yeni nəhəng müqaviləyə hazırlanır",
+      "summary_az": "Texnologiya nəhəngi Google süni intellekt infrastrukturunu sürətlə genişləndirmək üçün İlon Maskın şirkəti olan SpaceX ilə mövcud hesablam gücü razılaşmasını daha da artırmağı nəzərdən keçirir. Bu əməkdaşlıq rəqəmsal sektorda hesablam gücünə olan artan tələbatı qarşılamaq məqsədi daşıyır.",
+      "topic_key": "google-spacex-computing-deal",
+      "sources": [
+        "AzerNews"
       ]
     }
   ],
