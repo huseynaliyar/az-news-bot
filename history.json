@@ -5521,7 +5521,16 @@
     "c9c0fa00919f1f8a": "2026-11-28T17:15:30.388905+00:00",
     "67b23b7219d938a4": "2026-11-28T17:15:30.388905+00:00",
     "74911a922ce775a0": "2026-11-28T17:15:30.388905+00:00",
-    "2631e0cd86cdea5e": "2026-11-28T17:15:30.388905+00:00"
+    "2631e0cd86cdea5e": "2026-11-28T17:15:30.388905+00:00",
+    "f2bd1f7c21e3d590": "2026-11-28T17:30:32.254855+00:00",
+    "378a352f6bc15699": "2026-11-28T17:30:32.254855+00:00",
+    "ca225d50b21de8d3": "2026-11-28T17:30:32.254855+00:00",
+    "f4acbbbda738b3bd": "2026-11-28T17:30:32.254855+00:00",
+    "19de9549fd4b0598": "2026-11-28T17:30:32.254855+00:00",
+    "de72e312a6c364fc": "2026-11-28T17:30:32.254855+00:00",
+    "ab5e733c12ce348d": "2026-11-28T17:30:32.254855+00:00",
+    "bd663fb073788e79": "2026-11-28T17:30:32.254855+00:00",
+    "210b8097db5ad3fe": "2026-11-28T17:30:32.254855+00:00"
   },
   "published_stories": [
     {
@@ -9395,30 +9404,16 @@
       "sources": [
         "Oxu.az"
       ]
-    }
-  ],
-  "pending_queue": [
+    },
     {
+      "published_at": "2026-11-28T17:30:32.779133+00:00",
       "headline_az": "Türkiyə iqtisadiyyatında yeni mərhələ: Qara dəniz qazı istifadəyə verilir",
       "summary_az": "Türkiyənin energetika və təbii sərvətlər naziri Fatih Dönmez bəyan edib ki, \"Osman Gazi Yüzer Üretim Platformu\" dekabr ayı ərzində Qara dənizdə ilk qazı yandırmaqla fəaliyyətə başlayacaq. Bu addım ölkənin enerji təhlükəsizliyində mühüm rol oynayacaq.",
-      "category": "İqtisadiyyat",
-      "region": "tr",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
       "topic_key": "turkey-osman-gazi-gas-platform",
-      "source_indices": [
-        6
-      ],
       "sources": [
-        {
-          "name": "CNN Türk",
-          "url": "https://www.cnnturk.com/ekonomi/bakan-bayraktar-duyurdu-osman-gazi-yuzer-uretim-platformunu-aralik-ayi-icerisinde-devreye-alacagiz-3499182"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-11-28T17:15:30.376607+00:00"
+        "CNN Türk"
+      ]
     }
-  ]
+  ],
+  "pending_queue": []
 }
