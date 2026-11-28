@@ -5539,7 +5539,16 @@
     "6ac1c2587b8dbb74": "2026-11-28T17:45:29.884896+00:00",
     "3abdc17d81b3883b": "2026-11-28T17:45:29.884896+00:00",
     "d7060e2d73866e0f": "2026-11-28T17:45:29.884896+00:00",
-    "b1866cea1e0b5e12": "2026-11-28T17:45:29.884896+00:00"
+    "b1866cea1e0b5e12": "2026-11-28T17:45:29.884896+00:00",
+    "75976a4ede8e63a1": "2026-11-28T18:00:57.997624+00:00",
+    "040f491cec96ff5a": "2026-11-28T18:00:57.997624+00:00",
+    "efc65e03a40b0a45": "2026-11-28T18:00:57.997624+00:00",
+    "18107cabd22ac862": "2026-11-28T18:00:57.997624+00:00",
+    "30a4f49107828d4e": "2026-11-28T18:00:57.997624+00:00",
+    "8dcab83a5d715774": "2026-11-28T18:00:57.997624+00:00",
+    "7c875fdd7738d5e8": "2026-11-28T18:00:57.997624+00:00",
+    "94d4f7e795a813d3": "2026-11-28T18:00:57.997624+00:00",
+    "7b38604643fd0893": "2026-11-28T18:00:57.997624+00:00"
   },
   "published_stories": [
     {
@@ -9421,6 +9430,15 @@
       "topic_key": "turkey-osman-gazi-gas-platform",
       "sources": [
         "CNN Türk"
+      ]
+    },
+    {
+      "published_at": "2026-11-28T18:01:00.703027+00:00",
+      "headline_az": "İsraildə yeni siyasi gediş: Netanyahu baş nazirlikdən vaz keçir",
+      "summary_az": "İsrailin müvəqqəti Baş naziri Binyamin Netanyahu \"milli birlik hökuməti\" yaratmaq üçün dönüşümlü baş nazirlik təklif edib. O, postu ilk olaraq Gadi Eisenkotun tutmasına razılıq verib.",
+      "topic_key": "netanyahu-coalition-offer",
+      "sources": [
+        "NTV Dünya"
       ]
     }
   ],
