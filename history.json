@@ -5811,7 +5811,21 @@
     "031a7a77b844874b": "2026-11-29T08:45:40.844563+00:00",
     "2d301d28af125c2c": "2026-11-29T08:45:40.844563+00:00",
     "a59a00de20a2b8f9": "2026-11-29T08:45:40.844563+00:00",
-    "4592c5c9c2942c25": "2026-11-29T08:45:40.844563+00:00"
+    "4592c5c9c2942c25": "2026-11-29T08:45:40.844563+00:00",
+    "7a1518676d53a641": "2026-11-29T09:00:36.272277+00:00",
+    "046ff44d8fdba183": "2026-11-29T09:00:36.272277+00:00",
+    "3de5e322cb02ab28": "2026-11-29T09:00:36.272277+00:00",
+    "2c9a43285be599cc": "2026-11-29T09:00:36.272277+00:00",
+    "fa0fa4de9fb7c1b6": "2026-11-29T09:00:36.272277+00:00",
+    "80547fc050fee9d7": "2026-11-29T09:00:36.272277+00:00",
+    "57e1e100b13efffb": "2026-11-29T09:00:36.272277+00:00",
+    "e3766afd80ab5b4a": "2026-11-29T09:00:36.272277+00:00",
+    "33c26df0c7019fac": "2026-11-29T09:00:36.272277+00:00",
+    "bef59577c651dbfa": "2026-11-29T09:00:36.272277+00:00",
+    "8d836fa1d733f30d": "2026-11-29T09:00:36.272277+00:00",
+    "5fcfb116f506ed92": "2026-11-29T09:00:36.272277+00:00",
+    "59636211ec18441c": "2026-11-29T09:00:36.272277+00:00",
+    "4d72d0c8c09c3044": "2026-11-29T09:00:36.272277+00:00"
   },
   "published_stories": [
     {
@@ -9766,6 +9780,15 @@
       "topic_key": "havelsan-nato-chief-scientist-pool",
       "sources": [
         "CNN Türk"
+      ]
+    },
+    {
+      "published_at": "2026-11-29T09:00:37.088996+00:00",
+      "headline_az": "Pakistan Suudi Ərəbistana hərbi birliklər yerləşdirdi",
+      "summary_az": "Pakistan krallığın təhlükəsizliyini qorumaq öhdəlikləri çərçivəsində Suudi Ərəbistana hərbi kontingent göndərdiyini rəsmən elan edib. Addım iki ölkə arasında hərbi əməkdaşlığın növbəti mərhələsi kimi qiymətləndirilir.",
+      "topic_key": "pakistan-saudi-arabia-military-deployment",
+      "sources": [
+        "TRT Haber"
       ]
     }
   ],
