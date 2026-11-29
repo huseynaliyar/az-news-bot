@@ -5857,7 +5857,18 @@
     "4d9c0c70e4a9a3f7": "2026-11-29T09:30:33.020644+00:00",
     "e9c0e0a66cb13a01": "2026-11-29T09:30:33.020644+00:00",
     "493ee38409a52d16": "2026-11-29T09:30:33.020644+00:00",
-    "f9bc795902280223": "2026-11-29T09:30:33.020644+00:00"
+    "f9bc795902280223": "2026-11-29T09:30:33.020644+00:00",
+    "0c6b9ddfe66f5741": "2026-11-29T09:45:31.581279+00:00",
+    "e68be2c42e6b74b1": "2026-11-29T09:45:31.581279+00:00",
+    "c625dca19dcb3e65": "2026-11-29T09:45:31.581279+00:00",
+    "e38036600ca57c30": "2026-11-29T09:45:31.581279+00:00",
+    "83ec1312c9637a47": "2026-11-29T09:45:31.581279+00:00",
+    "99e617e203c9fe1f": "2026-11-29T09:45:31.581279+00:00",
+    "0a61c5143e95a4d8": "2026-11-29T09:45:31.581279+00:00",
+    "4728459e61b1f9d6": "2026-11-29T09:45:31.581279+00:00",
+    "950b1bf101ec22e4": "2026-11-29T09:45:31.581279+00:00",
+    "8ef01c3f62fce294": "2026-11-29T09:45:31.581279+00:00",
+    "6520f82e603edb24": "2026-11-29T09:45:31.581279+00:00"
   },
   "published_stories": [
     {
@@ -9840,9 +9851,40 @@
       "sources": [
         "CNN Türk"
       ]
+    },
+    {
+      "published_at": "2026-11-29T09:45:33.520437+00:00",
+      "headline_az": "8 illik kosmik səyahət başa çatdı: BepiColombo Merkuri planetinə çatdı",
+      "summary_az": "Avropa Kosmik Agentliyi (ESA) və Yaponiya Aerokosmik Tədqiqatlar Agentliyinin (JAXA) birgə layihəsi olan \"BepiColombo\" kosmik aparatı səkkizillik uzun səyahətdən sonra nəhayət Merkuri planetinə çatıb. Missiya planetin sirli qatlarını və maqnit sahəsini tədqiq etməyi hədəfləyir.",
+      "topic_key": "bepicolombo-reaches-mercury",
+      "sources": [
+        "AzerNews"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Ukrayna ordusu Starshield sürət məhdudiyyətlərinə görə İsrail sisteminə keçdi",
+      "summary_az": "SpaceX-in hərbi məqsədli \"Starshield\" internet xidmətinə tətbiq olunan sürət məhdudiyyətləri Ukrayna ordusunu alternativ yollar axtarmağa məcbur edib. Nəticədə Kiyev qüvvələri İsrail mərkəzli \"HiSKY\" peyk rabitəsi sisteminə yönəlib.",
+      "category": "Texnologiya",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "ukraine-starshield-hisky-satellite-shift",
+      "source_indices": [
+        7
+      ],
+      "sources": [
+        {
+          "name": "NTV Dünya",
+          "url": "https://www.ntv.com.tr/dunya/ukrayna-starshielddaki-hiz-kisitlamalari-nedeniyle-israil-merkezli-uydu-sistemine-yoneldi-1753124"
+        }
+      ],
+      "importance": 8,
+      "image_url": "https://images.ntv.com.tr/images/MQSBBLBN3VMBJD5ME5UMHRJQW4-885032-671718.webp",
+      "queued_at": "2026-11-29T09:45:31.569015+00:00"
+    },
     {
       "headline_az": "Filippinin sabiq prezidenti Rodrigo Duterte Beynəlxalq Cinayət Məhkəməsi qarşısına çıxır",
       "summary_az": "Filippinin keçmiş prezidenti Rodrigo Duterte insanlığa qarşı cinayətlər ittihamı ilə BCM-də mühakimə olunmağa başlayır. Proses onun sərt narkotik siyasəti dövründə törədilən qətlləri yenidən gündəmə gətirib.",
