@@ -5803,7 +5803,15 @@
     "e2d06098d6150a59": "2026-11-29T08:30:35.010089+00:00",
     "33499dd727ea4fe6": "2026-11-29T08:30:35.010089+00:00",
     "d8a45cfb97a2dd95": "2026-11-29T08:30:35.010089+00:00",
-    "74fa12b82a96aadd": "2026-11-29T08:30:35.010089+00:00"
+    "74fa12b82a96aadd": "2026-11-29T08:30:35.010089+00:00",
+    "603d8d90e609a3b0": "2026-11-29T08:45:40.844563+00:00",
+    "0a06625840938bf4": "2026-11-29T08:45:40.844563+00:00",
+    "2f803a5561a36d11": "2026-11-29T08:45:40.844563+00:00",
+    "bc240063fadf5e0c": "2026-11-29T08:45:40.844563+00:00",
+    "031a7a77b844874b": "2026-11-29T08:45:40.844563+00:00",
+    "2d301d28af125c2c": "2026-11-29T08:45:40.844563+00:00",
+    "a59a00de20a2b8f9": "2026-11-29T08:45:40.844563+00:00",
+    "4592c5c9c2942c25": "2026-11-29T08:45:40.844563+00:00"
   },
   "published_stories": [
     {
@@ -9749,6 +9757,15 @@
       "topic_key": "iran-dolar-record-sanctions",
       "sources": [
         "NTV Dünya"
+      ]
+    },
+    {
+      "published_at": "2026-11-29T08:45:41.780174+00:00",
+      "headline_az": "HAVELSAN NATO-nun elit texnologiya komandasında təmsil olunacaq",
+      "summary_az": "Türkiyənin müdafiə sənayesi nəhəngi HAVELSAN-ın iki mütəxəssisi NATO Baş Bilim İnsanı Uzman Havuzuna seçilib. Bununla da Türkiyə bu strateji platformada birbaşa təmsil olunan dörd ölkədən birinə çevrilib.",
+      "topic_key": "havelsan-nato-chief-scientist-pool",
+      "sources": [
+        "CNN Türk"
       ]
     }
   ],
