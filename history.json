@@ -5755,7 +5755,20 @@
     "dd73b7331227a3ec": "2026-11-29T07:15:29.606874+00:00",
     "7bf82d7d7e91511c": "2026-11-29T07:15:29.606874+00:00",
     "b6f66f56244d2672": "2026-11-29T07:15:29.606874+00:00",
-    "e92d075332b31d9f": "2026-11-29T07:15:29.606874+00:00"
+    "e92d075332b31d9f": "2026-11-29T07:15:29.606874+00:00",
+    "4728313e3f10d27b": "2026-11-29T07:30:37.089870+00:00",
+    "f07d80bf688113aa": "2026-11-29T07:30:37.089870+00:00",
+    "67eaa86b1460d41d": "2026-11-29T07:30:37.089870+00:00",
+    "e70a757a5ce1b52d": "2026-11-29T07:30:37.089870+00:00",
+    "e498838a7dcc5552": "2026-11-29T07:30:37.089870+00:00",
+    "d62d5ce4dd50957d": "2026-11-29T07:30:37.089870+00:00",
+    "92661d1eb4b336a2": "2026-11-29T07:30:37.089870+00:00",
+    "ed43ef508cf5366d": "2026-11-29T07:30:37.089870+00:00",
+    "83a70cd56ef6b67f": "2026-11-29T07:30:37.089870+00:00",
+    "40f803a3f50784f0": "2026-11-29T07:30:37.089870+00:00",
+    "ce51f9b088dbdc5c": "2026-11-29T07:30:37.089870+00:00",
+    "6edaead775a1dd80": "2026-11-29T07:30:37.089870+00:00",
+    "89805a58c5e6c4cc": "2026-11-29T07:30:37.089870+00:00"
   },
   "published_stories": [
     {
@@ -9673,6 +9686,16 @@
       "topic_key": "turkish-female-physicists-global-ranking",
       "sources": [
         "Google News TR"
+      ]
+    },
+    {
+      "published_at": "2026-11-29T07:30:38.555022+00:00",
+      "headline_az": "İlon Maskı qəzəbləndirən iddia: İran Starlink-dən istifadə edib?",
+      "summary_az": "İranın ABŞ qüvvələrinə qarşı həyata keçirdiyi hərbi əməliyyatlarda İlon Maskın şirkəti olan SpaceX-in Starlink peyk internet sistemindən yararlandığı irəli sürülüb. Bu iddia texnologiya dünyasında və sosial şəbəkələrdə geniş əks-səda doğurub.",
+      "topic_key": "iran-starlink-allegation-musk",
+      "sources": [
+        "TRT Haber",
+        "CNN Türk"
       ]
     }
   ],
