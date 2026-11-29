@@ -5928,7 +5928,12 @@
     "92bcdb4839c99c6c": "2026-11-29T11:15:32.001565+00:00",
     "2fd9f4b91a06caf5": "2026-11-29T11:15:32.001565+00:00",
     "d917051c0811487b": "2026-11-29T11:15:32.001565+00:00",
-    "b7d44a8e854095a3": "2026-11-29T11:15:32.001565+00:00"
+    "b7d44a8e854095a3": "2026-11-29T11:15:32.001565+00:00",
+    "d41fc05aa4a512b2": "2026-11-29T11:30:35.895635+00:00",
+    "1e8a533a9ade88b0": "2026-11-29T11:30:35.895635+00:00",
+    "26990ae4886de921": "2026-11-29T11:30:35.895635+00:00",
+    "da0465660c600e38": "2026-11-29T11:30:35.895635+00:00",
+    "7fa4b5d137c55945": "2026-11-29T11:30:35.895635+00:00"
   },
   "published_stories": [
     {
@@ -9955,6 +9960,15 @@
       "topic_key": "israel-greece-weapon-delivery",
       "sources": [
         "NTV Dünya"
+      ]
+    },
+    {
+      "published_at": "2026-11-29T11:30:36.539328+00:00",
+      "headline_az": "Böyük Britaniyada kiberhücum: Pensiya və sosial ödəniş xidmətlərində ciddi fasilələr yaranıb",
+      "summary_az": "Böyük Britaniyanın Əmək və Pensiya Departamenti kiberhücuma məruz qalıb ki, bu da vətəndaşların pensiya və müavinət xidmətlərinə çıxışını məhdudlaşdırıb. Rəsmilər yeni hücum təhlükələrinə qarşı xəbərdarlıq edərək sistemin bərpası istiqamətində təcili işlər aparıldığını bildiriblər.",
+      "topic_key": "uk-pensions-department-cyberattack",
+      "sources": [
+        "Google News World"
       ]
     }
   ],
