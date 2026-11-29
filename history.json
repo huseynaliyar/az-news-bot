@@ -5793,7 +5793,17 @@
     "06d60316428a827d": "2026-11-29T08:15:34.124536+00:00",
     "ae5ee673c930446f": "2026-11-29T08:15:34.124536+00:00",
     "75696c10c79d9f56": "2026-11-29T08:15:34.124536+00:00",
-    "cd7ab2160d43f450": "2026-11-29T08:15:34.124536+00:00"
+    "cd7ab2160d43f450": "2026-11-29T08:15:34.124536+00:00",
+    "c55d538d52484d00": "2026-11-29T08:30:35.010089+00:00",
+    "15fde161d2d036e0": "2026-11-29T08:30:35.010089+00:00",
+    "fb0b9e6837d883aa": "2026-11-29T08:30:35.010089+00:00",
+    "a86cebcfb0085ddd": "2026-11-29T08:30:35.010089+00:00",
+    "73d687c1e93c9682": "2026-11-29T08:30:35.010089+00:00",
+    "74f6548cd73b2ec3": "2026-11-29T08:30:35.010089+00:00",
+    "e2d06098d6150a59": "2026-11-29T08:30:35.010089+00:00",
+    "33499dd727ea4fe6": "2026-11-29T08:30:35.010089+00:00",
+    "d8a45cfb97a2dd95": "2026-11-29T08:30:35.010089+00:00",
+    "74fa12b82a96aadd": "2026-11-29T08:30:35.010089+00:00"
   },
   "published_stories": [
     {
@@ -9730,6 +9740,15 @@
       "topic_key": "spain-snap-election-housing-immigration",
       "sources": [
         "Al Jazeera"
+      ]
+    },
+    {
+      "published_at": "2026-11-29T08:30:36.049165+00:00",
+      "headline_az": "İranda dollar son illərin rekordunu qırdı: 300 min tümeni keçdi",
+      "summary_az": "ABŞ-nin tətbiq etdiyi son sanksiyalardan sonra İranın sərbəst bazarında dolların məzənnəsi tarixində从未 görülən həddə çataraq 300 min tümen sərhədini görüb. İqtisadi gərginliyin artması yerli əhalinin alıcılıq qabiliyyətinə ciddi zərbə vurub.",
+      "topic_key": "iran-dolar-record-sanctions",
+      "sources": [
+        "NTV Dünya"
       ]
     }
   ],
