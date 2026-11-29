@@ -5783,7 +5783,17 @@
     "18b36773dd1a8392": "2026-11-29T08:00:47.228112+00:00",
     "df41630d4f65f1c4": "2026-11-29T08:00:47.228112+00:00",
     "7faf98d7e14b8593": "2026-11-29T08:00:47.228112+00:00",
-    "4ad5ac651ca68f48": "2026-11-29T08:00:47.228112+00:00"
+    "4ad5ac651ca68f48": "2026-11-29T08:00:47.228112+00:00",
+    "9bd28a3988e1ce73": "2026-11-29T08:15:34.124536+00:00",
+    "364a8aaa408b4686": "2026-11-29T08:15:34.124536+00:00",
+    "0c5075fd9549540e": "2026-11-29T08:15:34.124536+00:00",
+    "347d4d1c74a66c8c": "2026-11-29T08:15:34.124536+00:00",
+    "da13196568224044": "2026-11-29T08:15:34.124536+00:00",
+    "25d8e4c8a85e07d1": "2026-11-29T08:15:34.124536+00:00",
+    "06d60316428a827d": "2026-11-29T08:15:34.124536+00:00",
+    "ae5ee673c930446f": "2026-11-29T08:15:34.124536+00:00",
+    "75696c10c79d9f56": "2026-11-29T08:15:34.124536+00:00",
+    "cd7ab2160d43f450": "2026-11-29T08:15:34.124536+00:00"
   },
   "published_stories": [
     {
@@ -9711,6 +9721,15 @@
       "sources": [
         "TRT Haber",
         "CNN Türk"
+      ]
+    },
+    {
+      "published_at": "2026-11-29T08:15:34.699084+00:00",
+      "headline_az": "İspaniyada taleyüklü seçkilər: Əsas müzakirə mövzusu mənzil və miqrasiya böhranıdır",
+      "summary_az": "İspaniyada ifrat sağçı qüvvələrin hakimiyyətə gəlmə ehtimalının müzakirə olunduğu növbədənkənar ümumi seçkilərdə seçki məntəqələri açıq elan edilib. Səsvermənin nəticələri ölkənin gələcək miqrasiya və sosial siyasətini kökündən dəyişə bilər.",
+      "topic_key": "spain-snap-election-housing-immigration",
+      "sources": [
+        "Al Jazeera"
       ]
     }
   ],
