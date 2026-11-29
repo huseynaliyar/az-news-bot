@@ -5894,7 +5894,18 @@
     "a584fff18f967af9": "2026-11-29T10:30:40.431834+00:00",
     "bf527ea591d4b3cb": "2026-11-29T10:30:40.431834+00:00",
     "5f4e81c152544932": "2026-11-29T10:30:40.431834+00:00",
-    "dd306e245f3e55c1": "2026-11-29T10:30:40.431834+00:00"
+    "dd306e245f3e55c1": "2026-11-29T10:30:40.431834+00:00",
+    "ccc4f3f2787bb1b1": "2026-11-29T10:45:35.612798+00:00",
+    "dd321d7ae0317668": "2026-11-29T10:45:35.612798+00:00",
+    "959cbf373711aeaf": "2026-11-29T10:45:35.612798+00:00",
+    "d20f3eae99a63aa3": "2026-11-29T10:45:35.612798+00:00",
+    "dde7e7e66527626e": "2026-11-29T10:45:35.612798+00:00",
+    "3b51d8aab222012b": "2026-11-29T10:45:35.612798+00:00",
+    "ce89c60d980f60ad": "2026-11-29T10:45:35.612798+00:00",
+    "15b84d062315c872": "2026-11-29T10:45:35.612798+00:00",
+    "c4e58324d6dff7fe": "2026-11-29T10:45:35.612798+00:00",
+    "66c8b46111749df7": "2026-11-29T10:45:35.612798+00:00",
+    "d047f40c54547d35": "2026-11-29T10:45:35.612798+00:00"
   },
   "published_stories": [
     {
@@ -9913,30 +9924,16 @@
       "sources": [
         "TRT Haber"
       ]
-    }
-  ],
-  "pending_queue": [
+    },
     {
+      "published_at": "2026-11-29T10:45:36.576043+00:00",
       "headline_az": "İsraildən Yunanıstana yeni nəsil silah sistemlərinin tədarükü başlayıb",
       "summary_az": "Yunanıstanın İsraildən sifariş etdiyi SPICE tipli dəqiq güdüm dəstləri və Rampage havadan karaya balistik füzələrinin təslim prosesinə başlanılıb. Bu addım bölgədə hərbi balans və təchizat sahəsində yeni müzakirələrə yol açıb.",
-      "category": "Dünya",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
       "topic_key": "israel-greece-weapon-delivery",
-      "source_indices": [
-        4
-      ],
       "sources": [
-        {
-          "name": "NTV Dünya",
-          "url": "https://www.ntv.com.tr/dunya/israilden-yunanistana-spice-ve-rampage-silah-sistemleri-teslimati-basladi-1753136"
-        }
-      ],
-      "importance": 8,
-      "image_url": "https://images.ntv.com.tr/images/F16-SPICE2000-לשימוש-רק-עם-שם-הצלם-MAIN-1-1-953452(2).jpg",
-      "queued_at": "2026-11-29T10:30:40.423830+00:00"
+        "NTV Dünya"
+      ]
     }
-  ]
+  ],
+  "pending_queue": []
 }
