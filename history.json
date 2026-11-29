@@ -6063,7 +6063,18 @@
     "09ae35f2f81b2ff0": "2026-11-29T14:45:30.258939+00:00",
     "127fe7195996d712": "2026-11-29T14:45:30.258939+00:00",
     "c4c1a361d4bf6b91": "2026-11-29T14:45:30.258939+00:00",
-    "5cec99a1ee632ce7": "2026-11-29T14:45:30.258939+00:00"
+    "5cec99a1ee632ce7": "2026-11-29T14:45:30.258939+00:00",
+    "5cee46050357153b": "2026-11-29T15:00:38.666918+00:00",
+    "7f88e70be388520a": "2026-11-29T15:00:38.666918+00:00",
+    "de0b4b62003d4a1d": "2026-11-29T15:00:38.666918+00:00",
+    "fb99f1788a4a5683": "2026-11-29T15:00:38.666918+00:00",
+    "524dcc22228fb89c": "2026-11-29T15:00:38.666918+00:00",
+    "547dbe712b1565b4": "2026-11-29T15:00:38.666918+00:00",
+    "50f4a560564f49c6": "2026-11-29T15:00:38.666918+00:00",
+    "d175194034fa1d00": "2026-11-29T15:00:38.666918+00:00",
+    "fa7cd115eed8bad3": "2026-11-29T15:00:38.666918+00:00",
+    "2ad6b619a0c4d9e4": "2026-11-29T15:00:38.666918+00:00",
+    "641e71d819da1e8c": "2026-11-29T15:00:38.666918+00:00"
   },
   "published_stories": [
     {
@@ -10127,7 +10138,39 @@
       "sources": [
         "ScienceDaily"
       ]
+    },
+    {
+      "published_at": "2026-11-29T15:00:39.499126+00:00",
+      "headline_az": "İrandan UAEA-ya sərt xəbərdarlıq: Təsisatlarımıza hücumlar qınanmasa...",
+      "summary_az": "İran Atom Enerjisi Kurumunun rəhbəri Məhəmməd İslami bildirib ki, Beynəlxalq Atom Enerjisi Agentliyi nüvə obyektlərinə edilən hücumları açıq şəkildə pisləməyincə, həmin obyektlərdə heç bir yoxlama aparılmasına icazə verilməyəcək.",
+      "topic_key": "iran-iaea-nuclear-inspection-warning",
+      "sources": [
+        "TRT Haber"
+      ]
     }
   ],
-  "pending_queue": []
+  "pending_queue": [
+    {
+      "headline_az": "Fransa iqtisadiyyatı tənəzzülə doğru sürüklənir",
+      "summary_az": "Fransanın milli statistika idmkanı INSEE-nin məlumatına görə, ölkə iqtisadiyyatı 0.2 faiz kiçilib. Yaxınlaşan seçkilər fonunda böhranın fonunda hökuməti qarşıda çətin qərarlar gözləyir.",
+      "category": "İqtisadiyyat",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "france-economy-recession-elections",
+      "source_indices": [
+        10
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/29/france-slips-into-recession-what-next-for-ailing-economy-as-elections-loom?traffic_source=rss"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-11-29T15:00:38.657208+00:00"
+    }
+  ]
 }
