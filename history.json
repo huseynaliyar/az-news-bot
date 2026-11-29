@@ -6074,7 +6074,14 @@
     "d175194034fa1d00": "2026-11-29T15:00:38.666918+00:00",
     "fa7cd115eed8bad3": "2026-11-29T15:00:38.666918+00:00",
     "2ad6b619a0c4d9e4": "2026-11-29T15:00:38.666918+00:00",
-    "641e71d819da1e8c": "2026-11-29T15:00:38.666918+00:00"
+    "641e71d819da1e8c": "2026-11-29T15:00:38.666918+00:00",
+    "d56ead4187471bde": "2026-11-29T15:15:30.505176+00:00",
+    "7fc3d407708325f2": "2026-11-29T15:15:30.505176+00:00",
+    "6e16751c252bdfc0": "2026-11-29T15:15:30.505176+00:00",
+    "44f587555e869a36": "2026-11-29T15:15:30.505176+00:00",
+    "b514f61c3ab37af8": "2026-11-29T15:15:30.505176+00:00",
+    "7c3582efacad5e73": "2026-11-29T15:15:30.505176+00:00",
+    "d30a93a159c8a42c": "2026-11-29T15:15:30.505176+00:00"
   },
   "published_stories": [
     {
@@ -10147,30 +10154,16 @@
       "sources": [
         "TRT Haber"
       ]
-    }
-  ],
-  "pending_queue": [
+    },
     {
+      "published_at": "2026-11-29T15:15:31.159440+00:00",
       "headline_az": "Fransa iqtisadiyyatı tənəzzülə doğru sürüklənir",
       "summary_az": "Fransanın milli statistika idmkanı INSEE-nin məlumatına görə, ölkə iqtisadiyyatı 0.2 faiz kiçilib. Yaxınlaşan seçkilər fonunda böhranın fonunda hökuməti qarşıda çətin qərarlar gözləyir.",
-      "category": "İqtisadiyyat",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
       "topic_key": "france-economy-recession-elections",
-      "source_indices": [
-        10
-      ],
       "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/29/france-slips-into-recession-what-next-for-ailing-economy-as-elections-loom?traffic_source=rss"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-11-29T15:00:38.657208+00:00"
+        "Al Jazeera"
+      ]
     }
-  ]
+  ],
+  "pending_queue": []
 }
