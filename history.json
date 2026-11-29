@@ -6093,7 +6093,17 @@
     "6fc5c9ffd319aa1e": "2026-11-29T15:30:36.587721+00:00",
     "84ca3a7f639c0e90": "2026-11-29T15:30:36.587721+00:00",
     "71a58385d1d924e1": "2026-11-29T15:30:36.587721+00:00",
-    "ac6de428118931de": "2026-11-29T15:30:36.587721+00:00"
+    "ac6de428118931de": "2026-11-29T15:30:36.587721+00:00",
+    "1b9530d1e51a64cc": "2026-11-29T15:45:33.867649+00:00",
+    "25d6ddc39c4429a9": "2026-11-29T15:45:33.867649+00:00",
+    "7aa81b197602573c": "2026-11-29T15:45:33.867649+00:00",
+    "52f1ecf7c6bae211": "2026-11-29T15:45:33.867649+00:00",
+    "2fc4e54fcae310d8": "2026-11-29T15:45:33.867649+00:00",
+    "3bf29fd3653b3823": "2026-11-29T15:45:33.867649+00:00",
+    "44b080a48223c3d5": "2026-11-29T15:45:33.867649+00:00",
+    "30e4572ad33a3a5c": "2026-11-29T15:45:33.867649+00:00",
+    "844dc09249d52915": "2026-11-29T15:45:33.867649+00:00",
+    "357dfc9cdadffc92": "2026-11-29T15:45:33.867649+00:00"
   },
   "published_stories": [
     {
@@ -10172,6 +10182,15 @@
       "headline_az": "Fransa iqtisadiyyatı tənəzzülə doğru sürüklənir",
       "summary_az": "Fransanın milli statistika idmkanı INSEE-nin məlumatına görə, ölkə iqtisadiyyatı 0.2 faiz kiçilib. Yaxınlaşan seçkilər fonunda böhranın fonunda hökuməti qarşıda çətin qərarlar gözləyir.",
       "topic_key": "france-economy-recession-elections",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "published_at": "2026-11-29T15:45:34.454999+00:00",
+      "headline_az": "Konqoda Ebola epidemiyası dəhşət saçır: Ölənlərin sayı 6 mini keçdi",
+      "summary_az": "Konqo Demokratik Respublikasında tarixin ən ağır Ebola epidemiyası nəticəsində həyatını itirənlərin sayı 6 min nəfəri ötüb. Silahlı münaqişələr və səhiyyə xidmətindəki boşluqlar virusla mübarizəni son dərəcə çətinləşdirir.",
+      "topic_key": "congo-ebola-outbreak-deaths",
       "sources": [
         "Al Jazeera"
       ]
