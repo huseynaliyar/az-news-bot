@@ -5844,7 +5844,20 @@
     "9fed1dea1be17427": "2026-11-29T09:15:29.438605+00:00",
     "fec31a0ef7ccd494": "2026-11-29T09:15:29.438605+00:00",
     "703ede7d77fbf15c": "2026-11-29T09:15:29.438605+00:00",
-    "cde025568e773cfc": "2026-11-29T09:15:29.438605+00:00"
+    "cde025568e773cfc": "2026-11-29T09:15:29.438605+00:00",
+    "22fde5ee4d452f23": "2026-11-29T09:30:33.020644+00:00",
+    "09d1dee44f5889e6": "2026-11-29T09:30:33.020644+00:00",
+    "1e4ab99985796f58": "2026-11-29T09:30:33.020644+00:00",
+    "ebec7926e4583902": "2026-11-29T09:30:33.020644+00:00",
+    "51277fefc4274ebd": "2026-11-29T09:30:33.020644+00:00",
+    "f1e264a5c95a5ea5": "2026-11-29T09:30:33.020644+00:00",
+    "ba3cce0831249eb7": "2026-11-29T09:30:33.020644+00:00",
+    "f92ece471f4208ab": "2026-11-29T09:30:33.020644+00:00",
+    "9b0ea1692a7018ae": "2026-11-29T09:30:33.020644+00:00",
+    "4d9c0c70e4a9a3f7": "2026-11-29T09:30:33.020644+00:00",
+    "e9c0e0a66cb13a01": "2026-11-29T09:30:33.020644+00:00",
+    "493ee38409a52d16": "2026-11-29T09:30:33.020644+00:00",
+    "f9bc795902280223": "2026-11-29T09:30:33.020644+00:00"
   },
   "published_stories": [
     {
@@ -9818,7 +9831,39 @@
       "sources": [
         "Google News TR"
       ]
+    },
+    {
+      "published_at": "2026-11-29T09:30:34.069577+00:00",
+      "headline_az": "Qalatasarayın əfsanəvi qapıçısı Fernando Muslera karyerasını başa vurdu",
+      "summary_az": "Türkiyə futbolunun və Qalatasarayın simvolik adlarından biri olan uruqvaylı qapıçı Fernando Muslera yaşıl meydanlarla vidalaşıb. Təcrübəli qolkiper aktiv futbol karyerasına son qoyduğunu açıqlayıb.",
+      "topic_key": "muslera-retires-football",
+      "sources": [
+        "CNN Türk"
+      ]
     }
   ],
-  "pending_queue": []
+  "pending_queue": [
+    {
+      "headline_az": "Filippinin sabiq prezidenti Rodrigo Duterte Beynəlxalq Cinayət Məhkəməsi qarşısına çıxır",
+      "summary_az": "Filippinin keçmiş prezidenti Rodrigo Duterte insanlığa qarşı cinayətlər ittihamı ilə BCM-də mühakimə olunmağa başlayır. Proses onun sərt narkotik siyasəti dövründə törədilən qətlləri yenidən gündəmə gətirib.",
+      "category": "Dünya",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "rodrigo-duterte-icc-trial",
+      "source_indices": [
+        12
+      ],
+      "sources": [
+        {
+          "name": "Google News World",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNb1JLX01wTmN4RUtqN01Zb0FnLV9hdUJnOGJEeFktTWNjX2NHRHpyVTV6WUVWbjFCRU5OSUI3M2NFNXF3OWU0bHF1UGRFTlF1UnczdjZ0YXYxUTV1UWxFNmdOb3JFVThUb1FNTmt2T2tqWklPN1NTLWtKWUUxNGdyLTdBRU1lRmp6YTR5UFNHNjJCclFrQnV6UjRTZlR3SXBlQXV0Y0VzbkRoSVJtSmIteWFVRVdBZEFQdS1qRnUzNlg0UlNkbGZuWUdsZi1YZw?oc=5"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-11-29T09:30:33.014851+00:00"
+    }
+  ]
 }
