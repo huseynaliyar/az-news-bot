@@ -5868,7 +5868,17 @@
     "4728459e61b1f9d6": "2026-11-29T09:45:31.581279+00:00",
     "950b1bf101ec22e4": "2026-11-29T09:45:31.581279+00:00",
     "8ef01c3f62fce294": "2026-11-29T09:45:31.581279+00:00",
-    "6520f82e603edb24": "2026-11-29T09:45:31.581279+00:00"
+    "6520f82e603edb24": "2026-11-29T09:45:31.581279+00:00",
+    "38258f764dbf1fa8": "2026-11-29T10:00:41.159066+00:00",
+    "b1719eebb02fa307": "2026-11-29T10:00:41.159066+00:00",
+    "7c1275175a7a6676": "2026-11-29T10:00:41.159066+00:00",
+    "99d691fb263197c0": "2026-11-29T10:00:41.159066+00:00",
+    "771a9af3e334f120": "2026-11-29T10:00:41.159066+00:00",
+    "d03418fa7fbd748f": "2026-11-29T10:00:41.159066+00:00",
+    "95eaed0bdc3bf603": "2026-11-29T10:00:41.159066+00:00",
+    "f3fbc23cfc8e77c8": "2026-11-29T10:00:41.159066+00:00",
+    "d569a81206be8f70": "2026-11-29T10:00:41.159066+00:00",
+    "f51f5d5c9d1106f6": "2026-11-29T10:00:41.159066+00:00"
   },
   "published_stories": [
     {
@@ -9860,31 +9870,18 @@
       "sources": [
         "AzerNews"
       ]
+    },
+    {
+      "published_at": "2026-11-29T10:00:42.544291+00:00",
+      "headline_az": "Ukrayna ordusu Starshield sürət məhdudiyyətlərinə görə İsrail sisteminə keçdi",
+      "summary_az": "SpaceX-in hərbi məqsədli \"Starshield\" internet xidmətinə tətbiq olunan sürət məhdudiyyətləri Ukrayna ordusunu alternativ yollar axtarmağa məcbur edib. Nəticədə Kiyev qüvvələri İsrail mərkəzli \"HiSKY\" peyk rabitəsi sisteminə yönəlib.",
+      "topic_key": "ukraine-starshield-hisky-satellite-shift",
+      "sources": [
+        "NTV Dünya"
+      ]
     }
   ],
   "pending_queue": [
-    {
-      "headline_az": "Ukrayna ordusu Starshield sürət məhdudiyyətlərinə görə İsrail sisteminə keçdi",
-      "summary_az": "SpaceX-in hərbi məqsədli \"Starshield\" internet xidmətinə tətbiq olunan sürət məhdudiyyətləri Ukrayna ordusunu alternativ yollar axtarmağa məcbur edib. Nəticədə Kiyev qüvvələri İsrail mərkəzli \"HiSKY\" peyk rabitəsi sisteminə yönəlib.",
-      "category": "Texnologiya",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "ukraine-starshield-hisky-satellite-shift",
-      "source_indices": [
-        7
-      ],
-      "sources": [
-        {
-          "name": "NTV Dünya",
-          "url": "https://www.ntv.com.tr/dunya/ukrayna-starshielddaki-hiz-kisitlamalari-nedeniyle-israil-merkezli-uydu-sistemine-yoneldi-1753124"
-        }
-      ],
-      "importance": 8,
-      "image_url": "https://images.ntv.com.tr/images/MQSBBLBN3VMBJD5ME5UMHRJQW4-885032-671718.webp",
-      "queued_at": "2026-11-29T09:45:31.569015+00:00"
-    },
     {
       "headline_az": "Filippinin sabiq prezidenti Rodrigo Duterte Beynəlxalq Cinayət Məhkəməsi qarşısına çıxır",
       "summary_az": "Filippinin keçmiş prezidenti Rodrigo Duterte insanlığa qarşı cinayətlər ittihamı ilə BCM-də mühakimə olunmağa başlayır. Proses onun sərt narkotik siyasəti dövründə törədilən qətlləri yenidən gündəmə gətirib.",
