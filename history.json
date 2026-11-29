@@ -6128,7 +6128,14 @@
     "c441fc7b503dee66": "2026-11-29T16:30:34.007223+00:00",
     "777969c56fff27d1": "2026-11-29T16:30:34.007223+00:00",
     "19ab6a15a97b4566": "2026-11-29T16:30:34.007223+00:00",
-    "323c320c60391af9": "2026-11-29T16:30:34.007223+00:00"
+    "323c320c60391af9": "2026-11-29T16:30:34.007223+00:00",
+    "9df758fe892b6887": "2026-11-29T16:45:29.696069+00:00",
+    "ae2a27e934e87633": "2026-11-29T16:45:29.696069+00:00",
+    "227c2a8217eec46e": "2026-11-29T16:45:29.696069+00:00",
+    "06397efc2477a416": "2026-11-29T16:45:29.696069+00:00",
+    "30d20740058f017a": "2026-11-29T16:45:29.696069+00:00",
+    "074453454c9d0a07": "2026-11-29T16:45:29.696069+00:00",
+    "704557dbe18f3152": "2026-11-29T16:45:29.696069+00:00"
   },
   "published_stories": [
     {
@@ -10218,6 +10225,15 @@
       "topic_key": "congo-ebola-outbreak-deaths",
       "sources": [
         "Al Jazeera"
+      ]
+    },
+    {
+      "published_at": "2026-11-29T16:45:30.180314+00:00",
+      "headline_az": "İsveçrə silah ixracındakı sərt qaydaları yumşaldır",
+      "summary_az": "İsveçrədə keçirilən səsvermənin ilkin nəticələrinə görə, ölkənin uzun müddətdir tətbiq etdiyi sərt silah ixracı qaydalarının yumşaldılmasına qərar verilib. Bu addım ölkənin müdafiə sənayesi bazarında yeni imkanlar aça bilər.",
+      "topic_key": "switzerland-arms-export-rules-ease",
+      "sources": [
+        "Google News World"
       ]
     }
   ],
