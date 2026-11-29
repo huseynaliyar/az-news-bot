@@ -5878,7 +5878,11 @@
     "95eaed0bdc3bf603": "2026-11-29T10:00:41.159066+00:00",
     "f3fbc23cfc8e77c8": "2026-11-29T10:00:41.159066+00:00",
     "d569a81206be8f70": "2026-11-29T10:00:41.159066+00:00",
-    "f51f5d5c9d1106f6": "2026-11-29T10:00:41.159066+00:00"
+    "f51f5d5c9d1106f6": "2026-11-29T10:00:41.159066+00:00",
+    "e23812dae5309c8a": "2026-11-29T10:15:47.242435+00:00",
+    "760d8093a981bcb7": "2026-11-29T10:15:47.242435+00:00",
+    "16dfc5e38fe74933": "2026-11-29T10:15:47.242435+00:00",
+    "265b282d04c80e37": "2026-11-29T10:15:47.242435+00:00"
   },
   "published_stories": [
     {
@@ -9879,30 +9883,16 @@
       "sources": [
         "NTV Dünya"
       ]
-    }
-  ],
-  "pending_queue": [
+    },
     {
+      "published_at": "2026-11-29T10:15:47.797203+00:00",
       "headline_az": "Filippinin sabiq prezidenti Rodrigo Duterte Beynəlxalq Cinayət Məhkəməsi qarşısına çıxır",
       "summary_az": "Filippinin keçmiş prezidenti Rodrigo Duterte insanlığa qarşı cinayətlər ittihamı ilə BCM-də mühakimə olunmağa başlayır. Proses onun sərt narkotik siyasəti dövründə törədilən qətlləri yenidən gündəmə gətirib.",
-      "category": "Dünya",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
       "topic_key": "rodrigo-duterte-icc-trial",
-      "source_indices": [
-        12
-      ],
       "sources": [
-        {
-          "name": "Google News World",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNb1JLX01wTmN4RUtqN01Zb0FnLV9hdUJnOGJEeFktTWNjX2NHRHpyVTV6WUVWbjFCRU5OSUI3M2NFNXF3OWU0bHF1UGRFTlF1UnczdjZ0YXYxUTV1UWxFNmdOb3JFVThUb1FNTmt2T2tqWklPN1NTLWtKWUUxNGdyLTdBRU1lRmp6YTR5UFNHNjJCclFrQnV6UjRTZlR3SXBlQXV0Y0VzbkRoSVJtSmIteWFVRVdBZEFQdS1qRnUzNlg0UlNkbGZuWUdsZi1YZw?oc=5"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-11-29T09:30:33.014851+00:00"
+        "Google News World"
+      ]
     }
-  ]
+  ],
+  "pending_queue": []
 }
