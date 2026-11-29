@@ -5882,7 +5882,19 @@
     "e23812dae5309c8a": "2026-11-29T10:15:47.242435+00:00",
     "760d8093a981bcb7": "2026-11-29T10:15:47.242435+00:00",
     "16dfc5e38fe74933": "2026-11-29T10:15:47.242435+00:00",
-    "265b282d04c80e37": "2026-11-29T10:15:47.242435+00:00"
+    "265b282d04c80e37": "2026-11-29T10:15:47.242435+00:00",
+    "6dd9fdfd3245ea1b": "2026-11-29T10:30:40.431834+00:00",
+    "4854914b78439549": "2026-11-29T10:30:40.431834+00:00",
+    "96c4ee6ed4d3248a": "2026-11-29T10:30:40.431834+00:00",
+    "07c92eced2f09269": "2026-11-29T10:30:40.431834+00:00",
+    "6c8f9f9f3df01941": "2026-11-29T10:30:40.431834+00:00",
+    "11180f1da32a75e9": "2026-11-29T10:30:40.431834+00:00",
+    "63f708d1b9808d61": "2026-11-29T10:30:40.431834+00:00",
+    "530f233225d6163d": "2026-11-29T10:30:40.431834+00:00",
+    "a584fff18f967af9": "2026-11-29T10:30:40.431834+00:00",
+    "bf527ea591d4b3cb": "2026-11-29T10:30:40.431834+00:00",
+    "5f4e81c152544932": "2026-11-29T10:30:40.431834+00:00",
+    "dd306e245f3e55c1": "2026-11-29T10:30:40.431834+00:00"
   },
   "published_stories": [
     {
@@ -9892,7 +9904,39 @@
       "sources": [
         "Google News World"
       ]
+    },
+    {
+      "published_at": "2026-11-29T10:30:41.658680+00:00",
+      "headline_az": "Mersində milyardlıq əməliyyat: Tonlarla kokain ələ keçirildi",
+      "summary_az": "Türkiyənin daxili işlər naziri Mersində keçirilən son əməliyyatda 136 kiloqram kokainin yaxalandığını açıqlayıb. Sentyabr ayındakı əməliyyatla birlikdə beynəlxalq narkotik şəbəkələrinə 2,1 milyard TL dəyərində zərbə vurulub.",
+      "topic_key": "mersin-drug-operation-cocaine",
+      "sources": [
+        "TRT Haber"
+      ]
     }
   ],
-  "pending_queue": []
+  "pending_queue": [
+    {
+      "headline_az": "İsraildən Yunanıstana yeni nəsil silah sistemlərinin tədarükü başlayıb",
+      "summary_az": "Yunanıstanın İsraildən sifariş etdiyi SPICE tipli dəqiq güdüm dəstləri və Rampage havadan karaya balistik füzələrinin təslim prosesinə başlanılıb. Bu addım bölgədə hərbi balans və təchizat sahəsində yeni müzakirələrə yol açıb.",
+      "category": "Dünya",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "israel-greece-weapon-delivery",
+      "source_indices": [
+        4
+      ],
+      "sources": [
+        {
+          "name": "NTV Dünya",
+          "url": "https://www.ntv.com.tr/dunya/israilden-yunanistana-spice-ve-rampage-silah-sistemleri-teslimati-basladi-1753136"
+        }
+      ],
+      "importance": 8,
+      "image_url": "https://images.ntv.com.tr/images/F16-SPICE2000-לשימוש-רק-עם-שם-הצלם-MAIN-1-1-953452(2).jpg",
+      "queued_at": "2026-11-29T10:30:40.423830+00:00"
+    }
+  ]
 }
