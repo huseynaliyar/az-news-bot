@@ -6010,7 +6010,20 @@
     "6bea235f40df9f9e": "2026-11-29T13:30:31.042355+00:00",
     "349a3f8f5f004547": "2026-11-29T13:30:31.042355+00:00",
     "1593a3527f16173d": "2026-11-29T13:30:31.042355+00:00",
-    "de6040663fbdb1cb": "2026-11-29T13:30:31.042355+00:00"
+    "de6040663fbdb1cb": "2026-11-29T13:30:31.042355+00:00",
+    "b4a6e17c1662a160": "2026-11-29T13:45:27.540223+00:00",
+    "26fbbaacc693def6": "2026-11-29T13:45:27.540223+00:00",
+    "f41cb9b70869e0c9": "2026-11-29T13:45:27.540223+00:00",
+    "46545a715a792a75": "2026-11-29T13:45:27.540223+00:00",
+    "32645eed989dd734": "2026-11-29T13:45:27.540223+00:00",
+    "636cc6aa03e6f9f3": "2026-11-29T13:45:27.540223+00:00",
+    "4db47dd8f70c5873": "2026-11-29T13:45:27.540223+00:00",
+    "b69d487173e8c798": "2026-11-29T13:45:27.540223+00:00",
+    "0d8ae52d968ee722": "2026-11-29T13:45:27.540223+00:00",
+    "68dcdce33885b969": "2026-11-29T13:45:27.540223+00:00",
+    "0d2a7909fe048be4": "2026-11-29T13:45:27.540223+00:00",
+    "c89615b10740b867": "2026-11-29T13:45:27.540223+00:00",
+    "526e6bcac479df0c": "2026-11-29T13:45:27.540223+00:00"
   },
   "published_stories": [
     {
@@ -10064,6 +10077,15 @@
       "topic_key": "bosnia-expels-iran-nationals",
       "sources": [
         "Al Jazeera"
+      ]
+    },
+    {
+      "published_at": "2026-11-29T13:45:28.023423+00:00",
+      "headline_az": "Tək iynə ilə oynaqlardakı ağrılara son: Artroz müalicəsində inqilab",
+      "summary_az": "Buffalo Universitetinin tədqiqatçıları zədələnmiş oynaqların yağlanmasını təmin edən və həftələrlə dərman buraxan innovativ inyeksiya olunan hidrogel hazırlayıblar. Bu yeni üsul osteoartrit xəstələrinin müalicəsində böyük irəliləyiş ola bilər.",
+      "topic_key": "osteoarthritis-hydrogel-injection",
+      "sources": [
+        "ScienceDaily"
       ]
     }
   ],
