@@ -5684,7 +5684,13 @@
     "11098a9e31fa0b57": "2026-11-29T04:15:34.977802+00:00",
     "838080189e53fc39": "2026-11-29T04:15:34.977802+00:00",
     "7e6f34c22cef878c": "2026-11-29T04:15:34.977802+00:00",
-    "a7c4516c21071e59": "2026-11-29T04:15:34.977802+00:00"
+    "a7c4516c21071e59": "2026-11-29T04:15:34.977802+00:00",
+    "e00bd00cb9462ed0": "2026-11-29T04:30:33.917918+00:00",
+    "30bc835291b32982": "2026-11-29T04:30:33.917918+00:00",
+    "5df452593800be8c": "2026-11-29T04:30:33.917918+00:00",
+    "0bd289b6012feb84": "2026-11-29T04:30:33.917918+00:00",
+    "3686e3c49aca9814": "2026-11-29T04:30:33.917918+00:00",
+    "76d0d9c8bb96f365": "2026-11-29T04:30:33.917918+00:00"
   },
   "published_stories": [
     {
@@ -9584,6 +9590,15 @@
       "topic_key": "google-spacex-computing-deal",
       "sources": [
         "AzerNews"
+      ]
+    },
+    {
+      "published_at": "2026-11-29T04:30:34.639696+00:00",
+      "headline_az": "Zədələnmiş sinirlərin sağalmasına mane olan tək bir protein tapıldı",
+      "summary_az": "Mount Sinai alimləri zədələnmiş sinir liflərinin bərpasını məhdudlaşdıran gizli molekulyar tormoz aşkar ediblər. Bu tormozun aradan qaldırılması zədələnmiş siçanlarda hərəkət və hissiyyat bərpasını yaxşılaşdırıb.",
+      "topic_key": "damaged-nerves-regeneration-protein",
+      "sources": [
+        "ScienceDaily"
       ]
     }
   ],
