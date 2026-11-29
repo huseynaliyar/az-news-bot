@@ -6206,7 +6206,18 @@
     "8ea07ffae3b0df7d": "2026-11-29T19:00:37.219084+00:00",
     "57ba724e0b11c7d2": "2026-11-29T19:00:37.219084+00:00",
     "2b3de4ebdcf489ba": "2026-11-29T19:00:37.219084+00:00",
-    "babec6722bf50f57": "2026-11-29T19:00:37.219084+00:00"
+    "babec6722bf50f57": "2026-11-29T19:00:37.219084+00:00",
+    "ed0bb0c627df0780": "2026-11-29T19:15:33.779698+00:00",
+    "556ee0e18b8fe2f7": "2026-11-29T19:15:33.779698+00:00",
+    "dcdea759813a5e51": "2026-11-29T19:15:33.779698+00:00",
+    "767756da4e179572": "2026-11-29T19:15:33.779698+00:00",
+    "a8f3aa5cda8a24ee": "2026-11-29T19:15:33.779698+00:00",
+    "d4eda29e8b59f412": "2026-11-29T19:15:33.779698+00:00",
+    "91f724356db65051": "2026-11-29T19:15:33.779698+00:00",
+    "567f42eb522cc5ab": "2026-11-29T19:15:33.779698+00:00",
+    "f1fa363ff3c04923": "2026-11-29T19:15:33.779698+00:00",
+    "e8f7b89434a4cef6": "2026-11-29T19:15:33.779698+00:00",
+    "6741dbfb39603a92": "2026-11-29T19:15:33.779698+00:00"
   },
   "published_stories": [
     {
@@ -10314,6 +10325,15 @@
       "topic_key": "greece-crete-migrant-influx",
       "sources": [
         "BBC World",
+        "Al Jazeera"
+      ]
+    },
+    {
+      "published_at": "2026-11-29T19:15:34.390201+00:00",
+      "headline_az": "Səudiyyə Ərəbistanı rəhbərliyi husiləri danışıqlara dəvət edib",
+      "summary_az": "Səudiyyə Ərəbistanının rəhbərlik etdiyi koalisiya Yəməndəki müharibənin dərhal dayana biləcəyini bəyan edib. Rəsmilər husiləri yenidən sülh danışıqlarına qayıtmağa çağırıblar.",
+      "topic_key": "saudi-coalition-houthis-negotiations",
+      "sources": [
         "Al Jazeera"
       ]
     }
