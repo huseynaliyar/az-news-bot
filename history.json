@@ -5743,7 +5743,11 @@
     "c6483ef0be9742e3": "2026-11-29T06:45:33.507251+00:00",
     "bf377d6962e6d9ba": "2026-11-29T06:45:33.507251+00:00",
     "338461c587b4df02": "2026-11-29T06:45:33.507251+00:00",
-    "18f9d4af592ab20e": "2026-11-29T06:45:33.507251+00:00"
+    "18f9d4af592ab20e": "2026-11-29T06:45:33.507251+00:00",
+    "26f154bbff969636": "2026-11-29T07:00:37.724853+00:00",
+    "02c3fb4372749792": "2026-11-29T07:00:37.724853+00:00",
+    "de47c6847f41da62": "2026-11-29T07:00:37.724853+00:00",
+    "a7a528ebd0d83e5c": "2026-11-29T07:00:37.724853+00:00"
   },
   "published_stories": [
     {
@@ -9652,6 +9656,15 @@
       "topic_key": "damaged-nerves-regeneration-protein",
       "sources": [
         "ScienceDaily"
+      ]
+    },
+    {
+      "published_at": "2026-11-29T07:00:38.062261+00:00",
+      "headline_az": "Dünyanın ən nüfuzlu elm adamları siyahısında 4 türk qadın fizik zirvədə yer aldı",
+      "summary_az": "Milyonlarla tədqiqatçının qiymətləndirildiyi qlobal elm siyahısında dörd türk qadın fizik zirvəyə adını yazdırıb. Onların elmi nailiyyətləri dünya miqyasında evrenin sirrlərini anlamaq istiqamətində mühüm addım kimi qiymətləndirilir.",
+      "topic_key": "turkish-female-physicists-global-ranking",
+      "sources": [
+        "Google News TR"
       ]
     }
   ],
