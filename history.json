@@ -6754,7 +6754,20 @@
     "902bc739442f3cec": "2026-11-30T11:30:36.981300+00:00",
     "c020b9fcc4bc7fd8": "2026-11-30T11:30:36.981300+00:00",
     "2356565b062f9f1a": "2026-11-30T11:30:36.981300+00:00",
-    "b80495b120a64ac7": "2026-11-30T11:30:36.981300+00:00"
+    "b80495b120a64ac7": "2026-11-30T11:30:36.981300+00:00",
+    "df345e08c2079a20": "2026-11-30T11:45:36.243366+00:00",
+    "d2127628acfdaed7": "2026-11-30T11:45:36.243366+00:00",
+    "10f0ab6cf473e481": "2026-11-30T11:45:36.243366+00:00",
+    "f188b27b367eea00": "2026-11-30T11:45:36.243366+00:00",
+    "5fd5eeaf1cc16c0b": "2026-11-30T11:45:36.243366+00:00",
+    "5a73c49f74d9d9e8": "2026-11-30T11:45:36.243366+00:00",
+    "fc0af7c7521ea4bf": "2026-11-30T11:45:36.243366+00:00",
+    "72ff4f7bbdfaf037": "2026-11-30T11:45:36.243366+00:00",
+    "19d3d157d58927ea": "2026-11-30T11:45:36.243366+00:00",
+    "c7038c7383bfb610": "2026-11-30T11:45:36.243366+00:00",
+    "2d4fe1fa7654f284": "2026-11-30T11:45:36.243366+00:00",
+    "480d474206d070d8": "2026-11-30T11:45:36.243366+00:00",
+    "c6f10894ca9e01a4": "2026-11-30T11:45:36.243366+00:00"
   },
   "published_stories": [
     {
@@ -11089,6 +11102,15 @@
       "topic_key": "azerbaijan-household-debt-rise",
       "sources": [
         "Oxu.az"
+      ]
+    },
+    {
+      "published_at": "2026-11-30T11:45:36.804180+00:00",
+      "headline_az": "Süni intellektə həddindən artıq bağlanmaq idrakı zəiflədir",
+      "summary_az": "Neyrobioloqların apardığı son müşahidələr göstərir ki, gündəlik həyatda süni intellekt alətlərindən həddindən artıq asılılıq insanların idrak və tənqidi təfəkkür bacarıqlarına mənfi təsir göstərir. Mütəxəssislər bu təsirin minimuma endirilməsi üçün müəyyən addımlar atmağı tövsiyə edirlər.",
+      "topic_key": "ai-overreliance-cognitive-decline",
+      "sources": [
+        "Al Jazeera"
       ]
     }
   ],
