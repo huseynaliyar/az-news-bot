@@ -6459,7 +6459,30 @@
     "ede0d849b3d10149": "2026-11-30T07:00:45.311189+00:00",
     "00ca9dad73c5f4c6": "2026-11-30T07:00:45.311189+00:00",
     "6a121d4e77e6081e": "2026-11-30T07:00:45.311189+00:00",
-    "09bc6a428d81501e": "2026-11-30T07:00:45.311189+00:00"
+    "09bc6a428d81501e": "2026-11-30T07:00:45.311189+00:00",
+    "a7687bcd6d521808": "2026-11-30T07:15:32.339457+00:00",
+    "51c1ae7c7baaee85": "2026-11-30T07:15:32.339457+00:00",
+    "ddf96d4a8833b11e": "2026-11-30T07:15:32.339457+00:00",
+    "85fa196c67488618": "2026-11-30T07:15:32.339457+00:00",
+    "258849f2fa7d0cc2": "2026-11-30T07:15:32.339457+00:00",
+    "51779f3149c256f2": "2026-11-30T07:15:32.339457+00:00",
+    "ae2457befe934517": "2026-11-30T07:15:32.339457+00:00",
+    "d42fc71b2157b9d1": "2026-11-30T07:15:32.339457+00:00",
+    "8d368b4cde8cc806": "2026-11-30T07:15:32.339457+00:00",
+    "4558511c3ba4682c": "2026-11-30T07:15:32.339457+00:00",
+    "1d8c11474a6f5d94": "2026-11-30T07:15:32.339457+00:00",
+    "b2ba6f592cd85729": "2026-11-30T07:15:32.339457+00:00",
+    "3323d9f0aa7cd27a": "2026-11-30T07:15:32.339457+00:00",
+    "414cdb147ccd4e4f": "2026-11-30T07:15:32.339457+00:00",
+    "7a39aebbd15e6333": "2026-11-30T07:15:32.339457+00:00",
+    "435b7306de239adc": "2026-11-30T07:15:32.339457+00:00",
+    "75b67676d1bbdbc1": "2026-11-30T07:15:32.339457+00:00",
+    "36cee25445449e26": "2026-11-30T07:15:32.339457+00:00",
+    "dce8440469dfa7c5": "2026-11-30T07:15:32.339457+00:00",
+    "9228c485cf975a02": "2026-11-30T07:15:32.339457+00:00",
+    "59e857cf9c3c96cc": "2026-11-30T07:15:32.339457+00:00",
+    "c8c21131632d40fa": "2026-11-30T07:15:32.339457+00:00",
+    "6725c094b9cd848f": "2026-11-30T07:15:32.339457+00:00"
   },
   "published_stories": [
     {
@@ -10651,7 +10674,39 @@
       "sources": [
         "TRT Haber"
       ]
+    },
+    {
+      "published_at": "2026-11-30T07:15:33.294236+00:00",
+      "headline_az": "İlon Maskdan təşviş yaradan iddia: Süni intellekt RSA şifreləməsini qırıb",
+      "summary_az": "Dünyaca məşhur sahibkar İlon Mask süni intellekt sistemlərinin 2048 bitlik RSA şifreləməsini sındırmağı bacardığına dair iddialar eşitdiyini açıqlayıb. Bu texnoloji inkişaf onlayn bankçılıq, elektron poçt və VPN xidmətlərinin təhlükəsizliyini sual altına ala bilər.",
+      "topic_key": "elon-musk-ai-rsa-encryption",
+      "sources": [
+        "TRT Haber"
+      ]
     }
   ],
-  "pending_queue": []
+  "pending_queue": [
+    {
+      "headline_az": "Kuzey Koreya lideri Kim Çjen In Pekinə səfər edir",
+      "summary_az": "ABŞ Prezidenti Donald Trump-ın danışıqlar çağırışlarına cavab verməyən Kuzey Koreya lideri Kim Çjen In Çinə yollanır. Səfər Çin dövlət başçısı Şi Szinpinin rəsmi dəvəti əsasında baş tutur.",
+      "category": "Siyasət",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "kim-jong-un-china-visit",
+      "source_indices": [
+        18
+      ],
+      "sources": [
+        {
+          "name": "CNN Türk",
+          "url": "https://www.cnnturk.com/dunya/trump-dondu-kim-gidiyor-kuzey-kore-lideri-cin-yolcusu-3499455"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-11-30T07:15:32.329807+00:00"
+    }
+  ]
 }
