@@ -6840,7 +6840,17 @@
     "02881e33129719c1": "2026-11-30T13:01:39.964417+00:00",
     "8beba986ef5e63c5": "2026-11-30T13:01:39.964417+00:00",
     "0c20326478d3159d": "2026-11-30T13:01:39.964417+00:00",
-    "936f91c1d11bfb50": "2026-11-30T13:01:39.964417+00:00"
+    "936f91c1d11bfb50": "2026-11-30T13:01:39.964417+00:00",
+    "b91855474266aba0": "2026-11-30T13:15:33.739679+00:00",
+    "e31afdb1b891c06d": "2026-11-30T13:15:33.739679+00:00",
+    "63bb73a76e0613b0": "2026-11-30T13:15:33.739679+00:00",
+    "b537121073d19cc6": "2026-11-30T13:15:33.739679+00:00",
+    "94c051ddb467198d": "2026-11-30T13:15:33.739679+00:00",
+    "498113b109fb2edc": "2026-11-30T13:15:33.739679+00:00",
+    "8a33c5b5bd2052ec": "2026-11-30T13:15:33.739679+00:00",
+    "9b520575bf6caef3": "2026-11-30T13:15:33.739679+00:00",
+    "93e4835a21d0a222": "2026-11-30T13:15:33.739679+00:00",
+    "137e9670a5492dbf": "2026-11-30T13:15:33.739679+00:00"
   },
   "published_stories": [
     {
@@ -11229,6 +11239,15 @@
       "topic_key": "bp-azerbaijani-vp",
       "sources": [
         "AzerNews"
+      ]
+    },
+    {
+      "published_at": "2026-11-30T13:15:35.190116+00:00",
+      "headline_az": "Kriptovalyuta bazarında şok düşüş: \"Bitcoin\"in dəyəri 350 milyard dollardan çox əridi",
+      "summary_az": "İxtisaslaşmış fondlardan vəsaitlərin kütləvi şəkildə çıxarılması və qlobal makroiqtisadi dalğalanmalar fonunda noyabr ayında \"Bitcoin\"in bazar dəyəri nəhəng məbləğdə kiçilib. Kripto bazarındakı bu sərt eniş investorlar arasında narahatlıq yaradıb.",
+      "topic_key": "bitcoin-market-cap-drop",
+      "sources": [
+        "Oxu.az"
       ]
     }
   ],
