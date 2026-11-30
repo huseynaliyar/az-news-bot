@@ -6731,7 +6731,30 @@
     "10524e4c21af9d66": "2026-11-30T11:15:33.046362+00:00",
     "cc1638a7c4a7fe5c": "2026-11-30T11:15:33.046362+00:00",
     "c191321ff8679839": "2026-11-30T11:15:33.046362+00:00",
-    "0250c0be63a3336d": "2026-11-30T11:15:33.046362+00:00"
+    "0250c0be63a3336d": "2026-11-30T11:15:33.046362+00:00",
+    "0d7c43eed189e2fb": "2026-11-30T11:30:36.981300+00:00",
+    "b047d97995756862": "2026-11-30T11:30:36.981300+00:00",
+    "adc9b4774b9e199e": "2026-11-30T11:30:36.981300+00:00",
+    "de850c290b5de756": "2026-11-30T11:30:36.981300+00:00",
+    "83de3ede3e3c46ab": "2026-11-30T11:30:36.981300+00:00",
+    "443e89dca0884896": "2026-11-30T11:30:36.981300+00:00",
+    "7054e6ef6c612fb5": "2026-11-30T11:30:36.981300+00:00",
+    "b963ce41ef8c7d38": "2026-11-30T11:30:36.981300+00:00",
+    "67114845ce925452": "2026-11-30T11:30:36.981300+00:00",
+    "1dbb0ca8d9fbad8e": "2026-11-30T11:30:36.981300+00:00",
+    "5a3546ee52656273": "2026-11-30T11:30:36.981300+00:00",
+    "a7baad555c1965ce": "2026-11-30T11:30:36.981300+00:00",
+    "55a23a2f7ce3d46b": "2026-11-30T11:30:36.981300+00:00",
+    "3cdeb7535110f103": "2026-11-30T11:30:36.981300+00:00",
+    "73af2743fb66c748": "2026-11-30T11:30:36.981300+00:00",
+    "73f979f20bf965c5": "2026-11-30T11:30:36.981300+00:00",
+    "ec287e9a9bd91648": "2026-11-30T11:30:36.981300+00:00",
+    "35994a659135baf8": "2026-11-30T11:30:36.981300+00:00",
+    "d7e33a1c9892ea39": "2026-11-30T11:30:36.981300+00:00",
+    "902bc739442f3cec": "2026-11-30T11:30:36.981300+00:00",
+    "c020b9fcc4bc7fd8": "2026-11-30T11:30:36.981300+00:00",
+    "2356565b062f9f1a": "2026-11-30T11:30:36.981300+00:00",
+    "b80495b120a64ac7": "2026-11-30T11:30:36.981300+00:00"
   },
   "published_stories": [
     {
@@ -11058,9 +11081,40 @@
       "sources": [
         "TRT Haber"
       ]
+    },
+    {
+      "published_at": "2026-11-30T11:30:38.201047+00:00",
+      "headline_az": "Azərbaycanda ev təsərrüfatlarının borcu 21 milyard manatı keçdi",
+      "summary_az": "2026-cı ilin ilk 10 ayında ölkədə əhaliyə verilən kreditlərin qalığı 12.1 faiz artaraq 21.3 milyard manatı ötüb. İqtisadi aktivliyin fonunda borclanma rəqəmlərinin sürətlə böyüməsi diqqət çəkir.",
+      "topic_key": "azerbaijan-household-debt-rise",
+      "sources": [
+        "Oxu.az"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "KPMG-dən Azərbaycan açıqlaması: Süni intellekt agentləri üçün böyük potensial var",
+      "summary_az": "KPMG-nin Avropa, Yaxın Şərq və Afrika regionu üzrə tərəfdaşı İohann Klayne-Haynrix bildirib ki, Azərbaycan yeni yaranmaqda olan süni intellekt agentləri texnologiyalarında əlverişli mövqe tutmaq üçün güclü potensiala malikdir. Ölkənin rəqəmsal transformasiya istiqamətindəki addımları beynəlxalq səviyyədə diqqət çəkir.",
+      "category": "Texnologiya",
+      "region": "az",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "azerbaijan-ai-agents-kpmg",
+      "source_indices": [
+        5
+      ],
+      "sources": [
+        {
+          "name": "AzerNews",
+          "url": "https://www.azernews.az/business/268380.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "https://www.azernews.az/media/2023/05/05/artificial_intelligence_ai_230422.jpg",
+      "queued_at": "2026-11-30T11:30:36.969530+00:00"
+    },
     {
       "headline_az": "Amazon Microsoft-a meydan oxuyur: Süni intellektli yeni ofis tətbiqləri təqdim olundu",
       "summary_az": "Texnologiya nəhəngi Amazon Microsoft-un Word, Excel və PowerPoint proqramlarına rəqib olacaq yeni süni intellekt əsaslı mətn və cədvəl redaktorlarını elan edib. Bulud xidmətləri bazarındakı rəqabətin yeni mərhələsində bu addımın həm korporativ, həm də fərdi istifadəçilər üçün böyük dəyişikliklərə səbəb olacağı gözlənilir.",
