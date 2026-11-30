@@ -6956,7 +6956,19 @@
     "c9c7c6e5f09c030c": "2026-11-30T15:00:41.345285+00:00",
     "efa61602816efa2e": "2026-11-30T15:00:41.345285+00:00",
     "1f3d791705c14090": "2026-11-30T15:00:41.345285+00:00",
-    "12cf4a80031fc89c": "2026-11-30T15:00:41.345285+00:00"
+    "12cf4a80031fc89c": "2026-11-30T15:00:41.345285+00:00",
+    "e649131ff4a98d1a": "2026-11-30T15:15:38.647844+00:00",
+    "19f8861e9c25de37": "2026-11-30T15:15:38.647844+00:00",
+    "f357d401dd265f51": "2026-11-30T15:15:38.647844+00:00",
+    "ab6c5651eeba0b75": "2026-11-30T15:15:38.647844+00:00",
+    "5efaad9b5f1d2b8b": "2026-11-30T15:15:38.647844+00:00",
+    "c61ce2128503845d": "2026-11-30T15:15:38.647844+00:00",
+    "d20a9ad8c17742cb": "2026-11-30T15:15:38.647844+00:00",
+    "1a447eb49d5332b3": "2026-11-30T15:15:38.647844+00:00",
+    "941f2fd8333f000e": "2026-11-30T15:15:38.647844+00:00",
+    "e84826799faf6e6f": "2026-11-30T15:15:38.647844+00:00",
+    "90f260ddc2f89648": "2026-11-30T15:15:38.647844+00:00",
+    "d56ac25a47498a79": "2026-11-30T15:15:38.647844+00:00"
   },
   "published_stories": [
     {
@@ -11419,9 +11431,40 @@
         "BBC World",
         "Google News World"
       ]
+    },
+    {
+      "published_at": "2026-11-30T15:15:39.166679+00:00",
+      "headline_az": "Apple Siri-nin ağlını artırmaq üçün media nəhəngləri ilə əməkdaşlıq edir",
+      "summary_az": "Digər süni intellekt şirkətləri müəllif hüquqları ilə bağlı məhkəmələrlə üzləşdiyi bir vaxtda, Apple xəbər nəşrləri və yerli media brendləri ilə tərəfdaşlıq sazişləri imzalayır.",
+      "topic_key": "apple-siri-ai-news-partnerships",
+      "sources": [
+        "TechCrunch"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Anthropic rəhbərindən təəccüblü çağırış: Süni intellektin sürətini azaldın",
+      "summary_az": "Şirkət dayanmadan yeni nəsil modellər təqdim etməsinə baxmayaraq, Anthropic-in baş direktoru Dario Amodei süni intellektin inkişaf tempinin tənzimlənməsi və yavaşıdılması gərəkdiyini bir daha bəyan edib.",
+      "category": "Texnologiya",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "anthropic-ceo-ai-slowdown-call",
+      "source_indices": [
+        9
+      ],
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-11-30T15:15:38.642167+00:00"
+    },
     {
       "headline_az": "KPMG-dən Azərbaycan açıqlaması: Süni intellekt agentləri üçün böyük potensial var",
       "summary_az": "KPMG-nin Avropa, Yaxın Şərq və Afrika regionu üzrə tərəfdaşı İohann Klayne-Haynrix bildirib ki, Azərbaycan yeni yaranmaqda olan süni intellekt agentləri texnologiyalarında əlverişli mövqe tutmaq üçün güclü potensiala malikdir. Ölkənin rəqəmsal transformasiya istiqamətindəki addımları beynəlxalq səviyyədə diqqət çəkir.",
