@@ -7014,7 +7014,16 @@
     "20ceeae03e84eefe": "2026-11-30T16:15:31.631945+00:00",
     "5bd9e66f36e18e0c": "2026-11-30T16:15:31.631945+00:00",
     "98c0943862418d16": "2026-11-30T16:15:31.631945+00:00",
-    "5d03f7a68386af4c": "2026-11-30T16:15:31.631945+00:00"
+    "5d03f7a68386af4c": "2026-11-30T16:15:31.631945+00:00",
+    "3d2dac317400ef04": "2026-11-30T16:30:37.829747+00:00",
+    "b7712ae4ee513c67": "2026-11-30T16:30:37.829747+00:00",
+    "5f295f586429ee1f": "2026-11-30T16:30:37.829747+00:00",
+    "6667185e006ae833": "2026-11-30T16:30:37.829747+00:00",
+    "db625c4e861beacf": "2026-11-30T16:30:37.829747+00:00",
+    "989ee2f6ef143138": "2026-11-30T16:30:37.829747+00:00",
+    "26527a025f3b83f9": "2026-11-30T16:30:37.829747+00:00",
+    "b89732e86f376960": "2026-11-30T16:30:37.829747+00:00",
+    "ab534a9f94d36bb9": "2026-11-30T16:30:37.829747+00:00"
   },
   "published_stories": [
     {
@@ -11522,9 +11531,45 @@
       "sources": [
         "CNBC World"
       ]
+    },
+    {
+      "published_at": "2026-11-30T16:30:38.370214+00:00",
+      "headline_az": "Fransanın keçmiş prezidenti Nikola Sarkozinin həbs cəzası qüvvədə saxlanıldı",
+      "summary_az": "",
+      "topic_key": "sarkozy-prison-sentence-upheld",
+      "sources": [
+        "Google News World"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "CHP qurultayı davasında q Gərəkçə açıqlandı: İmamoğlu və digər 9 sanıqla bağlı detallar",
+      "summary_az": "Türkiyənin əsas müxalifət partiyası olan CHP-nin 38-ci Qurultayı ilə əlaqədar aralarında Əkrəm İmamoğlunun da olduğu sanıqların mühakimə olunduğu davada məhkəmə gərəkçəli qərarını açıqlayıb. Qərarda İmamoğlu və digər təqsirləndirilən şəxslərlə bağlı diqqətçəkən hüquqi qiymətləndirmələr yer alıb.",
+      "category": "Türkiyə",
+      "region": "tr",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "chp-kurultay-gerekceli-karar",
+      "source_indices": [
+        2,
+        3
+      ],
+      "sources": [
+        {
+          "name": "NTV Gündem",
+          "url": "https://www.ntv.com.tr/turkiye/chp-kurultay-davasinda-gerekceli-karar-aciklandi-1753326"
+        },
+        {
+          "name": "CNN Türk",
+          "url": "https://www.cnnturk.com/turkiye/chp-kurultayi-davasinda-gerekceli-karar-aciklandi-imamoglu-ve-8-sanik-hakkinda-dikkat-ceken-tespit-3499668"
+        }
+      ],
+      "importance": 8,
+      "image_url": "https://images.ntv.com.tr/images/chp-chp-genel-merkezi-1481890-166356-306342.png",
+      "queued_at": "2026-11-30T16:30:37.819144+00:00"
+    },
     {
       "headline_az": "Myanmada dəhşətli qəza: Məktəb avtobusu dərəyə yuvarlandı",
       "summary_az": "Şagirdləri və məktəb heyətini daşıyan avtobusun dağ yolundan dərəyə aşması nəticəsində 24 nəfər həlak olub. Hadisə ölkədə böyük kədərə səbəb olub.",
