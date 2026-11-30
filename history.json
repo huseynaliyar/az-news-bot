@@ -6402,7 +6402,21 @@
     "49b9996073272a37": "2026-11-30T06:00:43.102897+00:00",
     "a9a318b1e499280c": "2026-11-30T06:00:43.102897+00:00",
     "2805e6a019983826": "2026-11-30T06:00:43.102897+00:00",
-    "47fd744be173cf55": "2026-11-30T06:00:43.102897+00:00"
+    "47fd744be173cf55": "2026-11-30T06:00:43.102897+00:00",
+    "89fd9912397f27dd": "2026-11-30T06:15:53.670174+00:00",
+    "f5884cba9782390f": "2026-11-30T06:15:53.670174+00:00",
+    "0bcb2ed4eb7133f0": "2026-11-30T06:15:53.670174+00:00",
+    "5542966f2fe7d7e6": "2026-11-30T06:15:53.670174+00:00",
+    "1a9fca83b63f89e0": "2026-11-30T06:15:53.670174+00:00",
+    "7c40afaca7eb5117": "2026-11-30T06:15:53.670174+00:00",
+    "62af874c2b077bf5": "2026-11-30T06:15:53.670174+00:00",
+    "11000a4289583985": "2026-11-30T06:15:53.670174+00:00",
+    "14383576358005cc": "2026-11-30T06:15:53.670174+00:00",
+    "3c1e095431a2e00d": "2026-11-30T06:15:53.670174+00:00",
+    "eafc33d215b8036d": "2026-11-30T06:15:53.670174+00:00",
+    "6870b8cb25377ac9": "2026-11-30T06:15:53.670174+00:00",
+    "b94b0f1c2ddfeb85": "2026-11-30T06:15:53.670174+00:00",
+    "f9ee7c8424793361": "2026-11-30T06:15:53.670174+00:00"
   },
   "published_stories": [
     {
@@ -10567,7 +10581,39 @@
       "sources": [
         "TRT Haber"
       ]
+    },
+    {
+      "published_at": "2026-11-30T06:15:55.459114+00:00",
+      "headline_az": "DTX-dən kiber-əməliyyat: Telefonlara casus proqramı yerləşdirən şəxs yaxalandı",
+      "summary_az": "Dövlət Təhlükəsizliyi Xidməti təmirə verilən mobil telefonlara gizli casus proqramları quraşdıran şəxsi ifşa edib. İstintaq təmir mərkəzlərindəki təhlükəsizlik boşluqlarının vətəndaşların şəxsi məlumatlarına təhdid yaratdığını təsdiqləyir.",
+      "topic_key": "dtx-spyware-operation",
+      "sources": [
+        "Oxu.az"
+      ]
     }
   ],
-  "pending_queue": []
+  "pending_queue": [
+    {
+      "headline_az": "1Password-də təhlükəsizlik çatışmazlığı: Məlumat sızması baş verib",
+      "summary_az": "Populyar şifrə meneceri 1Password-ün bir əməkdaşının GitHub hesabı vasitəsilə təhlükəsizlik pozuntusu qeydə alınıb. Bu hadisə korporativ hesabların kiberhücumlar üçün nə qədər kritik hədəf olduğunu bir daha gündəmə gətirib.",
+      "category": "Texnologiya",
+      "region": "tr",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "1password-security-breach",
+      "source_indices": [
+        9
+      ],
+      "sources": [
+        {
+          "name": "CNN Türk",
+          "url": "https://www.cnnturk.com/teknoloji/1password-veri-ihlali-yasandi-3499433"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-11-30T06:15:53.661226+00:00"
+    }
+  ]
 }
