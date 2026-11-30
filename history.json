@@ -7023,7 +7023,17 @@
     "989ee2f6ef143138": "2026-11-30T16:30:37.829747+00:00",
     "26527a025f3b83f9": "2026-11-30T16:30:37.829747+00:00",
     "b89732e86f376960": "2026-11-30T16:30:37.829747+00:00",
-    "ab534a9f94d36bb9": "2026-11-30T16:30:37.829747+00:00"
+    "ab534a9f94d36bb9": "2026-11-30T16:30:37.829747+00:00",
+    "5928302af95c6101": "2026-11-30T16:45:32.310257+00:00",
+    "f0616fbae5e041e3": "2026-11-30T16:45:32.310257+00:00",
+    "73f6d0340fe7f436": "2026-11-30T16:45:32.310257+00:00",
+    "028b19ec3c6d4bb6": "2026-11-30T16:45:32.310257+00:00",
+    "0a194c12750dfa39": "2026-11-30T16:45:32.310257+00:00",
+    "2cf5ff7d717dbecf": "2026-11-30T16:45:32.310257+00:00",
+    "5a5d0142b5b11481": "2026-11-30T16:45:32.310257+00:00",
+    "55e4b7f3ae36eb38": "2026-11-30T16:45:32.310257+00:00",
+    "f30145d2ccadc44f": "2026-11-30T16:45:32.310257+00:00",
+    "99cbb65983abd2da": "2026-11-30T16:45:32.310257+00:00"
   },
   "published_stories": [
     {
@@ -11540,36 +11550,19 @@
       "sources": [
         "Google News World"
       ]
+    },
+    {
+      "published_at": "2026-11-30T16:45:33.728500+00:00",
+      "headline_az": "CHP qurultayı davasında q Gərəkçə açıqlandı: İmamoğlu və digər 9 sanıqla bağlı detallar",
+      "summary_az": "Türkiyənin əsas müxalifət partiyası olan CHP-nin 38-ci Qurultayı ilə əlaqədar aralarında Əkrəm İmamoğlunun da olduğu sanıqların mühakimə olunduğu davada məhkəmə gərəkçəli qərarını açıqlayıb. Qərarda İmamoğlu və digər təqsirləndirilən şəxslərlə bağlı diqqətçəkən hüquqi qiymətləndirmələr yer alıb.",
+      "topic_key": "chp-kurultay-gerekceli-karar",
+      "sources": [
+        "NTV Gündem",
+        "CNN Türk"
+      ]
     }
   ],
   "pending_queue": [
-    {
-      "headline_az": "CHP qurultayı davasında q Gərəkçə açıqlandı: İmamoğlu və digər 9 sanıqla bağlı detallar",
-      "summary_az": "Türkiyənin əsas müxalifət partiyası olan CHP-nin 38-ci Qurultayı ilə əlaqədar aralarında Əkrəm İmamoğlunun da olduğu sanıqların mühakimə olunduğu davada məhkəmə gərəkçəli qərarını açıqlayıb. Qərarda İmamoğlu və digər təqsirləndirilən şəxslərlə bağlı diqqətçəkən hüquqi qiymətləndirmələr yer alıb.",
-      "category": "Türkiyə",
-      "region": "tr",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "chp-kurultay-gerekceli-karar",
-      "source_indices": [
-        2,
-        3
-      ],
-      "sources": [
-        {
-          "name": "NTV Gündem",
-          "url": "https://www.ntv.com.tr/turkiye/chp-kurultay-davasinda-gerekceli-karar-aciklandi-1753326"
-        },
-        {
-          "name": "CNN Türk",
-          "url": "https://www.cnnturk.com/turkiye/chp-kurultayi-davasinda-gerekceli-karar-aciklandi-imamoglu-ve-8-sanik-hakkinda-dikkat-ceken-tespit-3499668"
-        }
-      ],
-      "importance": 8,
-      "image_url": "https://images.ntv.com.tr/images/chp-chp-genel-merkezi-1481890-166356-306342.png",
-      "queued_at": "2026-11-30T16:30:37.819144+00:00"
-    },
     {
       "headline_az": "Myanmada dəhşətli qəza: Məktəb avtobusu dərəyə yuvarlandı",
       "summary_az": "Şagirdləri və məktəb heyətini daşıyan avtobusun dağ yolundan dərəyə aşması nəticəsində 24 nəfər həlak olub. Hadisə ölkədə böyük kədərə səbəb olub.",
