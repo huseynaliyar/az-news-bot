@@ -6943,7 +6943,20 @@
     "15c83e2462d8ba69": "2026-11-30T14:45:30.856355+00:00",
     "df94b34a4f57cbb9": "2026-11-30T14:45:30.856355+00:00",
     "f804501c545a6d2f": "2026-11-30T14:45:30.856355+00:00",
-    "b7c219176202549b": "2026-11-30T14:45:30.856355+00:00"
+    "b7c219176202549b": "2026-11-30T14:45:30.856355+00:00",
+    "dac3ad578bdc87b8": "2026-11-30T15:00:41.345285+00:00",
+    "3fe3cf0d3e39d691": "2026-11-30T15:00:41.345285+00:00",
+    "912b0df55cb1778e": "2026-11-30T15:00:41.345285+00:00",
+    "ed93b884792e6d3b": "2026-11-30T15:00:41.345285+00:00",
+    "cea16894f3615497": "2026-11-30T15:00:41.345285+00:00",
+    "f1cd504e3a3e19c4": "2026-11-30T15:00:41.345285+00:00",
+    "7914aa60f3dd4c17": "2026-11-30T15:00:41.345285+00:00",
+    "6fd2f37e415ee7a1": "2026-11-30T15:00:41.345285+00:00",
+    "ed4a92a1da3cfd90": "2026-11-30T15:00:41.345285+00:00",
+    "c9c7c6e5f09c030c": "2026-11-30T15:00:41.345285+00:00",
+    "efa61602816efa2e": "2026-11-30T15:00:41.345285+00:00",
+    "1f3d791705c14090": "2026-11-30T15:00:41.345285+00:00",
+    "12cf4a80031fc89c": "2026-11-30T15:00:41.345285+00:00"
   },
   "published_stories": [
     {
@@ -11395,6 +11408,16 @@
       "topic_key": "metal-foam-car-safety",
       "sources": [
         "ScienceDaily"
+      ]
+    },
+    {
+      "published_at": "2026-11-30T15:00:42.170722+00:00",
+      "headline_az": "Kiyev xəstəxanaları qaranlıqda: Rusiya hücumları kritik infrastrukturu hədəf alır",
+      "summary_az": "Ukraynanın paytaxtı Kiyevdə xəstəxanalar Rusiya zərbələrinin şiddətlənməsi fonunda işıqları yanacaqla təmin etmək üçün mübarizə aparır. Beynəlxalq mətbuat kritik obyektlərin vurulmasının humanitar böhranı dərinləşdirdiyini bildirir.",
+      "topic_key": "kyiv-hospital-energy-crisis",
+      "sources": [
+        "BBC World",
+        "Google News World"
       ]
     }
   ],
