@@ -6850,7 +6850,20 @@
     "8a33c5b5bd2052ec": "2026-11-30T13:15:33.739679+00:00",
     "9b520575bf6caef3": "2026-11-30T13:15:33.739679+00:00",
     "93e4835a21d0a222": "2026-11-30T13:15:33.739679+00:00",
-    "137e9670a5492dbf": "2026-11-30T13:15:33.739679+00:00"
+    "137e9670a5492dbf": "2026-11-30T13:15:33.739679+00:00",
+    "b9bbcf473bd40eab": "2026-11-30T13:30:38.979534+00:00",
+    "385c2440140a65b8": "2026-11-30T13:30:38.979534+00:00",
+    "650ee39132dcf902": "2026-11-30T13:30:38.979534+00:00",
+    "a665fb10532c60d4": "2026-11-30T13:30:38.979534+00:00",
+    "45667e25af6de4ae": "2026-11-30T13:30:38.979534+00:00",
+    "3a59a45a3e98cb12": "2026-11-30T13:30:38.979534+00:00",
+    "2be2660b753fd678": "2026-11-30T13:30:38.979534+00:00",
+    "dd495a72ebebfcb1": "2026-11-30T13:30:38.979534+00:00",
+    "086e5bc819513065": "2026-11-30T13:30:38.979534+00:00",
+    "e7fceb1a7e0a8eb6": "2026-11-30T13:30:38.979534+00:00",
+    "a0013a55c58847e0": "2026-11-30T13:30:38.979534+00:00",
+    "36a842906a1e4e5f": "2026-11-30T13:30:38.979534+00:00",
+    "be3ee07788a090aa": "2026-11-30T13:30:38.979534+00:00"
   },
   "published_stories": [
     {
@@ -11249,31 +11262,18 @@
       "sources": [
         "Oxu.az"
       ]
+    },
+    {
+      "published_at": "2026-11-30T13:30:40.249265+00:00",
+      "headline_az": "Türk Dövlətləri Təşkilatı siber təhlükəsizlik üçün birləşir",
+      "summary_az": "Türk Dövlətləri Təşkilatı (TDT) çərçivəsində yeni Siber Güvenlik Konseyi və Dijital İzleme və İnovasyon Merkezi yaradılır. Bu addım üzv ölkələrin rəqəmsal infrastrukturunu qorumaq və texnoloji əməkdaşlığı gücləndirmək məqsədi daşıyır.",
+      "topic_key": "tdt-cyber-security-council",
+      "sources": [
+        "TRT Haber"
+      ]
     }
   ],
   "pending_queue": [
-    {
-      "headline_az": "Türk Dövlətləri Təşkilatı siber təhlükəsizlik üçün birləşir",
-      "summary_az": "Türk Dövlətləri Təşkilatı (TDT) çərçivəsində yeni Siber Güvenlik Konseyi və Dijital İzleme və İnovasyon Merkezi yaradılır. Bu addım üzv ölkələrin rəqəmsal infrastrukturunu qorumaq və texnoloji əməkdaşlığı gücləndirmək məqsədi daşıyır.",
-      "category": "Texnologiya",
-      "region": "tr",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "tdt-cyber-security-council",
-      "source_indices": [
-        8
-      ],
-      "sources": [
-        {
-          "name": "TRT Haber",
-          "url": "https://www.trthaber.com/haber/turk-dunyasi/tdt-bunyesinde-siber-guvenlik-konseyi-kurulmasi-icin-calismalar-basladi-964909.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-11-30T13:01:39.949168+00:00"
-    },
     {
       "headline_az": "Avtomobil təhlükəsizliyində inqilab: Güllə keçirməyən metal köpük",
       "summary_az": "Yeni hazırlanan yüngül metal köpük texnologiyası avtomobil qəzalarının ağırlığını 94%-ə qədər azalda bilər. Materialın zərbə enerjisini effektiv udma qabiliyyəti gələcəkdə avtomobil dizaynlarında standartı dəyişəcək.",
