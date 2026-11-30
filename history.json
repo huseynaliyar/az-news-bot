@@ -6416,7 +6416,19 @@
     "eafc33d215b8036d": "2026-11-30T06:15:53.670174+00:00",
     "6870b8cb25377ac9": "2026-11-30T06:15:53.670174+00:00",
     "b94b0f1c2ddfeb85": "2026-11-30T06:15:53.670174+00:00",
-    "f9ee7c8424793361": "2026-11-30T06:15:53.670174+00:00"
+    "f9ee7c8424793361": "2026-11-30T06:15:53.670174+00:00",
+    "5d945a6385d52ed4": "2026-11-30T06:30:36.594488+00:00",
+    "9711fe2a620fe6ca": "2026-11-30T06:30:36.594488+00:00",
+    "ac7c0d28cdfacc40": "2026-11-30T06:30:36.594488+00:00",
+    "444dc039a31bd6bf": "2026-11-30T06:30:36.594488+00:00",
+    "a910acac1fb84c15": "2026-11-30T06:30:36.594488+00:00",
+    "b5962ea87ce5ace9": "2026-11-30T06:30:36.594488+00:00",
+    "c49be57244de3fbf": "2026-11-30T06:30:36.594488+00:00",
+    "ff26211b2f022b3e": "2026-11-30T06:30:36.594488+00:00",
+    "2cbe9aeec2d3b7cd": "2026-11-30T06:30:36.594488+00:00",
+    "4417460357558dfb": "2026-11-30T06:30:36.594488+00:00",
+    "52c7c7fc129887e4": "2026-11-30T06:30:36.594488+00:00",
+    "9169efa068d91dcd": "2026-11-30T06:30:36.594488+00:00"
   },
   "published_stories": [
     {
@@ -10590,30 +10602,16 @@
       "sources": [
         "Oxu.az"
       ]
-    }
-  ],
-  "pending_queue": [
+    },
     {
+      "published_at": "2026-11-30T06:30:37.422149+00:00",
       "headline_az": "1Password-də təhlükəsizlik çatışmazlığı: Məlumat sızması baş verib",
       "summary_az": "Populyar şifrə meneceri 1Password-ün bir əməkdaşının GitHub hesabı vasitəsilə təhlükəsizlik pozuntusu qeydə alınıb. Bu hadisə korporativ hesabların kiberhücumlar üçün nə qədər kritik hədəf olduğunu bir daha gündəmə gətirib.",
-      "category": "Texnologiya",
-      "region": "tr",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
       "topic_key": "1password-security-breach",
-      "source_indices": [
-        9
-      ],
       "sources": [
-        {
-          "name": "CNN Türk",
-          "url": "https://www.cnnturk.com/teknoloji/1password-veri-ihlali-yasandi-3499433"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-11-30T06:15:53.661226+00:00"
+        "CNN Türk"
+      ]
     }
-  ]
+  ],
+  "pending_queue": []
 }
