@@ -6528,7 +6528,15 @@
     "1fdda98bc5a68901": "2026-11-30T08:00:45.895070+00:00",
     "0c26c6aedff57bf8": "2026-11-30T08:00:45.895070+00:00",
     "fee7dea205e3e4b5": "2026-11-30T08:00:45.895070+00:00",
-    "2e8f02d5307ac4f1": "2026-11-30T08:00:45.895070+00:00"
+    "2e8f02d5307ac4f1": "2026-11-30T08:00:45.895070+00:00",
+    "f95bf57817bd571c": "2026-11-30T08:15:32.139450+00:00",
+    "cd9ea06e2046abde": "2026-11-30T08:15:32.139450+00:00",
+    "2a363ffbefedb555": "2026-11-30T08:15:32.139450+00:00",
+    "7690871721b8650d": "2026-11-30T08:15:32.139450+00:00",
+    "99099f26f67e0dd4": "2026-11-30T08:15:32.139450+00:00",
+    "46bff8ddee63b69d": "2026-11-30T08:15:32.139450+00:00",
+    "059b5a7ec1a71657": "2026-11-30T08:15:32.139450+00:00",
+    "cb384a2d3da98a33": "2026-11-30T08:15:32.139450+00:00"
   },
   "published_stories": [
     {
@@ -10755,6 +10763,15 @@
       "topic_key": "israel-first-death-penalty-demand",
       "sources": [
         "NTV Dünya"
+      ]
+    },
+    {
+      "published_at": "2026-11-30T08:15:32.744554+00:00",
+      "headline_az": "Pakistanın ilk astronavtı tarixi kosmos missiyasından sonra Yerə qayıtdı",
+      "summary_az": "Məhəmməd Zişan Əli Çinin kosmik stansiyasında xidmət edən ilk xarici vətəndaş kimi tarixə düşüb. Bu uğur Pakistanın kosmik tədqiqatlar və səyahətlər sahəsindəki iddialarında mühüm dönüş nöqtəsi hesab olunur.",
+      "topic_key": "pakistan-first-astronaut-space-mission",
+      "sources": [
+        "Al Jazeera"
       ]
     }
   ],
