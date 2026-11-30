@@ -6717,7 +6717,21 @@
     "c0d731c610d1cc9e": "2026-11-30T11:00:44.147797+00:00",
     "431ea276dc808cee": "2026-11-30T11:00:44.147797+00:00",
     "bcd3c543ac9a3dd2": "2026-11-30T11:00:44.147797+00:00",
-    "04d7c1e8b7e126f4": "2026-11-30T11:00:44.147797+00:00"
+    "04d7c1e8b7e126f4": "2026-11-30T11:00:44.147797+00:00",
+    "4bd41cb5f766bca1": "2026-11-30T11:15:33.046362+00:00",
+    "293f0035012296c7": "2026-11-30T11:15:33.046362+00:00",
+    "5f2392c1ee654e9f": "2026-11-30T11:15:33.046362+00:00",
+    "d3ed784ba691bd47": "2026-11-30T11:15:33.046362+00:00",
+    "6c695e82e594745c": "2026-11-30T11:15:33.046362+00:00",
+    "c3d5c6688bc146d6": "2026-11-30T11:15:33.046362+00:00",
+    "b5ee33e1d1422367": "2026-11-30T11:15:33.046362+00:00",
+    "05ce506a6c72992b": "2026-11-30T11:15:33.046362+00:00",
+    "dbb5d419662e1f90": "2026-11-30T11:15:33.046362+00:00",
+    "cdd716e60ad74ff0": "2026-11-30T11:15:33.046362+00:00",
+    "10524e4c21af9d66": "2026-11-30T11:15:33.046362+00:00",
+    "cc1638a7c4a7fe5c": "2026-11-30T11:15:33.046362+00:00",
+    "c191321ff8679839": "2026-11-30T11:15:33.046362+00:00",
+    "0250c0be63a3336d": "2026-11-30T11:15:33.046362+00:00"
   },
   "published_stories": [
     {
@@ -11035,9 +11049,40 @@
       "sources": [
         "CNN Türk"
       ]
+    },
+    {
+      "published_at": "2026-11-30T11:15:34.233131+00:00",
+      "headline_az": "Van Gölü sürətlə kiçilir: 5 min futbol sahəsi böyüklüyündə ərazi itirilib",
+      "summary_az": "Van Yüzüncü Yıl Universitetinin alimlərinin apardığı son araşdırmalar həyəcan təbili çalır. Peyk görüntülərinə əsasən, qlobal iqlim dəyişikliyi və quraqlıq fonunda gölün səthi son 12 ildə təxminən 36 kvadratkilometr kiçilib.",
+      "topic_key": "van-lake-shrinking-climate",
+      "sources": [
+        "TRT Haber"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Amazon Microsoft-a meydan oxuyur: Süni intellektli yeni ofis tətbiqləri təqdim olundu",
+      "summary_az": "Texnologiya nəhəngi Amazon Microsoft-un Word, Excel və PowerPoint proqramlarına rəqib olacaq yeni süni intellekt əsaslı mətn və cədvəl redaktorlarını elan edib. Bulud xidmətləri bazarındakı rəqabətin yeni mərhələsində bu addımın həm korporativ, həm də fərdi istifadəçilər üçün böyük dəyişikliklərə səbəb olacağı gözlənilir.",
+      "category": "Texnologiya",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "amazon-ai-office-apps-microsoft",
+      "source_indices": [
+        13
+      ],
+      "sources": [
+        {
+          "name": "CNBC World",
+          "url": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-11-30T11:15:33.038255+00:00"
+    },
     {
       "headline_az": "Myanmada dəhşətli qəza: Məktəb avtobusu dərəyə yuvarlandı",
       "summary_az": "Şagirdləri və məktəb heyətini daşıyan avtobusun dağ yolundan dərəyə aşması nəticəsində 24 nəfər həlak olub. Hadisə ölkədə böyük kədərə səbəb olub.",
