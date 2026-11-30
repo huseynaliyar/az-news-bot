@@ -6625,7 +6625,21 @@
     "74cd6174e26255e9": "2026-11-30T09:30:44.736665+00:00",
     "38479d8762c36c1e": "2026-11-30T09:30:44.736665+00:00",
     "07206b5030779254": "2026-11-30T09:30:44.736665+00:00",
-    "6e991ca24d82168b": "2026-11-30T09:30:44.736665+00:00"
+    "6e991ca24d82168b": "2026-11-30T09:30:44.736665+00:00",
+    "7c024c61f5d67152": "2026-11-30T09:45:33.958515+00:00",
+    "79fac0d3b19761c0": "2026-11-30T09:45:33.958515+00:00",
+    "4962d12aea244aa9": "2026-11-30T09:45:33.958515+00:00",
+    "163bc4c053d6900f": "2026-11-30T09:45:33.958515+00:00",
+    "d3d2a56babb09f57": "2026-11-30T09:45:33.958515+00:00",
+    "1dedc1dad634ab8a": "2026-11-30T09:45:33.958515+00:00",
+    "88668a4f645c643b": "2026-11-30T09:45:33.958515+00:00",
+    "3165a8c22b2a2a83": "2026-11-30T09:45:33.958515+00:00",
+    "a78b056351852e3e": "2026-11-30T09:45:33.958515+00:00",
+    "8804c1e3b1e85b71": "2026-11-30T09:45:33.958515+00:00",
+    "6341c404ea2650d4": "2026-11-30T09:45:33.958515+00:00",
+    "310cf577a2630e7e": "2026-11-30T09:45:33.958515+00:00",
+    "c3ebeedc033c3e92": "2026-11-30T09:45:33.958515+00:00",
+    "05743723943f6607": "2026-11-30T09:45:33.958515+00:00"
   },
   "published_stories": [
     {
@@ -10907,7 +10921,39 @@
       "sources": [
         "CNN Türk"
       ]
+    },
+    {
+      "published_at": "2026-11-30T09:45:34.607336+00:00",
+      "headline_az": "Azərbaycandan xaricə edilən investisiyalar sürətlə artdı",
+      "summary_az": "Cari ilin ilk yarısında Azərbaycandan xaricə yönəldilən birbaşa investisiyaların həcmi ötən ilin müvafiq dövrü ilə müqayisədə 8 dəfədən çox artaraq 7 milyard manatı ötüb. Bu rəqəm ölkə iqtisadiyyatının qlobal bazarlardakı fəallığının əhəmiyyətli dərəcədə gücləndiyini göstərir.",
+      "topic_key": "azerbaijan-foreign-investments-surge",
+      "sources": [
+        "Oxu.az"
+      ]
     }
   ],
-  "pending_queue": []
+  "pending_queue": [
+    {
+      "headline_az": "TANAP-la nəql edilən təbii qazın həcmi 106 milyard kubmetri keçdi",
+      "summary_az": "Türkiyəni Avropa ilə birləşdirən strateji Trans-Anadolu Təbii Qaz Boru Kəməri (TANAP) vasitəsilə daşınan qazın miqyası yeni tarixi mərhələyə çatıb. Layihə bölgənin enerji təhlükəsizliyində əsas rol oynamasını bir daha sübut edir.",
+      "category": "İqtisadiyyat",
+      "region": "az",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "tanap-gas-delivery-milestone",
+      "source_indices": [
+        3
+      ],
+      "sources": [
+        {
+          "name": "AzerNews",
+          "url": "https://www.azernews.az/oil_and_gas/268374.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "https://www.azernews.az/media/2026/05/23/gas1.jpg",
+      "queued_at": "2026-11-30T09:45:33.947991+00:00"
+    }
+  ]
 }
