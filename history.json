@@ -6818,7 +6818,29 @@
     "386c703e2be272c2": "2026-11-30T12:45:38.798612+00:00",
     "59357bc8ecf36816": "2026-11-30T12:45:38.798612+00:00",
     "2c831196eec97006": "2026-11-30T12:45:38.798612+00:00",
-    "b6468c13388113f7": "2026-11-30T12:45:38.798612+00:00"
+    "b6468c13388113f7": "2026-11-30T12:45:38.798612+00:00",
+    "5d05ddf046e20268": "2026-11-30T13:01:39.964417+00:00",
+    "f8cded83b79fd0f6": "2026-11-30T13:01:39.964417+00:00",
+    "e6b671e437200bc0": "2026-11-30T13:01:39.964417+00:00",
+    "899c9a2a712cd3a7": "2026-11-30T13:01:39.964417+00:00",
+    "d91362176365d993": "2026-11-30T13:01:39.964417+00:00",
+    "9c153fdefb8906ac": "2026-11-30T13:01:39.964417+00:00",
+    "35f7f1846a422a7f": "2026-11-30T13:01:39.964417+00:00",
+    "3527872d043aeb5c": "2026-11-30T13:01:39.964417+00:00",
+    "fbe607249123abba": "2026-11-30T13:01:39.964417+00:00",
+    "242b39560a033bd8": "2026-11-30T13:01:39.964417+00:00",
+    "a21fea6fde3b6067": "2026-11-30T13:01:39.964417+00:00",
+    "3d5182c4b70ea298": "2026-11-30T13:01:39.964417+00:00",
+    "0fa5b55626874920": "2026-11-30T13:01:39.964417+00:00",
+    "40f44c984d683e77": "2026-11-30T13:01:39.964417+00:00",
+    "19ae9714de6e80f5": "2026-11-30T13:01:39.964417+00:00",
+    "d70772bea8bc0d74": "2026-11-30T13:01:39.964417+00:00",
+    "b7127b46993c3bb3": "2026-11-30T13:01:39.964417+00:00",
+    "b0ad90e7cce435d3": "2026-11-30T13:01:39.964417+00:00",
+    "02881e33129719c1": "2026-11-30T13:01:39.964417+00:00",
+    "8beba986ef5e63c5": "2026-11-30T13:01:39.964417+00:00",
+    "0c20326478d3159d": "2026-11-30T13:01:39.964417+00:00",
+    "936f91c1d11bfb50": "2026-11-30T13:01:39.964417+00:00"
   },
   "published_stories": [
     {
@@ -11199,9 +11221,62 @@
       "sources": [
         "CNN Türk"
       ]
+    },
+    {
+      "published_at": "2026-11-30T13:01:41.693873+00:00",
+      "headline_az": "BP-də tarixi təyinat: İlk azərbaycanlı vitse-prezident",
+      "summary_az": "Enerji nəhəngi BP şirkəti Abekir Tautiyevi Xəzər, Mərkəzi Asiya və Türkiyə regionu üzrə yataqların işlənməsi sahəsində vitse-prezident vəzifəsinə təyin edib. Bu, şirkətin Azərbaycanlı kadrların yüksək rəhbərliyə cəlb olunması istiqamətində atdığı mühüm addımdır.",
+      "topic_key": "bp-azerbaijani-vp",
+      "sources": [
+        "AzerNews"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Türk Dövlətləri Təşkilatı siber təhlükəsizlik üçün birləşir",
+      "summary_az": "Türk Dövlətləri Təşkilatı (TDT) çərçivəsində yeni Siber Güvenlik Konseyi və Dijital İzleme və İnovasyon Merkezi yaradılır. Bu addım üzv ölkələrin rəqəmsal infrastrukturunu qorumaq və texnoloji əməkdaşlığı gücləndirmək məqsədi daşıyır.",
+      "category": "Texnologiya",
+      "region": "tr",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "tdt-cyber-security-council",
+      "source_indices": [
+        8
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/turk-dunyasi/tdt-bunyesinde-siber-guvenlik-konseyi-kurulmasi-icin-calismalar-basladi-964909.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-11-30T13:01:39.949168+00:00"
+    },
+    {
+      "headline_az": "Avtomobil təhlükəsizliyində inqilab: Güllə keçirməyən metal köpük",
+      "summary_az": "Yeni hazırlanan yüngül metal köpük texnologiyası avtomobil qəzalarının ağırlığını 94%-ə qədər azalda bilər. Materialın zərbə enerjisini effektiv udma qabiliyyəti gələcəkdə avtomobil dizaynlarında standartı dəyişəcək.",
+      "category": "Texnologiya",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "metal-foam-car-safety",
+      "source_indices": [
+        21
+      ],
+      "sources": [
+        {
+          "name": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261130004225.htm"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-11-30T13:01:39.949168+00:00"
+    },
     {
       "headline_az": "KPMG-dən Azərbaycan açıqlaması: Süni intellekt agentləri üçün böyük potensial var",
       "summary_az": "KPMG-nin Avropa, Yaxın Şərq və Afrika regionu üzrə tərəfdaşı İohann Klayne-Haynrix bildirib ki, Azərbaycan yeni yaranmaqda olan süni intellekt agentləri texnologiyalarında əlverişli mövqe tutmaq üçün güclü potensiala malikdir. Ölkənin rəqəmsal transformasiya istiqamətindəki addımları beynəlxalq səviyyədə diqqət çəkir.",
