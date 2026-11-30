@@ -6863,7 +6863,32 @@
     "e7fceb1a7e0a8eb6": "2026-11-30T13:30:38.979534+00:00",
     "a0013a55c58847e0": "2026-11-30T13:30:38.979534+00:00",
     "36a842906a1e4e5f": "2026-11-30T13:30:38.979534+00:00",
-    "be3ee07788a090aa": "2026-11-30T13:30:38.979534+00:00"
+    "be3ee07788a090aa": "2026-11-30T13:30:38.979534+00:00",
+    "68e03109b4c64dde": "2026-11-30T13:45:30.874690+00:00",
+    "b427a91ed27b5fee": "2026-11-30T13:45:30.874690+00:00",
+    "f9bb60e0ec1e645b": "2026-11-30T13:45:30.874690+00:00",
+    "4c0120dd84149a8b": "2026-11-30T13:45:30.874690+00:00",
+    "6e2745d8e7f7d06d": "2026-11-30T13:45:30.874690+00:00",
+    "f77b5dfbe743a7e5": "2026-11-30T13:45:30.874690+00:00",
+    "074763afdd81462e": "2026-11-30T13:45:30.874690+00:00",
+    "e8309613f789fffe": "2026-11-30T13:45:30.874690+00:00",
+    "e4413a7a1920f2cc": "2026-11-30T13:45:30.874690+00:00",
+    "fb7e7c6da9de18c8": "2026-11-30T13:45:30.874690+00:00",
+    "71f2541e55cb4fa4": "2026-11-30T13:45:30.874690+00:00",
+    "70d334f589fe5c7b": "2026-11-30T13:45:30.874690+00:00",
+    "5c1986e3b7bff9d8": "2026-11-30T13:45:30.874690+00:00",
+    "2831418fa4613ebd": "2026-11-30T13:45:30.874690+00:00",
+    "fdaeccd464608727": "2026-11-30T13:45:30.874690+00:00",
+    "0cb78c4dfc8b0033": "2026-11-30T13:45:30.874690+00:00",
+    "76c1ba812c453153": "2026-11-30T13:45:30.874690+00:00",
+    "5430380418268f28": "2026-11-30T13:45:30.874690+00:00",
+    "1f3a002af6dd3603": "2026-11-30T13:45:30.874690+00:00",
+    "808cb9138ffe6124": "2026-11-30T13:45:30.874690+00:00",
+    "a04a5031f4b419e6": "2026-11-30T13:45:30.874690+00:00",
+    "099422d383d633e3": "2026-11-30T13:45:30.874690+00:00",
+    "9bfc2b2464d9d62e": "2026-11-30T13:45:30.874690+00:00",
+    "f3c71c7531b0ab0c": "2026-11-30T13:45:30.874690+00:00",
+    "5b7e1b401a03095c": "2026-11-30T13:45:30.874690+00:00"
   },
   "published_stories": [
     {
@@ -11271,9 +11296,40 @@
       "sources": [
         "TRT Haber"
       ]
+    },
+    {
+      "published_at": "2026-11-30T13:45:31.500699+00:00",
+      "headline_az": "Süper Lig-in yeni yayım hüququ sahibini tapdı: Böyük rəqəm!",
+      "summary_az": "Türkiyə Futbol Federasiyasının keçirdiyi tender nəticəsində 2027-2028 mövsümündən etibarən 5 il müddətinə Süper Lig və 1. Lig oyunlarının yayım hüququ yenidən beIN Sports-a həvalə olunub. Müqavilənin ümumi dəyəri 342 milyon dollar təşkil edir.",
+      "topic_key": "super-lig-broadcast-rights",
+      "sources": [
+        "CNN Türk"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "GTA VI üçün gözlənilən nəhəng yeniləmə yayımlandı",
+      "summary_az": "Rockstar Games oyunun çıxışından cəmi bir həftə sonra GTA VI üçün hərtərəfli yeniləmə paketini istifadəçilərə təqdim edib. Təkmilləşdirmələr oyunun demək olar ki, bütün aspektlərini əhatə edərək mühüm səhvləri aradan qaldırır.",
+      "category": "Texnologiya",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "gta-6-huge-update",
+      "source_indices": [
+        23
+      ],
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/entertainment/1046322/gta-6-update-november-30"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-11-30T13:45:30.866842+00:00"
+    },
     {
       "headline_az": "Avtomobil təhlükəsizliyində inqilab: Güllə keçirməyən metal köpük",
       "summary_az": "Yeni hazırlanan yüngül metal köpük texnologiyası avtomobil qəzalarının ağırlığını 94%-ə qədər azalda bilər. Materialın zərbə enerjisini effektiv udma qabiliyyəti gələcəkdə avtomobil dizaynlarında standartı dəyişəcək.",
