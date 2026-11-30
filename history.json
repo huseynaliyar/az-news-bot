@@ -6914,7 +6914,17 @@
     "81696baa7e9ec9b2": "2026-11-30T14:00:48.320147+00:00",
     "99b26a609f3f2f59": "2026-11-30T14:00:48.320147+00:00",
     "e9e02546aa814e7a": "2026-11-30T14:00:48.320147+00:00",
-    "28cab77b3601819f": "2026-11-30T14:00:48.320147+00:00"
+    "28cab77b3601819f": "2026-11-30T14:00:48.320147+00:00",
+    "be09c9b75f6de118": "2026-11-30T14:15:29.425240+00:00",
+    "f8a5c75d8ac8f6fa": "2026-11-30T14:15:29.425240+00:00",
+    "dbe5879efdc7df2d": "2026-11-30T14:15:29.425240+00:00",
+    "1dba9e21c5020457": "2026-11-30T14:15:29.425240+00:00",
+    "2b9990bc8738bece": "2026-11-30T14:15:29.425240+00:00",
+    "fc5f772bdead890f": "2026-11-30T14:15:29.425240+00:00",
+    "745e955aaa0905ac": "2026-11-30T14:15:29.425240+00:00",
+    "3a6bbf2492cfd8dc": "2026-11-30T14:15:29.425240+00:00",
+    "12e8df478510034e": "2026-11-30T14:15:29.425240+00:00",
+    "0d7e4362cf51ad41": "2026-11-30T14:15:29.425240+00:00"
   },
   "published_stories": [
     {
@@ -11340,31 +11350,18 @@
       "sources": [
         "Al Jazeera"
       ]
+    },
+    {
+      "published_at": "2026-11-30T14:15:29.931933+00:00",
+      "headline_az": "GTA VI üçün gözlənilən nəhəng yeniləmə yayımlandı",
+      "summary_az": "Rockstar Games oyunun çıxışından cəmi bir həftə sonra GTA VI üçün hərtərəfli yeniləmə paketini istifadəçilərə təqdim edib. Təkmilləşdirmələr oyunun demək olar ki, bütün aspektlərini əhatə edərək mühüm səhvləri aradan qaldırır.",
+      "topic_key": "gta-6-huge-update",
+      "sources": [
+        "The Verge"
+      ]
     }
   ],
   "pending_queue": [
-    {
-      "headline_az": "GTA VI üçün gözlənilən nəhəng yeniləmə yayımlandı",
-      "summary_az": "Rockstar Games oyunun çıxışından cəmi bir həftə sonra GTA VI üçün hərtərəfli yeniləmə paketini istifadəçilərə təqdim edib. Təkmilləşdirmələr oyunun demək olar ki, bütün aspektlərini əhatə edərək mühüm səhvləri aradan qaldırır.",
-      "category": "Texnologiya",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "gta-6-huge-update",
-      "source_indices": [
-        23
-      ],
-      "sources": [
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/entertainment/1046322/gta-6-update-november-30"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-11-30T13:45:30.866842+00:00"
-    },
     {
       "headline_az": "Avtomobil təhlükəsizliyində inqilab: Güllə keçirməyən metal köpük",
       "summary_az": "Yeni hazırlanan yüngül metal köpük texnologiyası avtomobil qəzalarının ağırlığını 94%-ə qədər azalda bilər. Materialın zərbə enerjisini effektiv udma qabiliyyəti gələcəkdə avtomobil dizaynlarında standartı dəyişəcək.",
