@@ -6501,7 +6501,17 @@
     "da49bf7000689335": "2026-11-30T07:30:38.025332+00:00",
     "8b3e3db6b72094e8": "2026-11-30T07:30:38.025332+00:00",
     "a6008504ce4d0e0e": "2026-11-30T07:30:38.025332+00:00",
-    "d26656799fa51863": "2026-11-30T07:30:38.025332+00:00"
+    "d26656799fa51863": "2026-11-30T07:30:38.025332+00:00",
+    "c30eb2ada4ab330c": "2026-11-30T07:45:30.599917+00:00",
+    "f1a2096e3d3f565c": "2026-11-30T07:45:30.599917+00:00",
+    "feb660b93ab97383": "2026-11-30T07:45:30.599917+00:00",
+    "ec654e0c45e644a3": "2026-11-30T07:45:30.599917+00:00",
+    "8f7960b6a1e2b43d": "2026-11-30T07:45:30.599917+00:00",
+    "61fa531df2c82ee0": "2026-11-30T07:45:30.599917+00:00",
+    "664eb8a81f67d8a7": "2026-11-30T07:45:30.599917+00:00",
+    "9c457042bb35b01c": "2026-11-30T07:45:30.599917+00:00",
+    "65579c165f62d686": "2026-11-30T07:45:30.599917+00:00",
+    "b807b54e3bd78656": "2026-11-30T07:45:30.599917+00:00"
   },
   "published_stories": [
     {
@@ -10710,6 +10720,15 @@
       "topic_key": "sakana-ai-foundation-models-depreciation",
       "sources": [
         "CNBC World"
+      ]
+    },
+    {
+      "published_at": "2026-11-30T07:45:31.401865+00:00",
+      "headline_az": "Gabar-da neft istehsalı 75 milyon varili keçdi",
+      "summary_az": "Türkiyənin ən keyfiyyətli neftinin çıxarıldığı Şırnakın Gabar bölgəsində hasilat sürətlə artır. Gündəlik istehsalın 84 min varilə çatdığı ərazidə ümumi rəqəm 75 milyon varili ötüb.",
+      "topic_key": "gabar-oil-production-milestone",
+      "sources": [
+        "TRT Haber"
       ]
     }
   ],
