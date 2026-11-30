@@ -7042,7 +7042,14 @@
     "ff82f4a416c32215": "2026-11-30T17:00:39.816439+00:00",
     "4ec8742af9a3b6f9": "2026-11-30T17:00:39.816439+00:00",
     "4a35f27c9fcb84ca": "2026-11-30T17:00:39.816439+00:00",
-    "53a793f075e087f4": "2026-11-30T17:00:39.816439+00:00"
+    "53a793f075e087f4": "2026-11-30T17:00:39.816439+00:00",
+    "fbcfd4f4460104c4": "2026-11-30T17:15:34.761837+00:00",
+    "e4c99956df08c2e8": "2026-11-30T17:15:34.761837+00:00",
+    "0633d5ba44a0e88d": "2026-11-30T17:15:34.761837+00:00",
+    "e922dd06d1fe6401": "2026-11-30T17:15:34.761837+00:00",
+    "f74d14bda3b92178": "2026-11-30T17:15:34.761837+00:00",
+    "bd15ac78f32d273e": "2026-11-30T17:15:34.761837+00:00",
+    "10fac881cc4375c8": "2026-11-30T17:15:34.761837+00:00"
   },
   "published_stories": [
     {
@@ -11578,30 +11585,16 @@
       "sources": [
         "TechCrunch"
       ]
-    }
-  ],
-  "pending_queue": [
+    },
     {
+      "published_at": "2026-11-30T17:16:06.694353+00:00",
       "headline_az": "Myanmada dəhşətli qəza: Məktəb avtobusu dərəyə yuvarlandı",
       "summary_az": "Şagirdləri və məktəb heyətini daşıyan avtobusun dağ yolundan dərəyə aşması nəticəsində 24 nəfər həlak olub. Hadisə ölkədə böyük kədərə səbəb olub.",
-      "category": "Dünya",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
       "topic_key": "myanmar-school-bus-crash",
-      "source_indices": [
-        13
-      ],
       "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/30/bus-carrying-students-and-school-staff-crashes-in-myanmar-killing-24?traffic_source=rss"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-11-30T10:45:37.342131+00:00"
+        "Al Jazeera"
+      ]
     }
-  ]
+  ],
+  "pending_queue": []
 }
