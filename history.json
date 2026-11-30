@@ -6936,7 +6936,14 @@
     "f0d8c5088db78032": "2026-11-30T14:30:34.111902+00:00",
     "77d1759ea374630f": "2026-11-30T14:30:34.111902+00:00",
     "65dc89df7966b153": "2026-11-30T14:30:34.111902+00:00",
-    "34e28d5dbaf6a666": "2026-11-30T14:30:34.111902+00:00"
+    "34e28d5dbaf6a666": "2026-11-30T14:30:34.111902+00:00",
+    "85c4e487f60423d1": "2026-11-30T14:45:30.856355+00:00",
+    "b498a376dc9979d3": "2026-11-30T14:45:30.856355+00:00",
+    "837952ac9875db8b": "2026-11-30T14:45:30.856355+00:00",
+    "15c83e2462d8ba69": "2026-11-30T14:45:30.856355+00:00",
+    "df94b34a4f57cbb9": "2026-11-30T14:45:30.856355+00:00",
+    "f804501c545a6d2f": "2026-11-30T14:45:30.856355+00:00",
+    "b7c219176202549b": "2026-11-30T14:45:30.856355+00:00"
   },
   "published_stories": [
     {
@@ -11380,31 +11387,18 @@
       "sources": [
         "TechCrunch"
       ]
+    },
+    {
+      "published_at": "2026-11-30T14:45:31.602942+00:00",
+      "headline_az": "Avtomobil təhlükəsizliyində inqilab: Güllə keçirməyən metal köpük",
+      "summary_az": "Yeni hazırlanan yüngül metal köpük texnologiyası avtomobil qəzalarının ağırlığını 94%-ə qədər azalda bilər. Materialın zərbə enerjisini effektiv udma qabiliyyəti gələcəkdə avtomobil dizaynlarında standartı dəyişəcək.",
+      "topic_key": "metal-foam-car-safety",
+      "sources": [
+        "ScienceDaily"
+      ]
     }
   ],
   "pending_queue": [
-    {
-      "headline_az": "Avtomobil təhlükəsizliyində inqilab: Güllə keçirməyən metal köpük",
-      "summary_az": "Yeni hazırlanan yüngül metal köpük texnologiyası avtomobil qəzalarının ağırlığını 94%-ə qədər azalda bilər. Materialın zərbə enerjisini effektiv udma qabiliyyəti gələcəkdə avtomobil dizaynlarında standartı dəyişəcək.",
-      "category": "Texnologiya",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "metal-foam-car-safety",
-      "source_indices": [
-        21
-      ],
-      "sources": [
-        {
-          "name": "ScienceDaily",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261130004225.htm"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-11-30T13:01:39.949168+00:00"
-    },
     {
       "headline_az": "KPMG-dən Azərbaycan açıqlaması: Süni intellekt agentləri üçün böyük potensial var",
       "summary_az": "KPMG-nin Avropa, Yaxın Şərq və Afrika regionu üzrə tərəfdaşı İohann Klayne-Haynrix bildirib ki, Azərbaycan yeni yaranmaqda olan süni intellekt agentləri texnologiyalarında əlverişli mövqe tutmaq üçün güclü potensiala malikdir. Ölkənin rəqəmsal transformasiya istiqamətindəki addımları beynəlxalq səviyyədə diqqət çəkir.",
