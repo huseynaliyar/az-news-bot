@@ -7003,7 +7003,18 @@
     "47fa585a5a491f11": "2026-11-30T16:00:48.449994+00:00",
     "405ed273fbf61068": "2026-11-30T16:00:48.449994+00:00",
     "8f23313a11799546": "2026-11-30T16:00:48.449994+00:00",
-    "166776f40c9e247f": "2026-11-30T16:00:48.449994+00:00"
+    "166776f40c9e247f": "2026-11-30T16:00:48.449994+00:00",
+    "071d376a4985cb0f": "2026-11-30T16:15:31.631945+00:00",
+    "749de287a0fe0115": "2026-11-30T16:15:31.631945+00:00",
+    "fb2c5223b2f24d11": "2026-11-30T16:15:31.631945+00:00",
+    "bbbb6786760e2cd5": "2026-11-30T16:15:31.631945+00:00",
+    "a218c03e8c1e43ee": "2026-11-30T16:15:31.631945+00:00",
+    "d889be6d47b100a5": "2026-11-30T16:15:31.631945+00:00",
+    "979e700d55ae7c1b": "2026-11-30T16:15:31.631945+00:00",
+    "20ceeae03e84eefe": "2026-11-30T16:15:31.631945+00:00",
+    "5bd9e66f36e18e0c": "2026-11-30T16:15:31.631945+00:00",
+    "98c0943862418d16": "2026-11-30T16:15:31.631945+00:00",
+    "5d03f7a68386af4c": "2026-11-30T16:15:31.631945+00:00"
   },
   "published_stories": [
     {
@@ -11502,31 +11513,18 @@
       "sources": [
         "Al Jazeera"
       ]
+    },
+    {
+      "published_at": "2026-11-30T16:15:32.612053+00:00",
+      "headline_az": "Amazon Microsoft-a meydan oxuyur: Süni intellektli yeni ofis tətbiqləri təqdim olundu",
+      "summary_az": "Texnologiya nəhəngi Amazon Microsoft-un Word, Excel və PowerPoint proqramlarına rəqib olacaq yeni süni intellekt əsaslı mətn və cədvəl redaktorlarını elan edib. Bulud xidmətləri bazarındakı rəqabətin yeni mərhələsində bu addımın həm korporativ, həm də fərdi istifadəçilər üçün böyük dəyişikliklərə səbəb olacağı gözlənilir.",
+      "topic_key": "amazon-ai-office-apps-microsoft",
+      "sources": [
+        "CNBC World"
+      ]
     }
   ],
   "pending_queue": [
-    {
-      "headline_az": "Amazon Microsoft-a meydan oxuyur: Süni intellektli yeni ofis tətbiqləri təqdim olundu",
-      "summary_az": "Texnologiya nəhəngi Amazon Microsoft-un Word, Excel və PowerPoint proqramlarına rəqib olacaq yeni süni intellekt əsaslı mətn və cədvəl redaktorlarını elan edib. Bulud xidmətləri bazarındakı rəqabətin yeni mərhələsində bu addımın həm korporativ, həm də fərdi istifadəçilər üçün böyük dəyişikliklərə səbəb olacağı gözlənilir.",
-      "category": "Texnologiya",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "amazon-ai-office-apps-microsoft",
-      "source_indices": [
-        13
-      ],
-      "sources": [
-        {
-          "name": "CNBC World",
-          "url": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-11-30T11:15:33.038255+00:00"
-    },
     {
       "headline_az": "Myanmada dəhşətli qəza: Məktəb avtobusu dərəyə yuvarlandı",
       "summary_az": "Şagirdləri və məktəb heyətini daşıyan avtobusun dağ yolundan dərəyə aşması nəticəsində 24 nəfər həlak olub. Hadisə ölkədə böyük kədərə səbəb olub.",
