@@ -6428,7 +6428,20 @@
     "2cbe9aeec2d3b7cd": "2026-11-30T06:30:36.594488+00:00",
     "4417460357558dfb": "2026-11-30T06:30:36.594488+00:00",
     "52c7c7fc129887e4": "2026-11-30T06:30:36.594488+00:00",
-    "9169efa068d91dcd": "2026-11-30T06:30:36.594488+00:00"
+    "9169efa068d91dcd": "2026-11-30T06:30:36.594488+00:00",
+    "dcc44c017b75f152": "2026-11-30T06:45:31.618517+00:00",
+    "070176cf53bf19b9": "2026-11-30T06:45:31.618517+00:00",
+    "6e284e3af0d547fb": "2026-11-30T06:45:31.618517+00:00",
+    "d7d08ba43239a2c0": "2026-11-30T06:45:31.618517+00:00",
+    "965da735e5f1c209": "2026-11-30T06:45:31.618517+00:00",
+    "f9f1e50b17349fb1": "2026-11-30T06:45:31.618517+00:00",
+    "808d1d1043acafd0": "2026-11-30T06:45:31.618517+00:00",
+    "9947ae85e7f8c1df": "2026-11-30T06:45:31.618517+00:00",
+    "71c76ddb7e7aef8e": "2026-11-30T06:45:31.618517+00:00",
+    "a958fec090ca1b40": "2026-11-30T06:45:31.618517+00:00",
+    "0cb8c47768b77736": "2026-11-30T06:45:31.618517+00:00",
+    "e59bbdc98ea84c67": "2026-11-30T06:45:31.618517+00:00",
+    "83682a69cad580bb": "2026-11-30T06:45:31.618517+00:00"
   },
   "published_stories": [
     {
@@ -10610,6 +10623,15 @@
       "topic_key": "1password-security-breach",
       "sources": [
         "CNN Türk"
+      ]
+    },
+    {
+      "published_at": "2026-11-30T06:45:32.360313+00:00",
+      "headline_az": "İrandan ABŞ-yə sərt xəbərdarlıq: İqtisadi böhran yaradarıq",
+      "summary_az": "İranın yüksək səviyyəli təhlükəsizlik rəsmisi bildirib ki, ABŞ yenidən hərbi qarşıdurmaya başlasa, Vaşinqton əsrin ən böyük iqtisadi böhranı ilə üzləşəcək. Bu bəyanat iki ölkə arasında gərginliyin yenidən pik həddə çatdığını göstərir.",
+      "topic_key": "iran-us-economic-crisis-threat",
+      "sources": [
+        "TRT Haber"
       ]
     }
   ],
