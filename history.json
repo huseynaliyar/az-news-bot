@@ -7033,7 +7033,16 @@
     "5a5d0142b5b11481": "2026-11-30T16:45:32.310257+00:00",
     "55e4b7f3ae36eb38": "2026-11-30T16:45:32.310257+00:00",
     "f30145d2ccadc44f": "2026-11-30T16:45:32.310257+00:00",
-    "99cbb65983abd2da": "2026-11-30T16:45:32.310257+00:00"
+    "99cbb65983abd2da": "2026-11-30T16:45:32.310257+00:00",
+    "5b54bff10e7c74b4": "2026-11-30T17:00:39.816439+00:00",
+    "d3fe325fb2d3f142": "2026-11-30T17:00:39.816439+00:00",
+    "3e748479c9d5a1a6": "2026-11-30T17:00:39.816439+00:00",
+    "6ac97e3d3e927524": "2026-11-30T17:00:39.816439+00:00",
+    "45f24756ecc2d6cc": "2026-11-30T17:00:39.816439+00:00",
+    "ff82f4a416c32215": "2026-11-30T17:00:39.816439+00:00",
+    "4ec8742af9a3b6f9": "2026-11-30T17:00:39.816439+00:00",
+    "4a35f27c9fcb84ca": "2026-11-30T17:00:39.816439+00:00",
+    "53a793f075e087f4": "2026-11-30T17:00:39.816439+00:00"
   },
   "published_stories": [
     {
@@ -11559,6 +11568,15 @@
       "sources": [
         "NTV Gündem",
         "CNN Türk"
+      ]
+    },
+    {
+      "published_at": "2026-11-30T17:00:40.634853+00:00",
+      "headline_az": "Süni intellekt elmi kəşflər astanasında: Laboratoriyalar dəyişir",
+      "summary_az": "Google və Molecule.one süni intellekt vasitəsilə kommersiya baxımından mühüm kimyəvi reaksiya kəşf ediblər. Bu uğur avtomatlaşdırılmış laboratoriyaların dərman kəşfiyyatından materialşünaslığa qədər bir çox sahəni kökündən dəyişəcəyini göstərir.",
+      "topic_key": "ai-scientific-discovery-google",
+      "sources": [
+        "TechCrunch"
       ]
     }
   ],
