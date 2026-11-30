@@ -6373,7 +6373,17 @@
     "3898a2779963cb42": "2026-11-30T05:30:50.535364+00:00",
     "1c7ff9b86b1c0e59": "2026-11-30T05:30:50.535364+00:00",
     "c953acfef208a361": "2026-11-30T05:30:50.535364+00:00",
-    "061dfa39d07d20c2": "2026-11-30T05:30:50.535364+00:00"
+    "061dfa39d07d20c2": "2026-11-30T05:30:50.535364+00:00",
+    "3a3052c5468944ef": "2026-11-30T05:45:27.592889+00:00",
+    "d7340b2c6a0767d9": "2026-11-30T05:45:27.592889+00:00",
+    "cf5338848f57d373": "2026-11-30T05:45:27.592889+00:00",
+    "c54f0ff2b65e6104": "2026-11-30T05:45:27.592889+00:00",
+    "049fbee8e2920b36": "2026-11-30T05:45:27.592889+00:00",
+    "69b46d7880ae0bf3": "2026-11-30T05:45:27.592889+00:00",
+    "729745e0ef8f40ec": "2026-11-30T05:45:27.592889+00:00",
+    "cab42e369da74f90": "2026-11-30T05:45:27.592889+00:00",
+    "5be0c58a6dfb8a12": "2026-11-30T05:45:27.592889+00:00",
+    "4ef877baa1f04913": "2026-11-30T05:45:27.592889+00:00"
   },
   "published_stories": [
     {
@@ -10519,6 +10529,15 @@
       "topic_key": "armenia-russia-military-base-exit",
       "sources": [
         "Google News AZ"
+      ]
+    },
+    {
+      "published_at": "2026-11-30T05:45:28.828113+00:00",
+      "headline_az": "İran Prezidentindən şok etiraf: Ölkənin maliyyə ehtiyatları tükənib",
+      "summary_az": "İran Prezidenti Məsud Pezeşkian dövlətin maliyyə vəsaitlərinin tamamilə tükəndiyini açıqlayıb. Mövcud iqtisadi böhran və sərt sanksiyalar fonunda bu bəyanat ölkədə vəziyyətin daha da gərginləşdiyini göstərir.",
+      "topic_key": "iran-financial-reserves-depleted",
+      "sources": [
+        "Oxu.az"
       ]
     }
   ],
