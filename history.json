@@ -6778,7 +6778,19 @@
     "f01f5a94a766dc1b": "2026-11-30T12:00:47.214096+00:00",
     "70fb41f5aa5c335c": "2026-11-30T12:00:47.214096+00:00",
     "23fbaf270a17b92a": "2026-11-30T12:00:47.214096+00:00",
-    "2d26062390e94f58": "2026-11-30T12:00:47.214096+00:00"
+    "2d26062390e94f58": "2026-11-30T12:00:47.214096+00:00",
+    "bedee4acdf948dc4": "2026-11-30T12:15:31.139627+00:00",
+    "c2ccaae2ed588293": "2026-11-30T12:15:31.139627+00:00",
+    "4140b40944d86f78": "2026-11-30T12:15:31.139627+00:00",
+    "a193793d1363e781": "2026-11-30T12:15:31.139627+00:00",
+    "0f17abd4c9c0f0ba": "2026-11-30T12:15:31.139627+00:00",
+    "2f383409a47a5dae": "2026-11-30T12:15:31.139627+00:00",
+    "c3b1f474261792e9": "2026-11-30T12:15:31.139627+00:00",
+    "e694cab46f89ad72": "2026-11-30T12:15:31.139627+00:00",
+    "2ebb8665ab7cb7a5": "2026-11-30T12:15:31.139627+00:00",
+    "ede6cee025ad39c6": "2026-11-30T12:15:31.139627+00:00",
+    "ed162efde6f1e3a3": "2026-11-30T12:15:31.139627+00:00",
+    "1050c6bfb4bacbc0": "2026-11-30T12:15:31.139627+00:00"
   },
   "published_stories": [
     {
@@ -11131,6 +11143,15 @@
       "topic_key": "khachaturian-sisters-acquittal-russia",
       "sources": [
         "Oxu.az"
+      ]
+    },
+    {
+      "published_at": "2026-11-30T12:15:31.866136+00:00",
+      "headline_az": "Mehmet Şimşək Londonda qlobal investorlarla görüşür",
+      "summary_az": "Türkiyənin Xəzinə və Maliyyə naziri Mehmet Şimşək sərmayəçilərlə növbəti təmaslar üçün Londona səfər edib. Onun proqramına beynəlxalq investorlarla yanaşı, qlobal indeks təminatçısı MSCI rəsmiləri ilə strateji görüşlər də daxildir.",
+      "topic_key": "turkey-simsek-london-investors",
+      "sources": [
+        "CNN Türk"
       ]
     }
   ],
