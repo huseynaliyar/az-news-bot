@@ -6968,7 +6968,17 @@
     "941f2fd8333f000e": "2026-11-30T15:15:38.647844+00:00",
     "e84826799faf6e6f": "2026-11-30T15:15:38.647844+00:00",
     "90f260ddc2f89648": "2026-11-30T15:15:38.647844+00:00",
-    "d56ac25a47498a79": "2026-11-30T15:15:38.647844+00:00"
+    "d56ac25a47498a79": "2026-11-30T15:15:38.647844+00:00",
+    "97114f1ed8f8dd16": "2026-11-30T15:30:35.632192+00:00",
+    "e419fcf093afb51d": "2026-11-30T15:30:35.632192+00:00",
+    "1017e864dd11d652": "2026-11-30T15:30:35.632192+00:00",
+    "a862ab0048480c98": "2026-11-30T15:30:35.632192+00:00",
+    "f497078c3e7615e3": "2026-11-30T15:30:35.632192+00:00",
+    "1f345de865f21daf": "2026-11-30T15:30:35.632192+00:00",
+    "dd8809a7486e9686": "2026-11-30T15:30:35.632192+00:00",
+    "fabbce68713c826f": "2026-11-30T15:30:35.632192+00:00",
+    "b4044ef81a9ea897": "2026-11-30T15:30:35.632192+00:00",
+    "955337cc64612ac7": "2026-11-30T15:30:35.632192+00:00"
   },
   "published_stories": [
     {
@@ -11440,31 +11450,18 @@
       "sources": [
         "TechCrunch"
       ]
+    },
+    {
+      "published_at": "2026-11-30T15:30:36.165248+00:00",
+      "headline_az": "Anthropic rəhbərindən təəccüblü çağırış: Süni intellektin sürətini azaldın",
+      "summary_az": "Şirkət dayanmadan yeni nəsil modellər təqdim etməsinə baxmayaraq, Anthropic-in baş direktoru Dario Amodei süni intellektin inkişaf tempinin tənzimlənməsi və yavaşıdılması gərəkdiyini bir daha bəyan edib.",
+      "topic_key": "anthropic-ceo-ai-slowdown-call",
+      "sources": [
+        "The Verge"
+      ]
     }
   ],
   "pending_queue": [
-    {
-      "headline_az": "Anthropic rəhbərindən təəccüblü çağırış: Süni intellektin sürətini azaldın",
-      "summary_az": "Şirkət dayanmadan yeni nəsil modellər təqdim etməsinə baxmayaraq, Anthropic-in baş direktoru Dario Amodei süni intellektin inkişaf tempinin tənzimlənməsi və yavaşıdılması gərəkdiyini bir daha bəyan edib.",
-      "category": "Texnologiya",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "anthropic-ceo-ai-slowdown-call",
-      "source_indices": [
-        9
-      ],
-      "sources": [
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-11-30T15:15:38.642167+00:00"
-    },
     {
       "headline_az": "KPMG-dən Azərbaycan açıqlaması: Süni intellekt agentləri üçün böyük potensial var",
       "summary_az": "KPMG-nin Avropa, Yaxın Şərq və Afrika regionu üzrə tərəfdaşı İohann Klayne-Haynrix bildirib ki, Azərbaycan yeni yaranmaqda olan süni intellekt agentləri texnologiyalarında əlverişli mövqe tutmaq üçün güclü potensiala malikdir. Ölkənin rəqəmsal transformasiya istiqamətindəki addımları beynəlxalq səviyyədə diqqət çəkir.",
