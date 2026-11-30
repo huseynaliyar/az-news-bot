@@ -6978,7 +6978,17 @@
     "dd8809a7486e9686": "2026-11-30T15:30:35.632192+00:00",
     "fabbce68713c826f": "2026-11-30T15:30:35.632192+00:00",
     "b4044ef81a9ea897": "2026-11-30T15:30:35.632192+00:00",
-    "955337cc64612ac7": "2026-11-30T15:30:35.632192+00:00"
+    "955337cc64612ac7": "2026-11-30T15:30:35.632192+00:00",
+    "2ea382beac5cf7fa": "2026-11-30T15:45:34.917305+00:00",
+    "e49ea791e7b0e56a": "2026-11-30T15:45:34.917305+00:00",
+    "903ddfce261145c5": "2026-11-30T15:45:34.917305+00:00",
+    "e2c66ac4f4af91ae": "2026-11-30T15:45:34.917305+00:00",
+    "3d00f3d1f35b8e42": "2026-11-30T15:45:34.917305+00:00",
+    "0d23fac1567111c6": "2026-11-30T15:45:34.917305+00:00",
+    "5c59b0dd1d192e90": "2026-11-30T15:45:34.917305+00:00",
+    "3942996a9b69505b": "2026-11-30T15:45:34.917305+00:00",
+    "83a316b34d112cbf": "2026-11-30T15:45:34.917305+00:00",
+    "680377d631f793a3": "2026-11-30T15:45:34.917305+00:00"
   },
   "published_stories": [
     {
@@ -11459,31 +11469,18 @@
       "sources": [
         "The Verge"
       ]
+    },
+    {
+      "published_at": "2026-11-30T15:45:36.024004+00:00",
+      "headline_az": "KPMG-dən Azərbaycan açıqlaması: Süni intellekt agentləri üçün böyük potensial var",
+      "summary_az": "KPMG-nin Avropa, Yaxın Şərq və Afrika regionu üzrə tərəfdaşı İohann Klayne-Haynrix bildirib ki, Azərbaycan yeni yaranmaqda olan süni intellekt agentləri texnologiyalarında əlverişli mövqe tutmaq üçün güclü potensiala malikdir. Ölkənin rəqəmsal transformasiya istiqamətindəki addımları beynəlxalq səviyyədə diqqət çəkir.",
+      "topic_key": "azerbaijan-ai-agents-kpmg",
+      "sources": [
+        "AzerNews"
+      ]
     }
   ],
   "pending_queue": [
-    {
-      "headline_az": "KPMG-dən Azərbaycan açıqlaması: Süni intellekt agentləri üçün böyük potensial var",
-      "summary_az": "KPMG-nin Avropa, Yaxın Şərq və Afrika regionu üzrə tərəfdaşı İohann Klayne-Haynrix bildirib ki, Azərbaycan yeni yaranmaqda olan süni intellekt agentləri texnologiyalarında əlverişli mövqe tutmaq üçün güclü potensiala malikdir. Ölkənin rəqəmsal transformasiya istiqamətindəki addımları beynəlxalq səviyyədə diqqət çəkir.",
-      "category": "Texnologiya",
-      "region": "az",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "azerbaijan-ai-agents-kpmg",
-      "source_indices": [
-        5
-      ],
-      "sources": [
-        {
-          "name": "AzerNews",
-          "url": "https://www.azernews.az/business/268380.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "https://www.azernews.az/media/2023/05/05/artificial_intelligence_ai_230422.jpg",
-      "queued_at": "2026-11-30T11:30:36.969530+00:00"
-    },
     {
       "headline_az": "Amazon Microsoft-a meydan oxuyur: Süni intellektli yeni ofis tətbiqləri təqdim olundu",
       "summary_az": "Texnologiya nəhəngi Amazon Microsoft-un Word, Excel və PowerPoint proqramlarına rəqib olacaq yeni süni intellekt əsaslı mətn və cədvəl redaktorlarını elan edib. Bulud xidmətləri bazarındakı rəqabətin yeni mərhələsində bu addımın həm korporativ, həm də fərdi istifadəçilər üçün böyük dəyişikliklərə səbəb olacağı gözlənilir.",
