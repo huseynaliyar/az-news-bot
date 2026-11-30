@@ -6702,7 +6702,22 @@
     "e19350c19fff51ae": "2026-11-30T10:45:37.349303+00:00",
     "0462aa7159b0e609": "2026-11-30T10:45:37.349303+00:00",
     "4b0f73f8b50f9447": "2026-11-30T10:45:37.349303+00:00",
-    "80ac1243db990ec6": "2026-11-30T10:45:37.349303+00:00"
+    "80ac1243db990ec6": "2026-11-30T10:45:37.349303+00:00",
+    "7c4647a3c720f889": "2026-11-30T11:00:44.147797+00:00",
+    "c1a225842b51e4bd": "2026-11-30T11:00:44.147797+00:00",
+    "cb85e4f8d5e1c949": "2026-11-30T11:00:44.147797+00:00",
+    "945a1189e0f1ab10": "2026-11-30T11:00:44.147797+00:00",
+    "2a3b8ceee040240b": "2026-11-30T11:00:44.147797+00:00",
+    "7e0b2aa3375d24ad": "2026-11-30T11:00:44.147797+00:00",
+    "16eecece356aef8c": "2026-11-30T11:00:44.147797+00:00",
+    "dabf54fddc3b4114": "2026-11-30T11:00:44.147797+00:00",
+    "9d8dda1dae442c1b": "2026-11-30T11:00:44.147797+00:00",
+    "8bf5c7c35e2dd2a8": "2026-11-30T11:00:44.147797+00:00",
+    "ba199e56b54476c0": "2026-11-30T11:00:44.147797+00:00",
+    "c0d731c610d1cc9e": "2026-11-30T11:00:44.147797+00:00",
+    "431ea276dc808cee": "2026-11-30T11:00:44.147797+00:00",
+    "bcd3c543ac9a3dd2": "2026-11-30T11:00:44.147797+00:00",
+    "04d7c1e8b7e126f4": "2026-11-30T11:00:44.147797+00:00"
   },
   "published_stories": [
     {
@@ -11010,6 +11025,15 @@
       "topic_key": "azerbaijan-border-drug-seizure",
       "sources": [
         "AzerNews"
+      ]
+    },
+    {
+      "published_at": "2026-11-30T11:00:44.951844+00:00",
+      "headline_az": "İspaniya siyasətində şok: Başbakan Pedro Sanchez istefa verdi",
+      "summary_az": "İspaniyada keçirilən növbədənkənar ümumi seçkilərdə məğlubiyyəti qəbul edən Baş nazir Pedro Sanchez rəhbərlik etdiyi Sosialist İşçi Partiyasından (PSOE) istefa verib. Bu qərar ölkənin siyasi səhnəsində yeni hakim blokun formalaşdığı bir dövrə təsadüf edir.",
+      "topic_key": "spain-snap-election-housing-immigration",
+      "sources": [
+        "CNN Türk"
       ]
     }
   ],
