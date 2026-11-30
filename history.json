@@ -6366,7 +6366,14 @@
     "2606e74591b3d0ce": "2026-11-30T05:15:29.346532+00:00",
     "7100cb65830f8b2c": "2026-11-30T05:15:29.346532+00:00",
     "1e951e0487c8ec2f": "2026-11-30T05:15:29.346532+00:00",
-    "4cf16f9b8f2ee9c8": "2026-11-30T05:15:29.346532+00:00"
+    "4cf16f9b8f2ee9c8": "2026-11-30T05:15:29.346532+00:00",
+    "9ccba42c14f82366": "2026-11-30T05:30:50.535364+00:00",
+    "d6ba4fe953f8173a": "2026-11-30T05:30:50.535364+00:00",
+    "5c38295913784d73": "2026-11-30T05:30:50.535364+00:00",
+    "3898a2779963cb42": "2026-11-30T05:30:50.535364+00:00",
+    "1c7ff9b86b1c0e59": "2026-11-30T05:30:50.535364+00:00",
+    "c953acfef208a361": "2026-11-30T05:30:50.535364+00:00",
+    "061dfa39d07d20c2": "2026-11-30T05:30:50.535364+00:00"
   },
   "published_stories": [
     {
@@ -10503,6 +10510,15 @@
       "topic_key": "alaska-earthquake-7-5-magnitude",
       "sources": [
         "TRT Haber"
+      ]
+    },
+    {
+      "published_at": "2026-11-30T05:30:50.977749+00:00",
+      "headline_az": "Paşinyandan şok bəyanat: Rusiyanın hərbi bazasına ehtiyac yoxdur",
+      "summary_az": "Ermənistanın Baş naziri Nikol Paşinyan ölkəsindəki Rusiya hərbi bazasının mövcudluğuna ehtiyac qalmadığını açıqlayıb. Bu bəyanat rəsmi İrəvanın xarici siyasət kursunda ciddi dəyişikliklərin anonsu kimi qiymətləndirilir.",
+      "topic_key": "armenia-russia-military-base-exit",
+      "sources": [
+        "Google News AZ"
       ]
     }
   ],
