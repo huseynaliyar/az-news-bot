@@ -6924,7 +6924,19 @@
     "745e955aaa0905ac": "2026-11-30T14:15:29.425240+00:00",
     "3a6bbf2492cfd8dc": "2026-11-30T14:15:29.425240+00:00",
     "12e8df478510034e": "2026-11-30T14:15:29.425240+00:00",
-    "0d7e4362cf51ad41": "2026-11-30T14:15:29.425240+00:00"
+    "0d7e4362cf51ad41": "2026-11-30T14:15:29.425240+00:00",
+    "8e17e61a40cd6ccd": "2026-11-30T14:30:34.111902+00:00",
+    "ddc965b15b39d5e1": "2026-11-30T14:30:34.111902+00:00",
+    "de0e374f1c6cc697": "2026-11-30T14:30:34.111902+00:00",
+    "c73497b18c33941b": "2026-11-30T14:30:34.111902+00:00",
+    "0c930ad16fcf30ac": "2026-11-30T14:30:34.111902+00:00",
+    "2d375618dcad5627": "2026-11-30T14:30:34.111902+00:00",
+    "bbf2884ea6f80833": "2026-11-30T14:30:34.111902+00:00",
+    "e180218ea4630018": "2026-11-30T14:30:34.111902+00:00",
+    "f0d8c5088db78032": "2026-11-30T14:30:34.111902+00:00",
+    "77d1759ea374630f": "2026-11-30T14:30:34.111902+00:00",
+    "65dc89df7966b153": "2026-11-30T14:30:34.111902+00:00",
+    "34e28d5dbaf6a666": "2026-11-30T14:30:34.111902+00:00"
   },
   "published_stories": [
     {
@@ -11358,6 +11370,15 @@
       "topic_key": "gta-6-huge-update",
       "sources": [
         "The Verge"
+      ]
+    },
+    {
+      "published_at": "2026-11-30T14:30:34.723782+00:00",
+      "headline_az": "Kosmosdan gələn süni intellekt: Binaların çökməsini öncədən görün",
+      "summary_az": "Caelus Space startapı peyk şəkilləri və süni intellekt alqoritmlərindən istifadə edərək körpü və binalardakı mikro struktural dəyişiklikləri təsbit edən yeni texnologiya təqdim edib. Bu sistem potensial fəlakətlərin qarşısını əvvəlcədən almağa imkan verəcək.",
+      "topic_key": "caelus-space-ai-building-collapse-prediction",
+      "sources": [
+        "TechCrunch"
       ]
     }
   ],
