@@ -6597,7 +6597,20 @@
     "46f8b506b6bdb1ec": "2026-11-30T09:00:41.201870+00:00",
     "7af0aa84102618b8": "2026-11-30T09:00:41.201870+00:00",
     "98cbde436e0e0156": "2026-11-30T09:00:41.201870+00:00",
-    "9b5754835decef7f": "2026-11-30T09:00:41.201870+00:00"
+    "9b5754835decef7f": "2026-11-30T09:00:41.201870+00:00",
+    "fe9338360d416728": "2026-11-30T09:15:29.959269+00:00",
+    "fb2d5aac9f4cc715": "2026-11-30T09:15:29.959269+00:00",
+    "94a5f305fb55b91e": "2026-11-30T09:15:29.959269+00:00",
+    "b8d2d6ef2b4cd877": "2026-11-30T09:15:29.959269+00:00",
+    "47fce74576de19ef": "2026-11-30T09:15:29.959269+00:00",
+    "bac28635b5ed738e": "2026-11-30T09:15:29.959269+00:00",
+    "846e0b4ce956836f": "2026-11-30T09:15:29.959269+00:00",
+    "9cfa2434498c79b9": "2026-11-30T09:15:29.959269+00:00",
+    "749ad584cf82246d": "2026-11-30T09:15:29.959269+00:00",
+    "d032b1325b98e9dd": "2026-11-30T09:15:29.959269+00:00",
+    "3b6ac08db8e97a4d": "2026-11-30T09:15:29.959269+00:00",
+    "0e644adbe371684e": "2026-11-30T09:15:29.959269+00:00",
+    "2deb023c56ce36c2": "2026-11-30T09:15:29.959269+00:00"
   },
   "published_stories": [
     {
@@ -10861,31 +10874,18 @@
       "sources": [
         "AzerNews"
       ]
+    },
+    {
+      "published_at": "2026-11-30T09:15:31.169535+00:00",
+      "headline_az": "Türkiyədə sərt reallıq: Açlıq və yoxlux həddi yeni rekord qırdı",
+      "summary_az": "TÜRK-İŞ-in açıqladığı son araşdırmaya görə, dörd nəfərlik bir ailənin aylıq açlıq həddi 39 min 508 türk lirəsinə, yoxsulluq həddi isə 128 min 690 lirəyə yüksəlib. Ölkədə inflyasiya təzyiqlərinin artması ərzaq və əsas tələbat mallarının qiymətlərində ciddi sıçrayışlara səbəb olub.",
+      "topic_key": "turkis-hunger-poverty-line-november",
+      "sources": [
+        "CNN Türk"
+      ]
     }
   ],
   "pending_queue": [
-    {
-      "headline_az": "Türkiyədə sərt reallıq: Açlıq və yoxlux həddi yeni rekord qırdı",
-      "summary_az": "TÜRK-İŞ-in açıqladığı son araşdırmaya görə, dörd nəfərlik bir ailənin aylıq açlıq həddi 39 min 508 türk lirəsinə, yoxsulluq həddi isə 128 min 690 lirəyə yüksəlib. Ölkədə inflyasiya təzyiqlərinin artması ərzaq və əsas tələbat mallarının qiymətlərində ciddi sıçrayışlara səbəb olub.",
-      "category": "İqtisadiyyat",
-      "region": "tr",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "turkis-hunger-poverty-line-november",
-      "source_indices": [
-        13
-      ],
-      "sources": [
-        {
-          "name": "CNN Türk",
-          "url": "https://www.cnnturk.com/finans-haberler/turk-is-acikladi-aclik-siniri-39-bin-508-tl-yoksulluk-siniri-128-bin-690-tl-3499468"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-11-30T07:30:38.016721+00:00"
-    },
     {
       "headline_az": "Kuzey Koreya lideri Kim Çjen In Pekinə səfər edir",
       "summary_az": "ABŞ Prezidenti Donald Trump-ın danışıqlar çağırışlarına cavab verməyən Kuzey Koreya lideri Kim Çjen In Çinə yollanır. Səfər Çin dövlət başçısı Şi Szinpinin rəsmi dəvəti əsasında baş tutur.",
