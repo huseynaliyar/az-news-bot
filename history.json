@@ -6804,7 +6804,21 @@
     "692ed9d8613caa6c": "2026-11-30T12:30:41.891630+00:00",
     "39ed0a4cbf33cb08": "2026-11-30T12:30:41.891630+00:00",
     "91988fd09baf2435": "2026-11-30T12:30:41.891630+00:00",
-    "41580902f3b58348": "2026-11-30T12:30:41.891630+00:00"
+    "41580902f3b58348": "2026-11-30T12:30:41.891630+00:00",
+    "d9c0efda663bd594": "2026-11-30T12:45:38.798612+00:00",
+    "94a83ce81c411f3c": "2026-11-30T12:45:38.798612+00:00",
+    "29972fe6aaef9b1b": "2026-11-30T12:45:38.798612+00:00",
+    "fd6b0df3c28c37b9": "2026-11-30T12:45:38.798612+00:00",
+    "3d6158d54862cfef": "2026-11-30T12:45:38.798612+00:00",
+    "0544025ff6a5a54d": "2026-11-30T12:45:38.798612+00:00",
+    "93260bfc4ed04f63": "2026-11-30T12:45:38.798612+00:00",
+    "fa3fb0e29e3a0b74": "2026-11-30T12:45:38.798612+00:00",
+    "a1feebe30bd899f4": "2026-11-30T12:45:38.798612+00:00",
+    "feff330e6bcab3ce": "2026-11-30T12:45:38.798612+00:00",
+    "386c703e2be272c2": "2026-11-30T12:45:38.798612+00:00",
+    "59357bc8ecf36816": "2026-11-30T12:45:38.798612+00:00",
+    "2c831196eec97006": "2026-11-30T12:45:38.798612+00:00",
+    "b6468c13388113f7": "2026-11-30T12:45:38.798612+00:00"
   },
   "published_stories": [
     {
@@ -11175,6 +11189,15 @@
       "topic_key": "iraq-opec-membership-suspension",
       "sources": [
         "CNBC World"
+      ]
+    },
+    {
+      "published_at": "2026-11-30T12:45:40.178832+00:00",
+      "headline_az": "Arnavutlukda 'Flamingo İnqilabı': Minlərlə insan sərt şərtlərə qarşı küçələrə axışdı",
+      "summary_az": "Arnavutlukda bahalaşma, korrupsiya iddiaları və təhsil problemlərinə etiraz edən on minlərlə vətəndaş Baş nazir Edi Ramaanın istefasını tələb edib. Təhlükəsizlik qüvvələri ilə nümayişçilər arasında qarşıdurmalar yaşanıb.",
+      "topic_key": "albania-protests-rama-resignation",
+      "sources": [
+        "CNN Türk"
       ]
     }
   ],
