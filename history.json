@@ -7650,7 +7650,25 @@
     "39e8a77b22825888": "2026-12-01T10:15:34.177380+00:00",
     "dbf7c8c9794cd24e": "2026-12-01T10:15:34.177380+00:00",
     "ced168ca9fdbca77": "2026-12-01T10:15:34.177380+00:00",
-    "bb6163f0622aa523": "2026-12-01T10:15:34.177380+00:00"
+    "bb6163f0622aa523": "2026-12-01T10:15:34.177380+00:00",
+    "312315e9ce2dd3d0": "2026-12-01T10:30:40.800080+00:00",
+    "c6f183d2392c7dd1": "2026-12-01T10:30:40.800080+00:00",
+    "c612f46b7a5ee8a4": "2026-12-01T10:30:40.800080+00:00",
+    "2d28026c194ce657": "2026-12-01T10:30:40.800080+00:00",
+    "ffc81cfc49db6918": "2026-12-01T10:30:40.800080+00:00",
+    "4c68cba9b67053a9": "2026-12-01T10:30:40.800080+00:00",
+    "6132dd629d119c6c": "2026-12-01T10:30:40.800080+00:00",
+    "8c64c924e1dd4546": "2026-12-01T10:30:40.800080+00:00",
+    "fbf497d43809f567": "2026-12-01T10:30:40.800080+00:00",
+    "b875bc5bee43ceb0": "2026-12-01T10:30:40.800080+00:00",
+    "66e0849dff450e78": "2026-12-01T10:30:40.800080+00:00",
+    "3f05d35fa35c15ed": "2026-12-01T10:30:40.800080+00:00",
+    "3596223f51de464b": "2026-12-01T10:30:40.800080+00:00",
+    "0f1453d2076c344e": "2026-12-01T10:30:40.800080+00:00",
+    "68a2d18fbae1497b": "2026-12-01T10:30:40.800080+00:00",
+    "5fe9cd3f2909dc6b": "2026-12-01T10:30:40.800080+00:00",
+    "8e017b43dc291913": "2026-12-01T10:30:40.800080+00:00",
+    "55ae39b0708cef6b": "2026-12-01T10:30:40.800080+00:00"
   },
   "published_stories": [
     {
@@ -12422,31 +12440,18 @@
       "sources": [
         "CNBC World"
       ]
+    },
+    {
+      "published_at": "2026-12-01T10:30:41.521413+00:00",
+      "headline_az": "Nvidia rəhbəri ABŞ Konqresində dinləmələrə qatılacaq",
+      "summary_az": "Dünyanın aparıcı texnologiya nəhənglərindən olan Nvidia-nın baş direktoru Jensen Huang ABŞ Konqresinin suallarını cavablandıracaq. Əsas müzakirə mövzusunun qabaqcıl çiplərin Çin bazarına çıxışı ilə bağlı olacağı gözlənilir.",
+      "topic_key": "nvidia-jensen-huang-us-congress",
+      "sources": [
+        "Al Jazeera"
+      ]
     }
   ],
   "pending_queue": [
-    {
-      "headline_az": "Nvidia rəhbəri ABŞ Konqresində dinləmələrə qatılacaq",
-      "summary_az": "Dünyanın aparıcı texnologiya nəhənglərindən olan Nvidia-nın baş direktoru Jensen Huang ABŞ Konqresinin suallarını cavablandıracaq. Əsas müzakirə mövzusunun qabaqcıl çiplərin Çin bazarına çıxışı ilə bağlı olacağı gözlənilir.",
-      "category": "Texnologiya",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "nvidia-jensen-huang-us-congress",
-      "source_indices": [
-        10
-      ],
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/1/nvidias-jensen-huang-to-appear-before-us-congress-what-to-expect?traffic_source=rss"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-01T09:45:38.960202+00:00"
-    },
     {
       "headline_az": "Belçikadan Nike şirkətinə 1,5 milyard avroluq nəhəng vergi tələbi",
       "summary_az": "Belçika vergi və gömrük orqanları Asiyadan idxal edilən idman məhsulları üçün əksik gömrük və əlavə dəyər vergisinin ödənildiyini əsas gətirərək ABŞ-nin geyim nəhəngi Nike-dan cərimələr daxil olmaqla 1,5 milyard avro tələb edib.",
