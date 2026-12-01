@@ -8134,7 +8134,18 @@
     "f172c5cf35c8778b": "2026-12-01T17:45:31.929219+00:00",
     "595cdffaf0bd3715": "2026-12-01T17:45:31.929219+00:00",
     "26b6a1d268d925a2": "2026-12-01T17:45:31.929219+00:00",
-    "c187802d395a215b": "2026-12-01T17:45:31.929219+00:00"
+    "c187802d395a215b": "2026-12-01T17:45:31.929219+00:00",
+    "b0403f846c576e2b": "2026-12-01T18:00:46.057685+00:00",
+    "b8ac4abdf6de00f0": "2026-12-01T18:00:46.057685+00:00",
+    "355c54e40594a353": "2026-12-01T18:00:46.057685+00:00",
+    "aeb2b6a58032bcc4": "2026-12-01T18:00:46.057685+00:00",
+    "74b4a259cb502bdd": "2026-12-01T18:00:46.057685+00:00",
+    "e899c3e9f70067f6": "2026-12-01T18:00:46.057685+00:00",
+    "d3922a33a4f666f3": "2026-12-01T18:00:46.057685+00:00",
+    "5fcd4ace5e2632aa": "2026-12-01T18:00:46.057685+00:00",
+    "f878f4b4024bfd2d": "2026-12-01T18:00:46.057685+00:00",
+    "af2fc8c5b0dddac8": "2026-12-01T18:00:46.057685+00:00",
+    "831bfd1e24bffca0": "2026-12-01T18:00:46.057685+00:00"
   },
   "published_stories": [
     {
@@ -13138,30 +13149,16 @@
         "CNN Türk",
         "Al Jazeera"
       ]
-    }
-  ],
-  "pending_queue": [
+    },
     {
+      "published_at": "2026-12-01T18:00:46.715185+00:00",
       "headline_az": "Amazon ilk açıq çəkili süni intellekt modeli olan 'Ergo'nu təqdim etdi",
       "summary_az": "AWS şirkəti müəssisələrin məlumat məxfiliyini qorumaq məqsədilə ilk daxili işlənib hazırlanmış 'Ergo' adlı açıq çəkili süni intellekt modelini buraxıb. Yeni model şirkətlərin öz sorğu və məlumatlarını qapalı saxlamaqla təhlükəsiz işləməsinə imkan verir.",
-      "category": "Texnologiya",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
       "topic_key": "amazon-ergo-open-weight-ai",
-      "source_indices": [
-        16
-      ],
       "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-01T17:45:31.917353+00:00"
+        "TechCrunch"
+      ]
     }
-  ]
+  ],
+  "pending_queue": []
 }
