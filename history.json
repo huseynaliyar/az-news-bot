@@ -7289,7 +7289,13 @@
     "5c64586139ba8314": "2026-12-01T05:00:43.133554+00:00",
     "3d93075d68bac420": "2026-12-01T05:00:43.133554+00:00",
     "b5d6dc13c0dba465": "2026-12-01T05:00:43.133554+00:00",
-    "19ec95c6497c5de9": "2026-12-01T05:00:43.133554+00:00"
+    "19ec95c6497c5de9": "2026-12-01T05:00:43.133554+00:00",
+    "e9c794bb6d2148bc": "2026-12-01T05:15:34.044789+00:00",
+    "ffb7d98ae14c0234": "2026-12-01T05:15:34.044789+00:00",
+    "4e4a41c957dc4aa2": "2026-12-01T05:15:34.044789+00:00",
+    "9b45dd25bca54ba2": "2026-12-01T05:15:34.044789+00:00",
+    "e276e4272174ddc2": "2026-12-01T05:15:34.044789+00:00",
+    "dc713f56909b3a8e": "2026-12-01T05:15:34.044789+00:00"
   },
   "published_stories": [
     {
@@ -11878,6 +11884,15 @@
       "topic_key": "estonia-shuts-border-russia",
       "sources": [
         "Google News World"
+      ]
+    },
+    {
+      "published_at": "2026-12-01T05:15:35.093177+00:00",
+      "headline_az": "Pentaqonda F-16 və F-35 müzakirəsi",
+      "summary_az": "Türkiyənin milli müdafiə naziri Yaşar Güler ABŞ-də həmkarı Pete Hegseth ilə görüşüb. Tərəflər ikili hərbi əməkdaşlıqla yanaşı, F-16 və F-35 təyyarələri ilə bağlı prosesləri müzakirə ediblər.",
+      "topic_key": "pentagon-yasar-guler-hegseth",
+      "sources": [
+        "CNN Türk"
       ]
     }
   ],
