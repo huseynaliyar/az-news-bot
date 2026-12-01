@@ -7896,7 +7896,27 @@
     "421477feec725ab0": "2026-12-01T13:45:36.429633+00:00",
     "bc7b817355b9b752": "2026-12-01T13:45:36.429633+00:00",
     "05fed764b2fad2ac": "2026-12-01T13:45:36.429633+00:00",
-    "9d7c05ac973e94fe": "2026-12-01T13:45:36.429633+00:00"
+    "9d7c05ac973e94fe": "2026-12-01T13:45:36.429633+00:00",
+    "bbecd68ab3ec9fea": "2026-12-01T14:00:47.111746+00:00",
+    "eed037527658f492": "2026-12-01T14:00:47.111746+00:00",
+    "dbbecb9e83fac22d": "2026-12-01T14:00:47.111746+00:00",
+    "e1eb3304affc735c": "2026-12-01T14:00:47.111746+00:00",
+    "d4874a0b2bce0843": "2026-12-01T14:00:47.111746+00:00",
+    "75d9dab088f6733d": "2026-12-01T14:00:47.111746+00:00",
+    "994026f951b35dd5": "2026-12-01T14:00:47.111746+00:00",
+    "5f85a071bdbf0d0d": "2026-12-01T14:00:47.111746+00:00",
+    "cca83626d87d9416": "2026-12-01T14:00:47.111746+00:00",
+    "e4c6208fd94dde97": "2026-12-01T14:00:47.111746+00:00",
+    "679e6d32b3a10189": "2026-12-01T14:00:47.111746+00:00",
+    "d78efc9979ef4568": "2026-12-01T14:00:47.111746+00:00",
+    "f8dafee1c51733a8": "2026-12-01T14:00:47.111746+00:00",
+    "96d1bd943170e056": "2026-12-01T14:00:47.111746+00:00",
+    "c68c69946cb4804b": "2026-12-01T14:00:47.111746+00:00",
+    "fb60f48558220813": "2026-12-01T14:00:47.111746+00:00",
+    "9d92c78bfc088a89": "2026-12-01T14:00:47.111746+00:00",
+    "5dbe83f54d461242": "2026-12-01T14:00:47.111746+00:00",
+    "768672444dbd1140": "2026-12-01T14:00:47.111746+00:00",
+    "e29fa04da7658a06": "2026-12-01T14:00:47.111746+00:00"
   },
   "published_stories": [
     {
@@ -12795,7 +12815,39 @@
       "sources": [
         "ScienceDaily"
       ]
+    },
+    {
+      "published_at": "2026-12-01T14:00:48.260795+00:00",
+      "headline_az": "AWS süni intellekt tarixində bir ilkə imza atır: Claude artıq birbaşa serverlərdə",
+      "summary_az": "Amazon Web Services (AWS) Anthropic-in məşhur süni intellekt modeli Claude-u ilk dəfə olaraq birbaşa müştərilərin daxili məlumat mərkəzlərinə gətirir. Bu addım şirkətlərə məlumat təhlükəsizliyini qorumaqla süni intellektdən daha rahat istifadə etməyə imkan verəcək.",
+      "topic_key": "aws-anthropic-claude-on-premises",
+      "sources": [
+        "TechCrunch"
+      ]
     }
   ],
-  "pending_queue": []
+  "pending_queue": [
+    {
+      "headline_az": "Genetik mühəndislikdə növbəti addım: İki yeni nəhəng qurd balası dünyaya gəldi",
+      "summary_az": "Colossal Biosciences şirkətinin nəsli kəsilmiş növlərin bərpası layihəsi çərçivəsində genetik olaraq yenidən yaradılan iki yeni nəhəng qurd balası təqdim olunub. Alimlər bu uğurun digər nəsli kəsilmiş heyvanların qaytarılması üçün ümidverici olduğunu bildirirlər.",
+      "category": "Elm",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "colossal-biosciences-dire-wolf-cubs",
+      "source_indices": [
+        17
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/colossal-biosciences-unveils-two-new-dire-wolf-cubs-as-part-of-its-de-extinction-project"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-01T14:00:47.097261+00:00"
+    }
+  ]
 }
