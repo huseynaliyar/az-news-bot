@@ -7492,7 +7492,34 @@
     "811ed553295c2264": "2026-12-01T08:15:44.273750+00:00",
     "6e2cea88ce2ce9cb": "2026-12-01T08:15:44.273750+00:00",
     "0e6fcafa59413731": "2026-12-01T08:15:44.273750+00:00",
-    "17c791d81450a0e7": "2026-12-01T08:15:44.273750+00:00"
+    "17c791d81450a0e7": "2026-12-01T08:15:44.273750+00:00",
+    "fc8770b02a15acd4": "2026-12-01T08:30:39.029607+00:00",
+    "2a5b2f82adeba470": "2026-12-01T08:30:39.029607+00:00",
+    "9ef61ac749b2637b": "2026-12-01T08:30:39.029607+00:00",
+    "fca287321c9f0fe1": "2026-12-01T08:30:39.029607+00:00",
+    "05fd195409e81fd3": "2026-12-01T08:30:39.029607+00:00",
+    "3a7d75d6d83f8130": "2026-12-01T08:30:39.029607+00:00",
+    "5c2c2b0e388ed4e0": "2026-12-01T08:30:39.029607+00:00",
+    "628d41474ba65f1d": "2026-12-01T08:30:39.029607+00:00",
+    "455ebd59eca585ec": "2026-12-01T08:30:39.029607+00:00",
+    "15d257fefc196b11": "2026-12-01T08:30:39.029607+00:00",
+    "9a3804d1aede4feb": "2026-12-01T08:30:39.029607+00:00",
+    "02d93a2e44d4ac6d": "2026-12-01T08:30:39.029607+00:00",
+    "dc15a5130a8bcfc3": "2026-12-01T08:30:39.029607+00:00",
+    "d53a2f75a8ca2ca5": "2026-12-01T08:30:39.029607+00:00",
+    "f09193f5c8a1ff89": "2026-12-01T08:30:39.029607+00:00",
+    "a238e8a4204dc9f9": "2026-12-01T08:30:39.029607+00:00",
+    "977508f4d267f02b": "2026-12-01T08:30:39.029607+00:00",
+    "6f299c0a16c3b9a2": "2026-12-01T08:30:39.029607+00:00",
+    "056a3606e0dbfac7": "2026-12-01T08:30:39.029607+00:00",
+    "edcd465bf5e0497c": "2026-12-01T08:30:39.029607+00:00",
+    "5f399d8b91a9fab5": "2026-12-01T08:30:39.029607+00:00",
+    "8fa5c12ecc8dfbb9": "2026-12-01T08:30:39.029607+00:00",
+    "252cceae68827fb7": "2026-12-01T08:30:39.029607+00:00",
+    "d8dce08aa8d590f2": "2026-12-01T08:30:39.029607+00:00",
+    "7ed52d05c039e2e4": "2026-12-01T08:30:39.029607+00:00",
+    "2e037595c54f40e5": "2026-12-01T08:30:39.029607+00:00",
+    "bf8c2481fbfab343": "2026-12-01T08:30:39.029607+00:00"
   },
   "published_stories": [
     {
@@ -12191,9 +12218,41 @@
       "sources": [
         "TechCrunch"
       ]
+    },
+    {
+      "published_at": "2026-12-01T08:30:40.565377+00:00",
+      "headline_az": "Türkiyədə genişmiqyaslı kibercinayət əməliyyatı: 233 şübhəli saxlanıldı",
+      "summary_az": "Türkiyə Daxili İşlər Nazirliyinin 17 il mərkəzli həyata keçirdiyi son siber əməliyyatlar nəticəsində saxlanılan 368 nəfərdən 233-ü həbs edilib. Hüquq-mühafizə orqanları kibercinayətkarlığa qarşı mübarizəni qətiyyətlə davam etdirirlər.",
+      "topic_key": "turkiye-cyber-crime-operations",
+      "sources": [
+        "TRT Haber",
+        "NTV Gündem"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "NBA-da Azərbaycanlı ulduz fırtınası: Alperen Şengün “Lakers”i məğlub etdi",
+      "summary_az": "Amerikan Basketbol Liqasında (NBA) “Houston Rockets” forması geyinən milli basketbolçumuz Alperen Şengün “Los Angeles Lakers”lə qarşılaşmada 27 xal toplayaraq matçın ən skorer oyunçusu olub. Onun parlaq oyunu komandasına 110-105 hesablı vacib qələbə qazandırıb.",
+      "category": "Dünya",
+      "region": "tr",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "alperen-sengun-rockets-lakers",
+      "source_indices": [
+        12
+      ],
+      "sources": [
+        {
+          "name": "CNN Türk",
+          "url": "https://www.cnnturk.com/spor/nba/alperen-sengun-atti-rockets-evinde-lakersi-devirdi-3499820"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-01T08:30:39.017913+00:00"
+    },
     {
       "headline_az": "Cənubi Koreya ixracatda 1 trilyon dollar sərhəddini aşdı",
       "summary_az": "Cənubi Koreya qlobal miqyasda süni intellekt çiplərinə olan kəskin tələbat sayəsində illik ixracatda 1 trilyon dollar həddini keçib. Bu nəticə ilə ölkə ABŞ, Çin və Almaniyanın ardından tarixdə bu uğura imza atan dördüncü dövlət olub.",
