@@ -7730,7 +7730,22 @@
     "24fa63563292f4f2": "2026-12-01T11:15:30.373736+00:00",
     "83d5dfeb57867e7d": "2026-12-01T11:15:30.373736+00:00",
     "a77eafb1b2ea4c52": "2026-12-01T11:15:30.373736+00:00",
-    "c2ef70f8ede96057": "2026-12-01T11:15:30.373736+00:00"
+    "c2ef70f8ede96057": "2026-12-01T11:15:30.373736+00:00",
+    "67e5fc9bb5f17b47": "2026-12-01T11:30:33.551315+00:00",
+    "569a76511366cce2": "2026-12-01T11:30:33.551315+00:00",
+    "a0d82386548ecfe2": "2026-12-01T11:30:33.551315+00:00",
+    "1fe19edd9557735c": "2026-12-01T11:30:33.551315+00:00",
+    "7f12e0b9fcc225e2": "2026-12-01T11:30:33.551315+00:00",
+    "41fc992c99a71628": "2026-12-01T11:30:33.551315+00:00",
+    "1d51d2ae4257638a": "2026-12-01T11:30:33.551315+00:00",
+    "919609ffb11f013f": "2026-12-01T11:30:33.551315+00:00",
+    "a6f1430ccdd9529e": "2026-12-01T11:30:33.551315+00:00",
+    "9bdaeb95530f7f75": "2026-12-01T11:30:33.551315+00:00",
+    "00fdea6d3a23881a": "2026-12-01T11:30:33.551315+00:00",
+    "0cf5bd396531da5b": "2026-12-01T11:30:33.551315+00:00",
+    "140815b17b343ea0": "2026-12-01T11:30:33.551315+00:00",
+    "850aa1bbe06a11ec": "2026-12-01T11:30:33.551315+00:00",
+    "c5fc34efe729e5f1": "2026-12-01T11:30:33.551315+00:00"
   },
   "published_stories": [
     {
@@ -12538,6 +12553,15 @@
       "sources": [
         "Oxu.az",
         "AzerNews"
+      ]
+    },
+    {
+      "published_at": "2026-12-01T11:30:34.373860+00:00",
+      "headline_az": "Türkiyədə tibb aləmində ilk: Kansere qarşı hüceyrəvi müalicə mərkəzi açıldı",
+      "summary_az": "Akdeniz Universitetində qurulan Türkiyənin ilk CART və Hüceyrəvi Tedaviler Üretim Merkezi rəsmi olaraq fəaliyyətə başlayıb. Mərkəzdə xərçəng xəstəliklərinin müalicəsi üçün ən müasir texnologiyaya əsaslanan hüceyrəvi üsullar tətbiq olunacaq.",
+      "topic_key": "turkiye-first-cellular-therapy-center",
+      "sources": [
+        "TRT Haber"
       ]
     }
   ],
