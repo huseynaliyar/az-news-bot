@@ -7320,7 +7320,17 @@
     "2e58652d73139768": "2026-12-01T05:45:33.959373+00:00",
     "59f6b26aeed2a43c": "2026-12-01T05:45:33.959373+00:00",
     "027e5ab0f4620428": "2026-12-01T05:45:33.959373+00:00",
-    "8c42cbe42dfc5095": "2026-12-01T05:45:33.959373+00:00"
+    "8c42cbe42dfc5095": "2026-12-01T05:45:33.959373+00:00",
+    "63b8ad6bc3d99853": "2026-12-01T06:00:38.934147+00:00",
+    "26c0762f3232e1ac": "2026-12-01T06:00:38.934147+00:00",
+    "4160695a3eddc41b": "2026-12-01T06:00:38.934147+00:00",
+    "5824816a1039821d": "2026-12-01T06:00:38.934147+00:00",
+    "7cb8cd10ae878637": "2026-12-01T06:00:38.934147+00:00",
+    "ac67d38e60001d1e": "2026-12-01T06:00:38.934147+00:00",
+    "cecb1a96a6ace0b9": "2026-12-01T06:00:38.934147+00:00",
+    "561671dc673d6b1e": "2026-12-01T06:00:38.934147+00:00",
+    "2c2655b9728c281e": "2026-12-01T06:00:38.934147+00:00",
+    "84570bab0156a61c": "2026-12-01T06:00:38.934147+00:00"
   },
   "published_stories": [
     {
@@ -11928,9 +11938,40 @@
       "sources": [
         "TRT Haber"
       ]
+    },
+    {
+      "published_at": "2026-12-01T06:00:39.476793+00:00",
+      "headline_az": "Azərbaycanda sahibkarlara 20 ilədək vergi güzəşti təsdiqləndi",
+      "summary_az": "2027-ci ilin əvvəlindən etibarən texnologiyalar parkının rezidenti olan və müəyyən şərtləri ödəyən sahibkarlar fəaliyyət sahələri üzrə istifadə etdikləri əmlak və torpaq vergisindən 20 il müddətinə azad olunacaqlar. Bu addım ölkədə texnoloji sahibkarlığın inkişafına güclü təkan verəcək.",
+      "topic_key": "azerbaijan-tech-park-tax-exemption",
+      "sources": [
+        "Oxu.az"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Dünyada bir ilk: ABŞ-də lazerlə uran zənginləşdirən kompleks tikilir",
+      "summary_az": "ABŞ-nin Nüvə Tənzimləmə Komissiyası dünyada ilk dəfə olaraq lazer texnologiyası vasitəsilə uranı zənginləşdirəcək kommersiya kompleksinin inşasına rəsmi icazə verib. Bu innovativ metod nüvə yanacağı istehsalında yeni dövrün başlanğıcı hesab olunur.",
+      "category": "Elm",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "usa-laser-uranium-enrichment-complex",
+      "source_indices": [
+        1
+      ],
+      "sources": [
+        {
+          "name": "Oxu.az",
+          "url": "https://oxu.az/dunya/dunyada-ilk-abs-de-urani-lazerle-zenginlesdiren-kompleks-tikilecek"
+        }
+      ],
+      "importance": 8,
+      "image_url": "https://images.oxu.az/2026/12/01/piw1xmcxJLOR96AosJ6mPkgy0dkKXoR8wonNmSz3:640.jpg",
+      "queued_at": "2026-12-01T06:00:38.920165+00:00"
+    },
     {
       "headline_az": "Halk TV əməliyyatında yeni mərhələ: Tutulanlar və ev həbsləri",
       "summary_az": "Türkiyədə Halk TV-yə qarşı aparılan maliyyə soruşturması çərçivəsində 6 nəfər həbs edilib, tanınmış spiker Ece Ünerə isə ev həbsi verilib. İstintaqın gedişatında ortaya çıxan maliyyə detalları gündəmi zəbt edib.",
