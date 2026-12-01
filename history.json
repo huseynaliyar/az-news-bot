@@ -7745,7 +7745,21 @@
     "0cf5bd396531da5b": "2026-12-01T11:30:33.551315+00:00",
     "140815b17b343ea0": "2026-12-01T11:30:33.551315+00:00",
     "850aa1bbe06a11ec": "2026-12-01T11:30:33.551315+00:00",
-    "c5fc34efe729e5f1": "2026-12-01T11:30:33.551315+00:00"
+    "c5fc34efe729e5f1": "2026-12-01T11:30:33.551315+00:00",
+    "d1188bd8b6910f00": "2026-12-01T11:45:31.573288+00:00",
+    "9b0a2620fe739405": "2026-12-01T11:45:31.573288+00:00",
+    "39e440d309d3ff72": "2026-12-01T11:45:31.573288+00:00",
+    "9be0aa35d887a99d": "2026-12-01T11:45:31.573288+00:00",
+    "d9ec6f4f6fa13b0a": "2026-12-01T11:45:31.573288+00:00",
+    "f97b785a52146a24": "2026-12-01T11:45:31.573288+00:00",
+    "b5d08bc85e813c31": "2026-12-01T11:45:31.573288+00:00",
+    "c192617080aafa79": "2026-12-01T11:45:31.573288+00:00",
+    "297660f1f811dc25": "2026-12-01T11:45:31.573288+00:00",
+    "c7eebb67add3c8e3": "2026-12-01T11:45:31.573288+00:00",
+    "4f63d93ce1b792e1": "2026-12-01T11:45:31.573288+00:00",
+    "f5b988f6742b13a7": "2026-12-01T11:45:31.573288+00:00",
+    "9504afebe626e712": "2026-12-01T11:45:31.573288+00:00",
+    "78eae46b137c9e65": "2026-12-01T11:45:31.573288+00:00"
   },
   "published_stories": [
     {
@@ -12562,6 +12576,15 @@
       "topic_key": "turkiye-first-cellular-therapy-center",
       "sources": [
         "TRT Haber"
+      ]
+    },
+    {
+      "published_at": "2026-12-01T11:45:32.234331+00:00",
+      "headline_az": "Kongo Demokratik Respublikasında gərginlik: Minlərlə insan Burundiyə qaçır",
+      "summary_az": "Keçmiş prezident Cozef Kabilanın rəhbərlik etdiyi üsyançı ittifaqın ölkə daxilində irəliləməsi ciddi humanitar böhrana səbəb olub. Minlərlə yerli sakin təhlükəsizlik məqsədilə qonşu Burundiyə sığınmağa məcbur qalıb.",
+      "topic_key": "dr-congo-rebel-advance-refugees",
+      "sources": [
+        "BBC World"
       ]
     }
   ],
