@@ -7579,7 +7579,27 @@
     "c604fcd18bf7d415": "2026-12-01T09:15:30.629688+00:00",
     "b8f66d8ca56e1058": "2026-12-01T09:15:30.629688+00:00",
     "7f417d754e46de00": "2026-12-01T09:15:30.629688+00:00",
-    "53fd19d8471625eb": "2026-12-01T09:15:30.629688+00:00"
+    "53fd19d8471625eb": "2026-12-01T09:15:30.629688+00:00",
+    "415f76cf8c6886ce": "2026-12-01T09:30:34.616524+00:00",
+    "dcf12040d3247e1f": "2026-12-01T09:30:34.616524+00:00",
+    "63b15d694579c93b": "2026-12-01T09:30:34.616524+00:00",
+    "a353c971e5612bb2": "2026-12-01T09:30:34.616524+00:00",
+    "420eb7414d11a9db": "2026-12-01T09:30:34.616524+00:00",
+    "4221c5a937b20850": "2026-12-01T09:30:34.616524+00:00",
+    "f50550c0ea92d060": "2026-12-01T09:30:34.616524+00:00",
+    "bab3f9bd833f1e97": "2026-12-01T09:30:34.616524+00:00",
+    "34ba2d11e6db4dcd": "2026-12-01T09:30:34.616524+00:00",
+    "223e271de38e1977": "2026-12-01T09:30:34.616524+00:00",
+    "00e036bfae4c3759": "2026-12-01T09:30:34.616524+00:00",
+    "ab6572f8582bb08a": "2026-12-01T09:30:34.616524+00:00",
+    "30b11eac53d8f85e": "2026-12-01T09:30:34.616524+00:00",
+    "b82127e70c3e4e75": "2026-12-01T09:30:34.616524+00:00",
+    "55736e5ddf61d2e9": "2026-12-01T09:30:34.616524+00:00",
+    "e2460b3c38f12026": "2026-12-01T09:30:34.616524+00:00",
+    "56e636c9b871ad93": "2026-12-01T09:30:34.616524+00:00",
+    "d6eb977c58cd3ae9": "2026-12-01T09:30:34.616524+00:00",
+    "36dc59a7e6950ff0": "2026-12-01T09:30:34.616524+00:00",
+    "4f59b6fd37382e2e": "2026-12-01T09:30:34.616524+00:00"
   },
   "published_stories": [
     {
@@ -12315,31 +12335,18 @@
       "sources": [
         "TRT Haber"
       ]
+    },
+    {
+      "published_at": "2026-12-01T09:30:35.159369+00:00",
+      "headline_az": "Cənubi Koreya ixracatda 1 trilyon dollar sərhəddini aşdı",
+      "summary_az": "Cənubi Koreya qlobal miqyasda süni intellekt çiplərinə olan kəskin tələbat sayəsində illik ixracatda 1 trilyon dollar həddini keçib. Bu nəticə ilə ölkə ABŞ, Çin və Almaniyanın ardından tarixdə bu uğura imza atan dördüncü dövlət olub.",
+      "topic_key": "south-korea-exports-one-trillion",
+      "sources": [
+        "CNN Türk"
+      ]
     }
   ],
   "pending_queue": [
-    {
-      "headline_az": "Cənubi Koreya ixracatda 1 trilyon dollar sərhəddini aşdı",
-      "summary_az": "Cənubi Koreya qlobal miqyasda süni intellekt çiplərinə olan kəskin tələbat sayəsində illik ixracatda 1 trilyon dollar həddini keçib. Bu nəticə ilə ölkə ABŞ, Çin və Almaniyanın ardından tarixdə bu uğura imza atan dördüncü dövlət olub.",
-      "category": "İqtisadiyyat",
-      "region": "tr",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "south-korea-exports-one-trillion",
-      "source_indices": [
-        14
-      ],
-      "sources": [
-        {
-          "name": "CNN Türk",
-          "url": "https://www.cnnturk.com/ekonomi/guney-kore-ihracatta-1-trilyon-dolar-sinirini-asti-3499786"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-01T07:45:36.023677+00:00"
-    },
     {
       "headline_az": "Belçikadan Nike şirkətinə 1,5 milyard avroluq nəhəng vergi tələbi",
       "summary_az": "Belçika vergi və gömrük orqanları Asiyadan idxal edilən idman məhsulları üçün əksik gömrük və əlavə dəyər vergisinin ödənildiyini əsas gətirərək ABŞ-nin geyim nəhəngi Nike-dan cərimələr daxil olmaqla 1,5 milyard avro tələb edib.",
