@@ -7929,7 +7929,24 @@
     "b5626f9dce0d7aa6": "2026-12-01T14:15:32.508557+00:00",
     "ea432db94ef7fc72": "2026-12-01T14:15:32.508557+00:00",
     "2a56ca3403334447": "2026-12-01T14:15:32.508557+00:00",
-    "0f1bde8ec505a398": "2026-12-01T14:15:32.508557+00:00"
+    "0f1bde8ec505a398": "2026-12-01T14:15:32.508557+00:00",
+    "139a60de8062a356": "2026-12-01T14:30:40.630878+00:00",
+    "339906d2aae4f48c": "2026-12-01T14:30:40.630878+00:00",
+    "9017a596056e4c9c": "2026-12-01T14:30:40.630878+00:00",
+    "fef9079e3b1f0373": "2026-12-01T14:30:40.630878+00:00",
+    "86c214380bf37ed7": "2026-12-01T14:30:40.630878+00:00",
+    "f6540af02263b5ff": "2026-12-01T14:30:40.630878+00:00",
+    "f887d2a7c4db0039": "2026-12-01T14:30:40.630878+00:00",
+    "2e51c2c8e3885d5a": "2026-12-01T14:30:40.630878+00:00",
+    "e93e5737a951097b": "2026-12-01T14:30:40.630878+00:00",
+    "98ae5d48c219e773": "2026-12-01T14:30:40.630878+00:00",
+    "32c696d98109d89d": "2026-12-01T14:30:40.630878+00:00",
+    "0dc86ae922303f20": "2026-12-01T14:30:40.630878+00:00",
+    "18ede71fa5aec38c": "2026-12-01T14:30:40.630878+00:00",
+    "c9f4f7d432ffee79": "2026-12-01T14:30:40.630878+00:00",
+    "ed3dffc20cab745b": "2026-12-01T14:30:40.630878+00:00",
+    "27c21e53754881f0": "2026-12-01T14:30:40.630878+00:00",
+    "e243f0831e059815": "2026-12-01T14:30:40.630878+00:00"
   },
   "published_stories": [
     {
@@ -12846,30 +12863,16 @@
       "sources": [
         "Al Jazeera"
       ]
-    }
-  ],
-  "pending_queue": [
+    },
     {
+      "published_at": "2026-12-01T14:30:41.248634+00:00",
       "headline_az": "Genetik mühəndislikdə növbəti addım: İki yeni nəhəng qurd balası dünyaya gəldi",
       "summary_az": "Colossal Biosciences şirkətinin nəsli kəsilmiş növlərin bərpası layihəsi çərçivəsində genetik olaraq yenidən yaradılan iki yeni nəhəng qurd balası təqdim olunub. Alimlər bu uğurun digər nəsli kəsilmiş heyvanların qaytarılması üçün ümidverici olduğunu bildirirlər.",
-      "category": "Elm",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
       "topic_key": "colossal-biosciences-dire-wolf-cubs",
-      "source_indices": [
-        17
-      ],
       "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/01/colossal-biosciences-unveils-two-new-dire-wolf-cubs-as-part-of-its-de-extinction-project"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-01T14:00:47.097261+00:00"
+        "TechCrunch"
+      ]
     }
-  ]
+  ],
+  "pending_queue": []
 }
