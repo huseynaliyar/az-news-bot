@@ -7305,7 +7305,22 @@
     "aaee6f1d058b684b": "2026-12-01T05:30:35.672301+00:00",
     "984defdb06572d6f": "2026-12-01T05:30:35.672301+00:00",
     "c11c277479a37aca": "2026-12-01T05:30:35.672301+00:00",
-    "9074da623c875ad6": "2026-12-01T05:30:35.672301+00:00"
+    "9074da623c875ad6": "2026-12-01T05:30:35.672301+00:00",
+    "c569bf955e3f259f": "2026-12-01T05:45:33.959373+00:00",
+    "ce67159cb242ccef": "2026-12-01T05:45:33.959373+00:00",
+    "3c624d13345fc729": "2026-12-01T05:45:33.959373+00:00",
+    "90264f11a549f0d6": "2026-12-01T05:45:33.959373+00:00",
+    "0b94df916a70d8e3": "2026-12-01T05:45:33.959373+00:00",
+    "05613e5be60c50b2": "2026-12-01T05:45:33.959373+00:00",
+    "ba4ab753174e8590": "2026-12-01T05:45:33.959373+00:00",
+    "822942f66749507a": "2026-12-01T05:45:33.959373+00:00",
+    "7a7dc6b897e73901": "2026-12-01T05:45:33.959373+00:00",
+    "cd90ceb2f661048c": "2026-12-01T05:45:33.959373+00:00",
+    "4f69223cd688bb71": "2026-12-01T05:45:33.959373+00:00",
+    "2e58652d73139768": "2026-12-01T05:45:33.959373+00:00",
+    "59f6b26aeed2a43c": "2026-12-01T05:45:33.959373+00:00",
+    "027e5ab0f4620428": "2026-12-01T05:45:33.959373+00:00",
+    "8c42cbe42dfc5095": "2026-12-01T05:45:33.959373+00:00"
   },
   "published_stories": [
     {
@@ -11904,7 +11919,49 @@
       "sources": [
         "CNN Türk"
       ]
+    },
+    {
+      "published_at": "2026-12-01T05:45:35.126468+00:00",
+      "headline_az": "Nevada çölündə dəhşətli tapıntı: Yüzlərlə insan qalıqları aşkarlandı",
+      "summary_az": "ABŞ-nin Nevada ştatında keçmiş bir cenaze evi müdürünün yüzlərlə yanmış insan qalıqlarını çölə atdığı məlum olub. Hadisə ilə bağlı federal səviyyədə cinayət işi açılıb və istintaq aparılır.",
+      "topic_key": "nevada-desert-human-remains",
+      "sources": [
+        "TRT Haber"
+      ]
     }
   ],
-  "pending_queue": []
+  "pending_queue": [
+    {
+      "headline_az": "Halk TV əməliyyatında yeni mərhələ: Tutulanlar və ev həbsləri",
+      "summary_az": "Türkiyədə Halk TV-yə qarşı aparılan maliyyə soruşturması çərçivəsində 6 nəfər həbs edilib, tanınmış spiker Ece Ünerə isə ev həbsi verilib. İstintaqın gedişatında ortaya çıxan maliyyə detalları gündəmi zəbt edib.",
+      "category": "Türkiyə",
+      "region": "tr",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "halk-tv-investigation-arrests",
+      "source_indices": [
+        5,
+        7,
+        11
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/gundem/cafer-mahiroglu-sorusturmasinda-6-kisi-tutuklandi-964961.html"
+        },
+        {
+          "name": "NTV Gündem",
+          "url": "https://www.ntv.com.tr/turkiye/halk-tv-sorusturmasinda-6-tutuklama-ve-ece-unere-ev-hapsi-1753375"
+        },
+        {
+          "name": "Google News TR",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOXo3TDlacjNITWdSczVaaFBtSDhvMGM4R1dfOGR0aVRnb0hfLW0tRjhydWMzcUJQWm4zZW1lNjRSZGlfdEZHTWE2TzNZSGpkeXpGanM3MzhXa1Z2ZXRNSXh1d2dQc2VQSVFHRlR2UmUtMzNadVB1ZFhFeW5jLW9ma2ZpcF9UcDFBZ3FyYTNFanVzczl0OGZIR0JBRF9DaEZOc01Fd2x3eTQ0dDBPT1dwZA?oc=5"
+        }
+      ],
+      "importance": 8,
+      "image_url": "https://images.ntv.com.tr/son-dakika-gorselleri/son-kirmizi(6).jpg",
+      "queued_at": "2026-12-01T05:45:33.950782+00:00"
+    }
+  ]
 }
