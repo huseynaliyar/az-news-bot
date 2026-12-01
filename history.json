@@ -7330,7 +7330,26 @@
     "cecb1a96a6ace0b9": "2026-12-01T06:00:38.934147+00:00",
     "561671dc673d6b1e": "2026-12-01T06:00:38.934147+00:00",
     "2c2655b9728c281e": "2026-12-01T06:00:38.934147+00:00",
-    "84570bab0156a61c": "2026-12-01T06:00:38.934147+00:00"
+    "84570bab0156a61c": "2026-12-01T06:00:38.934147+00:00",
+    "6b16e9ac06ff9e4e": "2026-12-01T06:15:32.881439+00:00",
+    "9baf434343805063": "2026-12-01T06:15:32.881439+00:00",
+    "31e3831ab88dbaa6": "2026-12-01T06:15:32.881439+00:00",
+    "3a4cde0fbc7c40f5": "2026-12-01T06:15:32.881439+00:00",
+    "c06e290aa96438e2": "2026-12-01T06:15:32.881439+00:00",
+    "6f0053b88b9ba3a4": "2026-12-01T06:15:32.881439+00:00",
+    "07479e244861a66b": "2026-12-01T06:15:32.881439+00:00",
+    "72410d30c09ea0f2": "2026-12-01T06:15:32.881439+00:00",
+    "93a5cfa142988639": "2026-12-01T06:15:32.881439+00:00",
+    "ec30ce2324ca2fd9": "2026-12-01T06:15:32.881439+00:00",
+    "74bd2a4160299568": "2026-12-01T06:15:32.881439+00:00",
+    "86c1491f10771afe": "2026-12-01T06:15:32.881439+00:00",
+    "62aa76dc82603751": "2026-12-01T06:15:32.881439+00:00",
+    "56b3384bdb167667": "2026-12-01T06:15:32.881439+00:00",
+    "145708d5eeb624fb": "2026-12-01T06:15:32.881439+00:00",
+    "82913ee234738496": "2026-12-01T06:15:32.881439+00:00",
+    "bb38965f4e45c3c8": "2026-12-01T06:15:32.881439+00:00",
+    "72398a7e81ac60d5": "2026-12-01T06:15:32.881439+00:00",
+    "a63cc6fb22da43a5": "2026-12-01T06:15:32.881439+00:00"
   },
   "published_stories": [
     {
@@ -11947,9 +11966,62 @@
       "sources": [
         "Oxu.az"
       ]
+    },
+    {
+      "published_at": "2026-12-01T06:15:34.179963+00:00",
+      "headline_az": "ABŞ ordusu Karib dənizində əməliyyat keçirdi: Narkotik daşıyan gəmi vuruldu",
+      "summary_az": "ABŞ Silahlı Qüvvələrinin Cənub Komandanlığı Karib dənizində narkotik qaçaqmalçılığı ilə məşğul olan gəmini zərərsizləşdirib. 'Cənub nizəsi' əməliyyatı çərçivəsində altı narkoterrorçu məhv edilib.",
+      "topic_key": "us-military-caribbean-drug-boat",
+      "sources": [
+        "Oxu.az"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Yunanıstanda kibertəhlükə həyəcanı: İki nazirlik hədəfə alındı",
+      "summary_az": "Yunanıstanın baş naziri Kiryakos Miçotakis ölkənin Xarici İşlər və Ədliyyə nazirliklərinə qarşı yönələn kiberhücum təhdidlərindən sonra təcili təhlükəsizlik toplantısı keçirib. Rəsmilər hücumların qarşısının alınması üçün tədbirləri gücləndirirlər.",
+      "category": "Dünya",
+      "region": "tr",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "greece-ministries-cyber-attack",
+      "source_indices": [
+        5
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/dunya/yunanistan-disisleri-ve-adalet-bakanligina-siber-saldiri-964968.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-01T06:15:32.859852+00:00"
+    },
+    {
+      "headline_az": "Xpeng öz çiplərini bazara çıxarır: Digər avtomobil istehsalçılarına da satılacaq",
+      "summary_az": "Elektrikli avtomobil istehsalçısı Xpeng özünün hazırladığı 'Turing' çiplərini, süni intellekt modellərini və avtonom sürücülük sistemlərini xarici tərəfdaşlar, o cümlədən rəqib robot və avto istehsalçıları üçün əlçatan edir. Bu addım şirkətin texnoloji bazarda mövqeyini daha da gücləndirəcək.",
+      "category": "Texnologiya",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "xpeng-turing-chip-expansion",
+      "source_indices": [
+        18
+      ],
+      "sources": [
+        {
+          "name": "CNBC World",
+          "url": "https://www.cnbc.com/2026/12/01/xpeng-turing-ai-chip-sales.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-01T06:15:32.859852+00:00"
+    },
     {
       "headline_az": "Dünyada bir ilk: ABŞ-də lazerlə uran zənginləşdirən kompleks tikilir",
       "summary_az": "ABŞ-nin Nüvə Tənzimləmə Komissiyası dünyada ilk dəfə olaraq lazer texnologiyası vasitəsilə uranı zənginləşdirəcək kommersiya kompleksinin inşasına rəsmi icazə verib. Bu innovativ metod nüvə yanacağı istehsalında yeni dövrün başlanğıcı hesab olunur.",
