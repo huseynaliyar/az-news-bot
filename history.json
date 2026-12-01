@@ -7266,7 +7266,14 @@
     "fdeaa962f7ef3964": "2026-12-01T04:15:27.316058+00:00",
     "e6152860655fca3c": "2026-12-01T04:15:27.316058+00:00",
     "a6ed623ca4f84162": "2026-12-01T04:15:27.316058+00:00",
-    "84bc9e6ccfbb4854": "2026-12-01T04:15:27.316058+00:00"
+    "84bc9e6ccfbb4854": "2026-12-01T04:15:27.316058+00:00",
+    "823061237c135f15": "2026-12-01T04:30:37.576362+00:00",
+    "9236c8f79f908e18": "2026-12-01T04:30:37.576362+00:00",
+    "9426f09aa098786e": "2026-12-01T04:30:37.576362+00:00",
+    "12040d2da3d74e7d": "2026-12-01T04:30:37.576362+00:00",
+    "6871186d1425e30a": "2026-12-01T04:30:37.576362+00:00",
+    "3997e11c1ff78672": "2026-12-01T04:30:37.576362+00:00",
+    "2379fb3f87c8bf81": "2026-12-01T04:30:37.576362+00:00"
   },
   "published_stories": [
     {
@@ -11846,6 +11853,15 @@
       "topic_key": "anthropic-post-quantum-algorithm",
       "sources": [
         "Al Jazeera"
+      ]
+    },
+    {
+      "published_at": "2026-12-01T04:30:38.060770+00:00",
+      "headline_az": "Estoniya Rusiya ilə sərhədlərini bağladı",
+      "summary_az": "Estoniya Rusiya tərəfindən planlaşdırıldığı iddia edilən təxribat planları fonunda şərq sərhədlərini bağlamaq qərarına gəlib. Bu addım Avropanın Kreml təzyiqlərinə qarşı sərtləşən cavab tədbirlərinin bir hissəsidir.",
+      "topic_key": "estonia-shuts-border-russia",
+      "sources": [
+        "Google News World"
       ]
     }
   ],
