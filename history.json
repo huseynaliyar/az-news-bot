@@ -7815,7 +7815,22 @@
     "f2a44cd74988f3d1": "2026-12-01T12:30:33.559321+00:00",
     "7349dac45649604e": "2026-12-01T12:30:33.559321+00:00",
     "f1812390bd6c274b": "2026-12-01T12:30:33.559321+00:00",
-    "d603dd5cc5742e54": "2026-12-01T12:30:33.559321+00:00"
+    "d603dd5cc5742e54": "2026-12-01T12:30:33.559321+00:00",
+    "8c8ff5b1e3236d69": "2026-12-01T12:45:32.468068+00:00",
+    "53a25b1816ec0c04": "2026-12-01T12:45:32.468068+00:00",
+    "e2017c96cbfc1ccd": "2026-12-01T12:45:32.468068+00:00",
+    "dd0a942d1c888750": "2026-12-01T12:45:32.468068+00:00",
+    "199fee1a1532b515": "2026-12-01T12:45:32.468068+00:00",
+    "1f08e46038648635": "2026-12-01T12:45:32.468068+00:00",
+    "d4e374047bd25358": "2026-12-01T12:45:32.468068+00:00",
+    "835f60c021634993": "2026-12-01T12:45:32.468068+00:00",
+    "1548272e4f7b4e14": "2026-12-01T12:45:32.468068+00:00",
+    "4bf57db2a8daad47": "2026-12-01T12:45:32.468068+00:00",
+    "43e69fccc7ed80a5": "2026-12-01T12:45:32.468068+00:00",
+    "055343a2b479c689": "2026-12-01T12:45:32.468068+00:00",
+    "3746fc6b59945417": "2026-12-01T12:45:32.468068+00:00",
+    "41fd52189864dcbe": "2026-12-01T12:45:32.468068+00:00",
+    "2557b3c92261b102": "2026-12-01T12:45:32.468068+00:00"
   },
   "published_stories": [
     {
@@ -12669,31 +12684,18 @@
       "sources": [
         "Oxu.az"
       ]
+    },
+    {
+      "published_at": "2026-12-01T12:45:33.246341+00:00",
+      "headline_az": "Ford Almaniyada əsrlik istehsala son qoyur: Minlərlə iş yeriniitirəcək",
+      "summary_az": "Avtomobil nəhəngi Ford 2028-ci ilin ortalarından etibarən Almaniyadakı zavodunda avtomobil istehsalını tamamilə dayandıracağını açıqlayıb. Qərar nəticəsində təxminən 2300 işçi işsiz qalacaq.",
+      "topic_key": "ford-stops-germany-car-production",
+      "sources": [
+        "CNBC World"
+      ]
     }
   ],
   "pending_queue": [
-    {
-      "headline_az": "Ford Almaniyada əsrlik istehsala son qoyur: Minlərlə iş yeriniitirəcək",
-      "summary_az": "Avtomobil nəhəngi Ford 2028-ci ilin ortalarından etibarən Almaniyadakı zavodunda avtomobil istehsalını tamamilə dayandıracağını açıqlayıb. Qərar nəticəsində təxminən 2300 işçi işsiz qalacaq.",
-      "category": "Biznes",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "ford-stops-germany-car-production",
-      "source_indices": [
-        15
-      ],
-      "sources": [
-        {
-          "name": "CNBC World",
-          "url": "https://www.cnbc.com/2026/12/01/ford-stops-car-production-in-germany-after-nearly-a-century-.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-01T12:15:38.171899+00:00"
-    },
     {
       "headline_az": "Xpeng öz çiplərini bazara çıxarır: Digər avtomobil istehsalçılarına da satılacaq",
       "summary_az": "Elektrikli avtomobil istehsalçısı Xpeng özünün hazırladığı 'Turing' çiplərini, süni intellekt modellərini və avtonom sürücülük sistemlərini xarici tərəfdaşlar, o cümlədən rəqib robot və avto istehsalçıları üçün əlçatan edir. Bu addım şirkətin texnoloji bazarda mövqeyini daha da gücləndirəcək.",
