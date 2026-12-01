@@ -7634,7 +7634,23 @@
     "2b2a058159ac5001": "2026-12-01T10:00:51.315449+00:00",
     "3f40c8e45eabef65": "2026-12-01T10:00:51.315449+00:00",
     "6da3743f8a5e0696": "2026-12-01T10:00:51.315449+00:00",
-    "4a3fccec3d40a3f5": "2026-12-01T10:00:51.315449+00:00"
+    "4a3fccec3d40a3f5": "2026-12-01T10:00:51.315449+00:00",
+    "a4e6640bdcf76f60": "2026-12-01T10:15:34.177380+00:00",
+    "98149c254df10923": "2026-12-01T10:15:34.177380+00:00",
+    "88fe71a9ee6855df": "2026-12-01T10:15:34.177380+00:00",
+    "f2c821e836e45515": "2026-12-01T10:15:34.177380+00:00",
+    "0b907891257be9fa": "2026-12-01T10:15:34.177380+00:00",
+    "766c56574928e632": "2026-12-01T10:15:34.177380+00:00",
+    "1de496f3c0005f4f": "2026-12-01T10:15:34.177380+00:00",
+    "09ed2163d9f97e5e": "2026-12-01T10:15:34.177380+00:00",
+    "b7ae849dffd7ba85": "2026-12-01T10:15:34.177380+00:00",
+    "392894a2bdedf17f": "2026-12-01T10:15:34.177380+00:00",
+    "ec69e677abaf5168": "2026-12-01T10:15:34.177380+00:00",
+    "7e75fc527bbcb6e6": "2026-12-01T10:15:34.177380+00:00",
+    "39e8a77b22825888": "2026-12-01T10:15:34.177380+00:00",
+    "dbf7c8c9794cd24e": "2026-12-01T10:15:34.177380+00:00",
+    "ced168ca9fdbca77": "2026-12-01T10:15:34.177380+00:00",
+    "bb6163f0622aa523": "2026-12-01T10:15:34.177380+00:00"
   },
   "published_stories": [
     {
@@ -12396,6 +12412,15 @@
       "topic_key": "azerbaijan-liberated-territories-mine-clearance",
       "sources": [
         "AzerNews"
+      ]
+    },
+    {
+      "published_at": "2026-12-01T10:15:34.782200+00:00",
+      "headline_az": "Nvidia kosmosa çıxır: Yeni qrafik çip sistemi SpaceX ilə orbitə göndəriləcək",
+      "summary_az": "Texnologiya nəhəngi Nvidia kosmos tədqiqatları üçün xüsusi olaraq hazırladığı Kyber Galaxy qrafik prosessor sistemini gələn il SpaceX raketləri ilə kosmosa göndərməyə hazırlaşır. Bu layihə kosmosda süni intellekt və məlumat emalı imkanlarını tamamilə yeni səviyyəyə qaldıracaq.",
+      "topic_key": "nvidia-gpu-system-space-spacex",
+      "sources": [
+        "CNBC World"
       ]
     }
   ],
