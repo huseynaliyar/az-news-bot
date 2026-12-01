@@ -7772,7 +7772,23 @@
     "187a50eb4b0abd33": "2026-12-01T12:00:45.998077+00:00",
     "9e0029e5e8c86bb9": "2026-12-01T12:00:45.998077+00:00",
     "fa5767aaf30540a7": "2026-12-01T12:00:45.998077+00:00",
-    "78932dc1e27f6247": "2026-12-01T12:00:45.998077+00:00"
+    "78932dc1e27f6247": "2026-12-01T12:00:45.998077+00:00",
+    "f676edf235671b55": "2026-12-01T12:15:38.181022+00:00",
+    "7a61ffc880c301ff": "2026-12-01T12:15:38.181022+00:00",
+    "480e618806a2eff5": "2026-12-01T12:15:38.181022+00:00",
+    "d6ec7ae9134edb80": "2026-12-01T12:15:38.181022+00:00",
+    "0a3e423a144a5fe4": "2026-12-01T12:15:38.181022+00:00",
+    "4343cd284981b9eb": "2026-12-01T12:15:38.181022+00:00",
+    "42dfdc215602b053": "2026-12-01T12:15:38.181022+00:00",
+    "8f5638478c75b656": "2026-12-01T12:15:38.181022+00:00",
+    "2011a8a1dbd08a83": "2026-12-01T12:15:38.181022+00:00",
+    "5ebf6ce5d50e1ece": "2026-12-01T12:15:38.181022+00:00",
+    "b539f3be80f70613": "2026-12-01T12:15:38.181022+00:00",
+    "5b602c4fd77d711d": "2026-12-01T12:15:38.181022+00:00",
+    "bd31e26af4de2e84": "2026-12-01T12:15:38.181022+00:00",
+    "39e74f17b3f2e13b": "2026-12-01T12:15:38.181022+00:00",
+    "e3dd9e57efe4dc85": "2026-12-01T12:15:38.181022+00:00",
+    "fb4e10c2d08c3301": "2026-12-01T12:15:38.181022+00:00"
   },
   "published_stories": [
     {
@@ -12608,9 +12624,40 @@
       "sources": [
         "Oxu.az"
       ]
+    },
+    {
+      "published_at": "2026-12-01T12:15:38.560253+00:00",
+      "headline_az": "Valve süni intellekt daşqını səbəbindən böyük tədbiri ləğv etdi",
+      "summary_az": "Steam platformasının sahibi Valve süni intellektlə yaradılmış aşağı keyfiyyətli oyunların həddindən artıq çoxalması səbəbindən 2027-ci ilin fevralına planlaşdırılan oyun sərgisini ləğv edib. Şirkət sistemin qorunması üçün yeni qaydalar hazırlayır.",
+      "topic_key": "valve-cancels-event-ai-slop",
+      "sources": [
+        "The Verge"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Ford Almaniyada əsrlik istehsala son qoyur: Minlərlə iş yeriniitirəcək",
+      "summary_az": "Avtomobil nəhəngi Ford 2028-ci ilin ortalarından etibarən Almaniyadakı zavodunda avtomobil istehsalını tamamilə dayandıracağını açıqlayıb. Qərar nəticəsində təxminən 2300 işçi işsiz qalacaq.",
+      "category": "Biznes",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "ford-stops-germany-car-production",
+      "source_indices": [
+        15
+      ],
+      "sources": [
+        {
+          "name": "CNBC World",
+          "url": "https://www.cnbc.com/2026/12/01/ford-stops-car-production-in-germany-after-nearly-a-century-.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-01T12:15:38.171899+00:00"
+    },
     {
       "headline_az": "Xpeng öz çiplərini bazara çıxarır: Digər avtomobil istehsalçılarına da satılacaq",
       "summary_az": "Elektrikli avtomobil istehsalçısı Xpeng özünün hazırladığı 'Turing' çiplərini, süni intellekt modellərini və avtonom sürücülük sistemlərini xarici tərəfdaşlar, o cümlədən rəqib robot və avto istehsalçıları üçün əlçatan edir. Bu addım şirkətin texnoloji bazarda mövqeyini daha da gücləndirəcək.",
