@@ -7842,7 +7842,25 @@
     "c850a0af658786ec": "2026-12-01T13:00:40.848774+00:00",
     "aba906ffe27c928c": "2026-12-01T13:00:40.848774+00:00",
     "556aa6bc432da86d": "2026-12-01T13:00:40.848774+00:00",
-    "25c565860fa729de": "2026-12-01T13:00:40.848774+00:00"
+    "25c565860fa729de": "2026-12-01T13:00:40.848774+00:00",
+    "d36c259d025d4f6a": "2026-12-01T13:15:37.364526+00:00",
+    "50a3d8483a97e645": "2026-12-01T13:15:37.364526+00:00",
+    "642d9c6c15d77238": "2026-12-01T13:15:37.364526+00:00",
+    "2a1ae01918dedefb": "2026-12-01T13:15:37.364526+00:00",
+    "e60893bf271cd01a": "2026-12-01T13:15:37.364526+00:00",
+    "0cf741d025653c61": "2026-12-01T13:15:37.364526+00:00",
+    "98feb6ee4a839161": "2026-12-01T13:15:37.364526+00:00",
+    "723ea9a80092eae6": "2026-12-01T13:15:37.364526+00:00",
+    "d2242b3ed90604b6": "2026-12-01T13:15:37.364526+00:00",
+    "b4bf5681482b2f15": "2026-12-01T13:15:37.364526+00:00",
+    "f03427990b2412fd": "2026-12-01T13:15:37.364526+00:00",
+    "aa9d5e6fbfeedc38": "2026-12-01T13:15:37.364526+00:00",
+    "8ff3e2f6dd26cd5f": "2026-12-01T13:15:37.364526+00:00",
+    "2867b4620af2c72c": "2026-12-01T13:15:37.364526+00:00",
+    "94162613c6143b43": "2026-12-01T13:15:37.364526+00:00",
+    "b9186237ec96d444": "2026-12-01T13:15:37.364526+00:00",
+    "38d15238e1e4d428": "2026-12-01T13:15:37.364526+00:00",
+    "afeb05f92011dc88": "2026-12-01T13:15:37.364526+00:00"
   },
   "published_stories": [
     {
@@ -12714,31 +12732,18 @@
       "sources": [
         "CNBC World"
       ]
+    },
+    {
+      "published_at": "2026-12-01T13:15:37.811789+00:00",
+      "headline_az": "Dünyada bir ilk: ABŞ-də lazerlə uran zənginləşdirən kompleks tikilir",
+      "summary_az": "ABŞ-nin Nüvə Tənzimləmə Komissiyası dünyada ilk dəfə olaraq lazer texnologiyası vasitəsilə uranı zənginləşdirəcək kommersiya kompleksinin inşasına rəsmi icazə verib. Bu innovativ metod nüvə yanacağı istehsalında yeni dövrün başlanğıcı hesab olunur.",
+      "topic_key": "usa-laser-uranium-enrichment-complex",
+      "sources": [
+        "Oxu.az"
+      ]
     }
   ],
   "pending_queue": [
-    {
-      "headline_az": "Dünyada bir ilk: ABŞ-də lazerlə uran zənginləşdirən kompleks tikilir",
-      "summary_az": "ABŞ-nin Nüvə Tənzimləmə Komissiyası dünyada ilk dəfə olaraq lazer texnologiyası vasitəsilə uranı zənginləşdirəcək kommersiya kompleksinin inşasına rəsmi icazə verib. Bu innovativ metod nüvə yanacağı istehsalında yeni dövrün başlanğıcı hesab olunur.",
-      "category": "Elm",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "usa-laser-uranium-enrichment-complex",
-      "source_indices": [
-        1
-      ],
-      "sources": [
-        {
-          "name": "Oxu.az",
-          "url": "https://oxu.az/dunya/dunyada-ilk-abs-de-urani-lazerle-zenginlesdiren-kompleks-tikilecek"
-        }
-      ],
-      "importance": 8,
-      "image_url": "https://images.oxu.az/2026/12/01/piw1xmcxJLOR96AosJ6mPkgy0dkKXoR8wonNmSz3:640.jpg",
-      "queued_at": "2026-12-01T06:00:38.920165+00:00"
-    },
     {
       "headline_az": "Halk TV əməliyyatında yeni mərhələ: Tutulanlar və ev həbsləri",
       "summary_az": "Türkiyədə Halk TV-yə qarşı aparılan maliyyə soruşturması çərçivəsində 6 nəfər həbs edilib, tanınmış spiker Ece Ünerə isə ev həbsi verilib. İstintaqın gedişatında ortaya çıxan maliyyə detalları gündəmi zəbt edib.",
