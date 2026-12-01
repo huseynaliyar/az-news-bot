@@ -7878,7 +7878,25 @@
     "24d48685c2d62d93": "2026-12-01T13:30:35.088662+00:00",
     "7510f5571aa6b2a0": "2026-12-01T13:30:35.088662+00:00",
     "a07e680c0d33cf4e": "2026-12-01T13:30:35.088662+00:00",
-    "f424c2b1003db1b9": "2026-12-01T13:30:35.088662+00:00"
+    "f424c2b1003db1b9": "2026-12-01T13:30:35.088662+00:00",
+    "1e0e0471f2aa8d31": "2026-12-01T13:45:36.429633+00:00",
+    "77dd4b66fbb3edcf": "2026-12-01T13:45:36.429633+00:00",
+    "21f681c2804cf92d": "2026-12-01T13:45:36.429633+00:00",
+    "0fe6f9cf5d3a1654": "2026-12-01T13:45:36.429633+00:00",
+    "1c0b6d2ee27a73a5": "2026-12-01T13:45:36.429633+00:00",
+    "71b62669325ddb30": "2026-12-01T13:45:36.429633+00:00",
+    "7e02827e826f9e4e": "2026-12-01T13:45:36.429633+00:00",
+    "a6895bb056d6ca1d": "2026-12-01T13:45:36.429633+00:00",
+    "22345b2a9fc82cd2": "2026-12-01T13:45:36.429633+00:00",
+    "6eac957b353de4a7": "2026-12-01T13:45:36.429633+00:00",
+    "f3b8f7c3c6ec909a": "2026-12-01T13:45:36.429633+00:00",
+    "532518a43e4169b1": "2026-12-01T13:45:36.429633+00:00",
+    "6390c8cbb6e5cbe7": "2026-12-01T13:45:36.429633+00:00",
+    "5bbb77737fdb9f28": "2026-12-01T13:45:36.429633+00:00",
+    "421477feec725ab0": "2026-12-01T13:45:36.429633+00:00",
+    "bc7b817355b9b752": "2026-12-01T13:45:36.429633+00:00",
+    "05fed764b2fad2ac": "2026-12-01T13:45:36.429633+00:00",
+    "9d7c05ac973e94fe": "2026-12-01T13:45:36.429633+00:00"
   },
   "published_stories": [
     {
@@ -12768,62 +12786,16 @@
       "sources": [
         "ScienceDaily"
       ]
-    }
-  ],
-  "pending_queue": [
-    {
-      "headline_az": "Viqra xərçəngin yayılmasının qarşısını ala bilər",
-      "summary_az": "Alimlərin apardığı son araşdırmalar məşhur dərmanın xərçəng hüceyrələrinin xolesterinə çıxışını məhdudlaşdıraraq bədxassəli şişlərin yayılmasının qarşısını ala biləcəyini göstərib. Dərmanın digər preparatlarla kombinasiyası zamanı təsirinin daha da artdığı qeyd olunur.",
-      "category": "Elm",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "viagra-cancer-spread-prevention",
-      "source_indices": [
-        14
-      ],
-      "sources": [
-        {
-          "name": "ScienceDaily",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261130004245.htm"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-01T13:30:35.075396+00:00"
     },
     {
-      "headline_az": "Halk TV əməliyyatında yeni mərhələ: Tutulanlar və ev həbsləri",
-      "summary_az": "Türkiyədə Halk TV-yə qarşı aparılan maliyyə soruşturması çərçivəsində 6 nəfər həbs edilib, tanınmış spiker Ece Ünerə isə ev həbsi verilib. İstintaqın gedişatında ortaya çıxan maliyyə detalları gündəmi zəbt edib.",
-      "category": "Türkiyə",
-      "region": "tr",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "halk-tv-investigation-arrests",
-      "source_indices": [
-        5,
-        7,
-        11
-      ],
+      "published_at": "2026-12-01T13:45:37.310644+00:00",
+      "headline_az": "Viqra xərçəngin yayılmasının qarşısını ala bilər",
+      "summary_az": "Alimlərin apardığı son araşdırmalar məşhur dərmanın xərçəng hüceyrələrinin xolesterinə çıxışını məhdudlaşdıraraq bədxassəli şişlərin yayılmasının qarşısını ala biləcəyini göstərib. Dərmanın digər preparatlarla kombinasiyası zamanı təsirinin daha da artdığı qeyd olunur.",
+      "topic_key": "viagra-cancer-spread-prevention",
       "sources": [
-        {
-          "name": "TRT Haber",
-          "url": "https://www.trthaber.com/haber/gundem/cafer-mahiroglu-sorusturmasinda-6-kisi-tutuklandi-964961.html"
-        },
-        {
-          "name": "NTV Gündem",
-          "url": "https://www.ntv.com.tr/turkiye/halk-tv-sorusturmasinda-6-tutuklama-ve-ece-unere-ev-hapsi-1753375"
-        },
-        {
-          "name": "Google News TR",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOXo3TDlacjNITWdSczVaaFBtSDhvMGM4R1dfOGR0aVRnb0hfLW0tRjhydWMzcUJQWm4zZW1lNjRSZGlfdEZHTWE2TzNZSGpkeXpGanM3MzhXa1Z2ZXRNSXh1d2dQc2VQSVFHRlR2UmUtMzNadVB1ZFhFeW5jLW9ma2ZpcF9UcDFBZ3FyYTNFanVzczl0OGZIR0JBRF9DaEZOc01Fd2x3eTQ0dDBPT1dwZA?oc=5"
-        }
-      ],
-      "importance": 8,
-      "image_url": "https://images.ntv.com.tr/son-dakika-gorselleri/son-kirmizi(6).jpg",
-      "queued_at": "2026-12-01T05:45:33.950782+00:00"
+        "ScienceDaily"
+      ]
     }
-  ]
+  ],
+  "pending_queue": []
 }
