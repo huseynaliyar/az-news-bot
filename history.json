@@ -7467,7 +7467,23 @@
     "37b1ff3b3dfc4b0d": "2026-12-01T07:45:36.041261+00:00",
     "c51ff42b3dc1d6c7": "2026-12-01T07:45:36.041261+00:00",
     "c9c39e180ab7c80a": "2026-12-01T07:45:36.041261+00:00",
-    "6c9465fe2ec505b9": "2026-12-01T07:45:36.041261+00:00"
+    "6c9465fe2ec505b9": "2026-12-01T07:45:36.041261+00:00",
+    "1352374c454db689": "2026-12-01T08:00:43.069487+00:00",
+    "ab24a11429786da0": "2026-12-01T08:00:43.069487+00:00",
+    "efe52e35cfb169e1": "2026-12-01T08:00:43.069487+00:00",
+    "7f5b492baa564110": "2026-12-01T08:00:43.069487+00:00",
+    "3f218ed8ccf78f76": "2026-12-01T08:00:43.069487+00:00",
+    "958cfd6451b5703f": "2026-12-01T08:00:43.069487+00:00",
+    "61de5a7b8752509d": "2026-12-01T08:00:43.069487+00:00",
+    "c4d5f36b5e254e82": "2026-12-01T08:00:43.069487+00:00",
+    "59b3e863ee4f1966": "2026-12-01T08:00:43.069487+00:00",
+    "a1fc6b185e491aaa": "2026-12-01T08:00:43.069487+00:00",
+    "795a71874637e616": "2026-12-01T08:00:43.069487+00:00",
+    "a9e52c46cdcd0663": "2026-12-01T08:00:43.069487+00:00",
+    "504295bb43dd1c08": "2026-12-01T08:00:43.069487+00:00",
+    "83156799ed8dbba5": "2026-12-01T08:00:43.069487+00:00",
+    "95bb97946be2bf07": "2026-12-01T08:00:43.069487+00:00",
+    "b23dde9f733522e4": "2026-12-01T08:00:43.069487+00:00"
   },
   "published_stories": [
     {
@@ -12148,9 +12164,40 @@
       "sources": [
         "AzerNews"
       ]
+    },
+    {
+      "published_at": "2026-12-01T08:00:44.138059+00:00",
+      "headline_az": "Süni intellektlə fərdi məlumatları satan şəbəkə çökməkdədir: 12 nəfər saxlanılıb",
+      "summary_az": "İstanbul mərkəzli 5 şəhərdə Telegram kanalları və xüsusi botlar vasitəsilə qeyri-qanuni yolla əldə edilən şəxsi və korporativ məlumatları satan 12 şübhəli əməliyyat nəticəsində yaxalanıb. Kiberdələduzların bu üsulla vətəndaşların məlumatlarını gizli şəkildə satışa çıxardığı məlum olub.",
+      "topic_key": "turkiye-telegram-data-leak-arrests",
+      "sources": [
+        "TRT Haber"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Süni intellekt nəhəngi Aries Global-dan 500 milyon dollarlıq nəhəng sərmayə",
+      "summary_az": "Mövcud proqram təminatı şirkətlərini satın alaraq onları süni intellekt əsasında yenidən quran Aries Global startapı General Catalyst-dən 500 milyon dollar maliyyə dəstəyi alıb. Şirkət bu vəsaitlə daha böyük miqyaslı alışlar həyata keçirməyi hədəfləyir.",
+      "category": "Texnologiya",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "aries-global-ai-funding-general-catalyst",
+      "source_indices": [
+        15
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-01T08:00:43.055988+00:00"
+    },
     {
       "headline_az": "Cənubi Koreya ixracatda 1 trilyon dollar sərhəddini aşdı",
       "summary_az": "Cənubi Koreya qlobal miqyasda süni intellekt çiplərinə olan kəskin tələbat sayəsində illik ixracatda 1 trilyon dollar həddini keçib. Bu nəticə ilə ölkə ABŞ, Çin və Almaniyanın ardından tarixdə bu uğura imza atan dördüncü dövlət olub.",
