@@ -8116,7 +8116,25 @@
     "ce82dce2d13fe21a": "2026-12-01T17:30:46.438476+00:00",
     "019da7fed0535aa3": "2026-12-01T17:30:46.438476+00:00",
     "3943613949082ac1": "2026-12-01T17:30:46.438476+00:00",
-    "e291a2569359e69a": "2026-12-01T17:30:46.438476+00:00"
+    "e291a2569359e69a": "2026-12-01T17:30:46.438476+00:00",
+    "60f724c1d3dc3ffa": "2026-12-01T17:45:31.929219+00:00",
+    "b7e7678c14f17caf": "2026-12-01T17:45:31.929219+00:00",
+    "1402c9ceff56ffd9": "2026-12-01T17:45:31.929219+00:00",
+    "504cfabcb1973e95": "2026-12-01T17:45:31.929219+00:00",
+    "7c9e070f815a8037": "2026-12-01T17:45:31.929219+00:00",
+    "1b8f960ba66c48a1": "2026-12-01T17:45:31.929219+00:00",
+    "ca39d101eebf49e9": "2026-12-01T17:45:31.929219+00:00",
+    "d295aad0d8e4b479": "2026-12-01T17:45:31.929219+00:00",
+    "e9cf0543e05b66a5": "2026-12-01T17:45:31.929219+00:00",
+    "c500ae9b9efe21e5": "2026-12-01T17:45:31.929219+00:00",
+    "8386994e07ad113b": "2026-12-01T17:45:31.929219+00:00",
+    "571db98a335359f0": "2026-12-01T17:45:31.929219+00:00",
+    "75b4ce6d18d7b9a7": "2026-12-01T17:45:31.929219+00:00",
+    "0bea87060579e2b4": "2026-12-01T17:45:31.929219+00:00",
+    "f172c5cf35c8778b": "2026-12-01T17:45:31.929219+00:00",
+    "595cdffaf0bd3715": "2026-12-01T17:45:31.929219+00:00",
+    "26b6a1d268d925a2": "2026-12-01T17:45:31.929219+00:00",
+    "c187802d395a215b": "2026-12-01T17:45:31.929219+00:00"
   },
   "published_stories": [
     {
@@ -13099,7 +13117,51 @@
       "sources": [
         "CNBC World"
       ]
+    },
+    {
+      "published_at": "2026-12-01T17:45:35.013937+00:00",
+      "headline_az": "Azərbaycan ilə ABŞ arasında Strateji Tərəfdaşlıq Xartiyası imzalandı",
+      "summary_az": "Vaşinqtonda Azərbaycan və ABŞ hökumətləri arasında 'Hərtərəfli Strateji Tərəfdaşlıq haqqında Xartiya'nın imzalanma mərasimi keçirilib. Prezident İlham Əliyev və ABŞ Prezidenti Donald Trampın görüşü iki ölkə əlaqələrində yeni səhifə açıb.",
+      "topic_key": "azerbaijan-us-strategic-partnership-charter",
+      "sources": [
+        "Oxu.az",
+        "AzerNews"
+      ]
+    },
+    {
+      "published_at": "2026-12-01T17:45:37.278617+00:00",
+      "headline_az": "Dünya kinosunun əfsanəsi Maykl Keyn 93 yaşında vəfat etdi",
+      "summary_az": "İkiqat 'Oscar' mükafatçısı, britaniyalı əfsanəvi aktyor Maykl Keyn 93 yaşında dünyasını dəyişib. 160-dan çox filmdə unudulmaz obrazlar yaradan aktyorun vəfatı kino aləmini yasa boğub.",
+      "topic_key": "michael-caine-death",
+      "sources": [
+        "Oxu.az",
+        "CNN Türk",
+        "Al Jazeera"
+      ]
     }
   ],
-  "pending_queue": []
+  "pending_queue": [
+    {
+      "headline_az": "Amazon ilk açıq çəkili süni intellekt modeli olan 'Ergo'nu təqdim etdi",
+      "summary_az": "AWS şirkəti müəssisələrin məlumat məxfiliyini qorumaq məqsədilə ilk daxili işlənib hazırlanmış 'Ergo' adlı açıq çəkili süni intellekt modelini buraxıb. Yeni model şirkətlərin öz sorğu və məlumatlarını qapalı saxlamaqla təhlükəsiz işləməsinə imkan verir.",
+      "category": "Texnologiya",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "amazon-ergo-open-weight-ai",
+      "source_indices": [
+        16
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-01T17:45:31.917353+00:00"
+    }
+  ]
 }
