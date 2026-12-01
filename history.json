@@ -8007,7 +8007,23 @@
     "1caec7f20bcd3c1d": "2026-12-01T15:45:34.858929+00:00",
     "aeff74c2de93338c": "2026-12-01T15:45:34.858929+00:00",
     "29fa307f3c14bb82": "2026-12-01T15:45:34.858929+00:00",
-    "7c17812bcc2d61ff": "2026-12-01T15:45:34.858929+00:00"
+    "7c17812bcc2d61ff": "2026-12-01T15:45:34.858929+00:00",
+    "65a84b46773fef10": "2026-12-01T16:00:43.259304+00:00",
+    "791f1d0b6c8a7aed": "2026-12-01T16:00:43.259304+00:00",
+    "8b6309623d4c5422": "2026-12-01T16:00:43.259304+00:00",
+    "e58251b54d9bf5fd": "2026-12-01T16:00:43.259304+00:00",
+    "6554c70902e8b291": "2026-12-01T16:00:43.259304+00:00",
+    "85cef00ff28d88cc": "2026-12-01T16:00:43.259304+00:00",
+    "aff963c3c46b0983": "2026-12-01T16:00:43.259304+00:00",
+    "6a8ec85d5dc28b55": "2026-12-01T16:00:43.259304+00:00",
+    "471786b3d746c316": "2026-12-01T16:00:43.259304+00:00",
+    "1ed71fa372c2445e": "2026-12-01T16:00:43.259304+00:00",
+    "0c901f43466e8eca": "2026-12-01T16:00:43.259304+00:00",
+    "32575bbd2b486bb1": "2026-12-01T16:00:43.259304+00:00",
+    "17827913c635e056": "2026-12-01T16:00:43.259304+00:00",
+    "40efca3d283ea587": "2026-12-01T16:00:43.259304+00:00",
+    "e7a9f8b0cad3cfb3": "2026-12-01T16:00:43.259304+00:00",
+    "c7aa971cba49f1d3": "2026-12-01T16:00:43.259304+00:00"
   },
   "published_stories": [
     {
@@ -12944,7 +12960,40 @@
         "Al Jazeera",
         "Google News World"
       ]
+    },
+    {
+      "published_at": "2026-12-01T16:00:44.043063+00:00",
+      "headline_az": "İsrail kilsələrinə hücum: Qərbi Şərtdə sərt qınaq dalğası",
+      "summary_az": "İsrailli ekstremistlərin Qərbi Şərtdə yerləşən iki tarixi kilsəni atəşə tutması beynəlxalq aləmdə kəskin etirazlarla qarşılanıb. ABŞ rəsmiləri və beynəlxalq təşkilatlar bu vandalizm aktını qətiyyətlə pisləyiblər.",
+      "topic_key": "israeli-settlers-attack-west-bank-churches",
+      "sources": [
+        "Al Jazeera",
+        "Google News World"
+      ]
     }
   ],
-  "pending_queue": []
+  "pending_queue": [
+    {
+      "headline_az": "Mercedes-Benz və Meta-dan strateji tərəfdaşlıq: Ağıllı eynəklər avtomobillərə inteqrasiya olunur",
+      "summary_az": "Alman avtomobil nəhəngi Mercedes-Benz Meta şirkəti ilə yeni əməkdaşlığa başladığını elan edib. Layihə ağıllı eynəklərin avtomobillərin əyləncə və məlumat sistemlərinə qüsursuz şəkildə qoşulmasını təmin edəcək.",
+      "category": "Texnologiya",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "mercedes-benz-meta-smart-glasses-partnership",
+      "source_indices": [
+        15
+      ],
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1048085/meta-mercedes-benz-partnership-ai-glasses-audio-integration"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-01T16:00:43.248541+00:00"
+    }
+  ]
 }
