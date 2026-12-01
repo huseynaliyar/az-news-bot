@@ -7519,7 +7519,25 @@
     "d8dce08aa8d590f2": "2026-12-01T08:30:39.029607+00:00",
     "7ed52d05c039e2e4": "2026-12-01T08:30:39.029607+00:00",
     "2e037595c54f40e5": "2026-12-01T08:30:39.029607+00:00",
-    "bf8c2481fbfab343": "2026-12-01T08:30:39.029607+00:00"
+    "bf8c2481fbfab343": "2026-12-01T08:30:39.029607+00:00",
+    "c99458d261d763e8": "2026-12-01T08:45:40.696480+00:00",
+    "6e7ef73bb702e0e5": "2026-12-01T08:45:40.696480+00:00",
+    "857a9a3ecb6488f4": "2026-12-01T08:45:40.696480+00:00",
+    "400a4b8d8f1ca865": "2026-12-01T08:45:40.696480+00:00",
+    "5e9fc3124df32f86": "2026-12-01T08:45:40.696480+00:00",
+    "385773d09fff37ea": "2026-12-01T08:45:40.696480+00:00",
+    "d2014d31d20632be": "2026-12-01T08:45:40.696480+00:00",
+    "bd06bf4fcf918abb": "2026-12-01T08:45:40.696480+00:00",
+    "d0915d56df3b35ac": "2026-12-01T08:45:40.696480+00:00",
+    "69f671af63bfceb8": "2026-12-01T08:45:40.696480+00:00",
+    "8a77f00920baee1d": "2026-12-01T08:45:40.696480+00:00",
+    "f576a41c3408d378": "2026-12-01T08:45:40.696480+00:00",
+    "3a152647c7f77bcd": "2026-12-01T08:45:40.696480+00:00",
+    "955114ee30fe4973": "2026-12-01T08:45:40.696480+00:00",
+    "436fde692d828464": "2026-12-01T08:45:40.696480+00:00",
+    "d96de4b9d22b8a03": "2026-12-01T08:45:40.696480+00:00",
+    "a135bf1f0930da96": "2026-12-01T08:45:40.696480+00:00",
+    "8b7e166cfd344921": "2026-12-01T08:45:40.696480+00:00"
   },
   "published_stories": [
     {
@@ -12228,31 +12246,18 @@
         "TRT Haber",
         "NTV Gündem"
       ]
+    },
+    {
+      "published_at": "2026-12-01T08:45:41.592176+00:00",
+      "headline_az": "NBA-da Azərbaycanlı ulduz fırtınası: Alperen Şengün “Lakers”i məğlub etdi",
+      "summary_az": "Amerikan Basketbol Liqasında (NBA) “Houston Rockets” forması geyinən milli basketbolçumuz Alperen Şengün “Los Angeles Lakers”lə qarşılaşmada 27 xal toplayaraq matçın ən skorer oyunçusu olub. Onun parlaq oyunu komandasına 110-105 hesablı vacib qələbə qazandırıb.",
+      "topic_key": "alperen-sengun-rockets-lakers",
+      "sources": [
+        "CNN Türk"
+      ]
     }
   ],
   "pending_queue": [
-    {
-      "headline_az": "NBA-da Azərbaycanlı ulduz fırtınası: Alperen Şengün “Lakers”i məğlub etdi",
-      "summary_az": "Amerikan Basketbol Liqasında (NBA) “Houston Rockets” forması geyinən milli basketbolçumuz Alperen Şengün “Los Angeles Lakers”lə qarşılaşmada 27 xal toplayaraq matçın ən skorer oyunçusu olub. Onun parlaq oyunu komandasına 110-105 hesablı vacib qələbə qazandırıb.",
-      "category": "Dünya",
-      "region": "tr",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "alperen-sengun-rockets-lakers",
-      "source_indices": [
-        12
-      ],
-      "sources": [
-        {
-          "name": "CNN Türk",
-          "url": "https://www.cnnturk.com/spor/nba/alperen-sengun-atti-rockets-evinde-lakersi-devirdi-3499820"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-01T08:30:39.017913+00:00"
-    },
     {
       "headline_az": "Cənubi Koreya ixracatda 1 trilyon dollar sərhəddini aşdı",
       "summary_az": "Cənubi Koreya qlobal miqyasda süni intellekt çiplərinə olan kəskin tələbat sayəsində illik ixracatda 1 trilyon dollar həddini keçib. Bu nəticə ilə ölkə ABŞ, Çin və Almaniyanın ardından tarixdə bu uğura imza atan dördüncü dövlət olub.",
