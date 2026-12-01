@@ -8207,7 +8207,20 @@
     "b5edb3988ff23bd5": "2026-12-01T19:00:45.285903+00:00",
     "12da4fca64b00dc6": "2026-12-01T19:00:45.285903+00:00",
     "80e5e3209534584f": "2026-12-01T19:00:45.285903+00:00",
-    "6ba36c29aec955b8": "2026-12-01T19:00:45.285903+00:00"
+    "6ba36c29aec955b8": "2026-12-01T19:00:45.285903+00:00",
+    "fc5dce47b992ab86": "2026-12-01T19:15:34.048860+00:00",
+    "3bc174b7b243a9f6": "2026-12-01T19:15:34.048860+00:00",
+    "4480b3a59eaabf08": "2026-12-01T19:15:34.048860+00:00",
+    "f4eea54449d3b389": "2026-12-01T19:15:34.048860+00:00",
+    "a32a67ce1f3d3ba3": "2026-12-01T19:15:34.048860+00:00",
+    "253034792fce57fe": "2026-12-01T19:15:34.048860+00:00",
+    "1ae7b9b169d76e5a": "2026-12-01T19:15:34.048860+00:00",
+    "29382d84de21624a": "2026-12-01T19:15:34.048860+00:00",
+    "8724235400982acf": "2026-12-01T19:15:34.048860+00:00",
+    "e7961aaca9cacc41": "2026-12-01T19:15:34.048860+00:00",
+    "00cbcd3501819cdf": "2026-12-01T19:15:34.048860+00:00",
+    "9975966de12229a2": "2026-12-01T19:15:34.048860+00:00",
+    "295e3af905401843": "2026-12-01T19:15:34.048860+00:00"
   },
   "published_stories": [
     {
@@ -13257,30 +13270,16 @@
       "sources": [
         "CNN Türk"
       ]
-    }
-  ],
-  "pending_queue": [
+    },
     {
+      "published_at": "2026-12-01T19:15:35.243619+00:00",
       "headline_az": "Cerebras səhmləri kəskin bahalaşdı: Nvidia ilə yeni tərəfdaşlıq",
       "summary_az": "Cerebras və Nvidia şirkətləri hardware sistemlərini birləşdirmək üçün strateji tərəfdaşlıq elan ediblər. Bu əməkdaşlıq fonunda Cerebras səhmləri bir anda 19 faiz dəyər qazanıb.",
-      "category": "Texnologiya",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
       "topic_key": "cerebras-nvidia-partnership",
-      "source_indices": [
-        12
-      ],
       "sources": [
-        {
-          "name": "CNBC World",
-          "url": "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-01T18:30:36.164438+00:00"
+        "CNBC World"
+      ]
     }
-  ]
+  ],
+  "pending_queue": []
 }
