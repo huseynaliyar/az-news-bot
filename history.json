@@ -7916,7 +7916,20 @@
     "9d92c78bfc088a89": "2026-12-01T14:00:47.111746+00:00",
     "5dbe83f54d461242": "2026-12-01T14:00:47.111746+00:00",
     "768672444dbd1140": "2026-12-01T14:00:47.111746+00:00",
-    "e29fa04da7658a06": "2026-12-01T14:00:47.111746+00:00"
+    "e29fa04da7658a06": "2026-12-01T14:00:47.111746+00:00",
+    "13a45b70b4214ed5": "2026-12-01T14:15:32.508557+00:00",
+    "61635267ac2cf133": "2026-12-01T14:15:32.508557+00:00",
+    "33d00bb405dd8ec9": "2026-12-01T14:15:32.508557+00:00",
+    "21d4540794cd45a1": "2026-12-01T14:15:32.508557+00:00",
+    "58eca75cb1b7afab": "2026-12-01T14:15:32.508557+00:00",
+    "c370f70000f26a5e": "2026-12-01T14:15:32.508557+00:00",
+    "b36ec55b900750df": "2026-12-01T14:15:32.508557+00:00",
+    "ed1a3a81809d69c2": "2026-12-01T14:15:32.508557+00:00",
+    "4c1bf4b3aeb39f27": "2026-12-01T14:15:32.508557+00:00",
+    "b5626f9dce0d7aa6": "2026-12-01T14:15:32.508557+00:00",
+    "ea432db94ef7fc72": "2026-12-01T14:15:32.508557+00:00",
+    "2a56ca3403334447": "2026-12-01T14:15:32.508557+00:00",
+    "0f1bde8ec505a398": "2026-12-01T14:15:32.508557+00:00"
   },
   "published_stories": [
     {
@@ -12823,6 +12836,15 @@
       "topic_key": "aws-anthropic-claude-on-premises",
       "sources": [
         "TechCrunch"
+      ]
+    },
+    {
+      "published_at": "2026-12-01T14:15:32.995467+00:00",
+      "headline_az": "Mauritaniya sahillərində dəhşətli faciə: 100-dən çox miqrant boğuldu",
+      "summary_az": "İspaniyaya doğru hərəkət edən və içərisində miqrantların olduğu qayığın Mauritaniya yaxınlığında aşması nəticəsində 100-dən çox insan həyatını itirib. Xilasetmə işləri davam etdirilir, lakin qurbanların sayının artacağı ehtimal olunur.",
+      "topic_key": "mauritania-migrant-boat-capsule",
+      "sources": [
+        "Al Jazeera"
       ]
     }
   ],
