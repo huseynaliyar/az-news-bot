@@ -7599,7 +7599,20 @@
     "56e636c9b871ad93": "2026-12-01T09:30:34.616524+00:00",
     "d6eb977c58cd3ae9": "2026-12-01T09:30:34.616524+00:00",
     "36dc59a7e6950ff0": "2026-12-01T09:30:34.616524+00:00",
-    "4f59b6fd37382e2e": "2026-12-01T09:30:34.616524+00:00"
+    "4f59b6fd37382e2e": "2026-12-01T09:30:34.616524+00:00",
+    "5a9e7d8eeabbbbc2": "2026-12-01T09:45:38.969393+00:00",
+    "6d6df14ed94eaec1": "2026-12-01T09:45:38.969393+00:00",
+    "b944a6280f086654": "2026-12-01T09:45:38.969393+00:00",
+    "3abc2049c8dfec12": "2026-12-01T09:45:38.969393+00:00",
+    "44e3136efe438074": "2026-12-01T09:45:38.969393+00:00",
+    "f2ff7846cc3ce637": "2026-12-01T09:45:38.969393+00:00",
+    "60b01d4bfb90c52b": "2026-12-01T09:45:38.969393+00:00",
+    "3f57caddf1c271d6": "2026-12-01T09:45:38.969393+00:00",
+    "f883881e1b55c9ea": "2026-12-01T09:45:38.969393+00:00",
+    "f7b72fdc559fb777": "2026-12-01T09:45:38.969393+00:00",
+    "c785ae625ed36280": "2026-12-01T09:45:38.969393+00:00",
+    "ba3e3c94acc884e5": "2026-12-01T09:45:38.969393+00:00",
+    "9f899a75e30e41f4": "2026-12-01T09:45:38.969393+00:00"
   },
   "published_stories": [
     {
@@ -12344,9 +12357,40 @@
       "sources": [
         "CNN Türk"
       ]
+    },
+    {
+      "published_at": "2026-12-01T09:45:39.709925+00:00",
+      "headline_az": "BMT-dən şoke edən hesabat: İsrail Livanda hərbi cinayətlər töradıb",
+      "summary_az": "Birləşmiş Millətlər Təşkilatının apardığı araşdırma nəticəsində İsrailin Livan ərazisindəki hərbi əməliyyatları zamanı hərbi cinayətlər töratdığı bildirilib. Beynəlxalq qurum baş verənlərlə bağlı ciddi hüquqi qiymətləndirmə aparır.",
+      "topic_key": "un-investigation-israel-lebanon-war-crimes",
+      "sources": [
+        "Al Jazeera"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Nvidia rəhbəri ABŞ Konqresində dinləmələrə qatılacaq",
+      "summary_az": "Dünyanın aparıcı texnologiya nəhənglərindən olan Nvidia-nın baş direktoru Jensen Huang ABŞ Konqresinin suallarını cavablandıracaq. Əsas müzakirə mövzusunun qabaqcıl çiplərin Çin bazarına çıxışı ilə bağlı olacağı gözlənilir.",
+      "category": "Texnologiya",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "nvidia-jensen-huang-us-congress",
+      "source_indices": [
+        10
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/1/nvidias-jensen-huang-to-appear-before-us-congress-what-to-expect?traffic_source=rss"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-01T09:45:38.960202+00:00"
+    },
     {
       "headline_az": "Belçikadan Nike şirkətinə 1,5 milyard avroluq nəhəng vergi tələbi",
       "summary_az": "Belçika vergi və gömrük orqanları Asiyadan idxal edilən idman məhsulları üçün əksik gömrük və əlavə dəyər vergisinin ödənildiyini əsas gətirərək ABŞ-nin geyim nəhəngi Nike-dan cərimələr daxil olmaqla 1,5 milyard avro tələb edib.",
