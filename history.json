@@ -7860,7 +7860,25 @@
     "94162613c6143b43": "2026-12-01T13:15:37.364526+00:00",
     "b9186237ec96d444": "2026-12-01T13:15:37.364526+00:00",
     "38d15238e1e4d428": "2026-12-01T13:15:37.364526+00:00",
-    "afeb05f92011dc88": "2026-12-01T13:15:37.364526+00:00"
+    "afeb05f92011dc88": "2026-12-01T13:15:37.364526+00:00",
+    "f8ed21d0f5645f40": "2026-12-01T13:30:35.088662+00:00",
+    "4b5ac74d87176447": "2026-12-01T13:30:35.088662+00:00",
+    "5e314c30682e0fdf": "2026-12-01T13:30:35.088662+00:00",
+    "074d9c29adccc650": "2026-12-01T13:30:35.088662+00:00",
+    "54109b3b0a75c88f": "2026-12-01T13:30:35.088662+00:00",
+    "5db4ffc2e03b901a": "2026-12-01T13:30:35.088662+00:00",
+    "ffa4c91d81e1c277": "2026-12-01T13:30:35.088662+00:00",
+    "08335b706a91a975": "2026-12-01T13:30:35.088662+00:00",
+    "3c6435e8bcd1d9cb": "2026-12-01T13:30:35.088662+00:00",
+    "0c8a47cb810a8f5a": "2026-12-01T13:30:35.088662+00:00",
+    "e7094c29973a4a85": "2026-12-01T13:30:35.088662+00:00",
+    "d5cafe848b9040ce": "2026-12-01T13:30:35.088662+00:00",
+    "1e6ee56893ec273a": "2026-12-01T13:30:35.088662+00:00",
+    "94a1d3f2c1d86081": "2026-12-01T13:30:35.088662+00:00",
+    "24d48685c2d62d93": "2026-12-01T13:30:35.088662+00:00",
+    "7510f5571aa6b2a0": "2026-12-01T13:30:35.088662+00:00",
+    "a07e680c0d33cf4e": "2026-12-01T13:30:35.088662+00:00",
+    "f424c2b1003db1b9": "2026-12-01T13:30:35.088662+00:00"
   },
   "published_stories": [
     {
@@ -12741,9 +12759,40 @@
       "sources": [
         "Oxu.az"
       ]
+    },
+    {
+      "published_at": "2026-12-01T13:30:35.744279+00:00",
+      "headline_az": "Tarixi partlayışdan sağ çıxan ulduz: 850 illik sirr çözüldü",
+      "summary_az": "Astronomlar təxminən 850 il əvvəl baş verən və nəticəsində məhv olmalı olan supernovanın necə sağ qaldığını müəyyənləşdiriblər. Tədqiqat zamanı əldə edilən yeni görüntülər kosmosun indiyə qədər bilinməyən qatlarındakı prosesləri üzə çıxarıb.",
+      "topic_key": "surviving-supernova-remnant-1181",
+      "sources": [
+        "ScienceDaily"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Viqra xərçəngin yayılmasının qarşısını ala bilər",
+      "summary_az": "Alimlərin apardığı son araşdırmalar məşhur dərmanın xərçəng hüceyrələrinin xolesterinə çıxışını məhdudlaşdıraraq bədxassəli şişlərin yayılmasının qarşısını ala biləcəyini göstərib. Dərmanın digər preparatlarla kombinasiyası zamanı təsirinin daha da artdığı qeyd olunur.",
+      "category": "Elm",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "viagra-cancer-spread-prevention",
+      "source_indices": [
+        14
+      ],
+      "sources": [
+        {
+          "name": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261130004245.htm"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-01T13:30:35.075396+00:00"
+    },
     {
       "headline_az": "Halk TV əməliyyatında yeni mərhələ: Tutulanlar və ev həbsləri",
       "summary_az": "Türkiyədə Halk TV-yə qarşı aparılan maliyyə soruşturması çərçivəsində 6 nəfər həbs edilib, tanınmış spiker Ece Ünerə isə ev həbsi verilib. İstintaqın gedişatında ortaya çıxan maliyyə detalları gündəmi zəbt edib.",
