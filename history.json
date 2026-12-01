@@ -7830,7 +7830,19 @@
     "055343a2b479c689": "2026-12-01T12:45:32.468068+00:00",
     "3746fc6b59945417": "2026-12-01T12:45:32.468068+00:00",
     "41fd52189864dcbe": "2026-12-01T12:45:32.468068+00:00",
-    "2557b3c92261b102": "2026-12-01T12:45:32.468068+00:00"
+    "2557b3c92261b102": "2026-12-01T12:45:32.468068+00:00",
+    "0fef817e5d9cd35e": "2026-12-01T13:00:40.848774+00:00",
+    "ef7adfe0c516ed21": "2026-12-01T13:00:40.848774+00:00",
+    "3dddb85e67b70979": "2026-12-01T13:00:40.848774+00:00",
+    "1e54cd6753eba8b6": "2026-12-01T13:00:40.848774+00:00",
+    "68d491d4a3c517d4": "2026-12-01T13:00:40.848774+00:00",
+    "b4f6f6bb1fc61ca4": "2026-12-01T13:00:40.848774+00:00",
+    "b028c6ee0c0caa40": "2026-12-01T13:00:40.848774+00:00",
+    "370b4602453c11b9": "2026-12-01T13:00:40.848774+00:00",
+    "c850a0af658786ec": "2026-12-01T13:00:40.848774+00:00",
+    "aba906ffe27c928c": "2026-12-01T13:00:40.848774+00:00",
+    "556aa6bc432da86d": "2026-12-01T13:00:40.848774+00:00",
+    "25c565860fa729de": "2026-12-01T13:00:40.848774+00:00"
   },
   "published_stories": [
     {
@@ -12693,31 +12705,18 @@
       "sources": [
         "CNBC World"
       ]
+    },
+    {
+      "published_at": "2026-12-01T13:00:41.980256+00:00",
+      "headline_az": "Xpeng öz çiplərini bazara çıxarır: Digər avtomobil istehsalçılarına da satılacaq",
+      "summary_az": "Elektrikli avtomobil istehsalçısı Xpeng özünün hazırladığı 'Turing' çiplərini, süni intellekt modellərini və avtonom sürücülük sistemlərini xarici tərəfdaşlar, o cümlədən rəqib robot və avto istehsalçıları üçün əlçatan edir. Bu addım şirkətin texnoloji bazarda mövqeyini daha da gücləndirəcək.",
+      "topic_key": "xpeng-turing-chip-expansion",
+      "sources": [
+        "CNBC World"
+      ]
     }
   ],
   "pending_queue": [
-    {
-      "headline_az": "Xpeng öz çiplərini bazara çıxarır: Digər avtomobil istehsalçılarına da satılacaq",
-      "summary_az": "Elektrikli avtomobil istehsalçısı Xpeng özünün hazırladığı 'Turing' çiplərini, süni intellekt modellərini və avtonom sürücülük sistemlərini xarici tərəfdaşlar, o cümlədən rəqib robot və avto istehsalçıları üçün əlçatan edir. Bu addım şirkətin texnoloji bazarda mövqeyini daha da gücləndirəcək.",
-      "category": "Texnologiya",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "xpeng-turing-chip-expansion",
-      "source_indices": [
-        18
-      ],
-      "sources": [
-        {
-          "name": "CNBC World",
-          "url": "https://www.cnbc.com/2026/12/01/xpeng-turing-ai-chip-sales.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-01T06:15:32.859852+00:00"
-    },
     {
       "headline_az": "Dünyada bir ilk: ABŞ-də lazerlə uran zənginləşdirən kompleks tikilir",
       "summary_az": "ABŞ-nin Nüvə Tənzimləmə Komissiyası dünyada ilk dəfə olaraq lazer texnologiyası vasitəsilə uranı zənginləşdirəcək kommersiya kompleksinin inşasına rəsmi icazə verib. Bu innovativ metod nüvə yanacağı istehsalında yeni dövrün başlanğıcı hesab olunur.",
