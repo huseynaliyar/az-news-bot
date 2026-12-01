@@ -7668,7 +7668,27 @@
     "68a2d18fbae1497b": "2026-12-01T10:30:40.800080+00:00",
     "5fe9cd3f2909dc6b": "2026-12-01T10:30:40.800080+00:00",
     "8e017b43dc291913": "2026-12-01T10:30:40.800080+00:00",
-    "55ae39b0708cef6b": "2026-12-01T10:30:40.800080+00:00"
+    "55ae39b0708cef6b": "2026-12-01T10:30:40.800080+00:00",
+    "b44d15c0fcedc1a3": "2026-12-01T10:45:26.563665+00:00",
+    "758498513c018d26": "2026-12-01T10:45:26.563665+00:00",
+    "5d4900866dfd62c7": "2026-12-01T10:45:26.563665+00:00",
+    "707dbfa009aba060": "2026-12-01T10:45:26.563665+00:00",
+    "ed2a1124e11cdfcf": "2026-12-01T10:45:26.563665+00:00",
+    "7bae0e0b7cf4ccd4": "2026-12-01T10:45:26.563665+00:00",
+    "5a883a8bc5bacd92": "2026-12-01T10:45:26.563665+00:00",
+    "98159d42c3b07483": "2026-12-01T10:45:26.563665+00:00",
+    "e9e9e0c9fce7f872": "2026-12-01T10:45:26.563665+00:00",
+    "3a29c84eded1b4c6": "2026-12-01T10:45:26.563665+00:00",
+    "116a954a6e50a5ae": "2026-12-01T10:45:26.563665+00:00",
+    "81f4ea2bde5ea6e2": "2026-12-01T10:45:26.563665+00:00",
+    "be4a435696dc2eb6": "2026-12-01T10:45:26.563665+00:00",
+    "ae0e39de44be70c6": "2026-12-01T10:45:26.563665+00:00",
+    "3611791e45ceae2a": "2026-12-01T10:45:26.563665+00:00",
+    "28cc0061124130aa": "2026-12-01T10:45:26.563665+00:00",
+    "94f4e1937161d19a": "2026-12-01T10:45:26.563665+00:00",
+    "31dd64c29f56f1c5": "2026-12-01T10:45:26.563665+00:00",
+    "e88ada32c728ef70": "2026-12-01T10:45:26.563665+00:00",
+    "cf8d70aabc2c821f": "2026-12-01T10:45:26.563665+00:00"
   },
   "published_stories": [
     {
@@ -12449,31 +12469,18 @@
       "sources": [
         "Al Jazeera"
       ]
+    },
+    {
+      "published_at": "2026-12-01T10:45:27.488641+00:00",
+      "headline_az": "Belçikadan Nike şirkətinə 1,5 milyard avroluq nəhəng vergi tələbi",
+      "summary_az": "Belçika vergi və gömrük orqanları Asiyadan idxal edilən idman məhsulları üçün əksik gömrük və əlavə dəyər vergisinin ödənildiyini əsas gətirərək ABŞ-nin geyim nəhəngi Nike-dan cərimələr daxil olmaqla 1,5 milyard avro tələb edib.",
+      "topic_key": "belgium-nike-tax-penalty",
+      "sources": [
+        "TRT Haber"
+      ]
     }
   ],
   "pending_queue": [
-    {
-      "headline_az": "Belçikadan Nike şirkətinə 1,5 milyard avroluq nəhəng vergi tələbi",
-      "summary_az": "Belçika vergi və gömrük orqanları Asiyadan idxal edilən idman məhsulları üçün əksik gömrük və əlavə dəyər vergisinin ödənildiyini əsas gətirərək ABŞ-nin geyim nəhəngi Nike-dan cərimələr daxil olmaqla 1,5 milyard avro tələb edib.",
-      "category": "Biznes",
-      "region": "tr",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "belgium-nike-tax-penalty",
-      "source_indices": [
-        11
-      ],
-      "sources": [
-        {
-          "name": "TRT Haber",
-          "url": "https://www.trthaber.com/haber/dunya/belcikadan-nikea-15-milyar-euroluk-vergi-talebi-964991.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-01T07:45:36.023677+00:00"
-    },
     {
       "headline_az": "Oxford 2026-cı ilin sözünü seçdi: \"Slopaganda\"",
       "summary_az": "Məşhur lüğət qurumu Oxford süni intellekt vasitəsilə yaradılan aşağı keyfiyyətli və yanıltıcı təbliğat materiallarını ifadə edən \"Slopaganda\" sözünü ilin rəmzi seçib. Bu anlayış rəqəmsal mühitdə saxta məlumatların yayılma sürətini xarakterizə edir.",
