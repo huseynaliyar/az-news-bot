@@ -8023,7 +8023,24 @@
     "17827913c635e056": "2026-12-01T16:00:43.259304+00:00",
     "40efca3d283ea587": "2026-12-01T16:00:43.259304+00:00",
     "e7a9f8b0cad3cfb3": "2026-12-01T16:00:43.259304+00:00",
-    "c7aa971cba49f1d3": "2026-12-01T16:00:43.259304+00:00"
+    "c7aa971cba49f1d3": "2026-12-01T16:00:43.259304+00:00",
+    "a2a6c36c6846e03c": "2026-12-01T16:15:29.837909+00:00",
+    "661209c9b71179e2": "2026-12-01T16:15:29.837909+00:00",
+    "29f63d988761e8a2": "2026-12-01T16:15:29.837909+00:00",
+    "2959438c7c0660ae": "2026-12-01T16:15:29.837909+00:00",
+    "c2cfe7948caae75d": "2026-12-01T16:15:29.837909+00:00",
+    "058c09155b1937f1": "2026-12-01T16:15:29.837909+00:00",
+    "40306381656384f3": "2026-12-01T16:15:29.837909+00:00",
+    "6df824fec7948537": "2026-12-01T16:15:29.837909+00:00",
+    "f0a6a5720ec0ad11": "2026-12-01T16:15:29.837909+00:00",
+    "d3b5c3c49a3957cb": "2026-12-01T16:15:29.837909+00:00",
+    "6c87e7cc80983214": "2026-12-01T16:15:29.837909+00:00",
+    "6b90fead4605e8ad": "2026-12-01T16:15:29.837909+00:00",
+    "95fc66bb69696e95": "2026-12-01T16:15:29.837909+00:00",
+    "fe25c703d223b6b8": "2026-12-01T16:15:29.837909+00:00",
+    "46abcb0d8c6e5f1e": "2026-12-01T16:15:29.837909+00:00",
+    "88c91882d20de271": "2026-12-01T16:15:29.837909+00:00",
+    "6e57b713f0bb05e0": "2026-12-01T16:15:29.837909+00:00"
   },
   "published_stories": [
     {
@@ -12970,9 +12987,40 @@
         "Al Jazeera",
         "Google News World"
       ]
+    },
+    {
+      "published_at": "2026-12-01T16:15:30.227613+00:00",
+      "headline_az": "Türkiyə F-35 məsələsini il sonuna qədər həll etmək istəyir",
+      "summary_az": "Milli Savunma Bakanı Yaşar Güler ABŞ-də səfəri çərçivəsində Türkiyənin F-35 proqramına qayıtması ilə bağlı açıqlama verib. Ankara bu məsələnin cari ilin sonuna qədər müsbət həllini tapmasını hədəfləyir.",
+      "topic_key": "turkiye-us-f35-s400",
+      "sources": [
+        "Google News TR"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Britaniya Rusiyanın maslahatgüzarını XİN-ə çağırdı",
+      "summary_az": "İngiltərənin Kiyevdəki səfirliyinin rezidensiyasının rus hücumu nəticəsində zərər görməsindən sonra London rəsmi cavab tədbiri görüb. Rusiyanın Londondakı maslahatgüzarı Vasili Tsiqanov Xarici İşlər Nazirliyinə çağırılıb.",
+      "category": "Dünya",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "ukraine-russia-london-summons",
+      "source_indices": [
+        3
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/dunya/ingiltere-rusyanin-londradaki-maslahatguzarini-disisleri-bakanligina-cagirdi-965075.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-01T16:15:29.825743+00:00"
+    },
     {
       "headline_az": "Mercedes-Benz və Meta-dan strateji tərəfdaşlıq: Ağıllı eynəklər avtomobillərə inteqrasiya olunur",
       "summary_az": "Alman avtomobil nəhəngi Mercedes-Benz Meta şirkəti ilə yeni əməkdaşlığa başladığını elan edib. Layihə ağıllı eynəklərin avtomobillərin əyləncə və məlumat sistemlərinə qüsursuz şəkildə qoşulmasını təmin edəcək.",
