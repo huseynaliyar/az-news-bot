@@ -8062,7 +8062,20 @@
     "a64544cdcd361bf9": "2026-12-01T16:30:36.188693+00:00",
     "91ffaea11b869647": "2026-12-01T16:30:36.188693+00:00",
     "f7107d8001ca455c": "2026-12-01T16:30:36.188693+00:00",
-    "8f9efd0627d0680c": "2026-12-01T16:30:36.188693+00:00"
+    "8f9efd0627d0680c": "2026-12-01T16:30:36.188693+00:00",
+    "c876d1c4fc03212c": "2026-12-01T16:45:34.917450+00:00",
+    "775f01cb15b75370": "2026-12-01T16:45:34.917450+00:00",
+    "37e42f33624d6dc3": "2026-12-01T16:45:34.917450+00:00",
+    "c6d079683690c8db": "2026-12-01T16:45:34.917450+00:00",
+    "cd94218178d19f70": "2026-12-01T16:45:34.917450+00:00",
+    "e39f7ab4d3fcc7ed": "2026-12-01T16:45:34.917450+00:00",
+    "ea1c57aa4561a3e3": "2026-12-01T16:45:34.917450+00:00",
+    "115586d059553b20": "2026-12-01T16:45:34.917450+00:00",
+    "c46ef01d7a828194": "2026-12-01T16:45:34.917450+00:00",
+    "4471d5cd4ef2e0c7": "2026-12-01T16:45:34.917450+00:00",
+    "81e5aecb7eb0777f": "2026-12-01T16:45:34.917450+00:00",
+    "b458c8a9322df3bf": "2026-12-01T16:45:34.917450+00:00",
+    "c03c93943f1ecdb8": "2026-12-01T16:45:34.917450+00:00"
   },
   "published_stories": [
     {
@@ -13027,30 +13040,16 @@
       "sources": [
         "TRT Haber"
       ]
-    }
-  ],
-  "pending_queue": [
+    },
     {
+      "published_at": "2026-12-01T16:45:35.282593+00:00",
       "headline_az": "Mercedes-Benz və Meta-dan strateji tərəfdaşlıq: Ağıllı eynəklər avtomobillərə inteqrasiya olunur",
       "summary_az": "Alman avtomobil nəhəngi Mercedes-Benz Meta şirkəti ilə yeni əməkdaşlığa başladığını elan edib. Layihə ağıllı eynəklərin avtomobillərin əyləncə və məlumat sistemlərinə qüsursuz şəkildə qoşulmasını təmin edəcək.",
-      "category": "Texnologiya",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
       "topic_key": "mercedes-benz-meta-smart-glasses-partnership",
-      "source_indices": [
-        15
-      ],
       "sources": [
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/tech/1048085/meta-mercedes-benz-partnership-ai-glasses-audio-integration"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-01T16:00:43.248541+00:00"
+        "The Verge"
+      ]
     }
-  ]
+  ],
+  "pending_queue": []
 }
