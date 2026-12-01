@@ -8040,7 +8040,29 @@
     "fe25c703d223b6b8": "2026-12-01T16:15:29.837909+00:00",
     "46abcb0d8c6e5f1e": "2026-12-01T16:15:29.837909+00:00",
     "88c91882d20de271": "2026-12-01T16:15:29.837909+00:00",
-    "6e57b713f0bb05e0": "2026-12-01T16:15:29.837909+00:00"
+    "6e57b713f0bb05e0": "2026-12-01T16:15:29.837909+00:00",
+    "3b77544061ad8c86": "2026-12-01T16:30:36.188693+00:00",
+    "dd22427fd82dbb3d": "2026-12-01T16:30:36.188693+00:00",
+    "9000f681d98daf5a": "2026-12-01T16:30:36.188693+00:00",
+    "bff2c40ac7bc13ed": "2026-12-01T16:30:36.188693+00:00",
+    "3930f09fcf7244bd": "2026-12-01T16:30:36.188693+00:00",
+    "118b11cc274ce606": "2026-12-01T16:30:36.188693+00:00",
+    "dfee030175afe241": "2026-12-01T16:30:36.188693+00:00",
+    "ba1283dbb13dadcf": "2026-12-01T16:30:36.188693+00:00",
+    "ded38258985cc16f": "2026-12-01T16:30:36.188693+00:00",
+    "b67abfc984a6e818": "2026-12-01T16:30:36.188693+00:00",
+    "366b42ce5fe4b19a": "2026-12-01T16:30:36.188693+00:00",
+    "670b2ec07d86c0b0": "2026-12-01T16:30:36.188693+00:00",
+    "3c5d2d143a3ee4c2": "2026-12-01T16:30:36.188693+00:00",
+    "e571926ac04c0b6c": "2026-12-01T16:30:36.188693+00:00",
+    "bac083c824cb4ba6": "2026-12-01T16:30:36.188693+00:00",
+    "bcfbb03d1dcb585a": "2026-12-01T16:30:36.188693+00:00",
+    "d4847353966aa7ca": "2026-12-01T16:30:36.188693+00:00",
+    "d4ad367d04d18a13": "2026-12-01T16:30:36.188693+00:00",
+    "a64544cdcd361bf9": "2026-12-01T16:30:36.188693+00:00",
+    "91ffaea11b869647": "2026-12-01T16:30:36.188693+00:00",
+    "f7107d8001ca455c": "2026-12-01T16:30:36.188693+00:00",
+    "8f9efd0627d0680c": "2026-12-01T16:30:36.188693+00:00"
   },
   "published_stories": [
     {
@@ -12996,31 +13018,18 @@
       "sources": [
         "Google News TR"
       ]
+    },
+    {
+      "published_at": "2026-12-01T16:30:37.449656+00:00",
+      "headline_az": "Britaniya Rusiyanın maslahatgüzarını XİN-ə çağırdı",
+      "summary_az": "İngiltərənin Kiyevdəki səfirliyinin rezidensiyasının rus hücumu nəticəsində zərər görməsindən sonra London rəsmi cavab tədbiri görüb. Rusiyanın Londondakı maslahatgüzarı Vasili Tsiqanov Xarici İşlər Nazirliyinə çağırılıb.",
+      "topic_key": "ukraine-russia-london-summons",
+      "sources": [
+        "TRT Haber"
+      ]
     }
   ],
   "pending_queue": [
-    {
-      "headline_az": "Britaniya Rusiyanın maslahatgüzarını XİN-ə çağırdı",
-      "summary_az": "İngiltərənin Kiyevdəki səfirliyinin rezidensiyasının rus hücumu nəticəsində zərər görməsindən sonra London rəsmi cavab tədbiri görüb. Rusiyanın Londondakı maslahatgüzarı Vasili Tsiqanov Xarici İşlər Nazirliyinə çağırılıb.",
-      "category": "Dünya",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "ukraine-russia-london-summons",
-      "source_indices": [
-        3
-      ],
-      "sources": [
-        {
-          "name": "TRT Haber",
-          "url": "https://www.trthaber.com/haber/dunya/ingiltere-rusyanin-londradaki-maslahatguzarini-disisleri-bakanligina-cagirdi-965075.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-01T16:15:29.825743+00:00"
-    },
     {
       "headline_az": "Mercedes-Benz və Meta-dan strateji tərəfdaşlıq: Ağıllı eynəklər avtomobillərə inteqrasiya olunur",
       "summary_az": "Alman avtomobil nəhəngi Mercedes-Benz Meta şirkəti ilə yeni əməkdaşlığa başladığını elan edib. Layihə ağıllı eynəklərin avtomobillərin əyləncə və məlumat sistemlərinə qüsursuz şəkildə qoşulmasını təmin edəcək.",
