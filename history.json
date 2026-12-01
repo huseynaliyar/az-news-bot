@@ -7483,7 +7483,16 @@
     "504295bb43dd1c08": "2026-12-01T08:00:43.069487+00:00",
     "83156799ed8dbba5": "2026-12-01T08:00:43.069487+00:00",
     "95bb97946be2bf07": "2026-12-01T08:00:43.069487+00:00",
-    "b23dde9f733522e4": "2026-12-01T08:00:43.069487+00:00"
+    "b23dde9f733522e4": "2026-12-01T08:00:43.069487+00:00",
+    "3261ec8f310f2914": "2026-12-01T08:15:44.273750+00:00",
+    "a6ec63b91d2408f6": "2026-12-01T08:15:44.273750+00:00",
+    "911607286777b2cb": "2026-12-01T08:15:44.273750+00:00",
+    "d01dc66edf5f0fe4": "2026-12-01T08:15:44.273750+00:00",
+    "4ea8be6da56d064f": "2026-12-01T08:15:44.273750+00:00",
+    "811ed553295c2264": "2026-12-01T08:15:44.273750+00:00",
+    "6e2cea88ce2ce9cb": "2026-12-01T08:15:44.273750+00:00",
+    "0e6fcafa59413731": "2026-12-01T08:15:44.273750+00:00",
+    "17c791d81450a0e7": "2026-12-01T08:15:44.273750+00:00"
   },
   "published_stories": [
     {
@@ -12173,31 +12182,18 @@
       "sources": [
         "TRT Haber"
       ]
+    },
+    {
+      "published_at": "2026-12-01T08:15:44.978190+00:00",
+      "headline_az": "Süni intellekt nəhəngi Aries Global-dan 500 milyon dollarlıq nəhəng sərmayə",
+      "summary_az": "Mövcud proqram təminatı şirkətlərini satın alaraq onları süni intellekt əsasında yenidən quran Aries Global startapı General Catalyst-dən 500 milyon dollar maliyyə dəstəyi alıb. Şirkət bu vəsaitlə daha böyük miqyaslı alışlar həyata keçirməyi hədəfləyir.",
+      "topic_key": "aries-global-ai-funding-general-catalyst",
+      "sources": [
+        "TechCrunch"
+      ]
     }
   ],
   "pending_queue": [
-    {
-      "headline_az": "Süni intellekt nəhəngi Aries Global-dan 500 milyon dollarlıq nəhəng sərmayə",
-      "summary_az": "Mövcud proqram təminatı şirkətlərini satın alaraq onları süni intellekt əsasında yenidən quran Aries Global startapı General Catalyst-dən 500 milyon dollar maliyyə dəstəyi alıb. Şirkət bu vəsaitlə daha böyük miqyaslı alışlar həyata keçirməyi hədəfləyir.",
-      "category": "Texnologiya",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "aries-global-ai-funding-general-catalyst",
-      "source_indices": [
-        15
-      ],
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-01T08:00:43.055988+00:00"
-    },
     {
       "headline_az": "Cənubi Koreya ixracatda 1 trilyon dollar sərhəddini aşdı",
       "summary_az": "Cənubi Koreya qlobal miqyasda süni intellekt çiplərinə olan kəskin tələbat sayəsində illik ixracatda 1 trilyon dollar həddini keçib. Bu nəticə ilə ölkə ABŞ, Çin və Almaniyanın ardından tarixdə bu uğura imza atan dördüncü dövlət olub.",
