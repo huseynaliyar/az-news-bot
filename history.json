@@ -8075,7 +8075,16 @@
     "4471d5cd4ef2e0c7": "2026-12-01T16:45:34.917450+00:00",
     "81e5aecb7eb0777f": "2026-12-01T16:45:34.917450+00:00",
     "b458c8a9322df3bf": "2026-12-01T16:45:34.917450+00:00",
-    "c03c93943f1ecdb8": "2026-12-01T16:45:34.917450+00:00"
+    "c03c93943f1ecdb8": "2026-12-01T16:45:34.917450+00:00",
+    "dc896d48fb92daa8": "2026-12-01T17:00:44.837219+00:00",
+    "5a78a7eaf6f98f67": "2026-12-01T17:00:44.837219+00:00",
+    "518661585a60df09": "2026-12-01T17:00:44.837219+00:00",
+    "53eade3ac40a1651": "2026-12-01T17:00:44.837219+00:00",
+    "eb844b2358a833a7": "2026-12-01T17:00:44.837219+00:00",
+    "52caa7977776bd95": "2026-12-01T17:00:44.837219+00:00",
+    "10703d28fc0a93a6": "2026-12-01T17:00:44.837219+00:00",
+    "37bc270b222f2c74": "2026-12-01T17:00:44.837219+00:00",
+    "1073148a19ae26e8": "2026-12-01T17:00:44.837219+00:00"
   },
   "published_stories": [
     {
@@ -13048,6 +13057,15 @@
       "topic_key": "mercedes-benz-meta-smart-glasses-partnership",
       "sources": [
         "The Verge"
+      ]
+    },
+    {
+      "published_at": "2026-12-01T17:00:45.617391+00:00",
+      "headline_az": "SpaceX və CoreWeave-dən süni intellekt maliyyələşməsində yeni model",
+      "summary_az": "Texnologiya nəhəngləri süni intellekt sahəsində xərcləri qarşılamaq üçün ənənəvi korporativ istiqrazlardan imtina edirlər. SpaceX və CoreWeave kimi şirkətlər artıq xüsusi təyinatlı vasitələrə və çip təminatlı kredirlərə üstünlük verirlər.",
+      "topic_key": "spacex-coreweave-ai-financing-shift",
+      "sources": [
+        "CNBC World"
       ]
     }
   ],
