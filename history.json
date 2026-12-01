@@ -7447,7 +7447,27 @@
     "e8b4b92add22c2b3": "2026-12-01T07:30:34.186218+00:00",
     "cbd8c4496b655436": "2026-12-01T07:30:34.186218+00:00",
     "a536869bc20ea11f": "2026-12-01T07:30:34.186218+00:00",
-    "829712a3aee9600d": "2026-12-01T07:30:34.186218+00:00"
+    "829712a3aee9600d": "2026-12-01T07:30:34.186218+00:00",
+    "02ac2ea31786a5ec": "2026-12-01T07:45:36.041261+00:00",
+    "f28bbc53f5e1f4ff": "2026-12-01T07:45:36.041261+00:00",
+    "02674b4802b89836": "2026-12-01T07:45:36.041261+00:00",
+    "793a567ac21b7518": "2026-12-01T07:45:36.041261+00:00",
+    "9b49e56aead04876": "2026-12-01T07:45:36.041261+00:00",
+    "19334b381b4a78d2": "2026-12-01T07:45:36.041261+00:00",
+    "dca42282ffb2b8c3": "2026-12-01T07:45:36.041261+00:00",
+    "c87ad81c3f6aec8e": "2026-12-01T07:45:36.041261+00:00",
+    "1a88706c393cf616": "2026-12-01T07:45:36.041261+00:00",
+    "47d52ff0dac07512": "2026-12-01T07:45:36.041261+00:00",
+    "cc2a16712e0b9788": "2026-12-01T07:45:36.041261+00:00",
+    "3d5b3df2b6cb936e": "2026-12-01T07:45:36.041261+00:00",
+    "217ac4d2a03551ae": "2026-12-01T07:45:36.041261+00:00",
+    "53173e81c46c0b6f": "2026-12-01T07:45:36.041261+00:00",
+    "90715f0f038a1f1e": "2026-12-01T07:45:36.041261+00:00",
+    "d7193956d6a69965": "2026-12-01T07:45:36.041261+00:00",
+    "37b1ff3b3dfc4b0d": "2026-12-01T07:45:36.041261+00:00",
+    "c51ff42b3dc1d6c7": "2026-12-01T07:45:36.041261+00:00",
+    "c9c39e180ab7c80a": "2026-12-01T07:45:36.041261+00:00",
+    "6c9465fe2ec505b9": "2026-12-01T07:45:36.041261+00:00"
   },
   "published_stories": [
     {
@@ -12119,9 +12139,62 @@
       "sources": [
         "TRT Haber"
       ]
+    },
+    {
+      "published_at": "2026-12-01T07:45:38.793523+00:00",
+      "headline_az": "Azərbaycan BƏƏ-nin rəqəmsal valyuta platformasına qoşuldu",
+      "summary_az": "",
+      "topic_key": "azerbaijan-uae-digital-currency-jisr",
+      "sources": [
+        "AzerNews"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Cənubi Koreya ixracatda 1 trilyon dollar sərhəddini aşdı",
+      "summary_az": "Cənubi Koreya qlobal miqyasda süni intellekt çiplərinə olan kəskin tələbat sayəsində illik ixracatda 1 trilyon dollar həddini keçib. Bu nəticə ilə ölkə ABŞ, Çin və Almaniyanın ardından tarixdə bu uğura imza atan dördüncü dövlət olub.",
+      "category": "İqtisadiyyat",
+      "region": "tr",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "south-korea-exports-one-trillion",
+      "source_indices": [
+        14
+      ],
+      "sources": [
+        {
+          "name": "CNN Türk",
+          "url": "https://www.cnnturk.com/ekonomi/guney-kore-ihracatta-1-trilyon-dolar-sinirini-asti-3499786"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-01T07:45:36.023677+00:00"
+    },
+    {
+      "headline_az": "Belçikadan Nike şirkətinə 1,5 milyard avroluq nəhəng vergi tələbi",
+      "summary_az": "Belçika vergi və gömrük orqanları Asiyadan idxal edilən idman məhsulları üçün əksik gömrük və əlavə dəyər vergisinin ödənildiyini əsas gətirərək ABŞ-nin geyim nəhəngi Nike-dan cərimələr daxil olmaqla 1,5 milyard avro tələb edib.",
+      "category": "Biznes",
+      "region": "tr",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "belgium-nike-tax-penalty",
+      "source_indices": [
+        11
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/dunya/belcikadan-nikea-15-milyar-euroluk-vergi-talebi-964991.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-01T07:45:36.023677+00:00"
+    },
     {
       "headline_az": "Oxford 2026-cı ilin sözünü seçdi: \"Slopaganda\"",
       "summary_az": "Məşhur lüğət qurumu Oxford süni intellekt vasitəsilə yaradılan aşağı keyfiyyətli və yanıltıcı təbliğat materiallarını ifadə edən \"Slopaganda\" sözünü ilin rəmzi seçib. Bu anlayış rəqəmsal mühitdə saxta məlumatların yayılma sürətini xarakterizə edir.",
