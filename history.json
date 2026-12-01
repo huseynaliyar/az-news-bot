@@ -8185,7 +8185,17 @@
     "68b09729c511b4b2": "2026-12-01T18:30:36.175158+00:00",
     "270922d96232bb15": "2026-12-01T18:30:36.175158+00:00",
     "ab0a53af561728a8": "2026-12-01T18:30:36.175158+00:00",
-    "73061c14444ac006": "2026-12-01T18:30:36.175158+00:00"
+    "73061c14444ac006": "2026-12-01T18:30:36.175158+00:00",
+    "2fc706324fabea65": "2026-12-01T18:45:31.982666+00:00",
+    "9e34782567de761d": "2026-12-01T18:45:31.982666+00:00",
+    "977f0b10fa967513": "2026-12-01T18:45:31.982666+00:00",
+    "89fd4340baf76e3f": "2026-12-01T18:45:31.982666+00:00",
+    "7f15d84084cf1367": "2026-12-01T18:45:31.982666+00:00",
+    "046cb1b715ca408c": "2026-12-01T18:45:31.982666+00:00",
+    "82821b652951e8d7": "2026-12-01T18:45:31.982666+00:00",
+    "f45fe414adca6bf6": "2026-12-01T18:45:31.982666+00:00",
+    "5b97f529da757ffd": "2026-12-01T18:45:31.982666+00:00",
+    "738fd8c9551dac1f": "2026-12-01T18:45:31.982666+00:00"
   },
   "published_stories": [
     {
@@ -13217,9 +13227,40 @@
       "sources": [
         "Google News TR"
       ]
+    },
+    {
+      "published_at": "2026-12-01T18:45:34.980132+00:00",
+      "headline_az": "Trampdan ABŞ-Azərbaycan münasibətləri ilə bağlı mühüm açıqlama",
+      "summary_az": "ABŞ Prezidenti Donald Tramp Vaşinqtondakı təmaslar çərçivəsində ölkələr arasındakı tərəfdaşlığın heç vaxt olmadığı qədər möhkəmlənəcəyini bəyan edib. İki ölkə arasında strateji əlaqələrin dərinləşməsi gündəmdədir.",
+      "topic_key": "trump-azerbaijan-relations-statement",
+      "sources": [
+        "Oxu.az"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Mavi Vatanın yeni kamikaze dronu: YAKTU",
+      "summary_az": "Türkiyənin müdafiə sənayesi dənizlərdə yeni dövrün qapılarını açan YAKTU kamikaze insansız dəniz aracını təqdim edib. Sahib olduğu yüksək texnoloji imkanlar ölkənin dəniz gücünü artıracaq.",
+      "category": "Texnologiya",
+      "region": "tr",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "yaktu-kamikaze-naval-drone-turkey",
+      "source_indices": [
+        7
+      ],
+      "sources": [
+        {
+          "name": "CNN Türk",
+          "url": "https://www.cnnturk.com/video/turkiye/mavi-vatanin-yeni-kozu-yaktu-3500268"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-01T18:45:31.969026+00:00"
+    },
     {
       "headline_az": "Cerebras səhmləri kəskin bahalaşdı: Nvidia ilə yeni tərəfdaşlıq",
       "summary_az": "Cerebras və Nvidia şirkətləri hardware sistemlərini birləşdirmək üçün strateji tərəfdaşlıq elan ediblər. Bu əməkdaşlıq fonunda Cerebras səhmləri bir anda 19 faiz dəyər qazanıb.",
