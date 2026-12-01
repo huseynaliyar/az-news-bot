@@ -8195,7 +8195,19 @@
     "82821b652951e8d7": "2026-12-01T18:45:31.982666+00:00",
     "f45fe414adca6bf6": "2026-12-01T18:45:31.982666+00:00",
     "5b97f529da757ffd": "2026-12-01T18:45:31.982666+00:00",
-    "738fd8c9551dac1f": "2026-12-01T18:45:31.982666+00:00"
+    "738fd8c9551dac1f": "2026-12-01T18:45:31.982666+00:00",
+    "c5752b36710cc44f": "2026-12-01T19:00:45.285903+00:00",
+    "b2103e5848150c83": "2026-12-01T19:00:45.285903+00:00",
+    "a14110b22cb4420d": "2026-12-01T19:00:45.285903+00:00",
+    "e02b9a1b3262e352": "2026-12-01T19:00:45.285903+00:00",
+    "723dffa75896669c": "2026-12-01T19:00:45.285903+00:00",
+    "5efaf2722965cb5a": "2026-12-01T19:00:45.285903+00:00",
+    "de55c8515537a1a3": "2026-12-01T19:00:45.285903+00:00",
+    "b64415474863f029": "2026-12-01T19:00:45.285903+00:00",
+    "b5edb3988ff23bd5": "2026-12-01T19:00:45.285903+00:00",
+    "12da4fca64b00dc6": "2026-12-01T19:00:45.285903+00:00",
+    "80e5e3209534584f": "2026-12-01T19:00:45.285903+00:00",
+    "6ba36c29aec955b8": "2026-12-01T19:00:45.285903+00:00"
   },
   "published_stories": [
     {
@@ -13236,31 +13248,18 @@
       "sources": [
         "Oxu.az"
       ]
+    },
+    {
+      "published_at": "2026-12-01T19:00:46.089869+00:00",
+      "headline_az": "Mavi Vatanın yeni kamikaze dronu: YAKTU",
+      "summary_az": "Türkiyənin müdafiə sənayesi dənizlərdə yeni dövrün qapılarını açan YAKTU kamikaze insansız dəniz aracını təqdim edib. Sahib olduğu yüksək texnoloji imkanlar ölkənin dəniz gücünü artıracaq.",
+      "topic_key": "yaktu-kamikaze-naval-drone-turkey",
+      "sources": [
+        "CNN Türk"
+      ]
     }
   ],
   "pending_queue": [
-    {
-      "headline_az": "Mavi Vatanın yeni kamikaze dronu: YAKTU",
-      "summary_az": "Türkiyənin müdafiə sənayesi dənizlərdə yeni dövrün qapılarını açan YAKTU kamikaze insansız dəniz aracını təqdim edib. Sahib olduğu yüksək texnoloji imkanlar ölkənin dəniz gücünü artıracaq.",
-      "category": "Texnologiya",
-      "region": "tr",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "yaktu-kamikaze-naval-drone-turkey",
-      "source_indices": [
-        7
-      ],
-      "sources": [
-        {
-          "name": "CNN Türk",
-          "url": "https://www.cnnturk.com/video/turkiye/mavi-vatanin-yeni-kozu-yaktu-3500268"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-01T18:45:31.969026+00:00"
-    },
     {
       "headline_az": "Cerebras səhmləri kəskin bahalaşdı: Nvidia ilə yeni tərəfdaşlıq",
       "summary_az": "Cerebras və Nvidia şirkətləri hardware sistemlərini birləşdirmək üçün strateji tərəfdaşlıq elan ediblər. Bu əməkdaşlıq fonunda Cerebras səhmləri bir anda 19 faiz dəyər qazanıb.",
