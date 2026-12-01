@@ -7688,7 +7688,26 @@
     "94f4e1937161d19a": "2026-12-01T10:45:26.563665+00:00",
     "31dd64c29f56f1c5": "2026-12-01T10:45:26.563665+00:00",
     "e88ada32c728ef70": "2026-12-01T10:45:26.563665+00:00",
-    "cf8d70aabc2c821f": "2026-12-01T10:45:26.563665+00:00"
+    "cf8d70aabc2c821f": "2026-12-01T10:45:26.563665+00:00",
+    "10c118963cc342a2": "2026-12-01T11:00:40.843100+00:00",
+    "d42e81994535ef9d": "2026-12-01T11:00:40.843100+00:00",
+    "e6a85d4940db242e": "2026-12-01T11:00:40.843100+00:00",
+    "f746b041720ddb37": "2026-12-01T11:00:40.843100+00:00",
+    "9be9717967bfc4aa": "2026-12-01T11:00:40.843100+00:00",
+    "488c2c034ef1f9a6": "2026-12-01T11:00:40.843100+00:00",
+    "3e421c1eaa97f5ef": "2026-12-01T11:00:40.843100+00:00",
+    "88dc1b1eb9a8de35": "2026-12-01T11:00:40.843100+00:00",
+    "284a033b350abc5b": "2026-12-01T11:00:40.843100+00:00",
+    "5115ef6fd1c8ef53": "2026-12-01T11:00:40.843100+00:00",
+    "3f6453258869a4f1": "2026-12-01T11:00:40.843100+00:00",
+    "82b0c6497efadebd": "2026-12-01T11:00:40.843100+00:00",
+    "4c3808e3024ef243": "2026-12-01T11:00:40.843100+00:00",
+    "9fcf4abd6773ea0d": "2026-12-01T11:00:40.843100+00:00",
+    "f85a1027d2b8fd06": "2026-12-01T11:00:40.843100+00:00",
+    "8956b02d3d9352f9": "2026-12-01T11:00:40.843100+00:00",
+    "b5b4d9e7b2746374": "2026-12-01T11:00:40.843100+00:00",
+    "cf114f27b2607810": "2026-12-01T11:00:40.843100+00:00",
+    "f3c672645fc422fe": "2026-12-01T11:00:40.843100+00:00"
   },
   "published_stories": [
     {
@@ -12478,31 +12497,18 @@
       "sources": [
         "TRT Haber"
       ]
+    },
+    {
+      "published_at": "2026-12-01T11:00:41.911972+00:00",
+      "headline_az": "Oxford 2026-cı ilin sözünü seçdi: \"Slopaganda\"",
+      "summary_az": "Məşhur lüğət qurumu Oxford süni intellekt vasitəsilə yaradılan aşağı keyfiyyətli və yanıltıcı təbliğat materiallarını ifadə edən \"Slopaganda\" sözünü ilin rəmzi seçib. Bu anlayış rəqəmsal mühitdə saxta məlumatların yayılma sürətini xarakterizə edir.",
+      "topic_key": "oxford-word-of-the-year-slopaganda",
+      "sources": [
+        "TRT Haber"
+      ]
     }
   ],
   "pending_queue": [
-    {
-      "headline_az": "Oxford 2026-cı ilin sözünü seçdi: \"Slopaganda\"",
-      "summary_az": "Məşhur lüğət qurumu Oxford süni intellekt vasitəsilə yaradılan aşağı keyfiyyətli və yanıltıcı təbliğat materiallarını ifadə edən \"Slopaganda\" sözünü ilin rəmzi seçib. Bu anlayış rəqəmsal mühitdə saxta məlumatların yayılma sürətini xarakterizə edir.",
-      "category": "Texnologiya",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "oxford-word-of-the-year-slopaganda",
-      "source_indices": [
-        6
-      ],
-      "sources": [
-        {
-          "name": "TRT Haber",
-          "url": "https://www.trthaber.com/haber/dunya/oxford-2026-yilinin-kelimesini-secti-slopaganda-964979.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-01T07:15:32.867945+00:00"
-    },
     {
       "headline_az": "Xpeng öz çiplərini bazara çıxarır: Digər avtomobil istehsalçılarına da satılacaq",
       "summary_az": "Elektrikli avtomobil istehsalçısı Xpeng özünün hazırladığı 'Turing' çiplərini, süni intellekt modellərini və avtonom sürücülük sistemlərini xarici tərəfdaşlar, o cümlədən rəqib robot və avto istehsalçıları üçün əlçatan edir. Bu addım şirkətin texnoloji bazarda mövqeyini daha da gücləndirəcək.",
