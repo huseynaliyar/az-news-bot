@@ -8171,7 +8171,21 @@
     "d4b4eabe81fcc316": "2026-12-01T18:15:36.974392+00:00",
     "e17cb6a3062340b8": "2026-12-01T18:15:36.974392+00:00",
     "341d94339dadb0f4": "2026-12-01T18:15:36.974392+00:00",
-    "6851fa0e24652bcf": "2026-12-01T18:15:36.974392+00:00"
+    "6851fa0e24652bcf": "2026-12-01T18:15:36.974392+00:00",
+    "6f5004e6914b41c0": "2026-12-01T18:30:36.175158+00:00",
+    "e9d79bd15a6364b2": "2026-12-01T18:30:36.175158+00:00",
+    "97c294aa0ab63aaa": "2026-12-01T18:30:36.175158+00:00",
+    "a9ba6d488ca3fdf8": "2026-12-01T18:30:36.175158+00:00",
+    "cfbbd0ed7e36b855": "2026-12-01T18:30:36.175158+00:00",
+    "da1f590c0fa94e03": "2026-12-01T18:30:36.175158+00:00",
+    "ce7187d298712e2d": "2026-12-01T18:30:36.175158+00:00",
+    "53ef635ca7ec95ad": "2026-12-01T18:30:36.175158+00:00",
+    "4a7b84d8e7665e9e": "2026-12-01T18:30:36.175158+00:00",
+    "67843cc865921465": "2026-12-01T18:30:36.175158+00:00",
+    "68b09729c511b4b2": "2026-12-01T18:30:36.175158+00:00",
+    "270922d96232bb15": "2026-12-01T18:30:36.175158+00:00",
+    "ab0a53af561728a8": "2026-12-01T18:30:36.175158+00:00",
+    "73061c14444ac006": "2026-12-01T18:30:36.175158+00:00"
   },
   "published_stories": [
     {
@@ -13194,7 +13208,39 @@
         "Oxu.az",
         "AzerNews"
       ]
+    },
+    {
+      "published_at": "2026-12-01T18:30:36.923080+00:00",
+      "headline_az": "Türkiyəyə F-35 qırıcıları veriləcək: Donald Trampdan açıqlama",
+      "summary_az": "ABŞ Prezidenti Donald Trump Türkiyənin F-35 proqramına qayıtması və qırıcıların ölkəyə təslim edilməsi ilə bağlı mühüm açıqlama verib. İki ölkə arasında strateji hərbi əməkdaşlıqda yeni mərhələnin başlaya biləcəyi istisna edilmir.",
+      "topic_key": "turkiye-us-f35-s400",
+      "sources": [
+        "Google News TR"
+      ]
     }
   ],
-  "pending_queue": []
+  "pending_queue": [
+    {
+      "headline_az": "Cerebras səhmləri kəskin bahalaşdı: Nvidia ilə yeni tərəfdaşlıq",
+      "summary_az": "Cerebras və Nvidia şirkətləri hardware sistemlərini birləşdirmək üçün strateji tərəfdaşlıq elan ediblər. Bu əməkdaşlıq fonunda Cerebras səhmləri bir anda 19 faiz dəyər qazanıb.",
+      "category": "Texnologiya",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "cerebras-nvidia-partnership",
+      "source_indices": [
+        12
+      ],
+      "sources": [
+        {
+          "name": "CNBC World",
+          "url": "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-01T18:30:36.164438+00:00"
+    }
+  ]
 }
