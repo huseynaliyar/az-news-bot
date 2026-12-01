@@ -12001,31 +12001,18 @@
       "sources": [
         "CNN Türk"
       ]
+    },
+    {
+      "published_at": "2026-12-01T06:45:39.898175+00:00",
+      "headline_az": "Yunanıstanda kibertəhlükə həyəcanı: İki nazirlik hədəfə alındı",
+      "summary_az": "Yunanıstanın baş naziri Kiryakos Miçotakis ölkənin Xarici İşlər və Ədliyyə nazirliklərinə qarşı yönələn kiberhücum təhdidlərindən sonra təcili təhlükəsizlik toplantısı keçirib. Rəsmilər hücumların qarşısının alınması üçün tədbirləri gücləndirirlər.",
+      "topic_key": "greece-ministries-cyber-attack",
+      "sources": [
+        "TRT Haber"
+      ]
     }
   ],
   "pending_queue": [
-    {
-      "headline_az": "Yunanıstanda kibertəhlükə həyəcanı: İki nazirlik hədəfə alındı",
-      "summary_az": "Yunanıstanın baş naziri Kiryakos Miçotakis ölkənin Xarici İşlər və Ədliyyə nazirliklərinə qarşı yönələn kiberhücum təhdidlərindən sonra təcili təhlükəsizlik toplantısı keçirib. Rəsmilər hücumların qarşısının alınması üçün tədbirləri gücləndirirlər.",
-      "category": "Dünya",
-      "region": "tr",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "greece-ministries-cyber-attack",
-      "source_indices": [
-        5
-      ],
-      "sources": [
-        {
-          "name": "TRT Haber",
-          "url": "https://www.trthaber.com/haber/dunya/yunanistan-disisleri-ve-adalet-bakanligina-siber-saldiri-964968.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-01T06:15:32.859852+00:00"
-    },
     {
       "headline_az": "Xpeng öz çiplərini bazara çıxarır: Digər avtomobil istehsalçılarına da satılacaq",
       "summary_az": "Elektrikli avtomobil istehsalçısı Xpeng özünün hazırladığı 'Turing' çiplərini, süni intellekt modellərini və avtonom sürücülük sistemlərini xarici tərəfdaşlar, o cümlədən rəqib robot və avto istehsalçıları üçün əlçatan edir. Bu addım şirkətin texnoloji bazarda mövqeyini daha da gücləndirəcək.",
