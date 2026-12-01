@@ -7406,7 +7406,27 @@
     "67e6d65d2bb6a01c": "2026-12-01T07:00:39.839243+00:00",
     "47726904339b04b2": "2026-12-01T07:00:39.839243+00:00",
     "df3a28e06e2652b7": "2026-12-01T07:00:39.839243+00:00",
-    "78776c7c398ece09": "2026-12-01T07:00:39.839243+00:00"
+    "78776c7c398ece09": "2026-12-01T07:00:39.839243+00:00",
+    "4cdbe641066e861a": "2026-12-01T07:15:32.879250+00:00",
+    "5c2aa6d8e4dc0e6f": "2026-12-01T07:15:32.879250+00:00",
+    "37aa89474e9a0621": "2026-12-01T07:15:32.879250+00:00",
+    "945ec6976a9d9b6b": "2026-12-01T07:15:32.879250+00:00",
+    "9014959405f40a9a": "2026-12-01T07:15:32.879250+00:00",
+    "f60156b223a24412": "2026-12-01T07:15:32.879250+00:00",
+    "734125e5d71730d8": "2026-12-01T07:15:32.879250+00:00",
+    "dc1b5aaca7a11c3d": "2026-12-01T07:15:32.879250+00:00",
+    "fdc8222d56a7230c": "2026-12-01T07:15:32.879250+00:00",
+    "c2d50a7877c61353": "2026-12-01T07:15:32.879250+00:00",
+    "71d8a8f6e3d1067b": "2026-12-01T07:15:32.879250+00:00",
+    "96fdbe219643ec40": "2026-12-01T07:15:32.879250+00:00",
+    "b9d207b54a962eaa": "2026-12-01T07:15:32.879250+00:00",
+    "a240760058e9ba56": "2026-12-01T07:15:32.879250+00:00",
+    "1147ab9b09b577e1": "2026-12-01T07:15:32.879250+00:00",
+    "e3f1b5097c3e63ca": "2026-12-01T07:15:32.879250+00:00",
+    "ec22429a0b08a69e": "2026-12-01T07:15:32.879250+00:00",
+    "ec9cfaa43d59d00b": "2026-12-01T07:15:32.879250+00:00",
+    "af23a51a219a95fe": "2026-12-01T07:15:32.879250+00:00",
+    "4eafe5cb38f7314f": "2026-12-01T07:15:32.879250+00:00"
   },
   "published_stories": [
     {
@@ -12059,9 +12079,41 @@
       "sources": [
         "CNN Türk"
       ]
+    },
+    {
+      "published_at": "2026-12-01T07:15:33.764618+00:00",
+      "headline_az": "Türkiyə iqtisadiyyatı ilin üçüncü rübündə 3 faiz böyüdü",
+      "summary_az": "Türkiyə İstatistik Kurumu (TÜİK) 2026-cı ilin üçüncü rübünə dair ÜDM rəqəmlərini açıqlayıb. Məlumata əsasən, ölkə iqtisadiyyatı ötən ilin müvafiq dövrü ilə müqayisədə 3% böyümə nümayiş etdirib.",
+      "topic_key": "turkiye-economy-q3-growth",
+      "sources": [
+        "TRT Haber",
+        "CNN Türk"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Oxford 2026-cı ilin sözünü seçdi: \"Slopaganda\"",
+      "summary_az": "Məşhur lüğət qurumu Oxford süni intellekt vasitəsilə yaradılan aşağı keyfiyyətli və yanıltıcı təbliğat materiallarını ifadə edən \"Slopaganda\" sözünü ilin rəmzi seçib. Bu anlayış rəqəmsal mühitdə saxta məlumatların yayılma sürətini xarakterizə edir.",
+      "category": "Texnologiya",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "oxford-word-of-the-year-slopaganda",
+      "source_indices": [
+        6
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/dunya/oxford-2026-yilinin-kelimesini-secti-slopaganda-964979.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-01T07:15:32.867945+00:00"
+    },
     {
       "headline_az": "Xpeng öz çiplərini bazara çıxarır: Digər avtomobil istehsalçılarına da satılacaq",
       "summary_az": "Elektrikli avtomobil istehsalçısı Xpeng özünün hazırladığı 'Turing' çiplərini, süni intellekt modellərini və avtonom sürücülük sistemlərini xarici tərəfdaşlar, o cümlədən rəqib robot və avto istehsalçıları üçün əlçatan edir. Bu addım şirkətin texnoloji bazarda mövqeyini daha da gücləndirəcək.",
