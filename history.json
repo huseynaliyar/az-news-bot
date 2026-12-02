@@ -8346,7 +8346,17 @@
     "3add270c2ab09aba": "2026-12-02T04:00:37.442115+00:00",
     "f7c4202f7c2ff5f5": "2026-12-02T04:00:37.442115+00:00",
     "6355fefd98cb4386": "2026-12-02T04:00:37.442115+00:00",
-    "3c4b69d68f2f558c": "2026-12-02T04:00:37.442115+00:00"
+    "3c4b69d68f2f558c": "2026-12-02T04:00:37.442115+00:00",
+    "9ef9eabaa56fb182": "2026-12-02T04:15:28.968604+00:00",
+    "162493c86b3584c1": "2026-12-02T04:15:28.968604+00:00",
+    "4ed696c9f7541b6b": "2026-12-02T04:15:28.968604+00:00",
+    "7e166b51ffe087ab": "2026-12-02T04:15:28.968604+00:00",
+    "7997b8a5c0638383": "2026-12-02T04:15:28.968604+00:00",
+    "f7dba5caeb8313fa": "2026-12-02T04:15:28.968604+00:00",
+    "3d995c9e626c1e08": "2026-12-02T04:15:28.968604+00:00",
+    "7cdcffbaad6464b7": "2026-12-02T04:15:28.968604+00:00",
+    "68f31012cd5f5e61": "2026-12-02T04:15:28.968604+00:00",
+    "186f5fe8f6f2d8b3": "2026-12-02T04:15:28.968604+00:00"
   },
   "published_stories": [
     {
@@ -13425,30 +13435,16 @@
       "sources": [
         "TRT Haber"
       ]
-    }
-  ],
-  "pending_queue": [
+    },
     {
+      "published_at": "2026-12-02T04:15:29.783329+00:00",
       "headline_az": "Pentaqon açıqladı: Çin Dünya yörüngəsində gizli uzay silahı sınaqdan keçirib",
       "summary_az": "ABŞ ordusu süper güclər arasında hərbi rəqabətin uzaya daşındığı bir dövrdə Çinin yaxın vaxtlarda Dünya yörüngəsində növbəti uzay silahını sınaqdan keçirdiyini bəyan edib. Bu addım beynəlxalq müstəvidə narahatlıq doğurub.",
-      "category": "Texnologiya",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
       "topic_key": "china-space-weapon-test",
-      "source_indices": [
-        17
-      ],
       "sources": [
-        {
-          "name": "TRT Haber",
-          "url": "https://www.trthaber.com/haber/dunya/pentagon-cinin-yakin-zamanda-dunya-yorungesinde-uzay-silahi-test-ettigini-acikladi-965114.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-02T04:00:37.425811+00:00"
+        "TRT Haber"
+      ]
     }
-  ]
+  ],
+  "pending_queue": []
 }
