@@ -8560,7 +8560,24 @@
     "8bfd3a345d1cce3f": "2026-12-02T07:45:43.628634+00:00",
     "3d5150a14dd76d95": "2026-12-02T07:45:43.628634+00:00",
     "f365c1a4d143a12a": "2026-12-02T07:45:43.628634+00:00",
-    "44340cab3c4db653": "2026-12-02T07:45:43.628634+00:00"
+    "44340cab3c4db653": "2026-12-02T07:45:43.628634+00:00",
+    "28f47556eead3728": "2026-12-02T08:00:40.736089+00:00",
+    "350aaf2463fabfcf": "2026-12-02T08:00:40.736089+00:00",
+    "baefc5f5c9af478e": "2026-12-02T08:00:40.736089+00:00",
+    "f6cd230e29f79390": "2026-12-02T08:00:40.736089+00:00",
+    "a119f7eb4c6d5623": "2026-12-02T08:00:40.736089+00:00",
+    "c4ea9f6531063853": "2026-12-02T08:00:40.736089+00:00",
+    "2466f07967df71b3": "2026-12-02T08:00:40.736089+00:00",
+    "db54496cd2b1bc53": "2026-12-02T08:00:40.736089+00:00",
+    "6cefc631a751a51d": "2026-12-02T08:00:40.736089+00:00",
+    "acadcb442b038013": "2026-12-02T08:00:40.736089+00:00",
+    "2cbe45e5459f44ec": "2026-12-02T08:00:40.736089+00:00",
+    "4b63ade8b00b2f8f": "2026-12-02T08:00:40.736089+00:00",
+    "58543c573d03ca20": "2026-12-02T08:00:40.736089+00:00",
+    "7a4397d88a65e1cb": "2026-12-02T08:00:40.736089+00:00",
+    "135e209c57dc5484": "2026-12-02T08:00:40.736089+00:00",
+    "eb945f2515c7b6df": "2026-12-02T08:00:40.736089+00:00",
+    "98b040a39532bc3e": "2026-12-02T08:00:40.736089+00:00"
   },
   "published_stories": [
     {
@@ -13748,9 +13765,40 @@
       "sources": [
         "CNN Türk"
       ]
+    },
+    {
+      "published_at": "2026-12-02T08:00:41.937876+00:00",
+      "headline_az": "Texnologiya dünyasında şok etiraf: Nvidia rəhbəri qadağan olunmuş çiplərin Çinə ötürüldüyünü təsdiqlədi",
+      "summary_az": "'Nvidia'nın baş direktoru Censen Huanq şirkətin bəzi süni intellekt çiplərinin ABŞ-nin ixrac məhdudiyyətlərini pozaraq Çinə ötürüldüyünü etiraf edib. Bu açıqlama texnologiya bazarlarında və Vaşinqtonda ciddi rezonans doğurub.",
+      "topic_key": "nvidia-ceo-china-chip-leak",
+      "sources": [
+        "Oxu.az"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Xəzər dənizində dəhşətli qəza: Gəmi batdı, 15 nəfər itkin düşdü",
+      "summary_az": "Xəzər dənizinin Bəndər-Ənzəli limanında Rusiya taxılı daşıyan İrana məxsus 'Morvarid-e Dərya' gəmisi fırtına səbəbindən batıb. Hadisə nəticəsində 15 heyət üzvü itkin düşüb, axtarış-xilasetmə işləri davam etdirilir.",
+      "category": "Dünya",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "caspian-sea-shipwreck-iran",
+      "source_indices": [
+        1
+      ],
+      "sources": [
+        {
+          "name": "Oxu.az",
+          "url": "https://oxu.az/dunya/xezer-denizinde-iran-gemisi-batdi-15-nefer-itkin-dusdu"
+        }
+      ],
+      "importance": 8,
+      "image_url": "https://images.oxu.az/2026/12/02/VZa40jGn3ZxT0R4CImOKIWW5qRDDEMZK1OGnkkQ0:640.jpg",
+      "queued_at": "2026-12-02T08:00:40.719612+00:00"
+    },
     {
       "headline_az": "WhatsApp-dan səyahətçilər üçün yeni 'Travel eSIM' özəlliyi",
       "summary_az": "Meta platforması daxilində rəqəmsal xidmətləri genişləndirməyə davam edir. WhatsApp istifadəçilərin səfərlərini asanlaşdıracaq beynəlxalq səyahət eSIM funksiyasını rəsmi olaraq elan etdi.",
