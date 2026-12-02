@@ -8910,7 +8910,20 @@
     "035180383beba632": "2026-12-02T12:45:31.967004+00:00",
     "999ac79b686e46ef": "2026-12-02T12:45:31.967004+00:00",
     "2106f18ef1a2cc02": "2026-12-02T12:45:31.967004+00:00",
-    "22265160f25dcf29": "2026-12-02T12:45:31.967004+00:00"
+    "22265160f25dcf29": "2026-12-02T12:45:31.967004+00:00",
+    "4b95fc2894b411a7": "2026-12-02T13:00:42.348712+00:00",
+    "0901fbb2fd41a6db": "2026-12-02T13:00:42.348712+00:00",
+    "7e5a8cb67d2ca5fa": "2026-12-02T13:00:42.348712+00:00",
+    "ff2b6042c68bb599": "2026-12-02T13:00:42.348712+00:00",
+    "b597c625d304ce52": "2026-12-02T13:00:42.348712+00:00",
+    "7583e9b353781a1a": "2026-12-02T13:00:42.348712+00:00",
+    "e59b07324d78d7f1": "2026-12-02T13:00:42.348712+00:00",
+    "5c870676ad035194": "2026-12-02T13:00:42.348712+00:00",
+    "9ee25c195226c36c": "2026-12-02T13:00:42.348712+00:00",
+    "566ff4cf716116ad": "2026-12-02T13:00:42.348712+00:00",
+    "6da0e0d0d25353f0": "2026-12-02T13:00:42.348712+00:00",
+    "a9378ddb05f35164": "2026-12-02T13:00:42.348712+00:00",
+    "a5fa209b849453ed": "2026-12-02T13:00:42.348712+00:00"
   },
   "published_stories": [
     {
@@ -14279,31 +14292,18 @@
       "sources": [
         "TRT Haber"
       ]
+    },
+    {
+      "published_at": "2026-12-02T13:00:43.634143+00:00",
+      "headline_az": "Mərmərə dənizində \"sessiz felaket\": Müsilaj yenidən dəniz dibini bürüdü",
+      "summary_az": "Mərmərə dənizində yenidən görünməyə başlayan müsilaj suyun 3-25 metr dərinliklərində yayılıb. Dalğıc alimlərin qeydə aldığı görüntülərdə sünger, pina və mərcan topluluklarının üzərinin təhlükəli təbəqə ilə örtüldüyü məlum olub.",
+      "topic_key": "marmara-sea-mucilage-return",
+      "sources": [
+        "TRT Haber"
+      ]
     }
   ],
   "pending_queue": [
-    {
-      "headline_az": "Mərmərə dənizində \"sessiz felaket\": Müsilaj yenidən dəniz dibini bürüdü",
-      "summary_az": "Mərmərə dənizində yenidən görünməyə başlayan müsilaj suyun 3-25 metr dərinliklərində yayılıb. Dalğıc alimlərin qeydə aldığı görüntülərdə sünger, pina və mərcan topluluklarının üzərinin təhlükəli təbəqə ilə örtüldüyü məlum olub.",
-      "category": "Dünya",
-      "region": "tr",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "marmara-sea-mucilage-return",
-      "source_indices": [
-        9
-      ],
-      "sources": [
-        {
-          "name": "TRT Haber",
-          "url": "https://www.trthaber.com/haber/gundem/marmaranin-derinliklerinde-sessiz-felaket-965166.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-02T09:15:31.323395+00:00"
-    },
     {
       "headline_az": "Xəzər dənizində dəhşətli qəza: Gəmi batdı, 15 nəfər itkin düşdü",
       "summary_az": "Xəzər dənizinin Bəndər-Ənzəli limanında Rusiya taxılı daşıyan İrana məxsus 'Morvarid-e Dərya' gəmisi fırtına səbəbindən batıb. Hadisə nəticəsində 15 heyət üzvü itkin düşüb, axtarış-xilasetmə işləri davam etdirilir.",
