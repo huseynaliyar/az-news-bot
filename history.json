@@ -9255,7 +9255,16 @@
     "d5a26f036c2ede5a": "2026-12-02T19:30:49.626420+00:00",
     "a77234ecc6d3dcde": "2026-12-02T19:30:49.626420+00:00",
     "26df57a5a449abdc": "2026-12-02T19:30:49.626420+00:00",
-    "bde1a10bc0cd1993": "2026-12-02T19:30:49.626420+00:00"
+    "bde1a10bc0cd1993": "2026-12-02T19:30:49.626420+00:00",
+    "f58fa1f73a7aa4c0": "2026-12-02T19:45:31.253864+00:00",
+    "a6dc06fbc61fac9b": "2026-12-02T19:45:31.253864+00:00",
+    "214dababdf4e1886": "2026-12-02T19:45:31.253864+00:00",
+    "4623bd4bf0a06554": "2026-12-02T19:45:31.253864+00:00",
+    "8c7575323e58b725": "2026-12-02T19:45:31.253864+00:00",
+    "7f80f32409380db2": "2026-12-02T19:45:31.253864+00:00",
+    "fd040a0b48cc2529": "2026-12-02T19:45:31.253864+00:00",
+    "a8208f96e3ab96b5": "2026-12-02T19:45:31.253864+00:00",
+    "99ca3cafd2499d62": "2026-12-02T19:45:31.253864+00:00"
   },
   "published_stories": [
     {
@@ -14815,31 +14824,18 @@
         "Al Jazeera",
         "Google News World"
       ]
+    },
+    {
+      "published_at": "2026-12-02T19:45:31.814790+00:00",
+      "headline_az": "Süd Yolu xəritəsində inanılmaz kəşf: Milyardlarla yeni ulduz aşkarlandı",
+      "summary_az": "Avropa Kosmik Agentliyinin 'Gaia' teleskopu 11 il ərzində topladığı müşahidələrin yarı hissəsini təqdim edib. Yeni xəritə qalaktikamızda və onun sərhədlərindən kənarda milyardlarla yeni ulduzun yerini üzə çıxarıb.",
+      "topic_key": "gaia-milky-way-new-map",
+      "sources": [
+        "Al Jazeera"
+      ]
     }
   ],
   "pending_queue": [
-    {
-      "headline_az": "Süd Yolu xəritəsində inanılmaz kəşf: Milyardlarla yeni ulduz aşkarlandı",
-      "summary_az": "Avropa Kosmik Agentliyinin 'Gaia' teleskopu 11 il ərzində topladığı müşahidələrin yarı hissəsini təqdim edib. Yeni xəritə qalaktikamızda və onun sərhədlərindən kənarda milyardlarla yeni ulduzun yerini üzə çıxarıb.",
-      "category": "Elm",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "gaia-milky-way-new-map",
-      "source_indices": [
-        8
-      ],
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/billions-of-stars-found-in-new-map-of-the-milky-way-and-beyond?traffic_source=rss"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-02T19:30:49.613722+00:00"
-    },
     {
       "headline_az": "ABŞ Senatından Epstein sənədlərinin açıqlanması ilə bağlı qərar",
       "summary_az": "ABŞ Senatı azyaşlılara qarşı cinsi istismar və insan alveri cinayətlərində ittiham olunan Ceffri Epşteynlə bağlı istintaq sənədlərinin daha ətraflı şəkildə ictimaiyyətə açıqlanmasını nəzərdə tutan qanun layihəsini qəbul edib.",
