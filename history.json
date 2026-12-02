@@ -8799,7 +8799,21 @@
     "e234e8d29d67cdb1": "2026-12-02T10:45:39.847435+00:00",
     "20106ffcdf719138": "2026-12-02T10:45:39.847435+00:00",
     "e7c5f9dcde5eb19a": "2026-12-02T10:45:39.847435+00:00",
-    "8c067fa5676d39b7": "2026-12-02T10:45:39.847435+00:00"
+    "8c067fa5676d39b7": "2026-12-02T10:45:39.847435+00:00",
+    "26da9d9088c9e81d": "2026-12-02T11:00:48.118832+00:00",
+    "5ae82a896cd51c1a": "2026-12-02T11:00:48.118832+00:00",
+    "0dda5e6177e9fb2c": "2026-12-02T11:00:48.118832+00:00",
+    "9a4d1296d494e50c": "2026-12-02T11:00:48.118832+00:00",
+    "ae7753ef46a3baea": "2026-12-02T11:00:48.118832+00:00",
+    "fb85c12924fdec1d": "2026-12-02T11:00:48.118832+00:00",
+    "7f48f6c2972138a7": "2026-12-02T11:00:48.118832+00:00",
+    "d4917f0c677c2f26": "2026-12-02T11:00:48.118832+00:00",
+    "2097bd906615cb64": "2026-12-02T11:00:48.118832+00:00",
+    "7a19bc175cb03364": "2026-12-02T11:00:48.118832+00:00",
+    "4a104b8e52bcb606": "2026-12-02T11:00:48.118832+00:00",
+    "8cf02b1adfb03764": "2026-12-02T11:00:48.118832+00:00",
+    "2aee871d9143cbec": "2026-12-02T11:00:48.118832+00:00",
+    "0a756208485ac24d": "2026-12-02T11:00:48.118832+00:00"
   },
   "published_stories": [
     {
@@ -14096,31 +14110,18 @@
       "sources": [
         "Oxu.az"
       ]
+    },
+    {
+      "published_at": "2026-12-02T11:00:50.853569+00:00",
+      "headline_az": "Sərhədlərdən keçid asanlaşır: Avropa İttifaqından yeni rəqəmsal pasport sistemi",
+      "summary_az": "Aİ ölkələri Şengen zonasına giriş-çıxışlarda gözləmə müddətlərini minimuma endirmək üçün yeni rəqəmsal səyahət tətbiqi üzrə razılığa gəliblər. Artıq səyahətçilər pasport təsdiqlərini səyahətdən əvvəl birbaşa mobil telefonları vasitəsilə həyata keçirə biləcəklər.",
+      "topic_key": "schengen-digital-passport-app-2026",
+      "sources": [
+        "NTV Dünya"
+      ]
     }
   ],
   "pending_queue": [
-    {
-      "headline_az": "Sərhədlərdən keçid asanlaşır: Avropa İttifaqından yeni rəqəmsal pasport sistemi",
-      "summary_az": "Aİ ölkələri Şengen zonasına giriş-çıxışlarda gözləmə müddətlərini minimuma endirmək üçün yeni rəqəmsal səyahət tətbiqi üzrə razılığa gəliblər. Artıq səyahətçilər pasport təsdiqlərini səyahətdən əvvəl birbaşa mobil telefonları vasitəsilə həyata keçirə biləcəklər.",
-      "category": "Dünya",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "schengen-digital-passport-app-2026",
-      "source_indices": [
-        6
-      ],
-      "sources": [
-        {
-          "name": "NTV Dünya",
-          "url": "https://www.ntv.com.tr/dunya/schengen-sinirlarinda-yeni-sistem-pasaportlar-seyahat-oncesi-cep-telefonundan-onaylanacak-1753620"
-        }
-      ],
-      "importance": 8,
-      "image_url": "https://images.ntv.com.tr/images/2026-11-04T174026Z_71225900_RC25HOA7LKXT_RTRMADP_3_EU-TECH-777350.JPG",
-      "queued_at": "2026-12-02T10:45:39.834731+00:00"
-    },
     {
       "headline_az": "Kosmik missiyalar üçün İNQİLABİ KƏŞF: Ay torpağında kartof yetişdirildi",
       "summary_az": "NASA-nın maliyyələşdirdiyi tədqiqatçılar gələcək kosmonavtların Ayda qida əldə etməsi üçün mühüm addım atıblar. Simulyasiya olunmuş Ay torpağına 30% vermikompost əlavə edilməsi nəticəsində təcrübi olaraq kartof yetişdirilməsinə nail olunub.",
