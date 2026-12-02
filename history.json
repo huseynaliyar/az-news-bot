@@ -8835,7 +8835,15 @@
     "1e8c2070a14ce508": "2026-12-02T11:30:42.534987+00:00",
     "ca0b81f40331a247": "2026-12-02T11:30:42.534987+00:00",
     "1b8a1afc60be7d96": "2026-12-02T11:30:42.534987+00:00",
-    "c9d4f10cf5202c33": "2026-12-02T11:30:42.534987+00:00"
+    "c9d4f10cf5202c33": "2026-12-02T11:30:42.534987+00:00",
+    "10a1fa914f0f005d": "2026-12-02T11:45:38.648563+00:00",
+    "6b55d2ba55fe3fac": "2026-12-02T11:45:38.648563+00:00",
+    "22462f29281c18ea": "2026-12-02T11:45:38.648563+00:00",
+    "4b3437c7e05381f1": "2026-12-02T11:45:38.648563+00:00",
+    "5589ec11e496e639": "2026-12-02T11:45:38.648563+00:00",
+    "d4e7779dee3fd646": "2026-12-02T11:45:38.648563+00:00",
+    "3dac17daded30873": "2026-12-02T11:45:38.648563+00:00",
+    "61f3ac3fa3f22f12": "2026-12-02T11:45:38.648563+00:00"
   },
   "published_stories": [
     {
@@ -14159,31 +14167,18 @@
       "sources": [
         "Oxu.az"
       ]
+    },
+    {
+      "published_at": "2026-12-02T11:45:39.463035+00:00",
+      "headline_az": "Kosmik missiyalar üçün İNQİLABİ KƏŞF: Ay torpağında kartof yetişdirildi",
+      "summary_az": "NASA-nın maliyyələşdirdiyi tədqiqatçılar gələcək kosmonavtların Ayda qida əldə etməsi üçün mühüm addım atıblar. Simulyasiya olunmuş Ay torpağına 30% vermikompost əlavə edilməsi nəticəsində təcrübi olaraq kartof yetişdirilməsinə nail olunub.",
+      "topic_key": "scientists-grow-potatoes-moon-soil",
+      "sources": [
+        "ScienceDaily"
+      ]
     }
   ],
   "pending_queue": [
-    {
-      "headline_az": "Kosmik missiyalar üçün İNQİLABİ KƏŞF: Ay torpağında kartof yetişdirildi",
-      "summary_az": "NASA-nın maliyyələşdirdiyi tədqiqatçılar gələcək kosmonavtların Ayda qida əldə etməsi üçün mühüm addım atıblar. Simulyasiya olunmuş Ay torpağına 30% vermikompost əlavə edilməsi nəticəsində təcrübi olaraq kartof yetişdirilməsinə nail olunub.",
-      "category": "Elm",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "scientists-grow-potatoes-moon-soil",
-      "source_indices": [
-        20
-      ],
-      "sources": [
-        {
-          "name": "ScienceDaily",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-02T09:30:44.452756+00:00"
-    },
     {
       "headline_az": "Mərmərə dənizində \"sessiz felaket\": Müsilaj yenidən dəniz dibini bürüdü",
       "summary_az": "Mərmərə dənizində yenidən görünməyə başlayan müsilaj suyun 3-25 metr dərinliklərində yayılıb. Dalğıc alimlərin qeydə aldığı görüntülərdə sünger, pina və mərcan topluluklarının üzərinin təhlükəli təbəqə ilə örtüldüyü məlum olub.",
