@@ -9145,7 +9145,16 @@
     "63ada8098e0dbd81": "2026-12-02T17:15:36.284679+00:00",
     "b6fb2f3c6833b811": "2026-12-02T17:15:36.284679+00:00",
     "8ff37f68e0a431de": "2026-12-02T17:15:36.284679+00:00",
-    "fe060be6bd696d06": "2026-12-02T17:15:36.284679+00:00"
+    "fe060be6bd696d06": "2026-12-02T17:15:36.284679+00:00",
+    "1365cc2df85c6eb5": "2026-12-02T17:30:45.835445+00:00",
+    "c3f4d3001f882981": "2026-12-02T17:30:45.835445+00:00",
+    "7ab010fd2fa70e6b": "2026-12-02T17:30:45.835445+00:00",
+    "6866a220202146f7": "2026-12-02T17:30:45.835445+00:00",
+    "0a3e25b910102ce2": "2026-12-02T17:30:45.835445+00:00",
+    "7e181112245c7dd9": "2026-12-02T17:30:45.835445+00:00",
+    "02fe54116ba8ff4b": "2026-12-02T17:30:45.835445+00:00",
+    "047bb5e310c66047": "2026-12-02T17:30:45.835445+00:00",
+    "dd6cf77770228d42": "2026-12-02T17:30:45.835445+00:00"
   },
   "published_stories": [
     {
@@ -14649,6 +14658,15 @@
       "topic_key": "indonesia-papua-unrest-casualties",
       "sources": [
         "Al Jazeera"
+      ]
+    },
+    {
+      "published_at": "2026-12-02T17:30:47.290612+00:00",
+      "headline_az": "Azərbaycan 2028-ci ildə mötəbər dünya çempionatına ev sahibliyi edəcək",
+      "summary_az": "Ölkəmiz idman sahəsində növbəti uğura imza atıb. Belə ki, Azərbaycan 2028-ci ildə 20 yaşadək atletlər arasında keçiriləcək dünya çempionatına ev sahibliyi etmək hüququ qazanıb.",
+      "topic_key": "azerbaijan-u20-athletics-world-championship-2028",
+      "sources": [
+        "Oxu.az"
       ]
     }
   ],
