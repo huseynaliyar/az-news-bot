@@ -8897,7 +8897,20 @@
     "dbdffd407dec2d50": "2026-12-02T12:30:37.846518+00:00",
     "a67bbeff3c331bf2": "2026-12-02T12:30:37.846518+00:00",
     "6fe42d8d51cad92f": "2026-12-02T12:30:37.846518+00:00",
-    "731707b9a398e77e": "2026-12-02T12:30:37.846518+00:00"
+    "731707b9a398e77e": "2026-12-02T12:30:37.846518+00:00",
+    "370c91a525fd4339": "2026-12-02T12:45:31.967004+00:00",
+    "61b339029fa31488": "2026-12-02T12:45:31.967004+00:00",
+    "cea4ecdd5df2d8a6": "2026-12-02T12:45:31.967004+00:00",
+    "2e08f8fda4a53e4f": "2026-12-02T12:45:31.967004+00:00",
+    "363c0c76a01e5342": "2026-12-02T12:45:31.967004+00:00",
+    "0ff3b02e093831a1": "2026-12-02T12:45:31.967004+00:00",
+    "b4264a2721f9993e": "2026-12-02T12:45:31.967004+00:00",
+    "b1ac6ec72f7d24cb": "2026-12-02T12:45:31.967004+00:00",
+    "9e5c05dd21d121fe": "2026-12-02T12:45:31.967004+00:00",
+    "035180383beba632": "2026-12-02T12:45:31.967004+00:00",
+    "999ac79b686e46ef": "2026-12-02T12:45:31.967004+00:00",
+    "2106f18ef1a2cc02": "2026-12-02T12:45:31.967004+00:00",
+    "22265160f25dcf29": "2026-12-02T12:45:31.967004+00:00"
   },
   "published_stories": [
     {
@@ -14257,31 +14270,18 @@
       "sources": [
         "TRT Haber"
       ]
+    },
+    {
+      "published_at": "2026-12-02T12:45:32.973142+00:00",
+      "headline_az": "Fransa lideri Makrondan mühüm qərar: 8 yeni nüvə reaktoru tikiləcək",
+      "summary_az": "Fransa Prezidenti Emmanuel Makron ölkənin enerji təhlükəsizliyini təmin etmək məqsədilə 8 yeni nüvə reaktorunun inşa ediləcəyini rəsmən açıqlayıb. Bu addım Avropanın yaşıl enerji və atom enerjisi strategiyasında yeni mərhələ açır.",
+      "topic_key": "macron-new-nuclear-reactors",
+      "sources": [
+        "TRT Haber"
+      ]
     }
   ],
   "pending_queue": [
-    {
-      "headline_az": "Fransa lideri Makrondan mühüm qərar: 8 yeni nüvə reaktoru tikiləcək",
-      "summary_az": "Fransa Prezidenti Emmanuel Makron ölkənin enerji təhlükəsizliyini təmin etmək məqsədilə 8 yeni nüvə reaktorunun inşa ediləcəyini rəsmən açıqlayıb. Bu addım Avropanın yaşıl enerji və atom enerjisi strategiyasında yeni mərhələ açır.",
-      "category": "Dünya",
-      "region": "tr",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "macron-new-nuclear-reactors",
-      "source_indices": [
-        5
-      ],
-      "sources": [
-        {
-          "name": "TRT Haber",
-          "url": "https://www.trthaber.com/haber/dunya/macron-8-yeni-nukleer-reaktor-insa-edeceklerini-duyurdu-965199.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-02T12:00:43.302225+00:00"
-    },
     {
       "headline_az": "Mərmərə dənizində \"sessiz felaket\": Müsilaj yenidən dəniz dibini bürüdü",
       "summary_az": "Mərmərə dənizində yenidən görünməyə başlayan müsilaj suyun 3-25 metr dərinliklərində yayılıb. Dalğıc alimlərin qeydə aldığı görüntülərdə sünger, pina və mərcan topluluklarının üzərinin təhlükəli təbəqə ilə örtüldüyü məlum olub.",
