@@ -8508,7 +8508,29 @@
     "7f69438ad453de17": "2026-12-02T07:01:05.702450+00:00",
     "6078a227ff941f8c": "2026-12-02T07:01:05.702450+00:00",
     "40fbb86356882a76": "2026-12-02T07:01:05.702450+00:00",
-    "a924c2aceb0ca438": "2026-12-02T07:01:05.702450+00:00"
+    "a924c2aceb0ca438": "2026-12-02T07:01:05.702450+00:00",
+    "6f9739a714d42ad9": "2026-12-02T07:15:29.673517+00:00",
+    "47833c5efd1c2581": "2026-12-02T07:15:29.673517+00:00",
+    "0c3e12aad89974d9": "2026-12-02T07:15:29.673517+00:00",
+    "7bf4fe8967c613f2": "2026-12-02T07:15:29.673517+00:00",
+    "63e8926954132f90": "2026-12-02T07:15:29.673517+00:00",
+    "db0efdc7b3d55e04": "2026-12-02T07:15:29.673517+00:00",
+    "df86acab877ae784": "2026-12-02T07:15:29.673517+00:00",
+    "bda4fb4505e09969": "2026-12-02T07:15:29.673517+00:00",
+    "74c3075873feb86b": "2026-12-02T07:15:29.673517+00:00",
+    "8aa9441f0623b90b": "2026-12-02T07:15:29.673517+00:00",
+    "54a18ded429f2eed": "2026-12-02T07:15:29.673517+00:00",
+    "168bfecfec6c36dd": "2026-12-02T07:15:29.673517+00:00",
+    "90d9b57fa4c36109": "2026-12-02T07:15:29.673517+00:00",
+    "c1e2463569c0705a": "2026-12-02T07:15:29.673517+00:00",
+    "b431d82bb51e3a99": "2026-12-02T07:15:29.673517+00:00",
+    "276a85a75f23649a": "2026-12-02T07:15:29.673517+00:00",
+    "d7a5fe89adf8bb9d": "2026-12-02T07:15:29.673517+00:00",
+    "dc93e868a7ef796e": "2026-12-02T07:15:29.673517+00:00",
+    "adc0ffa008d46de4": "2026-12-02T07:15:29.673517+00:00",
+    "590ef1930bd51947": "2026-12-02T07:15:29.673517+00:00",
+    "fb9ece6c2a2b9728": "2026-12-02T07:15:29.673517+00:00",
+    "9447a30cc86eb946": "2026-12-02T07:15:29.673517+00:00"
   },
   "published_stories": [
     {
@@ -13668,31 +13690,18 @@
       "sources": [
         "AzerNews"
       ]
+    },
+    {
+      "published_at": "2026-12-02T07:15:30.272182+00:00",
+      "headline_az": "Dünya bazarında neft bahalaşır: 'Azeri Light' 105 dolları keçdi",
+      "summary_az": "İtaliyanın Avqusta limanında Azərbaycanın 'Azeri Light' markalı neftinin qiyməti 3.56 dollar bahalaşaraq 105.06 dollara çatıb. Bu artım qlobal enerji bazarındakı son dəyişikliklər fonunda qeydə alınıb.",
+      "topic_key": "azeri-light-oil-price-105",
+      "sources": [
+        "AzerNews"
+      ]
     }
   ],
   "pending_queue": [
-    {
-      "headline_az": "Dünya bazarında neft bahalaşır: 'Azeri Light' 105 dolları keçdi",
-      "summary_az": "İtaliyanın Avqusta limanında Azərbaycanın 'Azeri Light' markalı neftinin qiyməti 3.56 dollar bahalaşaraq 105.06 dollara çatıb. Bu artım qlobal enerji bazarındakı son dəyişikliklər fonunda qeydə alınıb.",
-      "category": "İqtisadiyyat",
-      "region": "az",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "azeri-light-oil-price-105",
-      "source_indices": [
-        5
-      ],
-      "sources": [
-        {
-          "name": "AzerNews",
-          "url": "https://www.azernews.az/region/268509.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "https://www.azernews.az/media/2026/06/20/oil_rig_070623.jpg",
-      "queued_at": "2026-12-02T06:30:36.766722+00:00"
-    },
     {
       "headline_az": "WhatsApp-dan səyahətçilər üçün yeni 'Travel eSIM' özəlliyi",
       "summary_az": "Meta platforması daxilində rəqəmsal xidmətləri genişləndirməyə davam edir. WhatsApp istifadəçilərin səfərlərini asanlaşdıracaq beynəlxalq səyahət eSIM funksiyasını rəsmi olaraq elan etdi.",
