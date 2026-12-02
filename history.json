@@ -8412,7 +8412,21 @@
     "1d0ae95d002b7f96": "2026-12-02T05:30:37.567836+00:00",
     "085e5b5ef41c869f": "2026-12-02T05:30:37.567836+00:00",
     "d7f6f7a854e3577c": "2026-12-02T05:30:37.567836+00:00",
-    "d7debbfdf20ab956": "2026-12-02T05:30:37.567836+00:00"
+    "d7debbfdf20ab956": "2026-12-02T05:30:37.567836+00:00",
+    "8821bc6cb99891ea": "2026-12-02T05:45:28.257363+00:00",
+    "8cd43c23dac805b8": "2026-12-02T05:45:28.257363+00:00",
+    "059e916465fca0c5": "2026-12-02T05:45:28.257363+00:00",
+    "8958c6e199bd5d8e": "2026-12-02T05:45:28.257363+00:00",
+    "85f4328c36d7757b": "2026-12-02T05:45:28.257363+00:00",
+    "599c7c79c4c38954": "2026-12-02T05:45:28.257363+00:00",
+    "78d0cae90cb80201": "2026-12-02T05:45:28.257363+00:00",
+    "36bc776eca0869eb": "2026-12-02T05:45:28.257363+00:00",
+    "96cc7588629aa5d4": "2026-12-02T05:45:28.257363+00:00",
+    "38ff3999b02ac421": "2026-12-02T05:45:28.257363+00:00",
+    "86697842b7bb2acf": "2026-12-02T05:45:28.257363+00:00",
+    "bd9ef6859853106f": "2026-12-02T05:45:28.257363+00:00",
+    "bc0952a463f55375": "2026-12-02T05:45:28.257363+00:00",
+    "8518912310031f9c": "2026-12-02T05:45:28.257363+00:00"
   },
   "published_stories": [
     {
@@ -13526,6 +13540,15 @@
       "topic_key": "iran-threatens-gulf-oil-exports",
       "sources": [
         "Al Jazeera"
+      ]
+    },
+    {
+      "published_at": "2026-12-02T05:45:28.617553+00:00",
+      "headline_az": "Moskva istiqamətində kütləvi PUA hücumu: Onlarla dron zərərsizləşdirildi",
+      "summary_az": "Moskva meri Sergey Sobyanin şəhər istiqamətində uçan 50-dən çox pilotsuz uçuş aparatının hava hücumundan müdafiə sistemləri tərəfindən vurulduğunu açıqlayıb. Hücum səbəbindən paytaxt ətrafında təhlükəsizlik tədbirləri maksimum səviyyəyə qaldırılıb.",
+      "topic_key": "moscow-drone-attack-sobyanin",
+      "sources": [
+        "Google News AZ"
       ]
     }
   ],
