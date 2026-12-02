@@ -8937,7 +8937,26 @@
     "37d9db18320a2c0f": "2026-12-02T13:15:32.000483+00:00",
     "0087bc644ec7ce03": "2026-12-02T13:15:32.000483+00:00",
     "8b77985ddf4ea08e": "2026-12-02T13:15:32.000483+00:00",
-    "241862db4d7afb27": "2026-12-02T13:15:32.000483+00:00"
+    "241862db4d7afb27": "2026-12-02T13:15:32.000483+00:00",
+    "951a947da99f05de": "2026-12-02T13:30:36.420948+00:00",
+    "fd5d44f6d0bf16b6": "2026-12-02T13:30:36.420948+00:00",
+    "b308d7125ebde877": "2026-12-02T13:30:36.420948+00:00",
+    "53608def286d04cb": "2026-12-02T13:30:36.420948+00:00",
+    "da4d1cac55368b8d": "2026-12-02T13:30:36.420948+00:00",
+    "dfb97aa0d7c7987b": "2026-12-02T13:30:36.420948+00:00",
+    "5ecc3c0fa5eac4dc": "2026-12-02T13:30:36.420948+00:00",
+    "f55198f09b927190": "2026-12-02T13:30:36.420948+00:00",
+    "4897c06df84a3e55": "2026-12-02T13:30:36.420948+00:00",
+    "7f877122a6776c25": "2026-12-02T13:30:36.420948+00:00",
+    "ade2f4a8445083bf": "2026-12-02T13:30:36.420948+00:00",
+    "0888bae0429a42af": "2026-12-02T13:30:36.420948+00:00",
+    "a9563ee14ac73c90": "2026-12-02T13:30:36.420948+00:00",
+    "960ff12cfaf04f88": "2026-12-02T13:30:36.420948+00:00",
+    "8ff11acdad01c08c": "2026-12-02T13:30:36.420948+00:00",
+    "6f3d932afbb0588e": "2026-12-02T13:30:36.420948+00:00",
+    "b6dd83fe7b326bbf": "2026-12-02T13:30:36.420948+00:00",
+    "0438d381510d3063": "2026-12-02T13:30:36.420948+00:00",
+    "4da2450b09760bc3": "2026-12-02T13:30:36.420948+00:00"
   },
   "published_stories": [
     {
@@ -14324,9 +14343,40 @@
       "sources": [
         "TechCrunch"
       ]
+    },
+    {
+      "published_at": "2026-12-02T13:30:37.003379+00:00",
+      "headline_az": "3,5 milyard şifr oğurlandı: Rəqəmsal dünyada böyük təhlükə",
+      "summary_az": "Kiberdünyanı silkələyən yeni məlumat sızmasında 3,5 milyarddan çox istifadəçinin e-poçt ünvanı, adı və şifrləri oğurlanıb. Mütəxəssislər istifadəçiləri hesablarının təhlükəsizliyini dərhal yoxlamağa çağırırlar.",
+      "topic_key": "massive-cyber-password-leak",
+      "sources": [
+        "CNN Türk"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Qlobal istiləşmə El Nino riskini 6 dəfə artırıb",
+      "summary_az": "Alimlərin apardığı son araşdırmalar göstərib ki, insan fəaliyyəti nəticəsində yaranan iqlim dəyişikliyi şiddətli El Nino hava hadisələrinin baş vermə ehtimalını tarixi dövrlə müqayisədə təxminən 6 dəfə artırıb. Bu, gələcəkdə daha ekstremal hava şəraitinin gözlənildiyindən xəbər verir.",
+      "category": "Elm",
+      "region": "tr",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "global-warming-el-nino-risk",
+      "source_indices": [
+        7
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/dunya/kuresel-isinma-siddetli-el-nino-hava-olaylarinin-yasanma-olasiligini-6-kat-artirdi-965220.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-02T13:30:36.403845+00:00"
+    },
     {
       "headline_az": "Adi vitamin qaraciyər piylənməsinə qarşı gizli silah ola bilər",
       "summary_az": "Alimlər qaraciyər metabolizmini pozan genetik faktoru aşkarlayıb və tanış bir vitaminin bu xəstəliyə qarşı mübarizədə kömək edə biləcəyini müəyyənləşdiriblər. Tədqiqat səhiyyə sahəsində yeni müalicə üsullarına yol açır.",
