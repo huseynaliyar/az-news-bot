@@ -9031,7 +9031,21 @@
     "2efc9a489714c673": "2026-12-02T14:45:37.244981+00:00",
     "3c3d3b318fdd2587": "2026-12-02T14:45:37.244981+00:00",
     "d0f803352d4b5c46": "2026-12-02T14:45:37.244981+00:00",
-    "fd9f2c113bfc7a21": "2026-12-02T14:45:37.244981+00:00"
+    "fd9f2c113bfc7a21": "2026-12-02T14:45:37.244981+00:00",
+    "7de1187d22d3fc64": "2026-12-02T15:00:44.753022+00:00",
+    "762ce6b276452c48": "2026-12-02T15:00:44.753022+00:00",
+    "fd68aa9d4487eacf": "2026-12-02T15:00:44.753022+00:00",
+    "a7dc8c6c922dcaf0": "2026-12-02T15:00:44.753022+00:00",
+    "63add44539e7fe4e": "2026-12-02T15:00:44.753022+00:00",
+    "38908c5096a4106c": "2026-12-02T15:00:44.753022+00:00",
+    "d8ba0e8c5e1b7405": "2026-12-02T15:00:44.753022+00:00",
+    "dfc2f984c275f93d": "2026-12-02T15:00:44.753022+00:00",
+    "9f7809651c46e0e9": "2026-12-02T15:00:44.753022+00:00",
+    "aa68e878377aa50a": "2026-12-02T15:00:44.753022+00:00",
+    "c6b7270b3c34250b": "2026-12-02T15:00:44.753022+00:00",
+    "390ddb3501a53bc2": "2026-12-02T15:00:44.753022+00:00",
+    "1bf7022db2bcddc9": "2026-12-02T15:00:44.753022+00:00",
+    "8baf9f33e017c0c6": "2026-12-02T15:00:44.753022+00:00"
   },
   "published_stories": [
     {
@@ -14472,9 +14486,40 @@
       "sources": [
         "TechCrunch"
       ]
+    },
+    {
+      "published_at": "2026-12-02T15:00:46.036447+00:00",
+      "headline_az": "Türkiyə ilə Suriya arasında tarixi addım: Səfirlik 14 ildən sonra açıldı",
+      "summary_az": "Suriya məsələsində uzun illərdən sonra mühüm diplomatik irəliləyiş qeydə alınıb. Suriyanın Ankaradakı səfirliyi tam 14 illik fasilədən sonra yenidən fəaliyyətə başlayıb.",
+      "topic_key": "syria-ankara-embassy-reopens",
+      "sources": [
+        "TRT Haber"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Cənubi Afrikada şok olay: Mərkəzdə 122 meyit aşkarlandı",
+      "summary_az": "Keyptaun şəhərində polislər dəhşətli mənzərə ilə qarşılaşıb. Hüquq-mühafizə orqanları bir obyekt üzərində araşdırma apararkən təxminən iki il əvvəl kremasiya edildiyi ehtimal olunan 122 meyit aşkarlayıb.",
+      "category": "Dünyadan qəribə",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "south-africa-bodies-investigation",
+      "source_indices": [
+        10
+      ],
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "importance": 8,
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ff63/live/46050140-ee55-11f1-b874-cd6f22e3a956.jpg",
+      "queued_at": "2026-12-02T15:00:44.736355+00:00"
+    },
     {
       "headline_az": "Xəzər dənizində dəhşətli qəza: Gəmi batdı, 15 nəfər itkin düşdü",
       "summary_az": "Xəzər dənizinin Bəndər-Ənzəli limanında Rusiya taxılı daşıyan İrana məxsus 'Morvarid-e Dərya' gəmisi fırtına səbəbindən batıb. Hadisə nəticəsində 15 heyət üzvü itkin düşüb, axtarış-xilasetmə işləri davam etdirilir.",
