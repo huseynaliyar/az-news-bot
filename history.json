@@ -8495,7 +8495,20 @@
     "3b311de6ce7ad015": "2026-12-02T06:45:33.149033+00:00",
     "8be4e3625818be28": "2026-12-02T06:45:33.149033+00:00",
     "40ca7669d14fb99d": "2026-12-02T06:45:33.149033+00:00",
-    "0ee65c4e1b091b0d": "2026-12-02T06:45:33.149033+00:00"
+    "0ee65c4e1b091b0d": "2026-12-02T06:45:33.149033+00:00",
+    "ee28d765b60eca06": "2026-12-02T07:01:05.702450+00:00",
+    "7945a0b4a9736709": "2026-12-02T07:01:05.702450+00:00",
+    "b48a13801248b553": "2026-12-02T07:01:05.702450+00:00",
+    "ff3e19d421749a5d": "2026-12-02T07:01:05.702450+00:00",
+    "a47d66eec0bfe42f": "2026-12-02T07:01:05.702450+00:00",
+    "aae804e651836ad9": "2026-12-02T07:01:05.702450+00:00",
+    "c8f8f59061b8bed6": "2026-12-02T07:01:05.702450+00:00",
+    "46e628036b373a67": "2026-12-02T07:01:05.702450+00:00",
+    "ec276c22763baf86": "2026-12-02T07:01:05.702450+00:00",
+    "7f69438ad453de17": "2026-12-02T07:01:05.702450+00:00",
+    "6078a227ff941f8c": "2026-12-02T07:01:05.702450+00:00",
+    "40fbb86356882a76": "2026-12-02T07:01:05.702450+00:00",
+    "a924c2aceb0ca438": "2026-12-02T07:01:05.702450+00:00"
   },
   "published_stories": [
     {
@@ -13645,6 +13658,15 @@
       "topic_key": "neuralink-als-fda-approval",
       "sources": [
         "CNN Türk"
+      ]
+    },
+    {
+      "published_at": "2026-12-02T07:01:06.319258+00:00",
+      "headline_az": "SOCAR-ın Türkiyədəkı STAR zavodu Rusiya neftindən imtina edir",
+      "summary_az": "Azərbaycan Dövlət Neft Şirkətinin (SOCAR) Türkiyədəki STAR neft emalı zavodu Avropa İttifaqı bazarına yenidən qayıtmaq üçün dəniz yolu ilə Rusiya xam neftinin idxalını dayandırıb. Zavod bu məqsədlə tədarükləri əsasən İraq mənbələrinə yönəldib.",
+      "topic_key": "socar-star-refinery-drops-russian-oil",
+      "sources": [
+        "AzerNews"
       ]
     }
   ],
