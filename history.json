@@ -8979,7 +8979,18 @@
     "b7817e18740c0cab": "2026-12-02T13:45:30.671263+00:00",
     "723e9ce0869bfbc0": "2026-12-02T13:45:30.671263+00:00",
     "3ab22dd336c93181": "2026-12-02T13:45:30.671263+00:00",
-    "4cbabd0f8e0e2c1a": "2026-12-02T13:45:30.671263+00:00"
+    "4cbabd0f8e0e2c1a": "2026-12-02T13:45:30.671263+00:00",
+    "cd6d5fed39f246bc": "2026-12-02T14:00:49.144714+00:00",
+    "bd6d443998393f03": "2026-12-02T14:00:49.144714+00:00",
+    "61ea6b5488ceca17": "2026-12-02T14:00:49.144714+00:00",
+    "12df38fa1dc42ef1": "2026-12-02T14:00:49.144714+00:00",
+    "d990590835b7e503": "2026-12-02T14:00:49.144714+00:00",
+    "1e3996c1af1627b1": "2026-12-02T14:00:49.144714+00:00",
+    "0e05cf4c2eaff101": "2026-12-02T14:00:49.144714+00:00",
+    "31e41f6408b92522": "2026-12-02T14:00:49.144714+00:00",
+    "0b40558ebabff640": "2026-12-02T14:00:49.144714+00:00",
+    "b37546f7332cb249": "2026-12-02T14:00:49.144714+00:00",
+    "9c24255ea816555a": "2026-12-02T14:00:49.144714+00:00"
   },
   "published_stories": [
     {
@@ -14384,31 +14395,18 @@
       "sources": [
         "TRT Haber"
       ]
+    },
+    {
+      "published_at": "2026-12-02T14:00:52.155464+00:00",
+      "headline_az": "Yunanıstanda F-35 böhranı: Müxalifətdən sərt reaksiya",
+      "summary_az": "ABŞ tərəfindən Türkiyəyə F-35 qırıcılarının verilməsi ehtimalı Afinada siyasi gərginlik yaradıb. Müxalifət partiyaları Miçotakis hökumətini Vaşinqton qarşısında uğursuzluqda günahlandıraraq baş verənləri milli məğlubiyyət adlandırıblar.",
+      "topic_key": "greece-f35-political-crisis",
+      "sources": [
+        "CNN Türk"
+      ]
     }
   ],
   "pending_queue": [
-    {
-      "headline_az": "Yunanıstanda F-35 böhranı: Müxalifətdən sərt reaksiya",
-      "summary_az": "ABŞ tərəfindən Türkiyəyə F-35 qırıcılarının verilməsi ehtimalı Afinada siyasi gərginlik yaradıb. Müxalifət partiyaları Miçotakis hökumətini Vaşinqton qarşısında uğursuzluqda günahlandıraraq baş verənləri milli məğlubiyyət adlandırıblar.",
-      "category": "Dünya",
-      "region": "tr",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "greece-f35-political-crisis",
-      "source_indices": [
-        15
-      ],
-      "sources": [
-        {
-          "name": "CNN Türk",
-          "url": "https://www.cnnturk.com/video/dunya/yunanistanda-f-35-krizi-muhalefetten-ulusal-yenilgi-tepkisi-3500727"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-02T13:45:30.662057+00:00"
-    },
     {
       "headline_az": "Qlobal istiləşmə El Nino riskini 6 dəfə artırıb",
       "summary_az": "Alimlərin apardığı son araşdırmalar göstərib ki, insan fəaliyyəti nəticəsində yaranan iqlim dəyişikliyi şiddətli El Nino hava hadisələrinin baş vermə ehtimalını tarixi dövrlə müqayisədə təxminən 6 dəfə artırıb. Bu, gələcəkdə daha ekstremal hava şəraitinin gözlənildiyindən xəbər verir.",
