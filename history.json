@@ -9045,7 +9045,22 @@
     "c6b7270b3c34250b": "2026-12-02T15:00:44.753022+00:00",
     "390ddb3501a53bc2": "2026-12-02T15:00:44.753022+00:00",
     "1bf7022db2bcddc9": "2026-12-02T15:00:44.753022+00:00",
-    "8baf9f33e017c0c6": "2026-12-02T15:00:44.753022+00:00"
+    "8baf9f33e017c0c6": "2026-12-02T15:00:44.753022+00:00",
+    "b0f19597d73f142c": "2026-12-02T15:15:34.781170+00:00",
+    "66b523c53b996474": "2026-12-02T15:15:34.781170+00:00",
+    "90c04cf4b539e524": "2026-12-02T15:15:34.781170+00:00",
+    "9da5e3df81c8f506": "2026-12-02T15:15:34.781170+00:00",
+    "c718d77e61592b78": "2026-12-02T15:15:34.781170+00:00",
+    "2d2350a92689bafc": "2026-12-02T15:15:34.781170+00:00",
+    "ab25d101ec0943f2": "2026-12-02T15:15:34.781170+00:00",
+    "240ee94ad1f1b326": "2026-12-02T15:15:34.781170+00:00",
+    "bdb4aad2279d6425": "2026-12-02T15:15:34.781170+00:00",
+    "d242112fae52ee0b": "2026-12-02T15:15:34.781170+00:00",
+    "dbc0ab51902445fa": "2026-12-02T15:15:34.781170+00:00",
+    "248c19093f2c08ea": "2026-12-02T15:15:34.781170+00:00",
+    "37b9e45c7a9531b3": "2026-12-02T15:15:34.781170+00:00",
+    "12bdf3cf0099e22f": "2026-12-02T15:15:34.781170+00:00",
+    "7eb9824b4056f5b3": "2026-12-02T15:15:34.781170+00:00"
   },
   "published_stories": [
     {
@@ -14495,31 +14510,18 @@
       "sources": [
         "TRT Haber"
       ]
+    },
+    {
+      "published_at": "2026-12-02T15:15:35.347610+00:00",
+      "headline_az": "Cənubi Afrikada şok olay: Mərkəzdə 122 meyit aşkarlandı",
+      "summary_az": "Keyptaun şəhərində polislər dəhşətli mənzərə ilə qarşılaşıb. Hüquq-mühafizə orqanları bir obyekt üzərində araşdırma apararkən təxminən iki il əvvəl kremasiya edildiyi ehtimal olunan 122 meyit aşkarlayıb.",
+      "topic_key": "south-africa-bodies-investigation",
+      "sources": [
+        "BBC World"
+      ]
     }
   ],
   "pending_queue": [
-    {
-      "headline_az": "Cənubi Afrikada şok olay: Mərkəzdə 122 meyit aşkarlandı",
-      "summary_az": "Keyptaun şəhərində polislər dəhşətli mənzərə ilə qarşılaşıb. Hüquq-mühafizə orqanları bir obyekt üzərində araşdırma apararkən təxminən iki il əvvəl kremasiya edildiyi ehtimal olunan 122 meyit aşkarlayıb.",
-      "category": "Dünyadan qəribə",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "south-africa-bodies-investigation",
-      "source_indices": [
-        10
-      ],
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "importance": 8,
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ff63/live/46050140-ee55-11f1-b874-cd6f22e3a956.jpg",
-      "queued_at": "2026-12-02T15:00:44.736355+00:00"
-    },
     {
       "headline_az": "Xəzər dənizində dəhşətli qəza: Gəmi batdı, 15 nəfər itkin düşdü",
       "summary_az": "Xəzər dənizinin Bəndər-Ənzəli limanında Rusiya taxılı daşıyan İrana məxsus 'Morvarid-e Dərya' gəmisi fırtına səbəbindən batıb. Hadisə nəticəsində 15 heyət üzvü itkin düşüb, axtarış-xilasetmə işləri davam etdirilir.",
