@@ -8823,7 +8823,19 @@
     "70da51cdea2b3fcd": "2026-12-02T11:15:33.402483+00:00",
     "0a7ff3aa6af12b6e": "2026-12-02T11:15:33.402483+00:00",
     "a09f26200fc6fcd2": "2026-12-02T11:15:33.402483+00:00",
-    "e28e0d9f81baede9": "2026-12-02T11:15:33.402483+00:00"
+    "e28e0d9f81baede9": "2026-12-02T11:15:33.402483+00:00",
+    "8637f917ec85255f": "2026-12-02T11:30:42.534987+00:00",
+    "383dc9a9c8f1a077": "2026-12-02T11:30:42.534987+00:00",
+    "59b63262f376fcc2": "2026-12-02T11:30:42.534987+00:00",
+    "a89798612cd46463": "2026-12-02T11:30:42.534987+00:00",
+    "122d7a938ded1d94": "2026-12-02T11:30:42.534987+00:00",
+    "4a13502e2772fa5f": "2026-12-02T11:30:42.534987+00:00",
+    "c68c96c59626bd27": "2026-12-02T11:30:42.534987+00:00",
+    "67d439eab9c0e10d": "2026-12-02T11:30:42.534987+00:00",
+    "1e8c2070a14ce508": "2026-12-02T11:30:42.534987+00:00",
+    "ca0b81f40331a247": "2026-12-02T11:30:42.534987+00:00",
+    "1b8a1afc60be7d96": "2026-12-02T11:30:42.534987+00:00",
+    "c9d4f10cf5202c33": "2026-12-02T11:30:42.534987+00:00"
   },
   "published_stories": [
     {
@@ -14137,6 +14149,15 @@
       "topic_key": "ai-video-scams-fraud",
       "sources": [
         "CNN Türk"
+      ]
+    },
+    {
+      "published_at": "2026-12-02T11:31:10.489966+00:00",
+      "headline_az": "SOCAR-ın borc yükü əhəmiyyətli dərəcədə azaldı",
+      "summary_az": "Azərbaycan Dövlət Neft Şirkətinin (SOCAR) kreditor borcları da daxil olmaqla ümumi borc yükü 2021-2025-ci illərdə 15.6 milyard manat və ya 36.3 faiz azalıb. Bu göstərici şirkətin maliyyə dayanıqlılığının gücləndiyini və borc idarəetməsində uğurlu nəticələr əldə etdiyini göstərir.",
+      "topic_key": "socar-debt-reduction-2025",
+      "sources": [
+        "Oxu.az"
       ]
     }
   ],
