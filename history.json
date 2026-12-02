@@ -8672,7 +8672,26 @@
     "4cbecb657d7b63d7": "2026-12-02T09:00:41.358781+00:00",
     "31ae7a34a40fae12": "2026-12-02T09:00:41.358781+00:00",
     "f12cb09b8f9e00e8": "2026-12-02T09:00:41.358781+00:00",
-    "62667d41ca2a284b": "2026-12-02T09:00:41.358781+00:00"
+    "62667d41ca2a284b": "2026-12-02T09:00:41.358781+00:00",
+    "d40ac576245c567c": "2026-12-02T09:15:31.335835+00:00",
+    "962d56d4e0282928": "2026-12-02T09:15:31.335835+00:00",
+    "c42c54c8aa681629": "2026-12-02T09:15:31.335835+00:00",
+    "9171900da8164c8c": "2026-12-02T09:15:31.335835+00:00",
+    "62abff4d8685c149": "2026-12-02T09:15:31.335835+00:00",
+    "53c1b9a122cd7ac8": "2026-12-02T09:15:31.335835+00:00",
+    "28b7653fb665d801": "2026-12-02T09:15:31.335835+00:00",
+    "27970d49d8a359f8": "2026-12-02T09:15:31.335835+00:00",
+    "c72d9285757a3458": "2026-12-02T09:15:31.335835+00:00",
+    "f9f3119b925feb3a": "2026-12-02T09:15:31.335835+00:00",
+    "8b8886f934dca9f2": "2026-12-02T09:15:31.335835+00:00",
+    "9b9a61ded0fcfda4": "2026-12-02T09:15:31.335835+00:00",
+    "8ccd0931c43ffbc6": "2026-12-02T09:15:31.335835+00:00",
+    "58ac066a5bc244f8": "2026-12-02T09:15:31.335835+00:00",
+    "0e35e7b5aa324242": "2026-12-02T09:15:31.335835+00:00",
+    "1bc29c49ee84833c": "2026-12-02T09:15:31.335835+00:00",
+    "c6aa8cd69058c69f": "2026-12-02T09:15:31.335835+00:00",
+    "fbccdd1691c06bf8": "2026-12-02T09:15:31.335835+00:00",
+    "73f38b741f80d9d0": "2026-12-02T09:15:31.335835+00:00"
   },
   "published_stories": [
     {
@@ -13906,9 +13925,40 @@
       "sources": [
         "Oxu.az"
       ]
+    },
+    {
+      "published_at": "2026-12-02T09:15:32.724169+00:00",
+      "headline_az": "Bakıda \"INMerge 2026\" sammiti başa çatdı: Minlərlə iştirakçı bir araya gəldi",
+      "summary_az": "\"PASHA Holding\"in təşkilatçılığı ilə keçirilən regionun ən böyük innovasiya sammiti 70 ölkədən 5500-dən çox qonağı bir araya gətirib. Üç gün davam edən tədbir 200-dən çox məruzəçi və maraqlı startap müsabiqələri ilə yadda qalıb.",
+      "topic_key": "inmerge-2026-summit-conclusion",
+      "sources": [
+        "Oxu.az"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Mərmərə dənizində \"sessiz felaket\": Müsilaj yenidən dəniz dibini bürüdü",
+      "summary_az": "Mərmərə dənizində yenidən görünməyə başlayan müsilaj suyun 3-25 metr dərinliklərində yayılıb. Dalğıc alimlərin qeydə aldığı görüntülərdə sünger, pina və mərcan topluluklarının üzərinin təhlükəli təbəqə ilə örtüldüyü məlum olub.",
+      "category": "Dünya",
+      "region": "tr",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "marmara-sea-mucilage-return",
+      "source_indices": [
+        9
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/gundem/marmaranin-derinliklerinde-sessiz-felaket-965166.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-02T09:15:31.323395+00:00"
+    },
     {
       "headline_az": "Xəzər dənizində dəhşətli qəza: Gəmi batdı, 15 nəfər itkin düşdü",
       "summary_az": "Xəzər dənizinin Bəndər-Ənzəli limanında Rusiya taxılı daşıyan İrana məxsus 'Morvarid-e Dərya' gəmisi fırtına səbəbindən batıb. Hadisə nəticəsində 15 heyət üzvü itkin düşüb, axtarış-xilasetmə işləri davam etdirilir.",
