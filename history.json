@@ -9060,7 +9060,14 @@
     "248c19093f2c08ea": "2026-12-02T15:15:34.781170+00:00",
     "37b9e45c7a9531b3": "2026-12-02T15:15:34.781170+00:00",
     "12bdf3cf0099e22f": "2026-12-02T15:15:34.781170+00:00",
-    "7eb9824b4056f5b3": "2026-12-02T15:15:34.781170+00:00"
+    "7eb9824b4056f5b3": "2026-12-02T15:15:34.781170+00:00",
+    "cd41f0c102169858": "2026-12-02T15:30:34.115712+00:00",
+    "7669a6448641086c": "2026-12-02T15:30:34.115712+00:00",
+    "a47f4de9ebb348eb": "2026-12-02T15:30:34.115712+00:00",
+    "4e4e13207428620b": "2026-12-02T15:30:34.115712+00:00",
+    "11ee0c6c09b8e73e": "2026-12-02T15:30:34.115712+00:00",
+    "4875dbf030c30646": "2026-12-02T15:30:34.115712+00:00",
+    "140b49210fd9ddc7": "2026-12-02T15:30:34.115712+00:00"
   },
   "published_stories": [
     {
@@ -14519,30 +14526,16 @@
       "sources": [
         "BBC World"
       ]
-    }
-  ],
-  "pending_queue": [
+    },
     {
+      "published_at": "2026-12-02T15:30:37.878075+00:00",
       "headline_az": "Xəzər dənizində dəhşətli qəza: Gəmi batdı, 15 nəfər itkin düşdü",
       "summary_az": "Xəzər dənizinin Bəndər-Ənzəli limanında Rusiya taxılı daşıyan İrana məxsus 'Morvarid-e Dərya' gəmisi fırtına səbəbindən batıb. Hadisə nəticəsində 15 heyət üzvü itkin düşüb, axtarış-xilasetmə işləri davam etdirilir.",
-      "category": "Dünya",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
       "topic_key": "caspian-sea-shipwreck-iran",
-      "source_indices": [
-        1
-      ],
       "sources": [
-        {
-          "name": "Oxu.az",
-          "url": "https://oxu.az/dunya/xezer-denizinde-iran-gemisi-batdi-15-nefer-itkin-dusdu"
-        }
-      ],
-      "importance": 8,
-      "image_url": "https://images.oxu.az/2026/12/02/VZa40jGn3ZxT0R4CImOKIWW5qRDDEMZK1OGnkkQ0:640.jpg",
-      "queued_at": "2026-12-02T08:00:40.719612+00:00"
+        "Oxu.az"
+      ]
     }
-  ]
+  ],
+  "pending_queue": []
 }
