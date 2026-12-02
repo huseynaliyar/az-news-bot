@@ -9240,7 +9240,22 @@
     "19230933756a107f": "2026-12-02T19:15:35.761343+00:00",
     "d7a4a1e1febff055": "2026-12-02T19:15:35.761343+00:00",
     "7cd136817fa0d4ae": "2026-12-02T19:15:35.761343+00:00",
-    "e7dac0718fb00f59": "2026-12-02T19:15:35.761343+00:00"
+    "e7dac0718fb00f59": "2026-12-02T19:15:35.761343+00:00",
+    "a7fcc9643aaef00c": "2026-12-02T19:30:49.626420+00:00",
+    "30695a8f7563faa2": "2026-12-02T19:30:49.626420+00:00",
+    "f1c453a63d303504": "2026-12-02T19:30:49.626420+00:00",
+    "07ae12062ede31a6": "2026-12-02T19:30:49.626420+00:00",
+    "41bd98bff202f1f3": "2026-12-02T19:30:49.626420+00:00",
+    "052319972b76673d": "2026-12-02T19:30:49.626420+00:00",
+    "f27cef9350ec3a3a": "2026-12-02T19:30:49.626420+00:00",
+    "a4a5bb42c69057e7": "2026-12-02T19:30:49.626420+00:00",
+    "3c5822395a631ef5": "2026-12-02T19:30:49.626420+00:00",
+    "16ad9eadf65f564d": "2026-12-02T19:30:49.626420+00:00",
+    "d93486b9c6974125": "2026-12-02T19:30:49.626420+00:00",
+    "d5a26f036c2ede5a": "2026-12-02T19:30:49.626420+00:00",
+    "a77234ecc6d3dcde": "2026-12-02T19:30:49.626420+00:00",
+    "26df57a5a449abdc": "2026-12-02T19:30:49.626420+00:00",
+    "bde1a10bc0cd1993": "2026-12-02T19:30:49.626420+00:00"
   },
   "published_stories": [
     {
@@ -14790,9 +14805,41 @@
       "sources": [
         "The Verge"
       ]
+    },
+    {
+      "published_at": "2026-12-02T19:30:50.618394+00:00",
+      "headline_az": "Böyük Britaniyada şok əməliyyat: İran kəşfiyyatına işləyən iki nəfər saxlanıldı",
+      "summary_az": "Britaniya əks-terror polisləri İranın kəşfiyyat xidmətinə yardım etməkdə şübhəli bilinən iki nəfəri həbs edib. Hüquq-mühafizə orqanları saxlanılan şəxslərin fəaliyyəti ilə bağlı təhqiqatları davam etdirir.",
+      "topic_key": "uk-police-arrest-iranian-intelligence",
+      "sources": [
+        "Al Jazeera",
+        "Google News World"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Süd Yolu xəritəsində inanılmaz kəşf: Milyardlarla yeni ulduz aşkarlandı",
+      "summary_az": "Avropa Kosmik Agentliyinin 'Gaia' teleskopu 11 il ərzində topladığı müşahidələrin yarı hissəsini təqdim edib. Yeni xəritə qalaktikamızda və onun sərhədlərindən kənarda milyardlarla yeni ulduzun yerini üzə çıxarıb.",
+      "category": "Elm",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "gaia-milky-way-new-map",
+      "source_indices": [
+        8
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/billions-of-stars-found-in-new-map-of-the-milky-way-and-beyond?traffic_source=rss"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-02T19:30:49.613722+00:00"
+    },
     {
       "headline_az": "ABŞ Senatından Epstein sənədlərinin açıqlanması ilə bağlı qərar",
       "summary_az": "ABŞ Senatı azyaşlılara qarşı cinsi istismar və insan alveri cinayətlərində ittiham olunan Ceffri Epşteynlə bağlı istintaq sənədlərinin daha ətraflı şəkildə ictimaiyyətə açıqlanmasını nəzərdə tutan qanun layihəsini qəbul edib.",
