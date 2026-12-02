@@ -8620,7 +8620,32 @@
     "a995b6ceecb10294": "2026-12-02T08:30:34.501225+00:00",
     "5b215b7814045c8a": "2026-12-02T08:30:34.501225+00:00",
     "d3d8ede6caf8ffea": "2026-12-02T08:30:34.501225+00:00",
-    "639df3540b141fb2": "2026-12-02T08:30:34.501225+00:00"
+    "639df3540b141fb2": "2026-12-02T08:30:34.501225+00:00",
+    "1cf5f04b87b958f2": "2026-12-02T08:45:32.548888+00:00",
+    "596dc0dd841cf675": "2026-12-02T08:45:32.548888+00:00",
+    "c509a6da85def694": "2026-12-02T08:45:32.548888+00:00",
+    "266f846dd3bb4800": "2026-12-02T08:45:32.548888+00:00",
+    "faf0925ec479c7d5": "2026-12-02T08:45:32.548888+00:00",
+    "52a63ac801e801b9": "2026-12-02T08:45:32.548888+00:00",
+    "f6d031da9f9f5dc0": "2026-12-02T08:45:32.548888+00:00",
+    "7c2d7e48f1b2ccc0": "2026-12-02T08:45:32.548888+00:00",
+    "285d3a56d825899f": "2026-12-02T08:45:32.548888+00:00",
+    "0fc4e406e834f17a": "2026-12-02T08:45:32.548888+00:00",
+    "045cafc23127782c": "2026-12-02T08:45:32.548888+00:00",
+    "e61152ced517ed63": "2026-12-02T08:45:32.548888+00:00",
+    "ab0224ec172a4074": "2026-12-02T08:45:32.548888+00:00",
+    "42b500eff7edc6a0": "2026-12-02T08:45:32.548888+00:00",
+    "a91699d4ca396073": "2026-12-02T08:45:32.548888+00:00",
+    "0de090884ec3d8d7": "2026-12-02T08:45:32.548888+00:00",
+    "739ea04b4d220189": "2026-12-02T08:45:32.548888+00:00",
+    "40c090464d2b30e8": "2026-12-02T08:45:32.548888+00:00",
+    "6793c1b8c24d8805": "2026-12-02T08:45:32.548888+00:00",
+    "5f1cc70d8b021be2": "2026-12-02T08:45:32.548888+00:00",
+    "fa6ca0f65776cfc3": "2026-12-02T08:45:32.548888+00:00",
+    "44a27acb4930a046": "2026-12-02T08:45:32.548888+00:00",
+    "87d9816e85866a5c": "2026-12-02T08:45:32.548888+00:00",
+    "d86677b770abee96": "2026-12-02T08:45:32.548888+00:00",
+    "3e655538c58a73f8": "2026-12-02T08:45:32.548888+00:00"
   },
   "published_stories": [
     {
@@ -13833,6 +13858,15 @@
       "headline_az": "Ürək tutmasını 10 il əvvəlcədən xəbər verən süni intellekt təsdiqləndi",
       "summary_az": "Böyük Britaniyanın Səhiyyə Xidməti miokard infarktını tam 10 il əvvəldən proqnozlaşdırmağı bacaran yeni süni intellekt alətinin istifadəsini təsdiqlədi. Bu texnologiya profilaktik tibb sahəsində böyük bir inqilab edərək minlərlə insanın həyatını xilas etməyə imkan verəcək.",
       "topic_key": "ai-heart-attack-prediction-nhs",
+      "sources": [
+        "TRT Haber"
+      ]
+    },
+    {
+      "published_at": "2026-12-02T08:45:33.615255+00:00",
+      "headline_az": "Avropada tarixi dönüş: Elektrikli avtomobillər ilk dəfə benzinli modelləri üstələdi",
+      "summary_az": "Avropa Birliyində son bir ildə batareyalı elektrikli avtomobil satışları 2,6 milyonu keçərək ilk dəfə benzinli avtomobilləri geridə qoydu. Analitiklər bunu təmiz nəqliyyata qlobal keçiddə mühüm dönüş nöqtəsi kimi qiymətləndirirlər.",
+      "topic_key": "eu-electric-cars-surpass-gasoline",
       "sources": [
         "TRT Haber"
       ]
