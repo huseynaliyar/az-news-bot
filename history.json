@@ -9229,7 +9229,18 @@
     "ac0740b95ece01c6": "2026-12-02T19:00:40.249130+00:00",
     "23377b3d1b49aa8f": "2026-12-02T19:00:40.249130+00:00",
     "ddef38d8ed042798": "2026-12-02T19:00:40.249130+00:00",
-    "9520ac130a1dec65": "2026-12-02T19:00:40.249130+00:00"
+    "9520ac130a1dec65": "2026-12-02T19:00:40.249130+00:00",
+    "4aaaabc1326e5a6c": "2026-12-02T19:15:35.761343+00:00",
+    "749e45ab22c6f8f1": "2026-12-02T19:15:35.761343+00:00",
+    "f00fcd9972832e99": "2026-12-02T19:15:35.761343+00:00",
+    "68883c5ac132bce8": "2026-12-02T19:15:35.761343+00:00",
+    "19d1c5bc5300be42": "2026-12-02T19:15:35.761343+00:00",
+    "c5a8e30f0d2236ca": "2026-12-02T19:15:35.761343+00:00",
+    "7309ba9fd3056e06": "2026-12-02T19:15:35.761343+00:00",
+    "19230933756a107f": "2026-12-02T19:15:35.761343+00:00",
+    "d7a4a1e1febff055": "2026-12-02T19:15:35.761343+00:00",
+    "7cd136817fa0d4ae": "2026-12-02T19:15:35.761343+00:00",
+    "e7dac0718fb00f59": "2026-12-02T19:15:35.761343+00:00"
   },
   "published_stories": [
     {
@@ -14769,6 +14780,15 @@
       "topic_key": "vix-historic-market-decline",
       "sources": [
         "CNBC World"
+      ]
+    },
+    {
+      "published_at": "2026-12-02T19:15:37.592199+00:00",
+      "headline_az": "Google-dan sürət rekordu: Yeni Gemini 4 səsi sizdən əvvəl danışacaq",
+      "summary_az": "Google səsli süni intellekt modelinin ən son versiyası olan 'Gemini 4 Live'ı təqdim edib. Şirkət bildirir ki, yeni model əvvəlki nəsillə müqayisədə üç dəfə daha sürətli cavab vermək və proaktiv şəkildə qarşı tərəfi qabaqlamaq qabiliyyətinə malikdir.",
+      "topic_key": "google-gemini-4-voice-model",
+      "sources": [
+        "The Verge"
       ]
     }
   ],
