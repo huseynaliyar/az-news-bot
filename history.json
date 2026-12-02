@@ -8990,7 +8990,26 @@
     "31e41f6408b92522": "2026-12-02T14:00:49.144714+00:00",
     "0b40558ebabff640": "2026-12-02T14:00:49.144714+00:00",
     "b37546f7332cb249": "2026-12-02T14:00:49.144714+00:00",
-    "9c24255ea816555a": "2026-12-02T14:00:49.144714+00:00"
+    "9c24255ea816555a": "2026-12-02T14:00:49.144714+00:00",
+    "347dab656d03297f": "2026-12-02T14:15:35.730902+00:00",
+    "c8baa3f81b19ce88": "2026-12-02T14:15:35.730902+00:00",
+    "e248cd7fe7001979": "2026-12-02T14:15:35.730902+00:00",
+    "07a952513c513585": "2026-12-02T14:15:35.730902+00:00",
+    "0ba15aa7fb1951a9": "2026-12-02T14:15:35.730902+00:00",
+    "47344cac9d94b910": "2026-12-02T14:15:35.730902+00:00",
+    "ec3925222f1299e7": "2026-12-02T14:15:35.730902+00:00",
+    "7420f925e5ff85e5": "2026-12-02T14:15:35.730902+00:00",
+    "30e77a3e3e45861c": "2026-12-02T14:15:35.730902+00:00",
+    "6488f91097bdaa1d": "2026-12-02T14:15:35.730902+00:00",
+    "10db47c286994a33": "2026-12-02T14:15:35.730902+00:00",
+    "a0d9a092b7d503d8": "2026-12-02T14:15:35.730902+00:00",
+    "db190679c293b266": "2026-12-02T14:15:35.730902+00:00",
+    "4e642f5cb16ddea3": "2026-12-02T14:15:35.730902+00:00",
+    "d551c27d22ad71fc": "2026-12-02T14:15:35.730902+00:00",
+    "7e95694e01373d6d": "2026-12-02T14:15:35.730902+00:00",
+    "2d5fc558f88bdf82": "2026-12-02T14:15:35.730902+00:00",
+    "87fa6aacb3aa75b5": "2026-12-02T14:15:35.730902+00:00",
+    "5c4671c5bbeb539c": "2026-12-02T14:15:35.730902+00:00"
   },
   "published_stories": [
     {
@@ -14404,31 +14423,18 @@
       "sources": [
         "CNN Türk"
       ]
+    },
+    {
+      "published_at": "2026-12-02T14:15:36.459839+00:00",
+      "headline_az": "Qlobal istiləşmə El Nino riskini 6 dəfə artırıb",
+      "summary_az": "Alimlərin apardığı son araşdırmalar göstərib ki, insan fəaliyyəti nəticəsində yaranan iqlim dəyişikliyi şiddətli El Nino hava hadisələrinin baş vermə ehtimalını tarixi dövrlə müqayisədə təxminən 6 dəfə artırıb. Bu, gələcəkdə daha ekstremal hava şəraitinin gözlənildiyindən xəbər verir.",
+      "topic_key": "global-warming-el-nino-risk",
+      "sources": [
+        "TRT Haber"
+      ]
     }
   ],
   "pending_queue": [
-    {
-      "headline_az": "Qlobal istiləşmə El Nino riskini 6 dəfə artırıb",
-      "summary_az": "Alimlərin apardığı son araşdırmalar göstərib ki, insan fəaliyyəti nəticəsində yaranan iqlim dəyişikliyi şiddətli El Nino hava hadisələrinin baş vermə ehtimalını tarixi dövrlə müqayisədə təxminən 6 dəfə artırıb. Bu, gələcəkdə daha ekstremal hava şəraitinin gözlənildiyindən xəbər verir.",
-      "category": "Elm",
-      "region": "tr",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "global-warming-el-nino-risk",
-      "source_indices": [
-        7
-      ],
-      "sources": [
-        {
-          "name": "TRT Haber",
-          "url": "https://www.trthaber.com/haber/dunya/kuresel-isinma-siddetli-el-nino-hava-olaylarinin-yasanma-olasiligini-6-kat-artirdi-965220.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-02T13:30:36.403845+00:00"
-    },
     {
       "headline_az": "Adi vitamin qaraciyər piylənməsinə qarşı gizli silah ola bilər",
       "summary_az": "Alimlər qaraciyər metabolizmini pozan genetik faktoru aşkarlayıb və tanış bir vitaminin bu xəstəliyə qarşı mübarizədə kömək edə biləcəyini müəyyənləşdiriblər. Tədqiqat səhiyyə sahəsində yeni müalicə üsullarına yol açır.",
