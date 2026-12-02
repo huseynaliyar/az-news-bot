@@ -8875,7 +8875,29 @@
     "0ac7bb8bfad489bc": "2026-12-02T12:15:34.192645+00:00",
     "2439aa9db2f9965f": "2026-12-02T12:15:34.192645+00:00",
     "958a3c69b8777800": "2026-12-02T12:15:34.192645+00:00",
-    "78c7bba0f0e8611c": "2026-12-02T12:15:34.192645+00:00"
+    "78c7bba0f0e8611c": "2026-12-02T12:15:34.192645+00:00",
+    "9061454b5be75278": "2026-12-02T12:30:37.846518+00:00",
+    "d63eb7129448fb4e": "2026-12-02T12:30:37.846518+00:00",
+    "f52feff3b7fe0514": "2026-12-02T12:30:37.846518+00:00",
+    "3684a531a57ad0fa": "2026-12-02T12:30:37.846518+00:00",
+    "fb5a0854ef73ee21": "2026-12-02T12:30:37.846518+00:00",
+    "a916834343f7bcf4": "2026-12-02T12:30:37.846518+00:00",
+    "a3b8d93ab3bd05ef": "2026-12-02T12:30:37.846518+00:00",
+    "224b2e97ba8a5200": "2026-12-02T12:30:37.846518+00:00",
+    "38e21f1d974706e1": "2026-12-02T12:30:37.846518+00:00",
+    "148c89b2327b5618": "2026-12-02T12:30:37.846518+00:00",
+    "d4b320b3239b7dec": "2026-12-02T12:30:37.846518+00:00",
+    "031f578674afd60b": "2026-12-02T12:30:37.846518+00:00",
+    "c8443e40e2ae62fc": "2026-12-02T12:30:37.846518+00:00",
+    "bf3d9eeb75b72a59": "2026-12-02T12:30:37.846518+00:00",
+    "f188081eea79ab8b": "2026-12-02T12:30:37.846518+00:00",
+    "d578d3260ad7d786": "2026-12-02T12:30:37.846518+00:00",
+    "4bd2ef174995dce7": "2026-12-02T12:30:37.846518+00:00",
+    "a3fca75f7c25b237": "2026-12-02T12:30:37.846518+00:00",
+    "dbdffd407dec2d50": "2026-12-02T12:30:37.846518+00:00",
+    "a67bbeff3c331bf2": "2026-12-02T12:30:37.846518+00:00",
+    "6fe42d8d51cad92f": "2026-12-02T12:30:37.846518+00:00",
+    "731707b9a398e77e": "2026-12-02T12:30:37.846518+00:00"
   },
   "published_stories": [
     {
@@ -14223,6 +14245,15 @@
       "headline_az": "Xarkovda otobüs terminalına raket zərbəsi: Ölənlər var",
       "summary_az": "Rus ordusunun Ukraynanın Xarkov şəhərindəki otobüs terminalına həyata keçirdiyi hücum nəticəsində azı 6 dinc sakin həyatını itirib, 13 nəfər isə yaralanıb. Bölgədə gərginlik hələ də yüksək olaraq qalır.",
       "topic_key": "harkiv-bus-terminal-attack",
+      "sources": [
+        "TRT Haber"
+      ]
+    },
+    {
+      "published_at": "2026-12-02T12:30:38.940624+00:00",
+      "headline_az": "İrandan sərt xəbərdarlıq: Enerji infrastrukturumuza zərbə endrilsə...",
+      "summary_az": "İran Genelkurmay Başkanlığı ölkənin enerji obyektlərinə qarşı hər hansı hücum olacağı təqdirdə bölgədəki bütün rəqib enerji infrastrukturunun tamamilə məhv ediləcəyi ilə hədələyib. Son günlər regionda artan gərginlik fonunda bu cür bəyanatlar enerji bazarlarında narahatlığı artırır.",
+      "topic_key": "iran-energy-infrastructure-threat",
       "sources": [
         "TRT Haber"
       ]
