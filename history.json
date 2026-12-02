@@ -8553,7 +8553,14 @@
     "d768069bb8eaa489": "2026-12-02T07:30:48.981506+00:00",
     "61084f1a5e09fe7b": "2026-12-02T07:30:48.981506+00:00",
     "75c039a5614a2d99": "2026-12-02T07:30:48.981506+00:00",
-    "766351b2a0614b87": "2026-12-02T07:30:48.981506+00:00"
+    "766351b2a0614b87": "2026-12-02T07:30:48.981506+00:00",
+    "264a1b3bf00a38ad": "2026-12-02T07:45:43.628634+00:00",
+    "6d7becb2127fca1d": "2026-12-02T07:45:43.628634+00:00",
+    "1399e47909cf4269": "2026-12-02T07:45:43.628634+00:00",
+    "8bfd3a345d1cce3f": "2026-12-02T07:45:43.628634+00:00",
+    "3d5150a14dd76d95": "2026-12-02T07:45:43.628634+00:00",
+    "f365c1a4d143a12a": "2026-12-02T07:45:43.628634+00:00",
+    "44340cab3c4db653": "2026-12-02T07:45:43.628634+00:00"
   },
   "published_stories": [
     {
@@ -13730,6 +13737,15 @@
       "topic_key": "turkiye-minimum-wage-december-2026",
       "sources": [
         "TRT Haber",
+        "CNN Türk"
+      ]
+    },
+    {
+      "published_at": "2026-12-02T07:45:44.354378+00:00",
+      "headline_az": "Avropada bank sisteminə siber təhlükə: Evdə nakit pul saxlayın xəbərdarlığı",
+      "summary_az": "Belçika Mərkəzi Bankı artan siber hücumların bankçılıq sistemini günlərlə sıradan çıxara biləcəyi barədə xəbərdarlıq edib. Mütəxəssislər yarana biləcək fövqəladə hallara qarşı vətəndaşlara evdə nağd pul saxlamağı tövsiyə edirlər.",
+      "topic_key": "belgium-central-bank-cyber-cash-warning",
+      "sources": [
         "CNN Türk"
       ]
     }
