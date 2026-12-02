@@ -8379,7 +8379,17 @@
     "f7b1a4a087828fa6": "2026-12-02T04:45:29.631199+00:00",
     "2fd35b1d38e1bce8": "2026-12-02T04:45:29.631199+00:00",
     "cfa4694944379a51": "2026-12-02T04:45:29.631199+00:00",
-    "4bf8874d0eaefda4": "2026-12-02T04:45:29.631199+00:00"
+    "4bf8874d0eaefda4": "2026-12-02T04:45:29.631199+00:00",
+    "08029096a53c7c52": "2026-12-02T05:00:40.182322+00:00",
+    "eb7519468705b82e": "2026-12-02T05:00:40.182322+00:00",
+    "4e8112a6df4dd806": "2026-12-02T05:00:40.182322+00:00",
+    "c7e9bd8e3964f93e": "2026-12-02T05:00:40.182322+00:00",
+    "56cfe31f7af052a1": "2026-12-02T05:00:40.182322+00:00",
+    "037cacb0272f6203": "2026-12-02T05:00:40.182322+00:00",
+    "d436713036a30f84": "2026-12-02T05:00:40.182322+00:00",
+    "0af38f82ff46d394": "2026-12-02T05:00:40.182322+00:00",
+    "d42b7a8d8f20fa09": "2026-12-02T05:00:40.182322+00:00",
+    "92347ad7c16f57dc": "2026-12-02T05:00:40.182322+00:00"
   },
   "published_stories": [
     {
@@ -13467,7 +13477,39 @@
       "sources": [
         "TRT Haber"
       ]
+    },
+    {
+      "published_at": "2026-12-02T05:00:41.028312+00:00",
+      "headline_az": "Ayın səthinin altında gizli və nəhəng struktur tapıldı",
+      "summary_az": "Alimlər Apollon missiyaları və kosmik aparatların məlumatlarını təhlil edərək Ayın qabığı ilə mantiyası arasında nəhəng radioaktiv təbəqə aşkar ediblər. Bu kəşf peykimizin geoloji tarixi ilə bağlı bilinməyən sirləri üzə çıxarır.",
+      "topic_key": "moon-underground-radioactive-layer",
+      "sources": [
+        "TRT Haber"
+      ]
     }
   ],
-  "pending_queue": []
+  "pending_queue": [
+    {
+      "headline_az": "Antarktika üzərində ozon dəliyi rekord səviyyədə böyüdü",
+      "summary_az": "Yer kürəsinin ozon təbəqəsindəki dəlik bu il gözlənilməz şəkildə genişlənərək ABŞ-nin ərazisinin iki qatından çox sahəni əhatə edib. Alimlər atmosferdəki bu qeyri-adi dəyişikliyin səbəblərini araşdırırlar.",
+      "category": "Elm",
+      "region": "tr",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "ozone-layer-hole-expansion",
+      "source_indices": [
+        6
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/dunya/dunyanin-ozon-tabakasindaki-delik-2026da-abdnin-iki-katindan-fazla-buyudu-965119.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-02T05:00:40.167521+00:00"
+    }
+  ]
 }
