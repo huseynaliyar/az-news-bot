@@ -9217,7 +9217,19 @@
     "255b7cd1f5722dcd": "2026-12-02T18:45:41.770625+00:00",
     "7e0e1e157acfa6e7": "2026-12-02T18:45:41.770625+00:00",
     "646f073f21fa1577": "2026-12-02T18:45:41.770625+00:00",
-    "a65adec2d0dc45a2": "2026-12-02T18:45:41.770625+00:00"
+    "a65adec2d0dc45a2": "2026-12-02T18:45:41.770625+00:00",
+    "55e8b9d6a86c1b98": "2026-12-02T19:00:40.249130+00:00",
+    "4b8e609ea6c0b387": "2026-12-02T19:00:40.249130+00:00",
+    "14df427972751522": "2026-12-02T19:00:40.249130+00:00",
+    "d03f0d3853310b25": "2026-12-02T19:00:40.249130+00:00",
+    "a66964828cfb1b93": "2026-12-02T19:00:40.249130+00:00",
+    "9087424bfc0d7f43": "2026-12-02T19:00:40.249130+00:00",
+    "4229551dbe1bff06": "2026-12-02T19:00:40.249130+00:00",
+    "89e193b5f0315558": "2026-12-02T19:00:40.249130+00:00",
+    "ac0740b95ece01c6": "2026-12-02T19:00:40.249130+00:00",
+    "23377b3d1b49aa8f": "2026-12-02T19:00:40.249130+00:00",
+    "ddef38d8ed042798": "2026-12-02T19:00:40.249130+00:00",
+    "9520ac130a1dec65": "2026-12-02T19:00:40.249130+00:00"
   },
   "published_stories": [
     {
@@ -14748,6 +14760,15 @@
       "topic_key": "twitch-ceo-dan-clancy-stepping-down",
       "sources": [
         "TechCrunch"
+      ]
+    },
+    {
+      "published_at": "2026-12-02T19:00:41.211445+00:00",
+      "headline_az": "Bazar son 40 ildə görülməmiş tarixi enişlə üzləşdi",
+      "summary_az": "Maliyyə bazarlarında \"VIX\" qorxu indeksi son dörd ongüllükdə qeydə alınmayan tarixi səviyyədə eniş nümayiş etdirib. Ekspertlər bu qeyri-adi enişin qlobal bazarlar üçün nə demək olduğunu təhlil edirlər.",
+      "topic_key": "vix-historic-market-decline",
+      "sources": [
+        "CNBC World"
       ]
     }
   ],
