@@ -8389,7 +8389,16 @@
     "d436713036a30f84": "2026-12-02T05:00:40.182322+00:00",
     "0af38f82ff46d394": "2026-12-02T05:00:40.182322+00:00",
     "d42b7a8d8f20fa09": "2026-12-02T05:00:40.182322+00:00",
-    "92347ad7c16f57dc": "2026-12-02T05:00:40.182322+00:00"
+    "92347ad7c16f57dc": "2026-12-02T05:00:40.182322+00:00",
+    "19e49ed4f8861dad": "2026-12-02T05:15:34.719174+00:00",
+    "4d862a1cbc7e9ffe": "2026-12-02T05:15:34.719174+00:00",
+    "5712a2136f11a5ec": "2026-12-02T05:15:34.719174+00:00",
+    "4a6d7258fa4fcbe3": "2026-12-02T05:15:34.719174+00:00",
+    "60d8b3327df303aa": "2026-12-02T05:15:34.719174+00:00",
+    "902d8525877874d0": "2026-12-02T05:15:34.719174+00:00",
+    "8065850f957b4ccd": "2026-12-02T05:15:34.719174+00:00",
+    "0e76328b75ad0b56": "2026-12-02T05:15:34.719174+00:00",
+    "6bdb4b9d1f119fc4": "2026-12-02T05:15:34.719174+00:00"
   },
   "published_stories": [
     {
@@ -13485,6 +13494,15 @@
       "topic_key": "moon-underground-radioactive-layer",
       "sources": [
         "TRT Haber"
+      ]
+    },
+    {
+      "published_at": "2026-12-02T05:15:36.148739+00:00",
+      "headline_az": "İlham Əliyevdən Donald Trump-a təşəkkür",
+      "summary_az": "Azərbaycan Prezidenti İlham Əliyev 907-ci düzəlişlə bağlı məhdudiyyətlərin qaldırılmasına görə ABŞ lideri Donald Trump-a minnətdarlığını bildirib. Dövlət başçısı bu barədə 'X' sosial şəbəkəsindəki hesabında paylaşım edib.",
+      "topic_key": "azerbaijan-usa-907-lifting-thanks",
+      "sources": [
+        "AzerNews"
       ]
     }
   ],
