@@ -8923,7 +8923,21 @@
     "566ff4cf716116ad": "2026-12-02T13:00:42.348712+00:00",
     "6da0e0d0d25353f0": "2026-12-02T13:00:42.348712+00:00",
     "a9378ddb05f35164": "2026-12-02T13:00:42.348712+00:00",
-    "a5fa209b849453ed": "2026-12-02T13:00:42.348712+00:00"
+    "a5fa209b849453ed": "2026-12-02T13:00:42.348712+00:00",
+    "368c11dec7a14744": "2026-12-02T13:15:32.000483+00:00",
+    "cb9716c38f0280d3": "2026-12-02T13:15:32.000483+00:00",
+    "183bd3cbe20e287b": "2026-12-02T13:15:32.000483+00:00",
+    "8ef3dae3481495b6": "2026-12-02T13:15:32.000483+00:00",
+    "e00ba3349fd07c2b": "2026-12-02T13:15:32.000483+00:00",
+    "3502ad9198523bf9": "2026-12-02T13:15:32.000483+00:00",
+    "4a756e7b031cbb4b": "2026-12-02T13:15:32.000483+00:00",
+    "dcea7db160bb1f66": "2026-12-02T13:15:32.000483+00:00",
+    "d675eab8e8c6634d": "2026-12-02T13:15:32.000483+00:00",
+    "8d3ef52e32eb442e": "2026-12-02T13:15:32.000483+00:00",
+    "37d9db18320a2c0f": "2026-12-02T13:15:32.000483+00:00",
+    "0087bc644ec7ce03": "2026-12-02T13:15:32.000483+00:00",
+    "8b77985ddf4ea08e": "2026-12-02T13:15:32.000483+00:00",
+    "241862db4d7afb27": "2026-12-02T13:15:32.000483+00:00"
   },
   "published_stories": [
     {
@@ -14301,9 +14315,40 @@
       "sources": [
         "TRT Haber"
       ]
+    },
+    {
+      "published_at": "2026-12-02T13:15:32.756158+00:00",
+      "headline_az": "Cio və Accenture-dan ABŞ-nin süni intellekt bazarına 480 milyonluq yatırım",
+      "summary_az": "Ambani-yə məxsus \"Jio\" şirkəti \"Accenture\" ilə birlikdə ABŞ-nin müəssisə süni intellekt bazarını hədəfləyən 480 milyon dollarlıq birgə müəssisə qurur. Bu tərəfdaşlıq süni intellekt məhsullarının qlobal miqyasda tətbiqini sürətləndirəcək.",
+      "topic_key": "jio-accenture-ai-venture",
+      "sources": [
+        "TechCrunch"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Adi vitamin qaraciyər piylənməsinə qarşı gizli silah ola bilər",
+      "summary_az": "Alimlər qaraciyər metabolizmini pozan genetik faktoru aşkarlayıb və tanış bir vitaminin bu xəstəliyə qarşı mübarizədə kömək edə biləcəyini müəyyənləşdiriblər. Tədqiqat səhiyyə sahəsində yeni müalicə üsullarına yol açır.",
+      "category": "Elm",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "vitamin-fatty-liver-disease",
+      "source_indices": [
+        13
+      ],
+      "sources": [
+        {
+          "name": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261130220647.htm"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-02T13:15:31.987350+00:00"
+    },
     {
       "headline_az": "Xəzər dənizində dəhşətli qəza: Gəmi batdı, 15 nəfər itkin düşdü",
       "summary_az": "Xəzər dənizinin Bəndər-Ənzəli limanında Rusiya taxılı daşıyan İrana məxsus 'Morvarid-e Dərya' gəmisi fırtına səbəbindən batıb. Hadisə nəticəsində 15 heyət üzvü itkin düşüb, axtarış-xilasetmə işləri davam etdirilir.",
