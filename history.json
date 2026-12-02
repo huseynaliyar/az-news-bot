@@ -9067,7 +9067,19 @@
     "4e4e13207428620b": "2026-12-02T15:30:34.115712+00:00",
     "11ee0c6c09b8e73e": "2026-12-02T15:30:34.115712+00:00",
     "4875dbf030c30646": "2026-12-02T15:30:34.115712+00:00",
-    "140b49210fd9ddc7": "2026-12-02T15:30:34.115712+00:00"
+    "140b49210fd9ddc7": "2026-12-02T15:30:34.115712+00:00",
+    "b79002df55ee7b73": "2026-12-02T15:45:44.295116+00:00",
+    "a552bcdfdcfe666d": "2026-12-02T15:45:44.295116+00:00",
+    "79137e3f4abb53e6": "2026-12-02T15:45:44.295116+00:00",
+    "9f66ac260db92de9": "2026-12-02T15:45:44.295116+00:00",
+    "303bb640843dd516": "2026-12-02T15:45:44.295116+00:00",
+    "6f6d77bd6f5c0f50": "2026-12-02T15:45:44.295116+00:00",
+    "f683d1a9a1665e06": "2026-12-02T15:45:44.295116+00:00",
+    "0a9177ba409c9bf8": "2026-12-02T15:45:44.295116+00:00",
+    "9eb7396f448f455e": "2026-12-02T15:45:44.295116+00:00",
+    "40c41f84d9813518": "2026-12-02T15:45:44.295116+00:00",
+    "d54b2f4e046e389d": "2026-12-02T15:45:44.295116+00:00",
+    "7206e453ff438ec3": "2026-12-02T15:45:44.295116+00:00"
   },
   "published_stories": [
     {
@@ -14534,6 +14546,15 @@
       "topic_key": "caspian-sea-shipwreck-iran",
       "sources": [
         "Oxu.az"
+      ]
+    },
+    {
+      "published_at": "2026-12-02T15:45:44.915287+00:00",
+      "headline_az": "Algoriddim-dən musiqi sevərlərə: Süni intellektlə tam avtomatlaşdırılmış DJ dövrü",
+      "summary_az": "Algoriddim şirkətinin təqdim etdiyi 'djay Pro 6' proqramı TrackSense texnologiyası sayəsində trekləri tək-tək analiz edərək demək olar ki, sizin əvəzinizə DJ-lik edə bilir. Yenilik yerli treklərlə yanaşı, Apple Music və Spotify axın xidmətləri ilə də mükəmməl işləyir.",
+      "topic_key": "algoriddim-djay-pro-tracksense",
+      "sources": [
+        "The Verge"
       ]
     }
   ],
