@@ -9163,7 +9163,18 @@
     "34c148280e462f88": "2026-12-02T17:45:38.844275+00:00",
     "837296f51ffc667b": "2026-12-02T17:45:38.844275+00:00",
     "1942cbf792bb6d7c": "2026-12-02T17:45:38.844275+00:00",
-    "b594a07a6dff7d2d": "2026-12-02T17:45:38.844275+00:00"
+    "b594a07a6dff7d2d": "2026-12-02T17:45:38.844275+00:00",
+    "f32bfe6ca086ef31": "2026-12-02T18:00:41.030784+00:00",
+    "a756091ebb825a9e": "2026-12-02T18:00:41.030784+00:00",
+    "047aa653135716a3": "2026-12-02T18:00:41.030784+00:00",
+    "a9ea955d6e9c238e": "2026-12-02T18:00:41.030784+00:00",
+    "be3a51c2ada754ca": "2026-12-02T18:00:41.030784+00:00",
+    "47a8b42dbd8e11b3": "2026-12-02T18:00:41.030784+00:00",
+    "af21313ae18d3442": "2026-12-02T18:00:41.030784+00:00",
+    "5bb6a71e5ddb76e1": "2026-12-02T18:00:41.030784+00:00",
+    "eab46dff19a5e7eb": "2026-12-02T18:00:41.030784+00:00",
+    "4a4b45d25c5a4ed1": "2026-12-02T18:00:41.030784+00:00",
+    "1fb645df9fe8dd94": "2026-12-02T18:00:41.030784+00:00"
   },
   "published_stories": [
     {
@@ -14676,6 +14687,15 @@
       "topic_key": "azerbaijan-u20-athletics-world-championship-2028",
       "sources": [
         "Oxu.az"
+      ]
+    },
+    {
+      "published_at": "2026-12-02T18:00:41.865995+00:00",
+      "headline_az": "Ford təhlükəsizlik səbəbilə 800 minə yaxın avtomobili geri çağırır",
+      "summary_az": "ABŞ-nin tanınmış avtomobil istehsalçısı Ford karbonmonoksit sızması riski ilə əlaqədar təxminən 800 min SUV modelini geri çağırıb. Tənqidi tənzimləyici qurumlar bu texniki qüsurun iki nəfərin ölümünə səbəb ola biləcəyini açıqlayıb.",
+      "topic_key": "ford-suv-recall-carbon-monoxide",
+      "sources": [
+        "Al Jazeera"
       ]
     }
   ],
