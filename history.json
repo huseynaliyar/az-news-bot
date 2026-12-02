@@ -9094,7 +9094,18 @@
     "cfddc00e86d9fad3": "2026-12-02T16:00:41.458968+00:00",
     "2a708e0db308f5be": "2026-12-02T16:00:41.458968+00:00",
     "8f76750868ed567a": "2026-12-02T16:00:41.458968+00:00",
-    "06a301303b3f522d": "2026-12-02T16:00:41.458968+00:00"
+    "06a301303b3f522d": "2026-12-02T16:00:41.458968+00:00",
+    "a826ed8134828ebd": "2026-12-02T16:15:31.107787+00:00",
+    "1c7c76799ef9e09b": "2026-12-02T16:15:31.107787+00:00",
+    "9259de115d4e4d69": "2026-12-02T16:15:31.107787+00:00",
+    "e47ecf7faed39748": "2026-12-02T16:15:31.107787+00:00",
+    "ecfa0252b00e8b9c": "2026-12-02T16:15:31.107787+00:00",
+    "d01eed1b89bd2d3f": "2026-12-02T16:15:31.107787+00:00",
+    "f358711567e3a4da": "2026-12-02T16:15:31.107787+00:00",
+    "248d6b5ede5983eb": "2026-12-02T16:15:31.107787+00:00",
+    "4004749e0aa5c2c2": "2026-12-02T16:15:31.107787+00:00",
+    "1f4e093861909048": "2026-12-02T16:15:31.107787+00:00",
+    "ce89dbf94f5bc627": "2026-12-02T16:15:31.107787+00:00"
   },
   "published_stories": [
     {
@@ -14580,6 +14591,15 @@
       "sources": [
         "TechCrunch",
         "The Verge"
+      ]
+    },
+    {
+      "published_at": "2026-12-02T16:15:31.851045+00:00",
+      "headline_az": "Kiyevdə dəhşətli hücum: PUA Almaniya səfirliyinin yaxınlığına düşdü",
+      "summary_az": "Rusiyanın Kiyevə endirdiyi kütləvi zərbələr zamanı pilotsuz uçuş aparatı Almaniya səfirliyinin yaxınlığında qəzaya uğrayıb. Hücum nəticəsində dörd nəfər həlak olub, şəhərdə gərginlik davam edir.",
+      "topic_key": "kiev-drone-german-embassy",
+      "sources": [
+        "Oxu.az"
       ]
     }
   ],
