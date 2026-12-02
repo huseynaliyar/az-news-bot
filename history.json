@@ -8761,7 +8761,26 @@
     "8de495d762ab1f41": "2026-12-02T10:15:31.981116+00:00",
     "d82af7fd09b4f6ad": "2026-12-02T10:15:31.981116+00:00",
     "fdce4a72b999e6b9": "2026-12-02T10:15:31.981116+00:00",
-    "ac9059c66cb0daae": "2026-12-02T10:15:31.981116+00:00"
+    "ac9059c66cb0daae": "2026-12-02T10:15:31.981116+00:00",
+    "56277d0cba423179": "2026-12-02T10:30:43.323526+00:00",
+    "fb128037d80cd3c7": "2026-12-02T10:30:43.323526+00:00",
+    "c5f007ff5f1788f1": "2026-12-02T10:30:43.323526+00:00",
+    "c28c1f3055cebcb4": "2026-12-02T10:30:43.323526+00:00",
+    "9c042363adfd1749": "2026-12-02T10:30:43.323526+00:00",
+    "37e043dd43098245": "2026-12-02T10:30:43.323526+00:00",
+    "f5a9f2bb54a0d2ca": "2026-12-02T10:30:43.323526+00:00",
+    "0c0b47c882b97273": "2026-12-02T10:30:43.323526+00:00",
+    "a1d8f3d0559a5724": "2026-12-02T10:30:43.323526+00:00",
+    "dc4072e7fe0a0cc7": "2026-12-02T10:30:43.323526+00:00",
+    "89ba9b66ad23f504": "2026-12-02T10:30:43.323526+00:00",
+    "bc47c8a4e750b3e5": "2026-12-02T10:30:43.323526+00:00",
+    "f1937bcbedf5ba95": "2026-12-02T10:30:43.323526+00:00",
+    "0bd298cdf6b54bab": "2026-12-02T10:30:43.323526+00:00",
+    "d9a45e1bbe361f80": "2026-12-02T10:30:43.323526+00:00",
+    "92e15fd78c9c1ce6": "2026-12-02T10:30:43.323526+00:00",
+    "8dd75db14fe842bf": "2026-12-02T10:30:43.323526+00:00",
+    "18116b934c0ab446": "2026-12-02T10:30:43.323526+00:00",
+    "6091ae2f61cd4fdb": "2026-12-02T10:30:43.323526+00:00"
   },
   "published_stories": [
     {
@@ -14040,31 +14059,18 @@
       "sources": [
         "TRT Haber"
       ]
+    },
+    {
+      "published_at": "2026-12-02T10:30:44.432478+00:00",
+      "headline_az": "Qəzzada sərt hava şəraiti: Yüzlərdən çox çadırı su basdı",
+      "summary_az": "Fəlakətli İsrail hücumlarından sonra sığınacaqsız qalan fələstinlilərin məskunlaşdığı çadır düşərgələrini leysan yağışları su altında qoyub. Sülh və humanitar təşkilatlar yaxın saatlarda hava şəraitinin daha da pisləşəcəyi təqdirdə humanitar böhranın dərinləşəcəyi barədə xəbərdarlıq edirlər.",
+      "topic_key": "gaza-rain-floods-tents",
+      "sources": [
+        "TRT Haber"
+      ]
     }
   ],
   "pending_queue": [
-    {
-      "headline_az": "Qəzzada sərt hava şəraiti: Yüzlərdən çox çadırı su basdı",
-      "summary_az": "Fəlakətli İsrail hücumlarından sonra sığınacaqsız qalan fələstinlilərin məskunlaşdığı çadır düşərgələrini leysan yağışları su altında qoyub. Sülh və humanitar təşkilatlar yaxın saatlarda hava şəraitinin daha da pisləşəcəyi təqdirdə humanitar böhranın dərinləşəcəyi barədə xəbərdarlıq edirlər.",
-      "category": "Dünya",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "gaza-rain-floods-tents",
-      "source_indices": [
-        6
-      ],
-      "sources": [
-        {
-          "name": "TRT Haber",
-          "url": "https://www.trthaber.com/haber/dunya/gazzedeki-sivil-savunma-yagislar-yuzlerce-cadiri-su-altinda-birakti-gelecek-saatler-zor-gecebilir-965181.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-02T09:45:34.009903+00:00"
-    },
     {
       "headline_az": "Kosmik missiyalar üçün İNQİLABİ KƏŞF: Ay torpağında kartof yetişdirildi",
       "summary_az": "NASA-nın maliyyələşdirdiyi tədqiqatçılar gələcək kosmonavtların Ayda qida əldə etməsi üçün mühüm addım atıblar. Simulyasiya olunmuş Ay torpağına 30% vermikompost əlavə edilməsi nəticəsində təcrübi olaraq kartof yetişdirilməsinə nail olunub.",
