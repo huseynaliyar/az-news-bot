@@ -8442,7 +8442,33 @@
     "e6d11c24c552f6f2": "2026-12-02T06:00:41.566599+00:00",
     "1da784211bebfdba": "2026-12-02T06:00:41.566599+00:00",
     "86f200cfe2d9202a": "2026-12-02T06:00:41.566599+00:00",
-    "835ebf23dff8eff4": "2026-12-02T06:00:41.566599+00:00"
+    "835ebf23dff8eff4": "2026-12-02T06:00:41.566599+00:00",
+    "eeeed97812aceb5d": "2026-12-02T06:30:36.783440+00:00",
+    "8741408076d945dd": "2026-12-02T06:30:36.783440+00:00",
+    "21ef504dd420e55b": "2026-12-02T06:30:36.783440+00:00",
+    "a02d5601d7b03fe4": "2026-12-02T06:30:36.783440+00:00",
+    "324c9f7d53f5ec5f": "2026-12-02T06:30:36.783440+00:00",
+    "737d8526c31bdc45": "2026-12-02T06:30:36.783440+00:00",
+    "83f7e2ad349ff581": "2026-12-02T06:30:36.783440+00:00",
+    "9652e4a122b3409b": "2026-12-02T06:30:36.783440+00:00",
+    "5ba0edcd58f40baf": "2026-12-02T06:30:36.783440+00:00",
+    "96181a42a0efebf0": "2026-12-02T06:30:36.783440+00:00",
+    "05d9432e35635a9e": "2026-12-02T06:30:36.783440+00:00",
+    "58ff8b1ffbe61e58": "2026-12-02T06:30:36.783440+00:00",
+    "2b1ae4a58c57f69b": "2026-12-02T06:30:36.783440+00:00",
+    "cf55382cc1d07ae4": "2026-12-02T06:30:36.783440+00:00",
+    "cfd527c40bc8396f": "2026-12-02T06:30:36.783440+00:00",
+    "2ee7be74b6928b09": "2026-12-02T06:30:36.783440+00:00",
+    "cdaebef15129c63b": "2026-12-02T06:30:36.783440+00:00",
+    "8a60f7711c83a2e5": "2026-12-02T06:30:36.783440+00:00",
+    "3e405e1fa12376f4": "2026-12-02T06:30:36.783440+00:00",
+    "c5a9678e0f1ddcf0": "2026-12-02T06:30:36.783440+00:00",
+    "c601ecbf7dc5212c": "2026-12-02T06:30:36.783440+00:00",
+    "10a3691924154824": "2026-12-02T06:30:36.783440+00:00",
+    "cdf50ff4149580d9": "2026-12-02T06:30:36.783440+00:00",
+    "a07a4c4afbcd7f51": "2026-12-02T06:30:36.783440+00:00",
+    "57ce9c4e3fce5d6c": "2026-12-02T06:30:36.783440+00:00",
+    "b091db6094ae16dc": "2026-12-02T06:30:36.783440+00:00"
   },
   "published_stories": [
     {
@@ -13575,7 +13601,61 @@
       "sources": [
         "TRT Haber"
       ]
+    },
+    {
+      "published_at": "2026-12-02T06:30:37.402526+00:00",
+      "headline_az": "İlham Əliyevdən mühüm təsdiq: Orta Kür sahəsində hasilat başlayır",
+      "summary_az": "Prezident İlham Əliyev 'Azərbaycan Respublikasının Orta Kür kontrakt sahəsi üzrə kəşfiyyat, işlənmə və hasilatın pay bölgüsü haqqında' sazişi təsdiqlədi. Sənəd SOCAR və 'ExxonMobil' şirkətləri arasındakı əməkdaşlığı daha da dərinləşdirəcək.",
+      "topic_key": "azerbaijan-orta-kur-exxonmobil-deal",
+      "sources": [
+        "Oxu.az"
+      ]
     }
   ],
-  "pending_queue": []
+  "pending_queue": [
+    {
+      "headline_az": "Dünya bazarında neft bahalaşır: 'Azeri Light' 105 dolları keçdi",
+      "summary_az": "İtaliyanın Avqusta limanında Azərbaycanın 'Azeri Light' markalı neftinin qiyməti 3.56 dollar bahalaşaraq 105.06 dollara çatıb. Bu artım qlobal enerji bazarındakı son dəyişikliklər fonunda qeydə alınıb.",
+      "category": "İqtisadiyyat",
+      "region": "az",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "azeri-light-oil-price-105",
+      "source_indices": [
+        5
+      ],
+      "sources": [
+        {
+          "name": "AzerNews",
+          "url": "https://www.azernews.az/region/268509.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "https://www.azernews.az/media/2026/06/20/oil_rig_070623.jpg",
+      "queued_at": "2026-12-02T06:30:36.766722+00:00"
+    },
+    {
+      "headline_az": "WhatsApp-dan səyahətçilər üçün yeni 'Travel eSIM' özəlliyi",
+      "summary_az": "Meta platforması daxilində rəqəmsal xidmətləri genişləndirməyə davam edir. WhatsApp istifadəçilərin səfərlərini asanlaşdıracaq beynəlxalq səyahət eSIM funksiyasını rəsmi olaraq elan etdi.",
+      "category": "Texnologiya",
+      "region": "tr",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "whatsapp-travel-esim-feature",
+      "source_indices": [
+        14
+      ],
+      "sources": [
+        {
+          "name": "CNN Türk",
+          "url": "https://www.cnnturk.com/teknoloji/whatsapp-travel-esim-ozelligini-duyurdu-3500377"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-02T06:30:36.766722+00:00"
+    }
+  ]
 }
