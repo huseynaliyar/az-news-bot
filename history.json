@@ -9079,7 +9079,22 @@
     "9eb7396f448f455e": "2026-12-02T15:45:44.295116+00:00",
     "40c41f84d9813518": "2026-12-02T15:45:44.295116+00:00",
     "d54b2f4e046e389d": "2026-12-02T15:45:44.295116+00:00",
-    "7206e453ff438ec3": "2026-12-02T15:45:44.295116+00:00"
+    "7206e453ff438ec3": "2026-12-02T15:45:44.295116+00:00",
+    "a60a79e0337645e5": "2026-12-02T16:00:41.458968+00:00",
+    "8d4238fe979ca104": "2026-12-02T16:00:41.458968+00:00",
+    "09806f1084692e8d": "2026-12-02T16:00:41.458968+00:00",
+    "ad4b600d47052c0a": "2026-12-02T16:00:41.458968+00:00",
+    "8ba6d041dc958f0b": "2026-12-02T16:00:41.458968+00:00",
+    "afa1fcc2de5e86eb": "2026-12-02T16:00:41.458968+00:00",
+    "75b8dd1c668b8b91": "2026-12-02T16:00:41.458968+00:00",
+    "8db45a5382ff4101": "2026-12-02T16:00:41.458968+00:00",
+    "fa5a011db2e1ff7e": "2026-12-02T16:00:41.458968+00:00",
+    "87bbbafacf17cd70": "2026-12-02T16:00:41.458968+00:00",
+    "3b355d446a3a1bc5": "2026-12-02T16:00:41.458968+00:00",
+    "cfddc00e86d9fad3": "2026-12-02T16:00:41.458968+00:00",
+    "2a708e0db308f5be": "2026-12-02T16:00:41.458968+00:00",
+    "8f76750868ed567a": "2026-12-02T16:00:41.458968+00:00",
+    "06a301303b3f522d": "2026-12-02T16:00:41.458968+00:00"
   },
   "published_stories": [
     {
@@ -14554,6 +14569,16 @@
       "summary_az": "Algoriddim şirkətinin təqdim etdiyi 'djay Pro 6' proqramı TrackSense texnologiyası sayəsində trekləri tək-tək analiz edərək demək olar ki, sizin əvəzinizə DJ-lik edə bilir. Yenilik yerli treklərlə yanaşı, Apple Music və Spotify axın xidmətləri ilə də mükəmməl işləyir.",
       "topic_key": "algoriddim-djay-pro-tracksense",
       "sources": [
+        "The Verge"
+      ]
+    },
+    {
+      "published_at": "2026-12-02T16:00:42.500482+00:00",
+      "headline_az": "Meta-dan Instagram və Facebook-da süni intellekt sərtliyi",
+      "summary_az": "Meta şirkəti sosial şəbəkələrdə istifadəçilərin saxta materiallarla aldadılmasının qarşısını almaq üçün yeni qaydalar tətbiq edir. Reallıqdan seçilməyən süni intellekt məhsulları mütləq şəkildə etiketlənməlidir, əks halda tövsiyə lentlərinə buraxılmayacaq.",
+      "topic_key": "instagram-ai-content-rules",
+      "sources": [
+        "TechCrunch",
         "The Verge"
       ]
     }
