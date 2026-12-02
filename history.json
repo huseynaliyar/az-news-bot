@@ -8843,7 +8843,24 @@
     "5589ec11e496e639": "2026-12-02T11:45:38.648563+00:00",
     "d4e7779dee3fd646": "2026-12-02T11:45:38.648563+00:00",
     "3dac17daded30873": "2026-12-02T11:45:38.648563+00:00",
-    "61f3ac3fa3f22f12": "2026-12-02T11:45:38.648563+00:00"
+    "61f3ac3fa3f22f12": "2026-12-02T11:45:38.648563+00:00",
+    "64c9c6137b38723c": "2026-12-02T12:00:43.313967+00:00",
+    "04c4e7912779111f": "2026-12-02T12:00:43.313967+00:00",
+    "7ce0c218facd4746": "2026-12-02T12:00:43.313967+00:00",
+    "6ccdb86b0704e672": "2026-12-02T12:00:43.313967+00:00",
+    "98e75a62c2509bb0": "2026-12-02T12:00:43.313967+00:00",
+    "2b1091416cc8fada": "2026-12-02T12:00:43.313967+00:00",
+    "fb0628b4e4f5bc66": "2026-12-02T12:00:43.313967+00:00",
+    "1dfb9d40f46eb83a": "2026-12-02T12:00:43.313967+00:00",
+    "0ad0ea3f868f5d94": "2026-12-02T12:00:43.313967+00:00",
+    "2bd67321615f8fbd": "2026-12-02T12:00:43.313967+00:00",
+    "8dbb47a7b5c93baa": "2026-12-02T12:00:43.313967+00:00",
+    "00666185834cd990": "2026-12-02T12:00:43.313967+00:00",
+    "9d60d99e482938a8": "2026-12-02T12:00:43.313967+00:00",
+    "93d35bc821be0cfd": "2026-12-02T12:00:43.313967+00:00",
+    "dc3a1d11020577a3": "2026-12-02T12:00:43.313967+00:00",
+    "aecee85b0e1bc0ec": "2026-12-02T12:00:43.313967+00:00",
+    "0834003b9a9c3910": "2026-12-02T12:00:43.313967+00:00"
   },
   "published_stories": [
     {
@@ -14176,9 +14193,40 @@
       "sources": [
         "ScienceDaily"
       ]
+    },
+    {
+      "published_at": "2026-12-02T12:00:48.568573+00:00",
+      "headline_az": "SOCAR-ın beynəlxalq uğuru: 2.4 milyardlıq əməliyyat mükafata layiq görüldü",
+      "summary_az": "Azərbaycan Dövlət Neft Şirkətinin (SOCAR) \"Italiana Petroli\"ni satın almaq üçün cəlb etdiyi 2.4 milyard dollarlıq maliyyələşdirmə əməliyyatı beynəlxalq səviyyədə yüksək qiymətləndirilib. Bu uğur şirkətin qlobal maliyyə bazarlarındakı mövqeyini bir daha gücləndirib.",
+      "topic_key": "socar-italiana-petroli-award",
+      "sources": [
+        "Oxu.az"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Fransa lideri Makrondan mühüm qərar: 8 yeni nüvə reaktoru tikiləcək",
+      "summary_az": "Fransa Prezidenti Emmanuel Makron ölkənin enerji təhlükəsizliyini təmin etmək məqsədilə 8 yeni nüvə reaktorunun inşa ediləcəyini rəsmən açıqlayıb. Bu addım Avropanın yaşıl enerji və atom enerjisi strategiyasında yeni mərhələ açır.",
+      "category": "Dünya",
+      "region": "tr",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "macron-new-nuclear-reactors",
+      "source_indices": [
+        5
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/dunya/macron-8-yeni-nukleer-reaktor-insa-edeceklerini-duyurdu-965199.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-02T12:00:43.302225+00:00"
+    },
     {
       "headline_az": "Mərmərə dənizində \"sessiz felaket\": Müsilaj yenidən dəniz dibini bürüdü",
       "summary_az": "Mərmərə dənizində yenidən görünməyə başlayan müsilaj suyun 3-25 metr dərinliklərində yayılıb. Dalğıc alimlərin qeydə aldığı görüntülərdə sünger, pina və mərcan topluluklarının üzərinin təhlükəli təbəqə ilə örtüldüyü məlum olub.",
