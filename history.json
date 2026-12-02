@@ -8956,7 +8956,30 @@
     "6f3d932afbb0588e": "2026-12-02T13:30:36.420948+00:00",
     "b6dd83fe7b326bbf": "2026-12-02T13:30:36.420948+00:00",
     "0438d381510d3063": "2026-12-02T13:30:36.420948+00:00",
-    "4da2450b09760bc3": "2026-12-02T13:30:36.420948+00:00"
+    "4da2450b09760bc3": "2026-12-02T13:30:36.420948+00:00",
+    "fe6824dd9c6b9bb0": "2026-12-02T13:45:30.671263+00:00",
+    "b09fbd71367f3da1": "2026-12-02T13:45:30.671263+00:00",
+    "e775c5387ac34504": "2026-12-02T13:45:30.671263+00:00",
+    "3f6075cae9b0f252": "2026-12-02T13:45:30.671263+00:00",
+    "bf93b9df67fabeb0": "2026-12-02T13:45:30.671263+00:00",
+    "3ec25a106aaba80d": "2026-12-02T13:45:30.671263+00:00",
+    "53161437120b0540": "2026-12-02T13:45:30.671263+00:00",
+    "5e313324fee720ae": "2026-12-02T13:45:30.671263+00:00",
+    "03236b042f66071a": "2026-12-02T13:45:30.671263+00:00",
+    "c43a4c88b7ad72f7": "2026-12-02T13:45:30.671263+00:00",
+    "825a3c5f04553a38": "2026-12-02T13:45:30.671263+00:00",
+    "2f3b9d3614b101e9": "2026-12-02T13:45:30.671263+00:00",
+    "188985aa1cb4d360": "2026-12-02T13:45:30.671263+00:00",
+    "bcb06ab3643e89d4": "2026-12-02T13:45:30.671263+00:00",
+    "727ddc728b40cd93": "2026-12-02T13:45:30.671263+00:00",
+    "a3f0ceee7ecaa43b": "2026-12-02T13:45:30.671263+00:00",
+    "3de1e64880dfba3e": "2026-12-02T13:45:30.671263+00:00",
+    "ac4acce8bc0f302d": "2026-12-02T13:45:30.671263+00:00",
+    "f441511703848dc5": "2026-12-02T13:45:30.671263+00:00",
+    "b7817e18740c0cab": "2026-12-02T13:45:30.671263+00:00",
+    "723e9ce0869bfbc0": "2026-12-02T13:45:30.671263+00:00",
+    "3ab22dd336c93181": "2026-12-02T13:45:30.671263+00:00",
+    "4cbabd0f8e0e2c1a": "2026-12-02T13:45:30.671263+00:00"
   },
   "published_stories": [
     {
@@ -14352,9 +14375,40 @@
       "sources": [
         "CNN Türk"
       ]
+    },
+    {
+      "published_at": "2026-12-02T13:45:31.636647+00:00",
+      "headline_az": "Türkiyə Avropanın təbii qaz mərkəzinə çevrilir",
+      "summary_az": "Enerji və təbii sərvətlər naziri Alparslan Bayraktar ölkənin LNG sahəsindəki potensialını açıqlayıb. O, Türkiyənin mayeləşdirilmiş təbii qazı Avropaya çatdıran əsas regional mərkəzə çevrilə biləcəyini vurğulayıb.",
+      "topic_key": "turkey-lng-regional-gas-hub",
+      "sources": [
+        "TRT Haber"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Yunanıstanda F-35 böhranı: Müxalifətdən sərt reaksiya",
+      "summary_az": "ABŞ tərəfindən Türkiyəyə F-35 qırıcılarının verilməsi ehtimalı Afinada siyasi gərginlik yaradıb. Müxalifət partiyaları Miçotakis hökumətini Vaşinqton qarşısında uğursuzluqda günahlandıraraq baş verənləri milli məğlubiyyət adlandırıblar.",
+      "category": "Dünya",
+      "region": "tr",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "greece-f35-political-crisis",
+      "source_indices": [
+        15
+      ],
+      "sources": [
+        {
+          "name": "CNN Türk",
+          "url": "https://www.cnnturk.com/video/dunya/yunanistanda-f-35-krizi-muhalefetten-ulusal-yenilgi-tepkisi-3500727"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-02T13:45:30.662057+00:00"
+    },
     {
       "headline_az": "Qlobal istiləşmə El Nino riskini 6 dəfə artırıb",
       "summary_az": "Alimlərin apardığı son araşdırmalar göstərib ki, insan fəaliyyəti nəticəsində yaranan iqlim dəyişikliyi şiddətli El Nino hava hadisələrinin baş vermə ehtimalını tarixi dövrlə müqayisədə təxminən 6 dəfə artırıb. Bu, gələcəkdə daha ekstremal hava şəraitinin gözlənildiyindən xəbər verir.",
