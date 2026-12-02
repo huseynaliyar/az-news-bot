@@ -8813,7 +8813,17 @@
     "4a104b8e52bcb606": "2026-12-02T11:00:48.118832+00:00",
     "8cf02b1adfb03764": "2026-12-02T11:00:48.118832+00:00",
     "2aee871d9143cbec": "2026-12-02T11:00:48.118832+00:00",
-    "0a756208485ac24d": "2026-12-02T11:00:48.118832+00:00"
+    "0a756208485ac24d": "2026-12-02T11:00:48.118832+00:00",
+    "2b3a7378ee1296b3": "2026-12-02T11:15:33.402483+00:00",
+    "f9558bc4981ac41e": "2026-12-02T11:15:33.402483+00:00",
+    "6d4baf34285471f9": "2026-12-02T11:15:33.402483+00:00",
+    "4d135c416f4561eb": "2026-12-02T11:15:33.402483+00:00",
+    "94f56e48f819560b": "2026-12-02T11:15:33.402483+00:00",
+    "45596952fe618c5b": "2026-12-02T11:15:33.402483+00:00",
+    "70da51cdea2b3fcd": "2026-12-02T11:15:33.402483+00:00",
+    "0a7ff3aa6af12b6e": "2026-12-02T11:15:33.402483+00:00",
+    "a09f26200fc6fcd2": "2026-12-02T11:15:33.402483+00:00",
+    "e28e0d9f81baede9": "2026-12-02T11:15:33.402483+00:00"
   },
   "published_stories": [
     {
@@ -14118,6 +14128,15 @@
       "topic_key": "schengen-digital-passport-app-2026",
       "sources": [
         "NTV Dünya"
+      ]
+    },
+    {
+      "published_at": "2026-12-02T11:15:34.045671+00:00",
+      "headline_az": "Dələduzların yeni silahı: Süni intellektlə hazırlanmış sahte videolar",
+      "summary_az": "Sürətlə inkişaf edən süni intellekt texnologiyaları dələduzların da əsas alətinə çevrilib. Tanınmış bürokratların, siyasətçilərin və jurnalistlərin simalarından istifadə edilərək yaradılan saxta videolar sosial şəbəkələrdə və saxta xəbər saytlarında yayılır. Mütəxəssislər vətəndaşları bu cür kiber tələlərə qarşı diqqətli olmağa çağırır.",
+      "topic_key": "ai-video-scams-fraud",
+      "sources": [
+        "CNN Türk"
       ]
     }
   ],
