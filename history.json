@@ -8691,7 +8691,28 @@
     "1bc29c49ee84833c": "2026-12-02T09:15:31.335835+00:00",
     "c6aa8cd69058c69f": "2026-12-02T09:15:31.335835+00:00",
     "fbccdd1691c06bf8": "2026-12-02T09:15:31.335835+00:00",
-    "73f38b741f80d9d0": "2026-12-02T09:15:31.335835+00:00"
+    "73f38b741f80d9d0": "2026-12-02T09:15:31.335835+00:00",
+    "c48a399ea24254aa": "2026-12-02T09:30:44.464523+00:00",
+    "65344c0d77bcf370": "2026-12-02T09:30:44.464523+00:00",
+    "8a3695b8ce507632": "2026-12-02T09:30:44.464523+00:00",
+    "e8a38fa7b24346a3": "2026-12-02T09:30:44.464523+00:00",
+    "1c081eb4cef761d7": "2026-12-02T09:30:44.464523+00:00",
+    "058b4f6956d7324d": "2026-12-02T09:30:44.464523+00:00",
+    "8c2d3701601e69aa": "2026-12-02T09:30:44.464523+00:00",
+    "c93d039ea629465a": "2026-12-02T09:30:44.464523+00:00",
+    "0fd624bcdcfd9bec": "2026-12-02T09:30:44.464523+00:00",
+    "879df9c5c28d5627": "2026-12-02T09:30:44.464523+00:00",
+    "ab685979ab188f0c": "2026-12-02T09:30:44.464523+00:00",
+    "55d03e196e2607c5": "2026-12-02T09:30:44.464523+00:00",
+    "560acec0e4b1189f": "2026-12-02T09:30:44.464523+00:00",
+    "00ae5149cae6df08": "2026-12-02T09:30:44.464523+00:00",
+    "d926aeada6d6f029": "2026-12-02T09:30:44.464523+00:00",
+    "2acaaadb0eb63c38": "2026-12-02T09:30:44.464523+00:00",
+    "8470957cf42f8ef5": "2026-12-02T09:30:44.464523+00:00",
+    "bffda3ce4df52e40": "2026-12-02T09:30:44.464523+00:00",
+    "ecb51b2f4b85ec2c": "2026-12-02T09:30:44.464523+00:00",
+    "1b883998ddb15244": "2026-12-02T09:30:44.464523+00:00",
+    "a3bdda827fa2cc40": "2026-12-02T09:30:44.464523+00:00"
   },
   "published_stories": [
     {
@@ -13934,9 +13955,40 @@
       "sources": [
         "Oxu.az"
       ]
+    },
+    {
+      "published_at": "2026-12-02T09:30:46.161794+00:00",
+      "headline_az": "Populyar süni dadlandırıcıların dəhşətli ÜZÜ: DNT-ni zədələyə bilər",
+      "summary_az": "Alimlərin apardığı son laboratoriya tədqiqatları göstərib ki, geniş istifadə olunan süni dadlandırıcı sukrlozun tərkibindəki kimyəvi birləşmələr insan hüceyrələrində DNT zəncirini qıra bilir. Tədqiqatçılar həmçinin bu maddənin bağırsaq sağlamlığına mənfi təsirlərini də aşkar ediblər.",
+      "topic_key": "artificial-sweetener-sucralose-dna-damage",
+      "sources": [
+        "ScienceDaily"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Kosmik missiyalar üçün İNQİLABİ KƏŞF: Ay torpağında kartof yetişdirildi",
+      "summary_az": "NASA-nın maliyyələşdirdiyi tədqiqatçılar gələcək kosmonavtların Ayda qida əldə etməsi üçün mühüm addım atıblar. Simulyasiya olunmuş Ay torpağına 30% vermikompost əlavə edilməsi nəticəsində təcrübi olaraq kartof yetişdirilməsinə nail olunub.",
+      "category": "Elm",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "scientists-grow-potatoes-moon-soil",
+      "source_indices": [
+        20
+      ],
+      "sources": [
+        {
+          "name": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-02T09:30:44.452756+00:00"
+    },
     {
       "headline_az": "Mərmərə dənizində \"sessiz felaket\": Müsilaj yenidən dəniz dibini bürüdü",
       "summary_az": "Mərmərə dənizində yenidən görünməyə başlayan müsilaj suyun 3-25 metr dərinliklərində yayılıb. Dalğıc alimlərin qeydə aldığı görüntülərdə sünger, pina və mərcan topluluklarının üzərinin təhlükəli təbəqə ilə örtüldüyü məlum olub.",
