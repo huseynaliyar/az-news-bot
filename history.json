@@ -9204,7 +9204,20 @@
     "3f57bc2f97d7439e": "2026-12-02T18:30:36.231728+00:00",
     "8019d2145cca83df": "2026-12-02T18:30:36.231728+00:00",
     "dfd6e33c069d062a": "2026-12-02T18:30:36.231728+00:00",
-    "4f4a14ce32591f0a": "2026-12-02T18:30:36.231728+00:00"
+    "4f4a14ce32591f0a": "2026-12-02T18:30:36.231728+00:00",
+    "b1349e3ec7ff272a": "2026-12-02T18:45:41.770625+00:00",
+    "2006c973edd9bd04": "2026-12-02T18:45:41.770625+00:00",
+    "dd173ade13a13162": "2026-12-02T18:45:41.770625+00:00",
+    "5e2f7aa013bb63c7": "2026-12-02T18:45:41.770625+00:00",
+    "572295c303b38f49": "2026-12-02T18:45:41.770625+00:00",
+    "c1c460fd60126b92": "2026-12-02T18:45:41.770625+00:00",
+    "151a8f47ad94b992": "2026-12-02T18:45:41.770625+00:00",
+    "77149c79388d344e": "2026-12-02T18:45:41.770625+00:00",
+    "707ef8cf422e21d4": "2026-12-02T18:45:41.770625+00:00",
+    "255b7cd1f5722dcd": "2026-12-02T18:45:41.770625+00:00",
+    "7e0e1e157acfa6e7": "2026-12-02T18:45:41.770625+00:00",
+    "646f073f21fa1577": "2026-12-02T18:45:41.770625+00:00",
+    "a65adec2d0dc45a2": "2026-12-02T18:45:41.770625+00:00"
   },
   "published_stories": [
     {
@@ -14727,7 +14740,39 @@
       "sources": [
         "Al Jazeera"
       ]
+    },
+    {
+      "published_at": "2026-12-02T18:45:42.293998+00:00",
+      "headline_az": "Twitch baş direktoru vəzifəsindən ayrıldı",
+      "summary_az": "Populyar striminq platforması Twitch-in baş direktoru Den Klensi təxminən dörd illik rəhbərlikdən sonra postunu tərk edir. Klensi 2019-cu ildən şirkətdə çalışır və 2023-cü ildə baş direktor təyin olunmuşdu.",
+      "topic_key": "twitch-ceo-dan-clancy-stepping-down",
+      "sources": [
+        "TechCrunch"
+      ]
     }
   ],
-  "pending_queue": []
+  "pending_queue": [
+    {
+      "headline_az": "ABŞ Senatından Epstein sənədlərinin açıqlanması ilə bağlı qərar",
+      "summary_az": "ABŞ Senatı azyaşlılara qarşı cinsi istismar və insan alveri cinayətlərində ittiham olunan Ceffri Epşteynlə bağlı istintaq sənədlərinin daha ətraflı şəkildə ictimaiyyətə açıqlanmasını nəzərdə tutan qanun layihəsini qəbul edib.",
+      "category": "Dünya",
+      "region": "tr",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "us-senate-epstein-files-bill",
+      "source_indices": [
+        4
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/dunya/abd-senatosu-epstein-dosyalarinin-aciklanmasini-kolaylastiracak-yasa-tasarisini-kabul-etti-965248.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-02T18:45:41.754008+00:00"
+    }
+  ]
 }
