@@ -8426,7 +8426,23 @@
     "86697842b7bb2acf": "2026-12-02T05:45:28.257363+00:00",
     "bd9ef6859853106f": "2026-12-02T05:45:28.257363+00:00",
     "bc0952a463f55375": "2026-12-02T05:45:28.257363+00:00",
-    "8518912310031f9c": "2026-12-02T05:45:28.257363+00:00"
+    "8518912310031f9c": "2026-12-02T05:45:28.257363+00:00",
+    "1811b635179518d8": "2026-12-02T06:00:41.566599+00:00",
+    "ad7b766aa20d18e1": "2026-12-02T06:00:41.566599+00:00",
+    "ff0d072f1b0171d1": "2026-12-02T06:00:41.566599+00:00",
+    "f05948d58d564f39": "2026-12-02T06:00:41.566599+00:00",
+    "5e14fff991b3ef16": "2026-12-02T06:00:41.566599+00:00",
+    "8ea5f1aa1a579083": "2026-12-02T06:00:41.566599+00:00",
+    "5fcc47558bb49bf7": "2026-12-02T06:00:41.566599+00:00",
+    "3842f31a845cc816": "2026-12-02T06:00:41.566599+00:00",
+    "ecf8dbdd2380fc2c": "2026-12-02T06:00:41.566599+00:00",
+    "d6f7d2f733ea912d": "2026-12-02T06:00:41.566599+00:00",
+    "885ca3455a95cf99": "2026-12-02T06:00:41.566599+00:00",
+    "aa024482e2fbb1d3": "2026-12-02T06:00:41.566599+00:00",
+    "e6d11c24c552f6f2": "2026-12-02T06:00:41.566599+00:00",
+    "1da784211bebfdba": "2026-12-02T06:00:41.566599+00:00",
+    "86f200cfe2d9202a": "2026-12-02T06:00:41.566599+00:00",
+    "835ebf23dff8eff4": "2026-12-02T06:00:41.566599+00:00"
   },
   "published_stories": [
     {
@@ -13550,30 +13566,16 @@
       "sources": [
         "Google News AZ"
       ]
-    }
-  ],
-  "pending_queue": [
+    },
     {
+      "published_at": "2026-12-02T06:00:43.099557+00:00",
       "headline_az": "Antarktika üzərində ozon dəliyi rekord səviyyədə böyüdü",
       "summary_az": "Yer kürəsinin ozon təbəqəsindəki dəlik bu il gözlənilməz şəkildə genişlənərək ABŞ-nin ərazisinin iki qatından çox sahəni əhatə edib. Alimlər atmosferdəki bu qeyri-adi dəyişikliyin səbəblərini araşdırırlar.",
-      "category": "Elm",
-      "region": "tr",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
       "topic_key": "ozone-layer-hole-expansion",
-      "source_indices": [
-        6
-      ],
       "sources": [
-        {
-          "name": "TRT Haber",
-          "url": "https://www.trthaber.com/haber/dunya/dunyanin-ozon-tabakasindaki-delik-2026da-abdnin-iki-katindan-fazla-buyudu-965119.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-02T05:00:40.167521+00:00"
+        "TRT Haber"
+      ]
     }
-  ]
+  ],
+  "pending_queue": []
 }
