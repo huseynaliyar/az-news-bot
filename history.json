@@ -8712,7 +8712,27 @@
     "bffda3ce4df52e40": "2026-12-02T09:30:44.464523+00:00",
     "ecb51b2f4b85ec2c": "2026-12-02T09:30:44.464523+00:00",
     "1b883998ddb15244": "2026-12-02T09:30:44.464523+00:00",
-    "a3bdda827fa2cc40": "2026-12-02T09:30:44.464523+00:00"
+    "a3bdda827fa2cc40": "2026-12-02T09:30:44.464523+00:00",
+    "455943a2e0c714b5": "2026-12-02T09:45:34.027839+00:00",
+    "0d0fae9af1f128f9": "2026-12-02T09:45:34.027839+00:00",
+    "87f8c16bba2f2025": "2026-12-02T09:45:34.027839+00:00",
+    "80c4f2450b2c9aad": "2026-12-02T09:45:34.027839+00:00",
+    "af7211751fab3d07": "2026-12-02T09:45:34.027839+00:00",
+    "ef6c1cfb7e6693dc": "2026-12-02T09:45:34.027839+00:00",
+    "04a4d33f573da02a": "2026-12-02T09:45:34.027839+00:00",
+    "b2ec7ace16ef4699": "2026-12-02T09:45:34.027839+00:00",
+    "d5c7e49442098a9d": "2026-12-02T09:45:34.027839+00:00",
+    "d25af3340e4c81d8": "2026-12-02T09:45:34.027839+00:00",
+    "8594f4711a111f47": "2026-12-02T09:45:34.027839+00:00",
+    "c0abec62e4093a17": "2026-12-02T09:45:34.027839+00:00",
+    "ccb293bec2897966": "2026-12-02T09:45:34.027839+00:00",
+    "d2ce50876590687e": "2026-12-02T09:45:34.027839+00:00",
+    "c93c70219e7da7a8": "2026-12-02T09:45:34.027839+00:00",
+    "f87c55ddab5bd833": "2026-12-02T09:45:34.027839+00:00",
+    "cedb6e45a26a5dc8": "2026-12-02T09:45:34.027839+00:00",
+    "a59ea9f63519d20e": "2026-12-02T09:45:34.027839+00:00",
+    "5cd038e4ad2398d0": "2026-12-02T09:45:34.027839+00:00",
+    "5fdd52be5542c019": "2026-12-02T09:45:34.027839+00:00"
   },
   "published_stories": [
     {
@@ -13964,9 +13984,40 @@
       "sources": [
         "ScienceDaily"
       ]
+    },
+    {
+      "published_at": "2026-12-02T09:45:35.137034+00:00",
+      "headline_az": "Türkiyənin iki mədəni sərvəti UNESCO-nun siyahısına daxil edildi",
+      "summary_az": "Mədəniyyət və Turizm Nazirliyindən verilən məlumata görə, ənənəvi keçe yapımı və baklavanın mədəni tətbiqləri UNESCO-nun İnsanlığın Somut Olmayan Kültürel Mirası Siyahısı'na daxil edilib. Bu mühüm qərar Türkiyənin zəngin qastronomiya və sənətkarlıq irsinin qlobal səviyyədə bir daha tanınmasına səbəb olub.",
+      "topic_key": "turkey-unesco-baklava-felt",
+      "sources": [
+        "CNN Türk"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Qəzzada sərt hava şəraiti: Yüzlərdən çox çadırı su basdı",
+      "summary_az": "Fəlakətli İsrail hücumlarından sonra sığınacaqsız qalan fələstinlilərin məskunlaşdığı çadır düşərgələrini leysan yağışları su altında qoyub. Sülh və humanitar təşkilatlar yaxın saatlarda hava şəraitinin daha da pisləşəcəyi təqdirdə humanitar böhranın dərinləşəcəyi barədə xəbərdarlıq edirlər.",
+      "category": "Dünya",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "gaza-rain-floods-tents",
+      "source_indices": [
+        6
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/dunya/gazzedeki-sivil-savunma-yagislar-yuzlerce-cadiri-su-altinda-birakti-gelecek-saatler-zor-gecebilir-965181.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-02T09:45:34.009903+00:00"
+    },
     {
       "headline_az": "Kosmik missiyalar üçün İNQİLABİ KƏŞF: Ay torpağında kartof yetişdirildi",
       "summary_az": "NASA-nın maliyyələşdirdiyi tədqiqatçılar gələcək kosmonavtların Ayda qida əldə etməsi üçün mühüm addım atıblar. Simulyasiya olunmuş Ay torpağına 30% vermikompost əlavə edilməsi nəticəsində təcrübi olaraq kartof yetişdirilməsinə nail olunub.",
