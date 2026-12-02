@@ -9009,7 +9009,21 @@
     "7e95694e01373d6d": "2026-12-02T14:15:35.730902+00:00",
     "2d5fc558f88bdf82": "2026-12-02T14:15:35.730902+00:00",
     "87fa6aacb3aa75b5": "2026-12-02T14:15:35.730902+00:00",
-    "5c4671c5bbeb539c": "2026-12-02T14:15:35.730902+00:00"
+    "5c4671c5bbeb539c": "2026-12-02T14:15:35.730902+00:00",
+    "17705a975dcd3d7f": "2026-12-02T14:30:50.947786+00:00",
+    "10d126783128d130": "2026-12-02T14:30:50.947786+00:00",
+    "897a403a2f039efc": "2026-12-02T14:30:50.947786+00:00",
+    "db66edc6f2f27558": "2026-12-02T14:30:50.947786+00:00",
+    "65df14c25e79f7d0": "2026-12-02T14:30:50.947786+00:00",
+    "76309f1f67afb995": "2026-12-02T14:30:50.947786+00:00",
+    "798967033b6c02ff": "2026-12-02T14:30:50.947786+00:00",
+    "51ba5671355ee867": "2026-12-02T14:30:50.947786+00:00",
+    "d866f1616f2a4045": "2026-12-02T14:30:50.947786+00:00",
+    "fb67b1395b66b40b": "2026-12-02T14:30:50.947786+00:00",
+    "93fd6074491fec29": "2026-12-02T14:30:50.947786+00:00",
+    "056fa1be8b007179": "2026-12-02T14:30:50.947786+00:00",
+    "9caae98738520234": "2026-12-02T14:30:50.947786+00:00",
+    "7bb12e04cd2c337e": "2026-12-02T14:30:50.947786+00:00"
   },
   "published_stories": [
     {
@@ -14432,31 +14446,18 @@
       "sources": [
         "TRT Haber"
       ]
+    },
+    {
+      "published_at": "2026-12-02T14:30:51.748715+00:00",
+      "headline_az": "Adi vitamin qaraciyər piylənməsinə qarşı gizli silah ola bilər",
+      "summary_az": "Alimlər qaraciyər metabolizmini pozan genetik faktoru aşkarlayıb və tanış bir vitaminin bu xəstəliyə qarşı mübarizədə kömək edə biləcəyini müəyyənləşdiriblər. Tədqiqat səhiyyə sahəsində yeni müalicə üsullarına yol açır.",
+      "topic_key": "vitamin-fatty-liver-disease",
+      "sources": [
+        "ScienceDaily"
+      ]
     }
   ],
   "pending_queue": [
-    {
-      "headline_az": "Adi vitamin qaraciyər piylənməsinə qarşı gizli silah ola bilər",
-      "summary_az": "Alimlər qaraciyər metabolizmini pozan genetik faktoru aşkarlayıb və tanış bir vitaminin bu xəstəliyə qarşı mübarizədə kömək edə biləcəyini müəyyənləşdiriblər. Tədqiqat səhiyyə sahəsində yeni müalicə üsullarına yol açır.",
-      "category": "Elm",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "vitamin-fatty-liver-disease",
-      "source_indices": [
-        13
-      ],
-      "sources": [
-        {
-          "name": "ScienceDaily",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261130220647.htm"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-02T13:15:31.987350+00:00"
-    },
     {
       "headline_az": "Xəzər dənizində dəhşətli qəza: Gəmi batdı, 15 nəfər itkin düşdü",
       "summary_az": "Xəzər dənizinin Bəndər-Ənzəli limanında Rusiya taxılı daşıyan İrana məxsus 'Morvarid-e Dərya' gəmisi fırtına səbəbindən batıb. Hadisə nəticəsində 15 heyət üzvü itkin düşüb, axtarış-xilasetmə işləri davam etdirilir.",
@@ -14478,28 +14479,6 @@
       "importance": 8,
       "image_url": "https://images.oxu.az/2026/12/02/VZa40jGn3ZxT0R4CImOKIWW5qRDDEMZK1OGnkkQ0:640.jpg",
       "queued_at": "2026-12-02T08:00:40.719612+00:00"
-    },
-    {
-      "headline_az": "WhatsApp-dan səyahətçilər üçün yeni 'Travel eSIM' özəlliyi",
-      "summary_az": "Meta platforması daxilində rəqəmsal xidmətləri genişləndirməyə davam edir. WhatsApp istifadəçilərin səfərlərini asanlaşdıracaq beynəlxalq səyahət eSIM funksiyasını rəsmi olaraq elan etdi.",
-      "category": "Texnologiya",
-      "region": "tr",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "whatsapp-travel-esim-feature",
-      "source_indices": [
-        14
-      ],
-      "sources": [
-        {
-          "name": "CNN Türk",
-          "url": "https://www.cnnturk.com/teknoloji/whatsapp-travel-esim-ozelligini-duyurdu-3500377"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-02T06:30:36.766722+00:00"
     }
   ]
 }
