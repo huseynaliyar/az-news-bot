@@ -8780,7 +8780,26 @@
     "92e15fd78c9c1ce6": "2026-12-02T10:30:43.323526+00:00",
     "8dd75db14fe842bf": "2026-12-02T10:30:43.323526+00:00",
     "18116b934c0ab446": "2026-12-02T10:30:43.323526+00:00",
-    "6091ae2f61cd4fdb": "2026-12-02T10:30:43.323526+00:00"
+    "6091ae2f61cd4fdb": "2026-12-02T10:30:43.323526+00:00",
+    "82efbce48b27adbc": "2026-12-02T10:45:39.847435+00:00",
+    "77095503de371b84": "2026-12-02T10:45:39.847435+00:00",
+    "d1b59b340dbd239a": "2026-12-02T10:45:39.847435+00:00",
+    "22b57edeb389f451": "2026-12-02T10:45:39.847435+00:00",
+    "ba24966efe4ec5ff": "2026-12-02T10:45:39.847435+00:00",
+    "9bf66fc5d710113d": "2026-12-02T10:45:39.847435+00:00",
+    "ccb83ccd14a8aeab": "2026-12-02T10:45:39.847435+00:00",
+    "841ac85d06af29d6": "2026-12-02T10:45:39.847435+00:00",
+    "f8dd188287b10311": "2026-12-02T10:45:39.847435+00:00",
+    "bd47d68622c9076b": "2026-12-02T10:45:39.847435+00:00",
+    "eddfedf25dbe1d07": "2026-12-02T10:45:39.847435+00:00",
+    "8d74c16bbb07451f": "2026-12-02T10:45:39.847435+00:00",
+    "58bf41eeaa415fc5": "2026-12-02T10:45:39.847435+00:00",
+    "72bf29335db75d5b": "2026-12-02T10:45:39.847435+00:00",
+    "6b6a868210a6bfde": "2026-12-02T10:45:39.847435+00:00",
+    "e234e8d29d67cdb1": "2026-12-02T10:45:39.847435+00:00",
+    "20106ffcdf719138": "2026-12-02T10:45:39.847435+00:00",
+    "e7c5f9dcde5eb19a": "2026-12-02T10:45:39.847435+00:00",
+    "8c067fa5676d39b7": "2026-12-02T10:45:39.847435+00:00"
   },
   "published_stories": [
     {
@@ -14068,9 +14087,40 @@
       "sources": [
         "TRT Haber"
       ]
+    },
+    {
+      "published_at": "2026-12-02T10:45:41.031206+00:00",
+      "headline_az": "Dünyanın gözü bu oyunda: GTA VI 2026-cı ilin ən yaxşısı seçildi",
+      "summary_az": "Amerikanın nüfuzlu \"Time\" jurnalı \"Grand Theft Auto (GTA) VI\" oyununu 2026-cı ilin ən yaxşı videooyunu elan edib. Geniş səkkizinci nəsil qrafikası, unikal süjet xətti və ilk gündən qırdığı fantastik satış rekordları oyunu zirvəyə daşıyılıb.",
+      "topic_key": "gta-6-time-best-game-2026",
+      "sources": [
+        "Oxu.az"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Sərhədlərdən keçid asanlaşır: Avropa İttifaqından yeni rəqəmsal pasport sistemi",
+      "summary_az": "Aİ ölkələri Şengen zonasına giriş-çıxışlarda gözləmə müddətlərini minimuma endirmək üçün yeni rəqəmsal səyahət tətbiqi üzrə razılığa gəliblər. Artıq səyahətçilər pasport təsdiqlərini səyahətdən əvvəl birbaşa mobil telefonları vasitəsilə həyata keçirə biləcəklər.",
+      "category": "Dünya",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "schengen-digital-passport-app-2026",
+      "source_indices": [
+        6
+      ],
+      "sources": [
+        {
+          "name": "NTV Dünya",
+          "url": "https://www.ntv.com.tr/dunya/schengen-sinirlarinda-yeni-sistem-pasaportlar-seyahat-oncesi-cep-telefonundan-onaylanacak-1753620"
+        }
+      ],
+      "importance": 8,
+      "image_url": "https://images.ntv.com.tr/images/2026-11-04T174026Z_71225900_RC25HOA7LKXT_RTRMADP_3_EU-TECH-777350.JPG",
+      "queued_at": "2026-12-02T10:45:39.834731+00:00"
+    },
     {
       "headline_az": "Kosmik missiyalar üçün İNQİLABİ KƏŞF: Ay torpağında kartof yetişdirildi",
       "summary_az": "NASA-nın maliyyələşdirdiyi tədqiqatçılar gələcək kosmonavtların Ayda qida əldə etməsi üçün mühüm addım atıblar. Simulyasiya olunmuş Ay torpağına 30% vermikompost əlavə edilməsi nəticəsində təcrübi olaraq kartof yetişdirilməsinə nail olunub.",
