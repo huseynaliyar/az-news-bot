@@ -9023,7 +9023,15 @@
     "93fd6074491fec29": "2026-12-02T14:30:50.947786+00:00",
     "056fa1be8b007179": "2026-12-02T14:30:50.947786+00:00",
     "9caae98738520234": "2026-12-02T14:30:50.947786+00:00",
-    "7bb12e04cd2c337e": "2026-12-02T14:30:50.947786+00:00"
+    "7bb12e04cd2c337e": "2026-12-02T14:30:50.947786+00:00",
+    "5bbb7a59558874bf": "2026-12-02T14:45:37.244981+00:00",
+    "c1362a581c0ca15c": "2026-12-02T14:45:37.244981+00:00",
+    "0b49b9e1da2b7250": "2026-12-02T14:45:37.244981+00:00",
+    "61f3f6ab2b15d397": "2026-12-02T14:45:37.244981+00:00",
+    "2efc9a489714c673": "2026-12-02T14:45:37.244981+00:00",
+    "3c3d3b318fdd2587": "2026-12-02T14:45:37.244981+00:00",
+    "d0f803352d4b5c46": "2026-12-02T14:45:37.244981+00:00",
+    "fd9f2c113bfc7a21": "2026-12-02T14:45:37.244981+00:00"
   },
   "published_stories": [
     {
@@ -14454,6 +14462,15 @@
       "topic_key": "vitamin-fatty-liver-disease",
       "sources": [
         "ScienceDaily"
+      ]
+    },
+    {
+      "published_at": "2026-12-02T14:45:37.889395+00:00",
+      "headline_az": "OpenAI-dan ChatGPT üçün yeni addım: \"Dots\" agenti istifadəyə verildi",
+      "summary_az": "Süni intellekt bazarının lideri OpenAI ChatGPT Plus istifadəçiləri üçün yeni \"Dots\" agentini təqdim edib. Eyni zamanda mobil tətbiqin dizaynında da yeniliklər edilib.",
+      "topic_key": "openai-dots-agent-chatgpt",
+      "sources": [
+        "TechCrunch"
       ]
     }
   ],
