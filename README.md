@@ -1,61 +1,61 @@
-# Avtomatik Azərbaycan, Türkiyə və Dünya Xəbər Botu (RSS → AI → Telegram)
+# Automated Azerbaijan, Turkey, and World News Bot (RSS → AI → Telegram)
 
-Bu sistem **tam pulsuz** şəkildə işləyən avtomatik xəbər botudur:
-- **Azərbaycan** (`Oxu.az`, `AzerNews`, `Day.az`, `Google News AZ`), **Türkiyə** (`TRT Haber`, `NTV Gündem`, `NTV Dünya`, `CNN Türk`, `Google News TR`) və **Dünya** (`BBC World`, `Al Jazeera`, `Google News World`) RSS lentlərini oxuyur.
-- Eyni hadisəni 10-15 fərqli sayt yazsa belə, süni intellekt (**Gemini** və ya **Groq** pulsuz API) onları **tək bir xəbərdə birləşdirir**, Azərbaycan dilində səlis xülasə hazırlayır və doğruluq statusunu (`✅ Təsdiqlənmiş` / `⚠️ Tək mənbə`) qeyd edir.
-- **Çoxgünlük yaddaş (`data/history.json`)** sayəsində 3 gün sonra eyni xəbər təkrar gəlsə belə onu avtomatik bloklayır (yalnız ciddi yeni inkişaf varsa `🔄 Yenilənmə` etiketi ilə paylaşır).
-- Hazır xəbərləri avtomatik olaraq **Telegram** kanalınıza və ya qrupunuza göndərir.
+This system is a **completely free** automated news bot:
+- Reads **Azerbaijan** (`Oxu.az`, `AzerNews`, `Day.az`, `Google News AZ`), **Turkey** (`TRT Haber`, `NTV Gündem`, `NTV Dünya`, `CNN Türk`, `Google News TR`), and **World** (`BBC World`, `Al Jazeera`, `Google News World`) RSS feeds.
+- Even if 10-15 different sites report the same event, AI (using free **Gemini** or **Groq** APIs) **merges them into a single news item**, generates a fluent summary in Azerbaijani, and assigns a verification status (`✅ Verified` / `⚠️ Single Source`).
+- Thanks to **multi-day memory (`data/history.json`)**, it automatically blocks duplicate news from reappearing for up to 3 days (only posting major new developments with a `🔄 Update` tag).
+- Automatically publishes the processed news to your **Telegram** channel or group.
 
 ---
 
-## Pulsuz Server Seçimi: GitHub Actions vs. PythonAnywhere
+## Free Server Options: GitHub Actions vs. PythonAnywhere
 
-| Platforma | Qiymət | Limitlər | RSS Mənbələrinə Çıxış | Tövsiyə |
+| Platform | Pricing | Limits | RSS Source Access | Recommendation |
 | :--- | :--- | :--- | :--- | :--- |
-| **GitHub Actions** | **$0 (kart tələb etmir)** | Public repo: **limitsiz**, Private repo: ayda **2,000 dəqiqə** (hər 30 dəq-dən bir işləməyə artıqlaması ilə bəsdir) | **Tam açıq** (bütün AZ, TR, dünya saytları işləyir) | **Ən yaxşı seçim (hazır quraşdırılıb)** |
-| **PythonAnywhere** | $0 (Beginner plan) | Gündə yalnız **1 scheduled task** (məs. gündə 1 dəfə işləyir) | **Məhdud (whitelist)** — bir çox AZ/TR saytının RSS-i pulsuz planda bloklana bilər | Yalnız gündə 1 dəfə və whitelist-də olan saytlar üçün |
+| **GitHub Actions** | **$0 (no credit card required)** | Public repo: **Unlimited**, Private repo: **2,000 minutes/month** (more than enough for a 30-min interval) | **Unrestricted** (works with all AZ, TR, and global sites) | **Best choice (pre-configured)** |
+| **PythonAnywhere** | $0 (Beginner plan) | Only **1 scheduled task** per day | **Restricted (whitelist)** — many AZ/TR RSS feeds may be blocked on the free tier | Only for daily runs and whitelisted sites |
 
 ---
 
-## 5 Dəqiqəlik Quraşdırma (GitHub Actions — 100% Pulsuz)
+## 5-Minute Setup (GitHub Actions — 100% Free)
 
-### 1. Telegram Botu yaradın
-1. Telegram-da **@BotFather** botuna yazın: `/newbot`
-2. Botun adını və istifadəçi adını seçin, sizə verilən **`TELEGRAM_BOT_TOKEN`** açarını yadda saxlayın.
-3. Botu öz Telegram kanalınıza **Admin** (mesaj paylaşmaq icazəsi ilə) əlavə edin.
-4. Kanalın istifadəçi adını (məsələn, `@menim_xeber_kanalim`) və ya özəl kanal ID-sini (`-100...`) qeyd edin.
+### 1. Create a Telegram Bot
+1. Message **@BotFather** on Telegram: `/newbot`
+2. Choose a name and username for your bot, and save the provided **`TELEGRAM_BOT_TOKEN`**.
+3. Add the bot to your Telegram channel as an **Admin** (with permission to post messages).
+4. Note down the channel's username (e.g., `@my_news_channel`) or private channel ID (`-100...`).
 
-### 2. Pulsuz AI API açarı alın (kart tələb etmir)
-Ən azı birini götürün (hər ikisini əlavə etsəniz, biri limitə çatanda sistem avtomatik digərinə keçir):
-- **Google Gemini (Tövsiyə olunur):** [Google AI Studio](https://aistudio.google.com/apikey) → *Create API Key* (`gemini-3.5-flash-lite` pulsuz planda gündə 500 sorğu verir).
-- **Groq (Ehtiyat və ya əsas):** [Groq Console](https://console.groq.com/keys) → *Create API Key* (`llama-3.3-70b-versatile` pulsuz və çox sürətlidir).
+### 2. Get a Free AI API Key (No credit card required)
+Get at least one (if you add both, the system automatically falls back to the other if rate limits are reached):
+- **Google Gemini (Recommended):** [Google AI Studio](https://aistudio.google.com/apikey) → *Create API Key* (`gemini-3.5-flash-lite` provides 500 requests per day on the free tier).
+- **Groq (Primary or Backup):** [Groq Console](https://console.groq.com/keys) → *Create API Key* (`llama-3.3-70b-versatile` is free and incredibly fast).
 
-### 3. GitHub-a yükləyin və avtomatlaşdırın
-1. GitHub-da yeni repozitoriya yaradın (Public və ya Private) və bu qovluqdakı bütün faylları ora yükləyin.
-2. Repozitoriyada **Settings → Secrets and variables → Actions → New repository secret** bölməsinə daxil olub aşağıdakıları əlavə edin:
+### 3. Upload to GitHub and Automate
+1. Create a new repository on GitHub (Public or Private) and upload all files from this directory into it.
+2. Navigate to **Settings → Secrets and variables → Actions → New repository secret** and add the following:
    - `TELEGRAM_BOT_TOKEN`
    - `TELEGRAM_CHAT_ID`
-   - `GEMINI_API_KEY` (və/və ya `GROQ_API_KEY`)
-3. **Actions** bölməsinə keçin → **Avtomatik Xəbər Botu** → **Run workflow** düyməsinə basıb ilk dəfə test edin.
-4. Bundan sonra bot **hər 30 dəqiqədən bir** avtomatik işləyəcək və `data/history.json` yaddaş faylını özü yeniləyəcək!
+   - `GEMINI_API_KEY` (and/or `GROQ_API_KEY`)
+3. Go to the **Actions** tab → **Automated News Bot** → Click **Run workflow** to run the initial test.
+4. From then on, the bot will run automatically **every 30 minutes** and update its `data/history.json` memory file on its own!
 
 ---
 
-## PythonAnywhere-də işlətmək istəsəniz
-1. Faylları PythonAnywhere-ə yükləyin və Bash konsolunda kitabxanaları quraşdırın:
+## Running on PythonAnywhere
+1. Upload the files to PythonAnywhere and install the required dependencies in a Bash console:
    ```bash
    pip install --user -r requirements.txt
    ```
-2. `.env.example` faylını `.env` adına kopyalayıb API açarlarınızı daxil edin.
-3. **Tasks** bölməsində gündəlik tapşırıq əlavə edin:
+2. Copy `.env.example` to `.env` and insert your API keys.
+3. Add a daily task under the **Tasks** tab:
    ```bash
    cd ~/az-news-bot && python3 -m src.main
    ```
-*(Qeyd: PythonAnywhere-in pulsuz planında xarici domenlərə çıxış whitelist ilə məhdudlaşdığı üçün bəzi yerli/türk RSS lentləri açılmaya bilər; buna görə GitHub Actions daha problemsizdir.)*
+*(Note: Because PythonAnywhere's free plan restricts external outbound access via a whitelist, some local or Turkish RSS feeds might not work. GitHub Actions is much more reliable for this reason.)*
 
 ---
 
-## Fərdiləşdirmə
-- **Yeni sayt əlavə etmək:** `feeds.json` faylına istədiyiniz RSS linkini əlavə edib çıxara bilərsiniz.
-- **Yalnız təsdiqlənmiş xəbərləri paylaşmaq:** GitHub **Settings → Secrets and variables → Actions → Variables** bölməsində `ONLY_VERIFIED` dəyərini `true` edin.
-- **Tezliyi dəyişmək:** `.github/workflows/news_bot.yml` faylında `cron: "*/30 * * * *"` hissəsini dəyişin (məs. saatlıq üçün `"0 * * * *"`).
+## Customization
+- **Add new sources:** Simply add or remove RSS links in the `feeds.json` file.
+- **Post verified news only:** Set `ONLY_VERIFIED` to `true` in GitHub under **Settings → Secrets and variables → Actions → Variables**.
+- **Change execution frequency:** Modify the `cron: "*/30 * * * *"` line in the `.github/workflows/news_bot.yml` file (e.g., change to `"0 * * * *"` for hourly execution).
