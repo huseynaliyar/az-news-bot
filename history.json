@@ -9374,7 +9374,15 @@
     "42c36c9f3bfe4741": "2026-12-03T04:45:30.275940+00:00",
     "803aa7af6c609df6": "2026-12-03T04:45:30.275940+00:00",
     "0b5c7c821d834119": "2026-12-03T04:45:30.275940+00:00",
-    "447b28174a2d58d5": "2026-12-03T04:45:30.275940+00:00"
+    "447b28174a2d58d5": "2026-12-03T04:45:30.275940+00:00",
+    "205c2fde28215c78": "2026-12-03T05:00:38.716195+00:00",
+    "b3b0d9016d7a488d": "2026-12-03T05:00:38.716195+00:00",
+    "3b188c962be4db31": "2026-12-03T05:00:38.716195+00:00",
+    "8ad8a92ff86ced77": "2026-12-03T05:00:38.716195+00:00",
+    "547a16118578a4eb": "2026-12-03T05:00:38.716195+00:00",
+    "01280c652b9341d8": "2026-12-03T05:00:38.716195+00:00",
+    "f9eceaed67e657a9": "2026-12-03T05:00:38.716195+00:00",
+    "27f9bc8119237639": "2026-12-03T05:00:38.716195+00:00"
   },
   "published_stories": [
     {
@@ -14960,6 +14968,15 @@
       "topic_key": "us-congress-epstein-files",
       "sources": [
         "Al Jazeera"
+      ]
+    },
+    {
+      "published_at": "2026-12-03T05:00:39.900943+00:00",
+      "headline_az": "Pentaqonda istefa şoku: Tramp Hegseth-in yerinə kimləri axtarır?",
+      "summary_az": "ABŞ Prezidenti Donald Trampın müdafiə naziri Pit Hegseth-in fəaliyyətindən narazı olduğu və onun yerinə keçə biləcək namizədləri müzakirə etdiyi bildirilir. Kulis məlumatlarına görə, Vaşinqtonda yeni rəhbərlik üçün artıq əsas favoritlərin adları səslənir.",
+      "topic_key": "trump-pentagon-hegseth-replacement",
+      "sources": [
+        "CNN Türk"
       ]
     }
   ],
