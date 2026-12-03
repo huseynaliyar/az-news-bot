@@ -10189,7 +10189,16 @@
     "4bfa97a2e615b3c3": "2026-12-03T19:00:50.315426+00:00",
     "1eadd3930910164c": "2026-12-03T19:00:50.315426+00:00",
     "fa44861c92924b28": "2026-12-03T19:00:50.315426+00:00",
-    "96b30e7cbd168048": "2026-12-03T19:00:50.315426+00:00"
+    "96b30e7cbd168048": "2026-12-03T19:00:50.315426+00:00",
+    "cf3dcc52e9785962": "2026-12-03T19:15:29.374227+00:00",
+    "bb38f7876abf2b6b": "2026-12-03T19:15:29.374227+00:00",
+    "7e88ce83be54b01b": "2026-12-03T19:15:29.374227+00:00",
+    "6d381ca61777f74d": "2026-12-03T19:15:29.374227+00:00",
+    "3e132c1ef0fc0360": "2026-12-03T19:15:29.374227+00:00",
+    "def9a762e5afddd7": "2026-12-03T19:15:29.374227+00:00",
+    "d3fc3d57f6e15a50": "2026-12-03T19:15:29.374227+00:00",
+    "0a330435bb4d4bdf": "2026-12-03T19:15:29.374227+00:00",
+    "79e4c22248989392": "2026-12-03T19:15:29.374227+00:00"
   },
   "published_stories": [
     {
@@ -16104,6 +16113,15 @@
       "sources": [
         "AzerNews",
         "Google News AZ"
+      ]
+    },
+    {
+      "published_at": "2026-12-03T19:15:30.156143+00:00",
+      "headline_az": "Çində robotlarla münasibətlərə yeni qadağalar gəlir",
+      "summary_az": "Çin hökuməti insanlarla robotlar arasındakı münasibətləri tənzimləmək üçün yeni qaydalar hazırlayır. Təklif olunan qadağalar insanların robotlara aşiq olmasının qarşısını almağa və həddindən artıq emosional bağlılığı məhdudlaşdırmağa yönəlib.",
+      "topic_key": "china-human-robot-relationships",
+      "sources": [
+        "BBC World"
       ]
     }
   ],
