@@ -9971,7 +9971,19 @@
     "a164f1a7ebae9f86": "2026-12-03T14:15:37.933871+00:00",
     "3f7b441e336c12a8": "2026-12-03T14:15:37.933871+00:00",
     "facca581caa66868": "2026-12-03T14:15:37.933871+00:00",
-    "94722085de8c3517": "2026-12-03T14:15:37.933871+00:00"
+    "94722085de8c3517": "2026-12-03T14:15:37.933871+00:00",
+    "3728b31be7a16026": "2026-12-03T14:30:41.652404+00:00",
+    "0f6bbe93398bff53": "2026-12-03T14:30:41.652404+00:00",
+    "8fcaea74547df352": "2026-12-03T14:30:41.652404+00:00",
+    "bbda839f001198a1": "2026-12-03T14:30:41.652404+00:00",
+    "907f67f610f9841b": "2026-12-03T14:30:41.652404+00:00",
+    "8694b1089a5fba1a": "2026-12-03T14:30:41.652404+00:00",
+    "aa4dabeee85df93b": "2026-12-03T14:30:41.652404+00:00",
+    "dd7a9d87f430e560": "2026-12-03T14:30:41.652404+00:00",
+    "6badbfacb485799f": "2026-12-03T14:30:41.652404+00:00",
+    "8d37f2827c24dab1": "2026-12-03T14:30:41.652404+00:00",
+    "368912ce04ef6d83": "2026-12-03T14:30:41.652404+00:00",
+    "f2961af5ea64aa8f": "2026-12-03T14:30:41.652404+00:00"
   },
   "published_stories": [
     {
@@ -15822,6 +15834,15 @@
       "sources": [
         "TechCrunch",
         "The Verge"
+      ]
+    },
+    {
+      "published_at": "2026-12-03T14:30:43.574759+00:00",
+      "headline_az": "Dünyanın milyarderləri bir ildə necə bu qədər zənginləşdi?",
+      "summary_az": "2026-cı ildə qlobal miqyasda milyarderlərin ümumi sərvəti təxminən 25% artaraq 19,7 trilyon dollarla tarixi rekorza imza atıb. Xüsusilə texnologiya sektorunun liderlik etdiyi bu dövrdə dünyadakı milyarderlərin sayı 3302 nəfərə yüksəlib.",
+      "topic_key": "global-billionaires-wealth-record",
+      "sources": [
+        "NTV Dünya"
       ]
     }
   ],
