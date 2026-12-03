@@ -9868,7 +9868,19 @@
     "40b55fe5270310a0": "2026-12-03T12:30:35.930232+00:00",
     "e0bcb66e1311486f": "2026-12-03T12:30:35.930232+00:00",
     "28a81f1b0963a790": "2026-12-03T12:30:35.930232+00:00",
-    "dedc3197c9f9d79d": "2026-12-03T12:30:35.930232+00:00"
+    "dedc3197c9f9d79d": "2026-12-03T12:30:35.930232+00:00",
+    "59982089a34c582f": "2026-12-03T12:45:42.784084+00:00",
+    "4d12d1f07f9f57e3": "2026-12-03T12:45:42.784084+00:00",
+    "89d500f6ffac6cfe": "2026-12-03T12:45:42.784084+00:00",
+    "a23e898ce1766fc0": "2026-12-03T12:45:42.784084+00:00",
+    "48247fcb5a4b572c": "2026-12-03T12:45:42.784084+00:00",
+    "c3741579c7542a2d": "2026-12-03T12:45:42.784084+00:00",
+    "eee4b5760f929dc5": "2026-12-03T12:45:42.784084+00:00",
+    "ae651f1e59d7f174": "2026-12-03T12:45:42.784084+00:00",
+    "3bdb1dd3ab172a4c": "2026-12-03T12:45:42.784084+00:00",
+    "2c504632363fb5dd": "2026-12-03T12:45:42.784084+00:00",
+    "3f7e2782b913d46a": "2026-12-03T12:45:42.784084+00:00",
+    "d6b9625db8ca4db5": "2026-12-03T12:45:42.784084+00:00"
   },
   "published_stories": [
     {
@@ -15656,7 +15668,39 @@
         "TRT Haber",
         "NTV Gündem"
       ]
+    },
+    {
+      "published_at": "2026-12-03T12:45:43.431920+00:00",
+      "headline_az": "Azərbaycan ATƏT-ə sədrlik etməyə razılıq verdi",
+      "summary_az": "Azərbaycan ATƏT çərçivəsində yaranmış çıxılmaz vəziyyətin həlli üçün quruma sədrlik etməyə hazır olduğunu bildirib. Ölkəmiz çoxtərəfli əməkdaşlığın və regional sabitliyin qəti tərəfdarı kimi çıxış edir.",
+      "topic_key": "azerbaijan-osce-chairmanship",
+      "sources": [
+        "Oxu.az"
+      ]
     }
   ],
-  "pending_queue": []
+  "pending_queue": [
+    {
+      "headline_az": "BMT-dən XƏBƏRDARLIQ: Ən güclü \"El Nino\" zirvəyə çatır",
+      "summary_az": "BMT-nin meteorologiya qurumu qeydə alınmış tarixçənin ən güclü \"El Nino\" təsirinin dekabr və yanvar aylarında pik həddə çatacağını açıqlayıb. Bu fenomen qlobal iqlimə və hava şəraitinə ciddi təsir göstərəcək.",
+      "category": "Elm",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "un-strongest-el-nino-warning",
+      "source_indices": [
+        10
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/3/strongest-el-nino-on-record-to-peak-in-december-and-january-un-warns?traffic_source=rss"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-03T12:45:42.771002+00:00"
+    }
+  ]
 }
