@@ -9750,7 +9750,23 @@
     "ebf1750e599c742c": "2026-12-03T10:45:36.569134+00:00",
     "af55a975da928b2d": "2026-12-03T10:45:36.569134+00:00",
     "1dff0333c380764a": "2026-12-03T10:45:36.569134+00:00",
-    "c02f131d7cef98bd": "2026-12-03T10:45:36.569134+00:00"
+    "c02f131d7cef98bd": "2026-12-03T10:45:36.569134+00:00",
+    "2bfbf81272c56de8": "2026-12-03T11:00:50.620810+00:00",
+    "ebf3c749e76c38ef": "2026-12-03T11:00:50.620810+00:00",
+    "cbf9d7553956c2db": "2026-12-03T11:00:50.620810+00:00",
+    "a0ecdfa062876fac": "2026-12-03T11:00:50.620810+00:00",
+    "cbd6c5bf337a4da2": "2026-12-03T11:00:50.620810+00:00",
+    "b42643c7d6a298ba": "2026-12-03T11:00:50.620810+00:00",
+    "7c0050a10ad551eb": "2026-12-03T11:00:50.620810+00:00",
+    "7588c5cd1940fe25": "2026-12-03T11:00:50.620810+00:00",
+    "587994280d7612e7": "2026-12-03T11:00:50.620810+00:00",
+    "f68e4c84eb2430ec": "2026-12-03T11:00:50.620810+00:00",
+    "341a5862f3136965": "2026-12-03T11:00:50.620810+00:00",
+    "6e3cb9c0d7822395": "2026-12-03T11:00:50.620810+00:00",
+    "f2fe5de16d9be221": "2026-12-03T11:00:50.620810+00:00",
+    "6ed9439ac65f5adf": "2026-12-03T11:00:50.620810+00:00",
+    "d465f05905b7a5e4": "2026-12-03T11:00:50.620810+00:00",
+    "53a16a0a9e9d12a7": "2026-12-03T11:00:50.620810+00:00"
   },
   "published_stories": [
     {
@@ -15501,7 +15517,39 @@
       "sources": [
         "AzerNews"
       ]
+    },
+    {
+      "published_at": "2026-12-03T11:00:51.339580+00:00",
+      "headline_az": "Kimçidəki faydalı bakteriya orqanizmi nanoplastikdən təmizləyə bilər",
+      "summary_az": "Alimlər aşkar ediblər ki, məşhur fermentləşdirilmiş qida olan kimçidən təcrid olunmuş xüsusi bakteriya orqanizmdəki kiçik plastik hissəciklərini tutub xaric etmək qabiliyyətinə malikdir. Bu kəşf ətraf mühitin çirklənməsinin insan sağlamlığına mənfi təsirlərini azaltmaq üçün təbii üsul ola bilər.",
+      "topic_key": "kimchi-bacterium-nanoplastics",
+      "sources": [
+        "ScienceDaily"
+      ]
     }
   ],
-  "pending_queue": []
+  "pending_queue": [
+    {
+      "headline_az": "Yer kürəsinə cəmi 28 işıq ili məsafədə \"mövcud olmaması gərəkən\" üçlü ulduz sistemi tapıldı",
+      "summary_az": "Astronomlar ekzoslanetlər axtararkən elmə görə mövcud olmaması lazım olan qəribə üçlü ulduz sistemi kəşf ediblər. Yalnız 28 işıq ili uzaqlıqda yerləşən sistemdə iki ölü ulduz və bütün təlatümlərdən sağ çıxmağı bacaran qırmızı cırtdan yerləşir.",
+      "category": "Elm",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "triple-star-system-discovery",
+      "source_indices": [
+        14
+      ],
+      "sources": [
+        {
+          "name": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261130075004.htm"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-03T11:00:50.601516+00:00"
+    }
+  ]
 }
