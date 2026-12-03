@@ -10167,7 +10167,13 @@
     "e80007847ac4e2bd": "2026-12-03T18:15:49.870114+00:00",
     "335b9072edbbbed1": "2026-12-03T18:15:49.870114+00:00",
     "93883e45992e6ad2": "2026-12-03T18:15:49.870114+00:00",
-    "1bbf65678157dd6b": "2026-12-03T18:15:49.870114+00:00"
+    "1bbf65678157dd6b": "2026-12-03T18:15:49.870114+00:00",
+    "581ebc79f3016ec0": "2026-12-03T18:30:41.676595+00:00",
+    "581d25e8778df98b": "2026-12-03T18:30:41.676595+00:00",
+    "cae55e95fd5d904f": "2026-12-03T18:30:41.676595+00:00",
+    "c06d01b9d6dae9e5": "2026-12-03T18:30:41.676595+00:00",
+    "d3958596ab85cb07": "2026-12-03T18:30:41.676595+00:00",
+    "0ff1366e916c4c8f": "2026-12-03T18:30:41.676595+00:00"
   },
   "published_stories": [
     {
@@ -16072,6 +16078,16 @@
       "topic_key": "elizabeth-warren-criticizes-nvidia-ceo",
       "sources": [
         "TechCrunch"
+      ]
+    },
+    {
+      "published_at": "2026-12-03T18:30:44.680734+00:00",
+      "headline_az": "Almaniyanın müdafiə nazirindən Putinə rus dilində sərt xəbərdarlıq",
+      "summary_az": "Almaniyanın müdafiə naziri Boris Pistorius Kiyevdə Almaniya səfirliyinə dəyən zərəri sərt şəkildə qınayıb. O, Vladimir Putinə birbaşa rus dilində müraciət edərək baş verənləri təhlükəli və qəbuledilməz adlandırıb.",
+      "topic_key": "german-defense-minister-condemns-russia",
+      "sources": [
+        "AzerNews",
+        "Google News AZ"
       ]
     }
   ],
