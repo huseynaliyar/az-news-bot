@@ -9833,7 +9833,19 @@
     "31b3b8ecd4b090e3": "2026-12-03T12:00:51.200122+00:00",
     "25f3861f366fa7b6": "2026-12-03T12:00:51.200122+00:00",
     "12dec49b29041025": "2026-12-03T12:00:51.200122+00:00",
-    "aeb3d75f11ae59ea": "2026-12-03T12:00:51.200122+00:00"
+    "aeb3d75f11ae59ea": "2026-12-03T12:00:51.200122+00:00",
+    "320d7fcd5c99351b": "2026-12-03T12:15:56.107128+00:00",
+    "48910af978fad7f8": "2026-12-03T12:15:56.107128+00:00",
+    "190892d8153d0ee5": "2026-12-03T12:15:56.107128+00:00",
+    "fc7dc9c947a2cf66": "2026-12-03T12:15:56.107128+00:00",
+    "0f0f7583f14ade72": "2026-12-03T12:15:56.107128+00:00",
+    "4849d6134720e95c": "2026-12-03T12:15:56.107128+00:00",
+    "1c97c2bf8033cf46": "2026-12-03T12:15:56.107128+00:00",
+    "2ce2b2d756a58dc7": "2026-12-03T12:15:56.107128+00:00",
+    "03a00c53c766a6ff": "2026-12-03T12:15:56.107128+00:00",
+    "8fc2e86c8b3c3ede": "2026-12-03T12:15:56.107128+00:00",
+    "a3c48775f1c000e9": "2026-12-03T12:15:56.107128+00:00",
+    "0019f5b12680daba": "2026-12-03T12:15:56.107128+00:00"
   },
   "published_stories": [
     {
@@ -15610,6 +15622,16 @@
       "topic_key": "lockheed-martin-cheaper-missile",
       "sources": [
         "CNBC World"
+      ]
+    },
+    {
+      "published_at": "2026-12-03T12:15:57.660762+00:00",
+      "headline_az": "Ankarada və Çorumda zəlzələ: Yeraltı təkanlar hiss edilib",
+      "summary_az": "Türkiyənin Ankara və Çorum vilayətlərində zəlzələ baş verib. Yeraltı təkanlar ətraf bölgələrdə də hiss olunub, rəsmi qurumlar tərəfindən ətraflı məlumatın verilməsi gözlənilir.",
+      "topic_key": "ankara-corum-earthquake",
+      "sources": [
+        "TRT Haber",
+        "NTV Gündem"
       ]
     }
   ],
