@@ -9922,7 +9922,17 @@
     "f1440f301eec45cc": "2026-12-03T13:30:36.585177+00:00",
     "5c65b59ec59f7a14": "2026-12-03T13:30:36.585177+00:00",
     "42e7b6056090c165": "2026-12-03T13:30:36.585177+00:00",
-    "4e31e396fe6a6a9f": "2026-12-03T13:30:36.585177+00:00"
+    "4e31e396fe6a6a9f": "2026-12-03T13:30:36.585177+00:00",
+    "f341ca350ca41cbf": "2026-12-03T13:45:33.331531+00:00",
+    "774541b05f94257b": "2026-12-03T13:45:33.331531+00:00",
+    "f89dfcdcd669b4bd": "2026-12-03T13:45:33.331531+00:00",
+    "d9f4166af51899aa": "2026-12-03T13:45:33.331531+00:00",
+    "dcbb9bf5cd960d7a": "2026-12-03T13:45:33.331531+00:00",
+    "59c8a516d782e75c": "2026-12-03T13:45:33.331531+00:00",
+    "487bb7d951dbe4dd": "2026-12-03T13:45:33.331531+00:00",
+    "6e270ea915fe7836": "2026-12-03T13:45:33.331531+00:00",
+    "d51470717106ac72": "2026-12-03T13:45:33.331531+00:00",
+    "77ee0b47727252f2": "2026-12-03T13:45:33.331531+00:00"
   },
   "published_stories": [
     {
@@ -15745,6 +15755,15 @@
       "topic_key": "un-strongest-el-nino-warning",
       "sources": [
         "Al Jazeera"
+      ]
+    },
+    {
+      "published_at": "2026-12-03T13:45:34.329913+00:00",
+      "headline_az": "Avropa Şurasından Fransaya sərt çağırış: Polis zorakılığına son qoyulsun",
+      "summary_az": "Avropa Şurasının İnsan Hüquqları üzrə Komissarı Maykl O'Flaherti Fransanı etiraz aksiyaları zamanı polisin güc tətbiqi və davranışlarına yenidən baxmağa çağırıb. Bəyanatda nümayişçilərə qarşı həddindən artıq güc istifadə edilməsindən narahatlıq ifadə olunub.",
+      "topic_key": "coe-urges-france-police-conduct",
+      "sources": [
+        "AzerNews"
       ]
     }
   ],
