@@ -9495,7 +9495,23 @@
     "7b870b7f068302a3": "2026-12-03T07:15:30.822447+00:00",
     "30be0029015eee86": "2026-12-03T07:15:30.822447+00:00",
     "e72372385ba1a5ad": "2026-12-03T07:15:30.822447+00:00",
-    "bfe8ba1b25d66102": "2026-12-03T07:15:30.822447+00:00"
+    "bfe8ba1b25d66102": "2026-12-03T07:15:30.822447+00:00",
+    "8888bba6f1afb657": "2026-12-03T07:30:32.485969+00:00",
+    "2c441341f3640d39": "2026-12-03T07:30:32.485969+00:00",
+    "922122ac1dd44722": "2026-12-03T07:30:32.485969+00:00",
+    "d13bec0687a13004": "2026-12-03T07:30:32.485969+00:00",
+    "3192e1cf6b011c61": "2026-12-03T07:30:32.485969+00:00",
+    "1fd3dedea00e7c4b": "2026-12-03T07:30:32.485969+00:00",
+    "53066cc3d0b0f516": "2026-12-03T07:30:32.485969+00:00",
+    "c8ea96e19d0b2dae": "2026-12-03T07:30:32.485969+00:00",
+    "8bd76a0589259638": "2026-12-03T07:30:32.485969+00:00",
+    "a9083d34c81457f6": "2026-12-03T07:30:32.485969+00:00",
+    "81b5d1136cb99923": "2026-12-03T07:30:32.485969+00:00",
+    "0e790644c68cfc30": "2026-12-03T07:30:32.485969+00:00",
+    "91c15e17662fcbd6": "2026-12-03T07:30:32.485969+00:00",
+    "b1ba4eeb3d33a614": "2026-12-03T07:30:32.485969+00:00",
+    "dfcebbf2bce6e3df": "2026-12-03T07:30:32.485969+00:00",
+    "27e718b83bfa0c45": "2026-12-03T07:30:32.485969+00:00"
   },
   "published_stories": [
     {
@@ -15145,6 +15161,16 @@
       "topic_key": "tech-giants-encryption-call",
       "sources": [
         "TRT Haber"
+      ]
+    },
+    {
+      "published_at": "2026-12-03T07:30:33.376874+00:00",
+      "headline_az": "Türkiyədə milyonlarla vətəndaşı maraqlandıran rəqəmlər açıqlandı: 5 aylıq inflyasiya zammı bəllidir",
+      "summary_az": "Türkiyədə TÜİK-in açıqladığı noyabr ayı inflyasiya rəqəmləri ilə birlikdə memur və təqaüdçülərin 5 aylıq maaş artım oranları dəqiqləşdi. Mütəxəssislər həmçinin dekabr ayı üçün tətbiq olunacaq yeni kirayə artım faizlərini də elan ediblər.",
+      "topic_key": "turkey-inflation-pension-rent-increase",
+      "sources": [
+        "TRT Haber",
+        "Google News TR"
       ]
     }
   ],
