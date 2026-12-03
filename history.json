@@ -10198,7 +10198,17 @@
     "def9a762e5afddd7": "2026-12-03T19:15:29.374227+00:00",
     "d3fc3d57f6e15a50": "2026-12-03T19:15:29.374227+00:00",
     "0a330435bb4d4bdf": "2026-12-03T19:15:29.374227+00:00",
-    "79e4c22248989392": "2026-12-03T19:15:29.374227+00:00"
+    "79e4c22248989392": "2026-12-03T19:15:29.374227+00:00",
+    "03e20339968f2bf8": "2026-12-03T19:30:40.285158+00:00",
+    "378e2192ed644ac3": "2026-12-03T19:30:40.285158+00:00",
+    "ea63b071595ce6fe": "2026-12-03T19:30:40.285158+00:00",
+    "eeccf56cd9b4992c": "2026-12-03T19:30:40.285158+00:00",
+    "e371d90fc56ed95e": "2026-12-03T19:30:40.285158+00:00",
+    "826ef9426116b1d1": "2026-12-03T19:30:40.285158+00:00",
+    "c34db06f1e7b3f15": "2026-12-03T19:30:40.285158+00:00",
+    "b33398c7a63f7d08": "2026-12-03T19:30:40.285158+00:00",
+    "d069707c4be582d9": "2026-12-03T19:30:40.285158+00:00",
+    "8428008858747980": "2026-12-03T19:30:40.285158+00:00"
   },
   "published_stories": [
     {
@@ -16122,6 +16132,15 @@
       "topic_key": "china-human-robot-relationships",
       "sources": [
         "BBC World"
+      ]
+    },
+    {
+      "published_at": "2026-12-03T19:30:41.192995+00:00",
+      "headline_az": "Tramp enerji layihələrini sürətləndirən yeni qanun layihəsini imzalayır",
+      "summary_az": "ABŞ Prezidenti Donald Tramp ekoloji qiymətləndirmələri asanlaşdıran və enerji layihələrinin icrasını qat-qat sürətləndirəcək yeni icazə islahatı qanununu imzalamağa hazırlaşır. Sənəd ölkənin enerji sektorunda mühüm dəyişikliklərə yol açacaq.",
+      "topic_key": "trump-energy-permit-reform",
+      "sources": [
+        "CNBC World"
       ]
     }
   ],
