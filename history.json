@@ -9897,7 +9897,17 @@
     "6185e553668355f5": "2026-12-03T13:00:53.613199+00:00",
     "f5283dc20ed4eafe": "2026-12-03T13:00:53.613199+00:00",
     "ad4a3a2a47f8be8e": "2026-12-03T13:00:53.613199+00:00",
-    "b26edd5c0ead0ae0": "2026-12-03T13:00:53.613199+00:00"
+    "b26edd5c0ead0ae0": "2026-12-03T13:00:53.613199+00:00",
+    "e964fd243ca7b8f3": "2026-12-03T13:15:33.626873+00:00",
+    "412a6496d24e5995": "2026-12-03T13:15:33.626873+00:00",
+    "e6b75729908f0722": "2026-12-03T13:15:33.626873+00:00",
+    "2798969cc08fc121": "2026-12-03T13:15:33.626873+00:00",
+    "359296cf47de4046": "2026-12-03T13:15:33.626873+00:00",
+    "9268f21021449f0b": "2026-12-03T13:15:33.626873+00:00",
+    "35a4cb53c2f7f5ce": "2026-12-03T13:15:33.626873+00:00",
+    "3cb408481c87d6fa": "2026-12-03T13:15:33.626873+00:00",
+    "2098c6432b27e85b": "2026-12-03T13:15:33.626873+00:00",
+    "e4d29409d1c91766": "2026-12-03T13:15:33.626873+00:00"
   },
   "published_stories": [
     {
@@ -15702,6 +15712,15 @@
       "topic_key": "fusion-power-laser-diodes",
       "sources": [
         "TechCrunch"
+      ]
+    },
+    {
+      "published_at": "2026-12-03T13:15:34.773084+00:00",
+      "headline_az": "Aİ-dən elm adamlarına böyük dəstək: Vizalar asanlaşır",
+      "summary_az": "Avropa Komissiyası dünyanın müxtəlif yerlərindən olan tədqiqatçıları qitəyə cəlb etmək üçün hərəkətə keçib. Avropa Araşdırma Konseyinə ayrılan 700 milyon avroluq əlavə fond sayəsində elm insanları üçün viza prosedurları və maliyyə dəstəyi sadələşdiriləcək.",
+      "topic_key": "eu-researchers-visa-funding",
+      "sources": [
+        "TRT Haber"
       ]
     }
   ],
