@@ -9628,7 +9628,30 @@
     "a5c77d72c554f2d5": "2026-12-03T09:00:40.206974+00:00",
     "9922ee13514d9a51": "2026-12-03T09:00:40.206974+00:00",
     "74652bed0b5a780e": "2026-12-03T09:00:40.206974+00:00",
-    "37ba6c983a6feb7d": "2026-12-03T09:00:40.206974+00:00"
+    "37ba6c983a6feb7d": "2026-12-03T09:00:40.206974+00:00",
+    "bd5e7236ddb47218": "2026-12-03T09:15:29.661236+00:00",
+    "4b69223b5adc4cb2": "2026-12-03T09:15:29.661236+00:00",
+    "3cf567a11328c355": "2026-12-03T09:15:29.661236+00:00",
+    "ced82c8ed79ae35a": "2026-12-03T09:15:29.661236+00:00",
+    "e5f605350a01b64e": "2026-12-03T09:15:29.661236+00:00",
+    "6fac3cf5c7470af0": "2026-12-03T09:15:29.661236+00:00",
+    "08c12be82e3eb284": "2026-12-03T09:15:29.661236+00:00",
+    "4c20c32f98015756": "2026-12-03T09:15:29.661236+00:00",
+    "8be28b808fc8b184": "2026-12-03T09:15:29.661236+00:00",
+    "235e3105bd1950e6": "2026-12-03T09:15:29.661236+00:00",
+    "b9cfcc8cb5aae1b1": "2026-12-03T09:15:29.661236+00:00",
+    "90a5c9d1f838699d": "2026-12-03T09:15:29.661236+00:00",
+    "c4dfb3ebcb307eec": "2026-12-03T09:15:29.661236+00:00",
+    "f2a863d501e04dfd": "2026-12-03T09:15:29.661236+00:00",
+    "932f1e575b7c7d2b": "2026-12-03T09:15:29.661236+00:00",
+    "f2b1d5a342a8a201": "2026-12-03T09:15:29.661236+00:00",
+    "884428149fc30452": "2026-12-03T09:15:29.661236+00:00",
+    "52d618d11194dcf9": "2026-12-03T09:15:29.661236+00:00",
+    "5de24b5497865c21": "2026-12-03T09:15:29.661236+00:00",
+    "4b83363821747938": "2026-12-03T09:15:29.661236+00:00",
+    "2f32d5c5236c402d": "2026-12-03T09:15:29.661236+00:00",
+    "2448a394611778e5": "2026-12-03T09:15:29.661236+00:00",
+    "ab13037879e97647": "2026-12-03T09:15:29.661236+00:00"
   },
   "published_stories": [
     {
@@ -15331,6 +15354,15 @@
       "headline_az": "Avropada elektrik enerjisinin qiyməti 2022-ci ildən bəri rekord həddə çatdı",
       "summary_az": "Güclü şaxtalar və külək enerjisi istehsalının kəskin azalması fonunda Almaniya və Böyük Britaniya başda olmaqla bir sıra Avropa ölkələrində elektrik enerjisinin qiyməti son illərin ən yüksək səviyyəsinə yüksəlib. Enerji böhranı qitə üzrə istehlakçıları və bazarları çətin vəziyyətdə qoyub.",
       "topic_key": "europe-electricity-prices-surge",
+      "sources": [
+        "AzerNews"
+      ]
+    },
+    {
+      "published_at": "2026-12-03T09:15:30.241112+00:00",
+      "headline_az": "Azərbaycan Mərkəzi Bankının valyuta ehtiyatları tarixi maksimuma çatdı",
+      "summary_az": "Azərbaycan Mərkəzi Bankının rəsmi xarici valyuta ehtiyatları cari ilin noyabr ayının sonuna rekord həddə – 15,48 milyard dollara çatıb. Bu göstərici əvvəlki dövrlə müqayisədə artım deməkdir və ölkənin maliyyə dayanıqlığını bir daha gücləndirir.",
+      "topic_key": "cba-foreign-exchange-reserves-record",
       "sources": [
         "AzerNews"
       ]
