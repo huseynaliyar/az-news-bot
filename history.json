@@ -9364,7 +9364,17 @@
     "6513425f8a8a3121": "2026-12-03T04:30:42.528991+00:00",
     "a62bd72f7563cece": "2026-12-03T04:30:42.528991+00:00",
     "a9a7ef4b426ce604": "2026-12-03T04:30:42.528991+00:00",
-    "c80d04481fef45c0": "2026-12-03T04:30:42.528991+00:00"
+    "c80d04481fef45c0": "2026-12-03T04:30:42.528991+00:00",
+    "ac08ef2748cae6c5": "2026-12-03T04:45:30.275940+00:00",
+    "4e4dd13e76283fcf": "2026-12-03T04:45:30.275940+00:00",
+    "3d66cfcb87089999": "2026-12-03T04:45:30.275940+00:00",
+    "b21dd5b59dc87af6": "2026-12-03T04:45:30.275940+00:00",
+    "c22edda82488fbac": "2026-12-03T04:45:30.275940+00:00",
+    "93afd8259f682587": "2026-12-03T04:45:30.275940+00:00",
+    "42c36c9f3bfe4741": "2026-12-03T04:45:30.275940+00:00",
+    "803aa7af6c609df6": "2026-12-03T04:45:30.275940+00:00",
+    "0b5c7c821d834119": "2026-12-03T04:45:30.275940+00:00",
+    "447b28174a2d58d5": "2026-12-03T04:45:30.275940+00:00"
   },
   "published_stories": [
     {
@@ -14941,6 +14951,15 @@
       "topic_key": "alexander-the-great-tomb-egypt",
       "sources": [
         "Oxu.az"
+      ]
+    },
+    {
+      "published_at": "2026-12-03T04:45:30.889483+00:00",
+      "headline_az": "ABŞ Konqresindən şəffaflıq addımı: Ceffri Epşteynin gizli sənədləri açıqlanır",
+      "summary_az": "ABŞ Konqresi hər iki partiyanın nadir həmrəyliyi ilə Ceffri Epşteyn işinə aid daha çox sənədin ictimaiyyətə açıqlanmasına səs verdi. Qərar ölkədə şəffaflığın təmin olunması istiqamətində mühüm addım kimi qiymətləndirilir.",
+      "topic_key": "us-congress-epstein-files",
+      "sources": [
+        "Al Jazeera"
       ]
     }
   ],
