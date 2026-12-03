@@ -9587,7 +9587,25 @@
     "b0234584556e43d1": "2026-12-03T08:30:36.127594+00:00",
     "9ceef744180dfc22": "2026-12-03T08:30:36.127594+00:00",
     "6a7c4ca2cf1340a9": "2026-12-03T08:30:36.127594+00:00",
-    "0c11bb7623b1cb26": "2026-12-03T08:30:36.127594+00:00"
+    "0c11bb7623b1cb26": "2026-12-03T08:30:36.127594+00:00",
+    "94f9d1c9cc021f61": "2026-12-03T08:45:31.641640+00:00",
+    "90a55903366448a9": "2026-12-03T08:45:31.641640+00:00",
+    "dd5934e321f5c3f6": "2026-12-03T08:45:31.641640+00:00",
+    "8f74ab2500d5b97e": "2026-12-03T08:45:31.641640+00:00",
+    "533df489f1b64383": "2026-12-03T08:45:31.641640+00:00",
+    "af47f0e7b611647c": "2026-12-03T08:45:31.641640+00:00",
+    "77b8158b259fb877": "2026-12-03T08:45:31.641640+00:00",
+    "9926f927f9a8494f": "2026-12-03T08:45:31.641640+00:00",
+    "04c8f0d3548ddc15": "2026-12-03T08:45:31.641640+00:00",
+    "2ca9b19bfa673718": "2026-12-03T08:45:31.641640+00:00",
+    "6eae13733d90ceb4": "2026-12-03T08:45:31.641640+00:00",
+    "c4f8958efea031e0": "2026-12-03T08:45:31.641640+00:00",
+    "228e23d746094fc1": "2026-12-03T08:45:31.641640+00:00",
+    "dd97e6683c6719ac": "2026-12-03T08:45:31.641640+00:00",
+    "c62658ef87a93962": "2026-12-03T08:45:31.641640+00:00",
+    "92f07923900e3cdd": "2026-12-03T08:45:31.641640+00:00",
+    "dc9a5fa7b4eaae27": "2026-12-03T08:45:31.641640+00:00",
+    "cda539714f66b7b6": "2026-12-03T08:45:31.641640+00:00"
   },
   "published_stories": [
     {
@@ -15275,30 +15293,16 @@
       "sources": [
         "AzerNews"
       ]
-    }
-  ],
-  "pending_queue": [
+    },
     {
+      "published_at": "2026-12-03T08:45:32.757517+00:00",
       "headline_az": "Türkiyənin ixracatında tarixi rekord: Kasım ayında 24,5 milyard dollar",
       "summary_az": "Türkiyənin noyabr ayı ixracatı ötən ilin eyni dövrü ilə müqayisədə 9,1% artaraq 24,5 milyard dollara çatıb. Ticarət Naziri Ömer Bolat bu rəqəmin Respublika tarixinin ən yüksək noyabr ayı göstəricisi olduğunu açıqlayıb.",
-      "category": "İqtisadiyyat",
-      "region": "tr",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
       "topic_key": "turkey-november-export-record",
-      "source_indices": [
-        14
-      ],
       "sources": [
-        {
-          "name": "CNN Türk",
-          "url": "https://www.cnnturk.com/ekonomi/son-dakika-bakan-bolat-acikladi-ihracatta-cumhuriyet-tarihinin-rekoru-3501081"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-03T08:30:36.110926+00:00"
+        "CNN Türk"
+      ]
     }
-  ]
+  ],
+  "pending_queue": []
 }
