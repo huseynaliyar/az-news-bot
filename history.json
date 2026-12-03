@@ -9382,7 +9382,17 @@
     "547a16118578a4eb": "2026-12-03T05:00:38.716195+00:00",
     "01280c652b9341d8": "2026-12-03T05:00:38.716195+00:00",
     "f9eceaed67e657a9": "2026-12-03T05:00:38.716195+00:00",
-    "27f9bc8119237639": "2026-12-03T05:00:38.716195+00:00"
+    "27f9bc8119237639": "2026-12-03T05:00:38.716195+00:00",
+    "81f6fb69cf668592": "2026-12-03T05:15:30.867741+00:00",
+    "34303524a3b20ee2": "2026-12-03T05:15:30.867741+00:00",
+    "cc087bda68bd0469": "2026-12-03T05:15:30.867741+00:00",
+    "7eea361f6d1975a1": "2026-12-03T05:15:30.867741+00:00",
+    "325fd753bfd7e532": "2026-12-03T05:15:30.867741+00:00",
+    "dc7b4b076c10fde6": "2026-12-03T05:15:30.867741+00:00",
+    "ae3d471ffe4e1c3a": "2026-12-03T05:15:30.867741+00:00",
+    "3d936e90260d67bb": "2026-12-03T05:15:30.867741+00:00",
+    "d6531e88eb0741d0": "2026-12-03T05:15:30.867741+00:00",
+    "e4c1e5420d7afd74": "2026-12-03T05:15:30.867741+00:00"
   },
   "published_stories": [
     {
@@ -14977,6 +14987,15 @@
       "topic_key": "trump-pentagon-hegseth-replacement",
       "sources": [
         "CNN Türk"
+      ]
+    },
+    {
+      "published_at": "2026-12-03T05:15:31.725443+00:00",
+      "headline_az": "Google-dan nəhəng yatırım: Corciyada 17 milyard dollarlıq data mərkəzi tikilir",
+      "summary_az": "Alphabet şirkəti ABŞ-nin Corciya ştatında yeni data mərkəzləri kampusunun inşası üçün 17 milyard dollar sərmayə yatıracağını açıqlayıb. Layihə bölgədə birbaşa iş yerlərinin açılmasına və texnoloji infrastrukturun gücləndirilməsinə təkan verəcək.",
+      "topic_key": "google-georgia-datacenter-investment",
+      "sources": [
+        "AzerNews"
       ]
     }
   ],
