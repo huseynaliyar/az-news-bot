@@ -9669,7 +9669,17 @@
     "482ba59738530064": "2026-12-03T09:30:44.327911+00:00",
     "95f6ff56eb4cd445": "2026-12-03T09:30:44.327911+00:00",
     "1b8461a0646d119e": "2026-12-03T09:30:44.327911+00:00",
-    "82ebc01e156312a9": "2026-12-03T09:30:44.327911+00:00"
+    "82ebc01e156312a9": "2026-12-03T09:30:44.327911+00:00",
+    "1ab2a4ab596e5f4b": "2026-12-03T09:45:31.657974+00:00",
+    "1f62e6fc45903b77": "2026-12-03T09:45:31.657974+00:00",
+    "45d93d27e3ed81eb": "2026-12-03T09:45:31.657974+00:00",
+    "71743b13b0464ebb": "2026-12-03T09:45:31.657974+00:00",
+    "09475923fdb3bbb5": "2026-12-03T09:45:31.657974+00:00",
+    "aaaf50e2d2d2fa1f": "2026-12-03T09:45:31.657974+00:00",
+    "28ce0aef612d1a99": "2026-12-03T09:45:31.657974+00:00",
+    "cad8902240cde18b": "2026-12-03T09:45:31.657974+00:00",
+    "4360e03aa0ae15a3": "2026-12-03T09:45:31.657974+00:00",
+    "067b7ec3d19618f0": "2026-12-03T09:45:31.657974+00:00"
   },
   "published_stories": [
     {
@@ -15381,6 +15391,15 @@
       "headline_az": "Azərbaycan Mərkəzi Bankının valyuta ehtiyatları tarixi maksimuma çatdı",
       "summary_az": "Azərbaycan Mərkəzi Bankının rəsmi xarici valyuta ehtiyatları cari ilin noyabr ayının sonuna rekord həddə – 15,48 milyard dollara çatıb. Bu göstərici əvvəlki dövrlə müqayisədə artım deməkdir və ölkənin maliyyə dayanıqlığını bir daha gücləndirir.",
       "topic_key": "cba-foreign-exchange-reserves-record",
+      "sources": [
+        "AzerNews"
+      ]
+    },
+    {
+      "published_at": "2026-12-03T09:45:33.210117+00:00",
+      "headline_az": "İstifadədə olan gəmi qəzaya uğradı: Heyətdə Azərbaycan vətəndaşları da var",
+      "summary_az": "İstanbulun Sarıyer rayonu yaxınlığında güclü fırtına səbəbindən quru yük gəmisi sahilə oturub. Qəzaya uğrayan gəminin 10 nəfərlik heyət üzvündən 7-sinin Azərbaycan vətəndaşı olduğu açıqlanıb.",
+      "topic_key": "istanbul-cargo-ship-azerbaijani-sailors",
       "sources": [
         "AzerNews"
       ]
