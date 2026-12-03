@@ -10045,7 +10045,19 @@
     "27c75adeb8cb3002": "2026-12-03T15:30:56.569345+00:00",
     "4cc832333fb86522": "2026-12-03T15:30:56.569345+00:00",
     "a54bf252eac62eac": "2026-12-03T15:30:56.569345+00:00",
-    "ba70fe8a3d568fa4": "2026-12-03T15:30:56.569345+00:00"
+    "ba70fe8a3d568fa4": "2026-12-03T15:30:56.569345+00:00",
+    "e3a38bef02879b40": "2026-12-03T15:45:42.436282+00:00",
+    "abb81830c1e3d6be": "2026-12-03T15:45:42.436282+00:00",
+    "6783101fba089fd1": "2026-12-03T15:45:42.436282+00:00",
+    "d106310f1caf359f": "2026-12-03T15:45:42.436282+00:00",
+    "bdf6a31ebbc6993f": "2026-12-03T15:45:42.436282+00:00",
+    "153427dd145d5756": "2026-12-03T15:45:42.436282+00:00",
+    "c5932c38472157ba": "2026-12-03T15:45:42.436282+00:00",
+    "3699dcda3928954d": "2026-12-03T15:45:42.436282+00:00",
+    "0d1f29cd2e9c48c9": "2026-12-03T15:45:42.436282+00:00",
+    "bb4c5b164cd7cf85": "2026-12-03T15:45:42.436282+00:00",
+    "5b77dd6b33c26c5e": "2026-12-03T15:45:42.436282+00:00",
+    "4d27ecd8b945fb7f": "2026-12-03T15:45:42.436282+00:00"
   },
   "published_stories": [
     {
@@ -15933,30 +15945,16 @@
       "sources": [
         "Al Jazeera"
       ]
-    }
-  ],
-  "pending_queue": [
+    },
     {
+      "published_at": "2026-12-03T15:45:43.077959+00:00",
       "headline_az": "Süni intellekt təhlükələri fonunda Bitkoin qiymətləri kəskin ucuzlaşdı",
       "summary_az": "Texnologiya nəhənglərinin post-kvant şifrələmə sistemlərinə keçid çağırışlarından sonra kriptovalyuta bazarında dalğalanma yaşanıb. Xəbərlər fonunda Bitkoinin qiyməti son iki ilin ən aşağı həddinə enib.",
-      "category": "İqtisadiyyat",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
       "topic_key": "bitcoin-plunge-ai-cryptography",
-      "source_indices": [
-        20
-      ],
       "sources": [
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-03T15:30:56.552174+00:00"
+        "The Verge"
+      ]
     }
-  ]
+  ],
+  "pending_queue": []
 }
