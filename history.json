@@ -9907,7 +9907,22 @@
     "35a4cb53c2f7f5ce": "2026-12-03T13:15:33.626873+00:00",
     "3cb408481c87d6fa": "2026-12-03T13:15:33.626873+00:00",
     "2098c6432b27e85b": "2026-12-03T13:15:33.626873+00:00",
-    "e4d29409d1c91766": "2026-12-03T13:15:33.626873+00:00"
+    "e4d29409d1c91766": "2026-12-03T13:15:33.626873+00:00",
+    "d2122ba289a14b2d": "2026-12-03T13:30:36.585177+00:00",
+    "cb852236187352e5": "2026-12-03T13:30:36.585177+00:00",
+    "6e53a068131a05a4": "2026-12-03T13:30:36.585177+00:00",
+    "035a6ecc058e3d03": "2026-12-03T13:30:36.585177+00:00",
+    "f55cbec6bd13ed5c": "2026-12-03T13:30:36.585177+00:00",
+    "f4a3d6f5edaf2a0e": "2026-12-03T13:30:36.585177+00:00",
+    "aceef6791f0000bd": "2026-12-03T13:30:36.585177+00:00",
+    "b53b51a67e1c2127": "2026-12-03T13:30:36.585177+00:00",
+    "523b837917c5d6c3": "2026-12-03T13:30:36.585177+00:00",
+    "3c76564187bb7a09": "2026-12-03T13:30:36.585177+00:00",
+    "fce5a9f17854dce9": "2026-12-03T13:30:36.585177+00:00",
+    "f1440f301eec45cc": "2026-12-03T13:30:36.585177+00:00",
+    "5c65b59ec59f7a14": "2026-12-03T13:30:36.585177+00:00",
+    "42e7b6056090c165": "2026-12-03T13:30:36.585177+00:00",
+    "4e31e396fe6a6a9f": "2026-12-03T13:30:36.585177+00:00"
   },
   "published_stories": [
     {
@@ -15722,30 +15737,16 @@
       "sources": [
         "TRT Haber"
       ]
-    }
-  ],
-  "pending_queue": [
+    },
     {
+      "published_at": "2026-12-03T13:30:37.167816+00:00",
       "headline_az": "BMT-dən XƏBƏRDARLIQ: Ən güclü \"El Nino\" zirvəyə çatır",
       "summary_az": "BMT-nin meteorologiya qurumu qeydə alınmış tarixçənin ən güclü \"El Nino\" təsirinin dekabr və yanvar aylarında pik həddə çatacağını açıqlayıb. Bu fenomen qlobal iqlimə və hava şəraitinə ciddi təsir göstərəcək.",
-      "category": "Elm",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
       "topic_key": "un-strongest-el-nino-warning",
-      "source_indices": [
-        10
-      ],
       "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/3/strongest-el-nino-on-record-to-peak-in-december-and-january-un-warns?traffic_source=rss"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-03T12:45:42.771002+00:00"
+        "Al Jazeera"
+      ]
     }
-  ]
+  ],
+  "pending_queue": []
 }
