@@ -10011,7 +10011,20 @@
     "e252cc3398e113e9": "2026-12-03T15:01:13.159428+00:00",
     "009428cb6a9b2b42": "2026-12-03T15:01:13.159428+00:00",
     "9f08dcf2a6b0e544": "2026-12-03T15:01:13.159428+00:00",
-    "7753810c8e083fb3": "2026-12-03T15:01:13.159428+00:00"
+    "7753810c8e083fb3": "2026-12-03T15:01:13.159428+00:00",
+    "413f5144a4b7bca1": "2026-12-03T15:15:57.875165+00:00",
+    "6253fd1497ad1847": "2026-12-03T15:15:57.875165+00:00",
+    "6b2aed3fc2b8470a": "2026-12-03T15:15:57.875165+00:00",
+    "e0f8be64061f9dfa": "2026-12-03T15:15:57.875165+00:00",
+    "5a25bd49cda7cf78": "2026-12-03T15:15:57.875165+00:00",
+    "adb47d8d213d9675": "2026-12-03T15:15:57.875165+00:00",
+    "160701951c09f34b": "2026-12-03T15:15:57.875165+00:00",
+    "a2a78d79e76a6f41": "2026-12-03T15:15:57.875165+00:00",
+    "9d740275a52e0e01": "2026-12-03T15:15:57.875165+00:00",
+    "884d65d83fb299d3": "2026-12-03T15:15:57.875165+00:00",
+    "9db873c2c30ef788": "2026-12-03T15:15:57.875165+00:00",
+    "ee49cd39f63da43a": "2026-12-03T15:15:57.875165+00:00",
+    "5299adc6109179ae": "2026-12-03T15:15:57.875165+00:00"
   },
   "published_stories": [
     {
@@ -15880,6 +15893,15 @@
       "topic_key": "azerbaijan-military-salary-increase",
       "sources": [
         "Oxu.az"
+      ]
+    },
+    {
+      "published_at": "2026-12-03T15:15:59.041158+00:00",
+      "headline_az": "Meta-nı Avropa İttifaqında milyonlarla dollarlıq cərimələr gözləyir",
+      "summary_az": "Avropa Komissiyası Meta şirkətini Facebook və Instagram istifadəçilərini dələduzlardan qorunmaqda yetərsiz tədbirlər görməkdə ittiham edib. Aİ rəsmiləri onlayn fırıldaqçılığın avropalılara milyardlarla avroya başa gəldiyini vurğulayırlar.",
+      "topic_key": "meta-eu-scam-fines",
+      "sources": [
+        "CNBC World"
       ]
     }
   ],
