@@ -10024,7 +10024,28 @@
     "884d65d83fb299d3": "2026-12-03T15:15:57.875165+00:00",
     "9db873c2c30ef788": "2026-12-03T15:15:57.875165+00:00",
     "ee49cd39f63da43a": "2026-12-03T15:15:57.875165+00:00",
-    "5299adc6109179ae": "2026-12-03T15:15:57.875165+00:00"
+    "5299adc6109179ae": "2026-12-03T15:15:57.875165+00:00",
+    "4228450c144db3b9": "2026-12-03T15:30:56.569345+00:00",
+    "a957f250246fe269": "2026-12-03T15:30:56.569345+00:00",
+    "a2bb674b02994e12": "2026-12-03T15:30:56.569345+00:00",
+    "a5140127da603f2b": "2026-12-03T15:30:56.569345+00:00",
+    "3c65e695df9dd569": "2026-12-03T15:30:56.569345+00:00",
+    "81f6e83fd6ed1f1b": "2026-12-03T15:30:56.569345+00:00",
+    "a445fd1ff23b973c": "2026-12-03T15:30:56.569345+00:00",
+    "bd95ac3330857388": "2026-12-03T15:30:56.569345+00:00",
+    "543bdebb9f4353c8": "2026-12-03T15:30:56.569345+00:00",
+    "6cc8fff8a7bba4a6": "2026-12-03T15:30:56.569345+00:00",
+    "2f6af9d78e0da6f7": "2026-12-03T15:30:56.569345+00:00",
+    "8933b07a87ae2bd8": "2026-12-03T15:30:56.569345+00:00",
+    "44550e8e1e6f2443": "2026-12-03T15:30:56.569345+00:00",
+    "bc6c0d0b10571e06": "2026-12-03T15:30:56.569345+00:00",
+    "46c9b2f18d7408c8": "2026-12-03T15:30:56.569345+00:00",
+    "7b8f262f06adae94": "2026-12-03T15:30:56.569345+00:00",
+    "183c5da30894fa7c": "2026-12-03T15:30:56.569345+00:00",
+    "27c75adeb8cb3002": "2026-12-03T15:30:56.569345+00:00",
+    "4cc832333fb86522": "2026-12-03T15:30:56.569345+00:00",
+    "a54bf252eac62eac": "2026-12-03T15:30:56.569345+00:00",
+    "ba70fe8a3d568fa4": "2026-12-03T15:30:56.569345+00:00"
   },
   "published_stories": [
     {
@@ -15903,7 +15924,39 @@
       "sources": [
         "CNBC World"
       ]
+    },
+    {
+      "published_at": "2026-12-03T15:30:57.272832+00:00",
+      "headline_az": "ABŞ-nin neft ehtiyatları son 40 ildən artıq dövrün ən aşağı səviyyəsinə düşdü",
+      "summary_az": "Birləşmiş Ştatlarda strateji neft ehtiyatları kəskin azalaraq 270,5 milyon barelə bərabər olub. Bu göstərici son dörd ongünlüyün ən aşağı həddi kimi qeydə alınıb.",
+      "topic_key": "us-oil-reserves-lowest-level",
+      "sources": [
+        "Al Jazeera"
+      ]
     }
   ],
-  "pending_queue": []
+  "pending_queue": [
+    {
+      "headline_az": "Süni intellekt təhlükələri fonunda Bitkoin qiymətləri kəskin ucuzlaşdı",
+      "summary_az": "Texnologiya nəhənglərinin post-kvant şifrələmə sistemlərinə keçid çağırışlarından sonra kriptovalyuta bazarında dalğalanma yaşanıb. Xəbərlər fonunda Bitkoinin qiyməti son iki ilin ən aşağı həddinə enib.",
+      "category": "İqtisadiyyat",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "bitcoin-plunge-ai-cryptography",
+      "source_indices": [
+        20
+      ],
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-03T15:30:56.552174+00:00"
+    }
+  ]
 }
