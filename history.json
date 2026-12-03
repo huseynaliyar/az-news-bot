@@ -9679,7 +9679,26 @@
     "28ce0aef612d1a99": "2026-12-03T09:45:31.657974+00:00",
     "cad8902240cde18b": "2026-12-03T09:45:31.657974+00:00",
     "4360e03aa0ae15a3": "2026-12-03T09:45:31.657974+00:00",
-    "067b7ec3d19618f0": "2026-12-03T09:45:31.657974+00:00"
+    "067b7ec3d19618f0": "2026-12-03T09:45:31.657974+00:00",
+    "1eaef995f77dcff2": "2026-12-03T10:00:46.783848+00:00",
+    "aaaa188979033052": "2026-12-03T10:00:46.783848+00:00",
+    "54c1c9411ed4dc20": "2026-12-03T10:00:46.783848+00:00",
+    "5a9f25cadf69fc49": "2026-12-03T10:00:46.783848+00:00",
+    "d287c4906992ca81": "2026-12-03T10:00:46.783848+00:00",
+    "b1d71688f6938c01": "2026-12-03T10:00:46.783848+00:00",
+    "1ba1641c76b2a6b8": "2026-12-03T10:00:46.783848+00:00",
+    "390fdb10bdd622c5": "2026-12-03T10:00:46.783848+00:00",
+    "982d8a694ca1d285": "2026-12-03T10:00:46.783848+00:00",
+    "c7878937f920aeb4": "2026-12-03T10:00:46.783848+00:00",
+    "f94daa0920565bed": "2026-12-03T10:00:46.783848+00:00",
+    "2603527225d66f5a": "2026-12-03T10:00:46.783848+00:00",
+    "4c752f02127a2868": "2026-12-03T10:00:46.783848+00:00",
+    "30232fcab7bc022a": "2026-12-03T10:00:46.783848+00:00",
+    "95d5c18615e31fed": "2026-12-03T10:00:46.783848+00:00",
+    "5538a0d7b2ea7cdf": "2026-12-03T10:00:46.783848+00:00",
+    "f35060438aeb3186": "2026-12-03T10:00:46.783848+00:00",
+    "0423d899ca57f02c": "2026-12-03T10:00:46.783848+00:00",
+    "4a39676e0fc53cf0": "2026-12-03T10:00:46.783848+00:00"
   },
   "published_stories": [
     {
@@ -15403,7 +15422,39 @@
       "sources": [
         "AzerNews"
       ]
+    },
+    {
+      "published_at": "2026-12-03T10:00:47.453055+00:00",
+      "headline_az": "Havacılıqda böyük böhran: Zərərin 104 milyard dollara çatacağı gözlənilir",
+      "summary_az": "Qlobal aviasiya sektorunda təchizat zəncirindəki problemlər və təyyarə tədarükündə yaşanan çatışmazlıqlar ciddi maliyyə yükü yaratmağa davam edir. Mütəxəssislərin hesablamalarına görə, bu darboğazın hava yolu şirkətlərinə ümumi zərəri 2030-cu ilin sonuna qədər 104 milyard dolları ötə bilər.",
+      "topic_key": "global-aviation-supply-crisis",
+      "sources": [
+        "CNN Türk"
+      ]
     }
   ],
-  "pending_queue": []
+  "pending_queue": [
+    {
+      "headline_az": "Ermənistan Rusiya sərhədçilərini Türkiyə və İran sərhədlərindən çəkir",
+      "summary_az": "İrəvan rəsmiləri Rusiya sərhədçilərinin Türkiyə və İranla sərhədlərdəki xidmətinə son qoymağı planlaşdırır. Prosesin 2029-cu il yanvarın 1-dək tam şəkildə yekunlaşdırılması nəzərdə tutulur.",
+      "category": "Siyasət",
+      "region": "az",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "armenia-withdraws-russian-border-guards",
+      "source_indices": [
+        5
+      ],
+      "sources": [
+        {
+          "name": "AzerNews",
+          "url": "https://www.azernews.az/region/268594.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "https://www.azernews.az/media/2026/12/03/56246724572457.jfif",
+      "queued_at": "2026-12-03T10:00:46.765862+00:00"
+    }
+  ]
 }
