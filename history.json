@@ -9565,7 +9565,29 @@
     "73b427b7859fd610": "2026-12-03T08:15:30.996507+00:00",
     "7988fa1e6594fddc": "2026-12-03T08:15:30.996507+00:00",
     "6449134b31bba1a2": "2026-12-03T08:15:30.996507+00:00",
-    "f6f8123173bea39d": "2026-12-03T08:15:30.996507+00:00"
+    "f6f8123173bea39d": "2026-12-03T08:15:30.996507+00:00",
+    "fb6c088af6e9711c": "2026-12-03T08:30:36.127594+00:00",
+    "2b0b9d57a7be3834": "2026-12-03T08:30:36.127594+00:00",
+    "7aa44fe3989fb27c": "2026-12-03T08:30:36.127594+00:00",
+    "949719642e6d4f6f": "2026-12-03T08:30:36.127594+00:00",
+    "2cf47a9148a30e64": "2026-12-03T08:30:36.127594+00:00",
+    "ddd617f13f7065e4": "2026-12-03T08:30:36.127594+00:00",
+    "ce241b0866b508e7": "2026-12-03T08:30:36.127594+00:00",
+    "94db531c7c51e4ba": "2026-12-03T08:30:36.127594+00:00",
+    "1d78a4d61c1fa760": "2026-12-03T08:30:36.127594+00:00",
+    "9a4dba3561e670dc": "2026-12-03T08:30:36.127594+00:00",
+    "f3473aecfd8f5a3b": "2026-12-03T08:30:36.127594+00:00",
+    "36ba784cefd9667f": "2026-12-03T08:30:36.127594+00:00",
+    "56fe861baa0977a4": "2026-12-03T08:30:36.127594+00:00",
+    "e0055ffba06112ae": "2026-12-03T08:30:36.127594+00:00",
+    "6f37051202626a34": "2026-12-03T08:30:36.127594+00:00",
+    "29c09870bdf4cfa1": "2026-12-03T08:30:36.127594+00:00",
+    "bfa1676ab2edf5c9": "2026-12-03T08:30:36.127594+00:00",
+    "3060cdcb7b89d1cc": "2026-12-03T08:30:36.127594+00:00",
+    "b0234584556e43d1": "2026-12-03T08:30:36.127594+00:00",
+    "9ceef744180dfc22": "2026-12-03T08:30:36.127594+00:00",
+    "6a7c4ca2cf1340a9": "2026-12-03T08:30:36.127594+00:00",
+    "0c11bb7623b1cb26": "2026-12-03T08:30:36.127594+00:00"
   },
   "published_stories": [
     {
@@ -15244,7 +15266,39 @@
       "sources": [
         "Oxu.az"
       ]
+    },
+    {
+      "published_at": "2026-12-03T08:30:37.235588+00:00",
+      "headline_az": "Polşa Avropanın ən böyük quru ordusunu qurmağı hədəfləyir",
+      "summary_az": "Polşa silahlı qüvvələrinin şəxsi heyətini 500 min nəfərə çatdırmağı planlaşdırır. Bu addım ölkənin hərbi genişləndirmə proqramının əsas hissəsini təşkil edir.",
+      "topic_key": "poland-largest-land-army",
+      "sources": [
+        "AzerNews"
+      ]
     }
   ],
-  "pending_queue": []
+  "pending_queue": [
+    {
+      "headline_az": "Türkiyənin ixracatında tarixi rekord: Kasım ayında 24,5 milyard dollar",
+      "summary_az": "Türkiyənin noyabr ayı ixracatı ötən ilin eyni dövrü ilə müqayisədə 9,1% artaraq 24,5 milyard dollara çatıb. Ticarət Naziri Ömer Bolat bu rəqəmin Respublika tarixinin ən yüksək noyabr ayı göstəricisi olduğunu açıqlayıb.",
+      "category": "İqtisadiyyat",
+      "region": "tr",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "turkey-november-export-record",
+      "source_indices": [
+        14
+      ],
+      "sources": [
+        {
+          "name": "CNN Türk",
+          "url": "https://www.cnnturk.com/ekonomi/son-dakika-bakan-bolat-acikladi-ihracatta-cumhuriyet-tarihinin-rekoru-3501081"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-03T08:30:36.110926+00:00"
+    }
+  ]
 }
