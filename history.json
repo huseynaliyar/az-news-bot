@@ -9401,7 +9401,17 @@
     "10469d0762655b43": "2026-12-03T05:30:34.824333+00:00",
     "685742a369b47765": "2026-12-03T05:30:34.824333+00:00",
     "0714081d282c043c": "2026-12-03T05:30:34.824333+00:00",
-    "861ff957da170ca7": "2026-12-03T05:30:34.824333+00:00"
+    "861ff957da170ca7": "2026-12-03T05:30:34.824333+00:00",
+    "9a43a8df55a806c1": "2026-12-03T05:45:28.713579+00:00",
+    "3f7ada0e65e441d3": "2026-12-03T05:45:28.713579+00:00",
+    "32495eebd0571d9e": "2026-12-03T05:45:28.713579+00:00",
+    "f27123c94a963b97": "2026-12-03T05:45:28.713579+00:00",
+    "fcd4fe2d5aef2ef5": "2026-12-03T05:45:28.713579+00:00",
+    "0b0d2debc35449e0": "2026-12-03T05:45:28.713579+00:00",
+    "dfa4df8c25e2ffed": "2026-12-03T05:45:28.713579+00:00",
+    "76d0257b9a4c5f55": "2026-12-03T05:45:28.713579+00:00",
+    "0badf618a116f8e9": "2026-12-03T05:45:28.713579+00:00",
+    "c27e2e92c90b8d93": "2026-12-03T05:45:28.713579+00:00"
   },
   "published_stories": [
     {
@@ -15005,6 +15015,15 @@
       "topic_key": "google-georgia-datacenter-investment",
       "sources": [
         "AzerNews"
+      ]
+    },
+    {
+      "published_at": "2026-12-03T05:45:29.776497+00:00",
+      "headline_az": "Çinli texnologiya nəhəngləri Nvidia-dan imtina edərək yerli çiplərə keçir",
+      "summary_az": "ABŞ-nin tətbiq etdiyi yeni ixrac məhdudiyyətləri fonunda Çin şirkətləri büdcələrini Nvidia məhsulları əvəzinə yerli çip istehsalçılarına yönəldirlər. Bu addım qlobal yarımkeçirici bazarında yeni tarazlıqlar yarada bilər.",
+      "topic_key": "china-tech-shift-local-chips",
+      "sources": [
+        "NTV Dünya"
       ]
     }
   ],
