@@ -9411,7 +9411,20 @@
     "dfa4df8c25e2ffed": "2026-12-03T05:45:28.713579+00:00",
     "76d0257b9a4c5f55": "2026-12-03T05:45:28.713579+00:00",
     "0badf618a116f8e9": "2026-12-03T05:45:28.713579+00:00",
-    "c27e2e92c90b8d93": "2026-12-03T05:45:28.713579+00:00"
+    "c27e2e92c90b8d93": "2026-12-03T05:45:28.713579+00:00",
+    "bd16c536aa3b4bbf": "2026-12-03T06:00:41.150527+00:00",
+    "144d2afd1f21d76d": "2026-12-03T06:00:41.150527+00:00",
+    "13f9613447764cdc": "2026-12-03T06:00:41.150527+00:00",
+    "f582b2ad92ff09e0": "2026-12-03T06:00:41.150527+00:00",
+    "fc8e3d87e9b24bb5": "2026-12-03T06:00:41.150527+00:00",
+    "1c5bfdd28ff2aee6": "2026-12-03T06:00:41.150527+00:00",
+    "f92bbd361b181754": "2026-12-03T06:00:41.150527+00:00",
+    "ba268d8e67e360c0": "2026-12-03T06:00:41.150527+00:00",
+    "2e97041089e6bb20": "2026-12-03T06:00:41.150527+00:00",
+    "c422a63f445a8998": "2026-12-03T06:00:41.150527+00:00",
+    "9b8297beaa3b21ec": "2026-12-03T06:00:41.150527+00:00",
+    "523d6107de7191d3": "2026-12-03T06:00:41.150527+00:00",
+    "2de6c7625d7f0d6f": "2026-12-03T06:00:41.150527+00:00"
   },
   "published_stories": [
     {
@@ -15025,7 +15038,39 @@
       "sources": [
         "NTV Dünya"
       ]
+    },
+    {
+      "published_at": "2026-12-03T06:00:41.870374+00:00",
+      "headline_az": "Oxford alimlərindən günəş enerjisində inqilabi kəşf",
+      "summary_az": "Alimlər günəş işığını güclü şəkildə udan və ənənəvi materiallarla müqayisədə enerji itkisini təxminən 75% azaldan qeyri-adi yarımkeçirici material aşkar ediblər. Bu kəşf gələcəkdə günəş panellərinin səmərəliliyini kəskin şəkildə artra bilər.",
+      "topic_key": "oxford-solar-energy-material",
+      "sources": [
+        "ScienceDaily"
+      ]
     }
   ],
-  "pending_queue": []
+  "pending_queue": [
+    {
+      "headline_az": "Suriya rejimindən İran və Rusiyaya borc şoku",
+      "summary_az": "Suriya tərəfi sabiq rejim dövründən qalan borcları tanımadığını bəyan edərək həm İrana, həm də Rusiyaya sərt rest edib. Bu qərar bölgədəki diplomatik münasibətləri yenidən gərginləşdirə bilər.",
+      "category": "Dünya",
+      "region": "tr",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "syria-rejects-iran-russia-debt",
+      "source_indices": [
+        9
+      ],
+      "sources": [
+        {
+          "name": "Google News TR",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNM004TDZQTUFPdGhsZnBoWDlHS3VyZTVDdEpnSk1RY0g0TDFrdERyNVRoS3NyanlQb294djhRUlAxS3kzdTNNbzZCaXRqMTI1SUM2cDFXSHlJTlNoSlJad1c4dUxtbWtMazM2NVlLVGV2RmxERGNUOEd3RTJIZUdJWFEybFE1V0ZjMmY4R0xIWkJpNUI1TmMwTw?oc=5"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-03T06:00:41.138559+00:00"
+    }
+  ]
 }
