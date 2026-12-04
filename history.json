@@ -10387,7 +10387,21 @@
     "207c729b68988073": "2026-12-04T05:45:27.039714+00:00",
     "097ae82805f004ef": "2026-12-04T05:45:27.039714+00:00",
     "1b83dec7c5c4ad82": "2026-12-04T05:45:27.039714+00:00",
-    "da1b9db2d0ff802d": "2026-12-04T05:45:27.039714+00:00"
+    "da1b9db2d0ff802d": "2026-12-04T05:45:27.039714+00:00",
+    "fdf74d82f3eb41ef": "2026-12-04T06:00:45.521612+00:00",
+    "80d389f96ee5a110": "2026-12-04T06:00:45.521612+00:00",
+    "41f0d1794c86d2e3": "2026-12-04T06:00:45.521612+00:00",
+    "3eef9fd40b9af429": "2026-12-04T06:00:45.521612+00:00",
+    "fcb78230e2b1f389": "2026-12-04T06:00:45.521612+00:00",
+    "6ad847e7af890b1f": "2026-12-04T06:00:45.521612+00:00",
+    "b9e2dc1d4e75fdf7": "2026-12-04T06:00:45.521612+00:00",
+    "2d0b2a57f9f797c9": "2026-12-04T06:00:45.521612+00:00",
+    "58a16bd1ead91278": "2026-12-04T06:00:45.521612+00:00",
+    "aec66b91052ad022": "2026-12-04T06:00:45.521612+00:00",
+    "a768fcf88d6a11c6": "2026-12-04T06:00:45.521612+00:00",
+    "a1fc70bf2de86a45": "2026-12-04T06:00:45.521612+00:00",
+    "7867e3f0c000253a": "2026-12-04T06:00:45.521612+00:00",
+    "39ed4f504261bf58": "2026-12-04T06:00:45.521612+00:00"
   },
   "published_stories": [
     {
@@ -16374,6 +16388,15 @@
       "topic_key": "athens-f35-panic-turkey",
       "sources": [
         "CNN Türk"
+      ]
+    },
+    {
+      "published_at": "2026-12-04T06:00:45.928409+00:00",
+      "headline_az": "İndoneziyada 200 milyard dollardan çox nadir torpaq elementləri tapıldı",
+      "summary_az": "İndoneziya Prezidenti Prabowo Subianto ölkə ərazisində 200 milyard dollar dəyərində yeni nadir torpaq elementləri ehtiyatlarının aşkar edildiyini açıqlayıb. Bu kəşf ölkənin qlobal mədənçilik və yüksək texnologiyalar bazarındakı mövqeyini əhəmiyyətli dərəcədə gücləndirəcək.",
+      "topic_key": "indonesia-rare-earth-reserves",
+      "sources": [
+        "CNBC World"
       ]
     }
   ],
