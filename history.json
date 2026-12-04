@@ -10321,7 +10321,20 @@
     "e0135b0acbe47b9e": "2026-12-04T04:15:36.232105+00:00",
     "94709509cbb150a5": "2026-12-04T04:15:36.232105+00:00",
     "25dcbaeb6cbbc24c": "2026-12-04T04:15:36.232105+00:00",
-    "93fef56c20a157dd": "2026-12-04T04:15:36.232105+00:00"
+    "93fef56c20a157dd": "2026-12-04T04:15:36.232105+00:00",
+    "ab8027f6250dc080": "2026-12-04T04:30:41.815233+00:00",
+    "324b1ccbc3c8f4c6": "2026-12-04T04:30:41.815233+00:00",
+    "9cb01b654ec745bd": "2026-12-04T04:30:41.815233+00:00",
+    "1069cb6d9cfbd377": "2026-12-04T04:30:41.815233+00:00",
+    "fe60445bdebb61c3": "2026-12-04T04:30:41.815233+00:00",
+    "c8be7d445b4ce769": "2026-12-04T04:30:41.815233+00:00",
+    "2830f6e520afac5d": "2026-12-04T04:30:41.815233+00:00",
+    "1bbec811adf42c57": "2026-12-04T04:30:41.815233+00:00",
+    "25f2b8b2c384c8ba": "2026-12-04T04:30:41.815233+00:00",
+    "c898fbbaef292e48": "2026-12-04T04:30:41.815233+00:00",
+    "eecec51205fb75d6": "2026-12-04T04:30:41.815233+00:00",
+    "1f18f893a1fc5211": "2026-12-04T04:30:41.815233+00:00",
+    "f9bc5f60a6400565": "2026-12-04T04:30:41.815233+00:00"
   },
   "published_stories": [
     {
@@ -16255,7 +16268,39 @@
       "sources": [
         "CNBC World"
       ]
+    },
+    {
+      "published_at": "2026-12-04T04:30:42.242950+00:00",
+      "headline_az": "Vatikan rəsmilərindən şok hesabat: Katolik rahibələr təzyiqlə üzləşir",
+      "summary_az": "Vatikanın dərc etdiyi son hesabatda bir çox rahibə və monaxların dini rəhbərləri tərəfindən müxtəlif formalarda sui-istifadəyə və basqılara məruz qaldığı müəyyən edilib. Bu açıqlama kilsə daxilindəki həssas problemləri yenidən gündəmə gətirib.",
+      "topic_key": "vatican-abuse-report",
+      "sources": [
+        "Google News World"
+      ]
     }
   ],
-  "pending_queue": []
+  "pending_queue": [
+    {
+      "headline_az": "Edmundo Qonsales Venesuelaya qayıdır",
+      "summary_az": "Mübahisəli seçkilərdən sonra ölkəsini tərk etməyə məcbur qalan müxalifət lideri Edmundo Qonsales Venesuelaya geri dönüb. O, bir çoxları tərəfindən seçkilərin haqlı qalibi kimi qəbul olunur.",
+      "category": "Dünya",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "edmundo-gonzalez-venezuela",
+      "source_indices": [
+        10
+      ],
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "importance": 8,
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8ec/live/e77bad40-ef8f-11f1-8a42-af75a4c04751.jpg",
+      "queued_at": "2026-12-04T04:30:41.802999+00:00"
+    }
+  ]
 }
