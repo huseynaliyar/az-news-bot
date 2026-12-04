@@ -10871,7 +10871,43 @@
     "e235ac8d7c431dcc": "2026-12-04T16:00:49.443614+00:00",
     "8fc8b26c8879a7f0": "2026-12-04T16:00:49.443614+00:00",
     "7426528431dc27c1": "2026-12-04T16:00:49.443614+00:00",
-    "c5a53f86ec918dbb": "2026-12-04T16:00:49.443614+00:00"
+    "c5a53f86ec918dbb": "2026-12-04T16:00:49.443614+00:00",
+    "addbbfaa1bc3ce01": "2026-12-04T17:00:53.418880+00:00",
+    "70f553754f8ed30b": "2026-12-04T17:00:53.418880+00:00",
+    "72059a5b677b6ecc": "2026-12-04T17:00:53.418880+00:00",
+    "0c821fe02a79eba2": "2026-12-04T17:00:53.418880+00:00",
+    "891bbedd98ec4d9d": "2026-12-04T17:00:53.418880+00:00",
+    "30cd1f5933d6e2af": "2026-12-04T17:00:53.418880+00:00",
+    "941017bb6f1b6c7f": "2026-12-04T17:00:53.418880+00:00",
+    "7edb631ba36e1047": "2026-12-04T17:00:53.418880+00:00",
+    "fac52fbd8116b0a4": "2026-12-04T17:00:53.418880+00:00",
+    "39a8456b1a98a2f3": "2026-12-04T17:00:53.418880+00:00",
+    "199c5d766af6e2a7": "2026-12-04T17:00:53.418880+00:00",
+    "02863edd220be835": "2026-12-04T17:00:53.418880+00:00",
+    "041753dd227f9a8a": "2026-12-04T17:00:53.418880+00:00",
+    "385203d975b706ae": "2026-12-04T17:00:53.418880+00:00",
+    "4947c4276146793d": "2026-12-04T17:00:53.418880+00:00",
+    "076bdcec47b409b1": "2026-12-04T17:00:53.418880+00:00",
+    "c50cb2521da8dea0": "2026-12-04T17:00:53.418880+00:00",
+    "8a3663d65252783d": "2026-12-04T17:00:53.418880+00:00",
+    "90e728557bc8f84f": "2026-12-04T17:00:53.418880+00:00",
+    "f2acb987b47e7fca": "2026-12-04T17:00:53.418880+00:00",
+    "ed084f3675021a0f": "2026-12-04T17:00:53.418880+00:00",
+    "e8633e6f996377c9": "2026-12-04T17:00:53.418880+00:00",
+    "93665d6b400002fd": "2026-12-04T17:00:53.418880+00:00",
+    "eefdee0dbc5b95d0": "2026-12-04T17:00:53.418880+00:00",
+    "1925e14194108463": "2026-12-04T17:00:53.418880+00:00",
+    "6a0ea9cfd45db308": "2026-12-04T17:00:53.418880+00:00",
+    "e761b21a68a2de52": "2026-12-04T17:00:53.418880+00:00",
+    "df1f0f0a0313ed42": "2026-12-04T17:00:53.418880+00:00",
+    "36614df40f46eac2": "2026-12-04T17:00:53.418880+00:00",
+    "84f492a7eaa44355": "2026-12-04T17:00:53.418880+00:00",
+    "5dcc75fab8e173f3": "2026-12-04T17:00:53.418880+00:00",
+    "548028604e4a2dbe": "2026-12-04T17:00:53.418880+00:00",
+    "342b3a1fca16b2e2": "2026-12-04T17:00:53.418880+00:00",
+    "1ba4563b52aa2899": "2026-12-04T17:00:53.418880+00:00",
+    "93b61eefa8ef6d59": "2026-12-04T17:00:53.418880+00:00",
+    "891c8cf8f83a02d9": "2026-12-04T17:00:53.418880+00:00"
   },
   "published_stories": [
     {
@@ -16962,31 +16998,18 @@
         "TRT Haber",
         "CNN Türk"
       ]
+    },
+    {
+      "published_at": "2026-12-04T17:01:49.869791+00:00",
+      "headline_az": "Bayraktar TB3 aviasiya tarixində yeni rekorda imza atdı",
+      "summary_az": "Dünya aviasiya tarixində ilklərə imza atan yerli SİHA Bayraktar TB3 ilk uçuşundan bu yana ümumilikdə 3 min 275 sorti icra edərək 10 min uçuş saatini geridə qoydu. PUA yüksək performansıyla diqqət çəkməyə davam edir.",
+      "topic_key": "bayraktar-tb3-10000-flight-hours",
+      "sources": [
+        "TRT Haber"
+      ]
     }
   ],
   "pending_queue": [
-    {
-      "headline_az": "Bayraktar TB3 aviasiya tarixində yeni rekorda imza atdı",
-      "summary_az": "Dünya aviasiya tarixində ilklərə imza atan yerli SİHA Bayraktar TB3 ilk uçuşundan bu yana ümumilikdə 3 min 275 sorti icra edərək 10 min uçuş saatini geridə qoydu. PUA yüksək performansıyla diqqət çəkməyə davam edir.",
-      "category": "Texnologiya",
-      "region": "tr",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "bayraktar-tb3-10000-flight-hours",
-      "source_indices": [
-        16
-      ],
-      "sources": [
-        {
-          "name": "TRT Haber",
-          "url": "https://www.trthaber.com/haber/savunma/bayraktar-tb3-10-bin-ucus-saatini-geride-birakti-965474.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-04T15:00:57.508916+00:00"
-    },
     {
       "headline_az": "Aİ-dən Ukraynaya milyardlıq hərbi dəstək və Almaniyadan yeni raketlər",
       "summary_az": "Avropa Birliyi Ukraynanın təcili ehtiyaclarını qarşılamaq üçün 1,79 milyard avro əlavə maliyyə ayırıb. Eyni zamanda Almaniya müdafiə naziri ölkəsinin Kiyevə əlavə IRIS-T raketləri tədarük edəcəyini açıqlayıb.",
@@ -17035,29 +17058,6 @@
       "importance": 8,
       "image_url": "",
       "queued_at": "2026-12-04T10:00:52.243091+00:00"
-    },
-    {
-      "headline_az": "Türk dövlətləri rəqəmsal ticarət və iqtisadi əməkdaşlığı genişləndirir",
-      "summary_az": "Bakıda keçirilən Türk Dövlətləri Təşkilatının iqtisadiyyat nazirlərinin 15-ci iclasında regional inteqrasiyanın gücləndirilməsi müzakirə olunub. Tərəflər rəqəmsal iqtisadiyyat, investisiya və ticarət əlaqələrinin dərinləşdirilməsi istiqamətində mühüm addımlar atırlar.",
-      "category": "İqtisadiyyat",
-      "region": "az",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "turkic-states-economy-ministers-meeting",
-      "source_indices": [
-        14,
-        19
-      ],
-      "sources": [
-        {
-          "name": "AzerNews",
-          "url": "https://www.azernews.az/business/268643.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "https://www.azernews.az/media/2026/12/04/w_1617963689162320028751_1200x630.webp",
-      "queued_at": "2026-12-04T09:00:44.813909+00:00"
     }
   ]
 }
