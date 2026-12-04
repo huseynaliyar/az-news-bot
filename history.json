@@ -10358,7 +10358,11 @@
     "cc58fc1fc4fa19c8": "2026-12-04T05:00:38.393123+00:00",
     "e723b22fe5752f7b": "2026-12-04T05:00:38.393123+00:00",
     "6f4af2deddceef77": "2026-12-04T05:00:38.393123+00:00",
-    "e92014cef246db70": "2026-12-04T05:00:38.393123+00:00"
+    "e92014cef246db70": "2026-12-04T05:00:38.393123+00:00",
+    "bbb544e23ede5303": "2026-12-04T05:15:45.469479+00:00",
+    "f18d297d3b955f79": "2026-12-04T05:15:45.469479+00:00",
+    "c474103ee4c5f029": "2026-12-04T05:15:45.469479+00:00",
+    "7a172bd6eb061e80": "2026-12-04T05:15:45.469479+00:00"
   },
   "published_stories": [
     {
@@ -16319,31 +16323,18 @@
       "sources": [
         "TRT Haber"
       ]
+    },
+    {
+      "published_at": "2026-12-04T05:15:46.025559+00:00",
+      "headline_az": "Nobel Sülh Mükafatı komitəsinin rəhbəri vəzifəsindən kənarlaşdırılır",
+      "summary_az": "Norveçin hakim partiyası Nobel Sülh Mükafatı Komitəsinin sədri ilə bağlı nadir addım ataraq ona ikinci dördiillik səlahiyyət müddəti verməmək qərarına gəlib. Qlobal miqyasda rezonans doğuran bu qərar beynəlxalq KİV-lərin diqqət mərkəzindədir.",
+      "topic_key": "nobel-peace-prize-committee-chair",
+      "sources": [
+        "Google News World"
+      ]
     }
   ],
   "pending_queue": [
-    {
-      "headline_az": "Nobel Sülh Mükafatı komitəsinin rəhbəri vəzifəsindən kənarlaşdırılır",
-      "summary_az": "Norveçin hakim partiyası Nobel Sülh Mükafatı Komitəsinin sədri ilə bağlı nadir addım ataraq ona ikinci dördiillik səlahiyyət müddəti verməmək qərarına gəlib. Qlobal miqyasda rezonans doğuran bu qərar beynəlxalq KİV-lərin diqqət mərkəzindədir.",
-      "category": "Dünya",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "nobel-peace-prize-committee-chair",
-      "source_indices": [
-        12
-      ],
-      "sources": [
-        {
-          "name": "Google News World",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNS29WRExubVBVb3UwU1B4NTBBdU1aWk1hQjZHWkhzeDdNMnlaME5YYlkwOFliLXlpYXpZbWZ3b0tHQjNURGg1REhuajdlY0JtaDNVUWloV1VGS0Y0SUotbkc3OWJRcmdqczF2Y0k4LVBlellBN190dlhFVWVuNU50V09zMUtZZG0xRENGSWJkazRZU3drenZlOVBn?oc=5"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-04T05:00:38.376226+00:00"
-    },
     {
       "headline_az": "Süni intellekt dövründə kütləvi izləmə təhlükəsi artır",
       "summary_az": "Mütəxəssislərin apardığı son araşdırmalar göstərir ki, süni intellekt alətləri cəmiyyətin izlənilməsini və profilləşdirilməsini asanlaşdırır. Bu texnologiyalar şəxsi həyatın toxunulmazlığına ciddi təhdid yaradır.",
