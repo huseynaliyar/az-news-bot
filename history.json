@@ -10362,7 +10362,18 @@
     "bbb544e23ede5303": "2026-12-04T05:15:45.469479+00:00",
     "f18d297d3b955f79": "2026-12-04T05:15:45.469479+00:00",
     "c474103ee4c5f029": "2026-12-04T05:15:45.469479+00:00",
-    "7a172bd6eb061e80": "2026-12-04T05:15:45.469479+00:00"
+    "7a172bd6eb061e80": "2026-12-04T05:15:45.469479+00:00",
+    "714a3d44c1a459c0": "2026-12-04T05:30:40.008463+00:00",
+    "ecdd7d98b911aa27": "2026-12-04T05:30:40.008463+00:00",
+    "a23f02c669441c64": "2026-12-04T05:30:40.008463+00:00",
+    "fef88ada4d480316": "2026-12-04T05:30:40.008463+00:00",
+    "97b1a7f3b6ddb7ba": "2026-12-04T05:30:40.008463+00:00",
+    "e33badbfda1953ae": "2026-12-04T05:30:40.008463+00:00",
+    "7ab85fa22f44b0bb": "2026-12-04T05:30:40.008463+00:00",
+    "434d6c7b46662900": "2026-12-04T05:30:40.008463+00:00",
+    "ea21fe3041fcce40": "2026-12-04T05:30:40.008463+00:00",
+    "70b947973f4f5c9a": "2026-12-04T05:30:40.008463+00:00",
+    "cfce46c4e2119d69": "2026-12-04T05:30:40.008463+00:00"
   },
   "published_stories": [
     {
@@ -16332,31 +16343,18 @@
       "sources": [
         "Google News World"
       ]
+    },
+    {
+      "published_at": "2026-12-04T05:30:40.640988+00:00",
+      "headline_az": "Süni intellekt dövründə kütləvi izləmə təhlükəsi artır",
+      "summary_az": "Mütəxəssislərin apardığı son araşdırmalar göstərir ki, süni intellekt alətləri cəmiyyətin izlənilməsini və profilləşdirilməsini asanlaşdırır. Bu texnologiyalar şəxsi həyatın toxunulmazlığına ciddi təhdid yaradır.",
+      "topic_key": "ai-mass-surveillance-study",
+      "sources": [
+        "Al Jazeera"
+      ]
     }
   ],
   "pending_queue": [
-    {
-      "headline_az": "Süni intellekt dövründə kütləvi izləmə təhlükəsi artır",
-      "summary_az": "Mütəxəssislərin apardığı son araşdırmalar göstərir ki, süni intellekt alətləri cəmiyyətin izlənilməsini və profilləşdirilməsini asanlaşdırır. Bu texnologiyalar şəxsi həyatın toxunulmazlığına ciddi təhdid yaradır.",
-      "category": "Texnologiya",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "ai-mass-surveillance-study",
-      "source_indices": [
-        8
-      ],
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/economy/2026/12/4/ai-enables-mass-surveillance-and-profiling-of-the-public-study-warns?traffic_source=rss"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-04T04:45:36.061744+00:00"
-    },
     {
       "headline_az": "Edmundo Qonsales Venesuelaya qayıdır",
       "summary_az": "Mübahisəli seçkilərdən sonra ölkəsini tərk etməyə məcbur qalan müxalifət lideri Edmundo Qonsales Venesuelaya geri dönüb. O, bir çoxları tərəfindən seçkilərin haqlı qalibi kimi qəbul olunur.",
