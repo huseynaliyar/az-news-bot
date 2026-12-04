@@ -10334,7 +10334,17 @@
     "c898fbbaef292e48": "2026-12-04T04:30:41.815233+00:00",
     "eecec51205fb75d6": "2026-12-04T04:30:41.815233+00:00",
     "1f18f893a1fc5211": "2026-12-04T04:30:41.815233+00:00",
-    "f9bc5f60a6400565": "2026-12-04T04:30:41.815233+00:00"
+    "f9bc5f60a6400565": "2026-12-04T04:30:41.815233+00:00",
+    "31f86384b14adb3c": "2026-12-04T04:45:36.072761+00:00",
+    "4323d036abc53606": "2026-12-04T04:45:36.072761+00:00",
+    "add813d09308c19b": "2026-12-04T04:45:36.072761+00:00",
+    "131e5ad8ddf3b77b": "2026-12-04T04:45:36.072761+00:00",
+    "092d72caeb6ad6ac": "2026-12-04T04:45:36.072761+00:00",
+    "2dab2013b8c928e4": "2026-12-04T04:45:36.072761+00:00",
+    "de7e712612b8a101": "2026-12-04T04:45:36.072761+00:00",
+    "c5d260915a648773": "2026-12-04T04:45:36.072761+00:00",
+    "2cce3ffa05be2149": "2026-12-04T04:45:36.072761+00:00",
+    "1c805864f6617e15": "2026-12-04T04:45:36.072761+00:00"
   },
   "published_stories": [
     {
@@ -16277,9 +16287,40 @@
       "sources": [
         "Google News World"
       ]
+    },
+    {
+      "published_at": "2026-12-04T04:45:37.322863+00:00",
+      "headline_az": "Guatemala meşələrində Maya tarixinə işıq salan yeni kəşf",
+      "summary_az": "",
+      "topic_key": "maya-ancient-tombs-guatemala",
+      "sources": [
+        "TRT Haber"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Süni intellekt dövründə kütləvi izləmə təhlükəsi artır",
+      "summary_az": "Mütəxəssislərin apardığı son araşdırmalar göstərir ki, süni intellekt alətləri cəmiyyətin izlənilməsini və profilləşdirilməsini asanlaşdırır. Bu texnologiyalar şəxsi həyatın toxunulmazlığına ciddi təhdid yaradır.",
+      "category": "Texnologiya",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "ai-mass-surveillance-study",
+      "source_indices": [
+        8
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/4/ai-enables-mass-surveillance-and-profiling-of-the-public-study-warns?traffic_source=rss"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-04T04:45:36.061744+00:00"
+    },
     {
       "headline_az": "Edmundo Qonsales Venesuelaya qayıdır",
       "summary_az": "Mübahisəli seçkilərdən sonra ölkəsini tərk etməyə məcbur qalan müxalifət lideri Edmundo Qonsales Venesuelaya geri dönüb. O, bir çoxları tərəfindən seçkilərin haqlı qalibi kimi qəbul olunur.",
