@@ -16453,30 +16453,16 @@
       "sources": [
         "TRT Haber"
       ]
-    }
-  ],
-  "pending_queue": [
+    },
     {
+      "published_at": "2026-12-04T08:00:49.211819+00:00",
       "headline_az": "Edmundo Qonsales Venesuelaya qayıdır",
       "summary_az": "Mübahisəli seçkilərdən sonra ölkəsini tərk etməyə məcbur qalan müxalifət lideri Edmundo Qonsales Venesuelaya geri dönüb. O, bir çoxları tərəfindən seçkilərin haqlı qalibi kimi qəbul olunur.",
-      "category": "Dünya",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
       "topic_key": "edmundo-gonzalez-venezuela",
-      "source_indices": [
-        10
-      ],
       "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "importance": 8,
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8ec/live/e77bad40-ef8f-11f1-8a42-af75a4c04751.jpg",
-      "queued_at": "2026-12-04T04:30:41.802999+00:00"
+        "BBC World"
+      ]
     }
-  ]
+  ],
+  "pending_queue": []
 }
