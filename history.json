@@ -11565,7 +11565,30 @@
     "14967ab3f278fb43": "2026-12-05T18:00:37.754743+00:00",
     "2371d76326e93da9": "2026-12-05T18:00:37.754743+00:00",
     "e060dedd94efa9d2": "2026-12-05T18:00:37.754743+00:00",
-    "4d95ed27dbfac4db": "2026-12-05T18:00:37.754743+00:00"
+    "4d95ed27dbfac4db": "2026-12-05T18:00:37.754743+00:00",
+    "c49950be91c406eb": "2026-12-05T19:00:41.774764+00:00",
+    "71f69657a25f36dc": "2026-12-05T19:00:41.774764+00:00",
+    "b540a8fb4e6538df": "2026-12-05T19:00:41.774764+00:00",
+    "f424af23d81a6c20": "2026-12-05T19:00:41.774764+00:00",
+    "9c69b4e693377bc4": "2026-12-05T19:00:41.774764+00:00",
+    "2bfb2bfa964c872a": "2026-12-05T19:00:41.774764+00:00",
+    "859855d6e9845887": "2026-12-05T19:00:41.774764+00:00",
+    "389e50d12be79aa2": "2026-12-05T19:00:41.774764+00:00",
+    "30987a37ebefc4b8": "2026-12-05T19:00:41.774764+00:00",
+    "584dadba7ae207f1": "2026-12-05T19:00:41.774764+00:00",
+    "9fe0d6c249315b6f": "2026-12-05T19:00:41.774764+00:00",
+    "df7b3c7157719a2b": "2026-12-05T19:00:41.774764+00:00",
+    "478cb518a1984644": "2026-12-05T19:00:41.774764+00:00",
+    "81668b9f6e528c1b": "2026-12-05T19:00:41.774764+00:00",
+    "3bfb895dc237dfc1": "2026-12-05T19:00:41.774764+00:00",
+    "aa3a0a7e0398e205": "2026-12-05T19:00:41.774764+00:00",
+    "a1e7cc3022b4973a": "2026-12-05T19:00:41.774764+00:00",
+    "24e823d74953441c": "2026-12-05T19:00:41.774764+00:00",
+    "e497eafb2f6d1c61": "2026-12-05T19:00:41.774764+00:00",
+    "aca18c82d4e59638": "2026-12-05T19:00:41.774764+00:00",
+    "e6055bc6552ceaed": "2026-12-05T19:00:41.774764+00:00",
+    "bb72bc5bd2deb94e": "2026-12-05T19:00:41.774764+00:00",
+    "a1f1ba25014fd4f5": "2026-12-05T19:00:41.774764+00:00"
   },
   "published_stories": [
     {
@@ -17827,9 +17850,67 @@
         "CNN Türk",
         "Google News TR"
       ]
+    },
+    {
+      "published_at": "2026-12-05T19:00:42.853485+00:00",
+      "headline_az": "Süni intellekt nəhənglərindən təhlükəsizlik xəbərdarlığı: Şifreleme sistemlərində zafiyyət tapıldı",
+      "summary_az": "ABŞ-nin süni intellekt liderləri olan OpenAI və Anthropic hələ bazara çıxarılmamış modellərini test edərkən internetin təhlükəsizlik sütunlarını təşkil edən şifreleme sistemlərində kritik boşluqlar aşkar etdiklərini açıqlayıblar. Bu vəziyyət kibertəhlükəsizlik mütəxəssislərini hərəkətə keçirib.",
+      "topic_key": "openai-anthropic-encryption-vulnerability",
+      "sources": [
+        "CNN Türk"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Pakistanın mis və qızıl mədənində qanlı basqın: Xarici vətəndaşlar girov götürüldü",
+      "summary_az": "Pakistanda Kanada şirkəti tərəfindən idarə olunan mis və qızıl mədəninə silahlı şəxslər hücum çəkib. Hücum nəticəsində aralarında xarici işçilərin də olduğu 5-dən çox şəxs həlak olub, terrorçular bir neçə nəfəri girov götürüblər.",
+      "category": "Dünya",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "pakistan-mine-gunmen-attack-hostages",
+      "source_indices": [
+        20
+      ],
+      "sources": [
+        {
+          "name": "Google News World",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxON0JyVUM4RG9YMHVYWHg1TzhsT2swQ013XzBpRUdLT0ZVUzRRTFU4a3pXTzM5dVhiM3BGTDFNUGo5WnlmbFVTeWhxQVA5UkNDZTJ6Yk1OeWlXS1JXc0dnOURLT2hhSU9qdXZiMWk3c1M5YnIwUVk1VFl4UWcyaTlYSnI4U011YkluYzFFSVlYcl9MYUh2V3I2SmktNl9DSEkzejZBRUdZbHhfTzFLdzJnTVY0N3RZRXdfaUE?oc=5"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-05T19:00:41.760265+00:00"
+    },
+    {
+      "headline_az": "Hizbullah Livanda siyasi hərəkat yaratdığını elan etdi",
+      "summary_az": "Livan boyunca günlərlə davam edən kütləvi etirazlardan sonra Hizbullah öz mövcudluğunu qorumaq üçün rəsmi siyasi hərəkat başlatdığını açıqlayıb. Bu addım ölkədəki siyasi gərginliyi və hökumətlə qarşıdurmanı yeni mərhələyə daşıyır.",
+      "category": "Siyasət",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "hezbollah-political-movement-lebanon",
+      "source_indices": [
+        19,
+        21
+      ],
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Google News World",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOHJwWkJuYWtobTdaMXF1TldCdERTZHRRN2dwcVZBNzJ3ZU5CdW9vNjNpc2FDNGU2VG9iRkd5dmlkdDNFb0xMbGJudXJpVVdCc2luSW1NLU1Hdm41WGJCTWZUOGU2cXNLS2NKTmFpTW5tV2hDam56bFNDSVFQSnRIZ0lDVzFPVTFXOEdnbkZyeEJpa2Q1?oc=5"
+        }
+      ],
+      "importance": 8,
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/464a/live/ddbe78a0-f0cf-11f1-a094-5fdc692f3e33.jpg",
+      "queued_at": "2026-12-05T19:00:41.760265+00:00"
+    },
     {
       "headline_az": "Çində dəhşətli tunel yanğını: Onlarla insan həyatını itirdi",
       "summary_az": "Çində avtomobil tunelində baş verən yük maşını yanğını nəticəsində 26 nəfər həlak olub. Hadisə son illərdə ölkədə baş verən ən ölümcül tunel qəzalarından biri kimi qeydə alınıb.",
@@ -17895,50 +17976,6 @@
       "importance": 8,
       "image_url": "https://www.azernews.az/media/2026/12/05/17964704722211831402_1200x630.jpg",
       "queued_at": "2026-12-05T13:00:38.996483+00:00"
-    },
-    {
-      "headline_az": "Bakının simasını dəyişəcək 591 milyon dollarlıq layihədə yeni tarix",
-      "summary_az": "Dünya Bankı Azərbaycanda həyata keçiriləcək irimiqyaslı \"Yaşamaq üçün əlverişli Bakı\" (\"Livable Baku\") layihəsinin təsdiqlənmə tarixini dəyişib. Paytaxtın infrastrukturunu və ekoloji mühitini yaxşılaşdırmağa hədəflənən layihə yaxın vaxtlarda müzakirə olunacaq.",
-      "category": "İqtisadiyyat",
-      "region": "az",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "livable-baku-world-bank-project",
-      "source_indices": [
-        4
-      ],
-      "sources": [
-        {
-          "name": "Oxu.az",
-          "url": "https://oxu.az/iqtisadiyyat/bakinin-simasini-deyisecek-591-milyon-dollarliq-layihe-yeni-tarix"
-        }
-      ],
-      "importance": 8,
-      "image_url": "https://images.oxu.az/2026/12/05/OdnQPGalWrNnyyq9ULmE2zIcYnJkLfiBTbMiL5cp:640.png",
-      "queued_at": "2026-12-05T10:00:40.395692+00:00"
-    },
-    {
-      "headline_az": "Çindən növbəti kibercəhd: CIA və FBI şəbəkələrinə sızıldığı iddia edilir",
-      "summary_az": "Çinlə əlaqəli hackerlərin süni intellekt alətlərindən istifadə edərək ABŞ Mərkəzi Kəşfiyyat İdarəsi (CIA) və Federal Təhqiqat Bürosunun (FBI) istifadə etdiyi şəbəkələrə sızdığı irəli sürülür. Vaşinqton hadisə ilə bağlı təhlükəsizlik tədbirlərini gücləndirib.",
-      "category": "Texnologiya",
-      "region": "world",
-      "verified": false,
-      "verification_note": "Tək mənbə / Yoxlanılmalıdır",
-      "is_update": false,
-      "topic_key": "china-hackers-us-intelligence-networks",
-      "source_indices": [
-        16
-      ],
-      "sources": [
-        {
-          "name": "TRT Haber",
-          "url": "https://www.trthaber.com/haber/dunya/cin-baglantili-hackerlarin-yapay-zeka-kullanarak-bazi-abd-kurumlarina-sizmis-olabilecegi-iddiasi-965531.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-05T10:00:40.395692+00:00"
     }
   ]
 }
