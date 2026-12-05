@@ -11364,7 +11364,45 @@
     "29eb986efc6ca2cf": "2026-12-05T12:00:41.776076+00:00",
     "fa9e9d1d15c9ec53": "2026-12-05T12:00:41.776076+00:00",
     "82b479a8cc7d6ee2": "2026-12-05T12:00:41.776076+00:00",
-    "24a13af66a7f6001": "2026-12-05T12:00:41.776076+00:00"
+    "24a13af66a7f6001": "2026-12-05T12:00:41.776076+00:00",
+    "859b649fa7a566ca": "2026-12-05T13:00:39.007832+00:00",
+    "40016b38f2e81674": "2026-12-05T13:00:39.007832+00:00",
+    "63be037eb6bc48b8": "2026-12-05T13:00:39.007832+00:00",
+    "41b43dd73f10070f": "2026-12-05T13:00:39.007832+00:00",
+    "840c9386d46fe7e8": "2026-12-05T13:00:39.007832+00:00",
+    "8d798c6644d5f51d": "2026-12-05T13:00:39.007832+00:00",
+    "6c0c676dab4feed9": "2026-12-05T13:00:39.007832+00:00",
+    "2057092baa30da5a": "2026-12-05T13:00:39.007832+00:00",
+    "bf2d259774c05cca": "2026-12-05T13:00:39.007832+00:00",
+    "bb098af54b89d594": "2026-12-05T13:00:39.007832+00:00",
+    "41eb22bd0a6c5595": "2026-12-05T13:00:39.007832+00:00",
+    "6a98900ee5169f27": "2026-12-05T13:00:39.007832+00:00",
+    "8fb0e56918953468": "2026-12-05T13:00:39.007832+00:00",
+    "41c236ed5875600d": "2026-12-05T13:00:39.007832+00:00",
+    "b207a82d06c8f7ed": "2026-12-05T13:00:39.007832+00:00",
+    "c7f889425995ad38": "2026-12-05T13:00:39.007832+00:00",
+    "0f32c36b0bb329e2": "2026-12-05T13:00:39.007832+00:00",
+    "3c07b0790874fb85": "2026-12-05T13:00:39.007832+00:00",
+    "5007068993c809ab": "2026-12-05T13:00:39.007832+00:00",
+    "bf1b567c2a4e60c6": "2026-12-05T13:00:39.007832+00:00",
+    "d448172974605f69": "2026-12-05T13:00:39.007832+00:00",
+    "322abb51d0cef738": "2026-12-05T13:00:39.007832+00:00",
+    "87192534f91c7272": "2026-12-05T13:00:39.007832+00:00",
+    "e1f76b2ca87eff85": "2026-12-05T13:00:39.007832+00:00",
+    "d6f4890f98358eef": "2026-12-05T13:00:39.007832+00:00",
+    "00040fbf3a4d1ae8": "2026-12-05T13:00:39.007832+00:00",
+    "fda64fe28f973465": "2026-12-05T13:00:39.007832+00:00",
+    "9833f36f897c1180": "2026-12-05T13:00:39.007832+00:00",
+    "6095fd197b821c29": "2026-12-05T13:00:39.007832+00:00",
+    "1e40bf57abd229b1": "2026-12-05T13:00:39.007832+00:00",
+    "a170f99b549c7f63": "2026-12-05T13:00:39.007832+00:00",
+    "3aa9a1eb3e91a2f4": "2026-12-05T13:00:39.007832+00:00",
+    "1eb0a40ad1547f3c": "2026-12-05T13:00:39.007832+00:00",
+    "a4054efe65b5cfda": "2026-12-05T13:00:39.007832+00:00",
+    "a537067b32aaeca8": "2026-12-05T13:00:39.007832+00:00",
+    "d54ce874c3653586": "2026-12-05T13:00:39.007832+00:00",
+    "6fcfe14b18237bfd": "2026-12-05T13:00:39.007832+00:00",
+    "4793d4465241a779": "2026-12-05T13:00:39.007832+00:00"
   },
   "published_stories": [
     {
@@ -17568,9 +17606,41 @@
       "sources": [
         "NTV Dünya"
       ]
+    },
+    {
+      "published_at": "2026-12-05T13:00:39.826919+00:00",
+      "headline_az": "Bakıdan Tehrana sərt cavab: Fikrələr təhrif olunub",
+      "summary_az": "Azərbaycan tərəfi İran mediasının və rəsmilərinin Prezident İlham Əliyevin Ağ Evdə səsləndirdiyi fikirləri təhrif etməsini qətiyyətlə rədd edib. Xarici İşlər Nazirliyi İran XİN sözçüsünün açıqlamalarının tamamilə yersiz və əsassız olduğunu bəyan edib.",
+      "topic_key": "azerbaijan-rejects-iranian-spokesperson-remarks",
+      "sources": [
+        "Oxu.az",
+        "AzerNews"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Skype-ın həmtəsisçisindən şok xəbərdarlıq: Süni intellekt bəşəriyyəti məhv edə bilər",
+      "summary_az": "Milyarder investor və \"Anthropic\"in əsas dəstəkçilərindən olan Jaan Tallinn süni intellektin tənzimlənməsi ilə bağlı təcili tədbirlər görülməzsə, yaxın illərdə bəşəriyyətin varoluş təhlükəsi ilə üzləşə biləcəyini açıqlayıb.",
+      "category": "Texnologiya",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "skype-founder-ai-existential-threat",
+      "source_indices": [
+        5
+      ],
+      "sources": [
+        {
+          "name": "AzerNews",
+          "url": "https://www.azernews.az/region/268730.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "https://www.azernews.az/media/2026/12/05/17964704722211831402_1200x630.jpg",
+      "queued_at": "2026-12-05T13:00:38.996483+00:00"
+    },
     {
       "headline_az": "Bakının simasını dəyişəcək 591 milyon dollarlıq layihədə yeni tarix",
       "summary_az": "Dünya Bankı Azərbaycanda həyata keçiriləcək irimiqyaslı \"Yaşamaq üçün əlverişli Bakı\" (\"Livable Baku\") layihəsinin təsdiqlənmə tarixini dəyişib. Paytaxtın infrastrukturunu və ekoloji mühitini yaxşılaşdırmağa hədəflənən layihə yaxın vaxtlarda müzakirə olunacaq.",
