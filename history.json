@@ -11113,7 +11113,32 @@
     "5dfc01102302858f": "2026-12-05T05:00:42.505030+00:00",
     "da9a53414718db7d": "2026-12-05T05:00:42.505030+00:00",
     "f7b098b5b1cc32fd": "2026-12-05T05:00:42.505030+00:00",
-    "5ad92865b19bd896": "2026-12-05T05:00:42.505030+00:00"
+    "5ad92865b19bd896": "2026-12-05T05:00:42.505030+00:00",
+    "e94b714122f27a71": "2026-12-05T06:00:52.371153+00:00",
+    "57cede0966cea54d": "2026-12-05T06:00:52.371153+00:00",
+    "e4a8d85d534812fe": "2026-12-05T06:00:52.371153+00:00",
+    "ee60a3fb876efe68": "2026-12-05T06:00:52.371153+00:00",
+    "68e2c56ea14c15f7": "2026-12-05T06:00:52.371153+00:00",
+    "57a8ed3422bdfe7c": "2026-12-05T06:00:52.371153+00:00",
+    "e72c1b2c719fd846": "2026-12-05T06:00:52.371153+00:00",
+    "a480f558abb8d539": "2026-12-05T06:00:52.371153+00:00",
+    "fccd966390d0c497": "2026-12-05T06:00:52.371153+00:00",
+    "2c7e36f8c617d41f": "2026-12-05T06:00:52.371153+00:00",
+    "1d99fff746baeac7": "2026-12-05T06:00:52.371153+00:00",
+    "3ced5888dd265a65": "2026-12-05T06:00:52.371153+00:00",
+    "76028266f93f9b6e": "2026-12-05T06:00:52.371153+00:00",
+    "44249a653af185f1": "2026-12-05T06:00:52.371153+00:00",
+    "ca7fb9b3f823f30c": "2026-12-05T06:00:52.371153+00:00",
+    "6c51420195a141f5": "2026-12-05T06:00:52.371153+00:00",
+    "ebc00aceae0d168b": "2026-12-05T06:00:52.371153+00:00",
+    "01ea507cb1524659": "2026-12-05T06:00:52.371153+00:00",
+    "6c40a9eb45e6faea": "2026-12-05T06:00:52.371153+00:00",
+    "bfdb02c04794e9c2": "2026-12-05T06:00:52.371153+00:00",
+    "796a49dbbd704344": "2026-12-05T06:00:52.371153+00:00",
+    "1e8c40fd83659f39": "2026-12-05T06:00:52.371153+00:00",
+    "11e87ac1b360f3d4": "2026-12-05T06:00:52.371153+00:00",
+    "000e700d8be49238": "2026-12-05T06:00:52.371153+00:00",
+    "30577f4bc6b4fb85": "2026-12-05T06:00:52.371153+00:00"
   },
   "published_stories": [
     {
@@ -17250,9 +17275,43 @@
       "sources": [
         "Google News AZ"
       ]
+    },
+    {
+      "published_at": "2026-12-05T06:00:53.283446+00:00",
+      "headline_az": "Hörmüz boğazı yaxınlığında ABŞ qırıcısı qəzaya uğradı",
+      "summary_az": "ABŞ Hərbi Hava Qüvvələrinə məxsus F-16 qırıcı təyyarəsi Hörmüz boğazı yaxınlığında qəzaya uğrayıb. Xoşbəxtlikdən, pilot vaxtında katapult edərək sağ qurtulub və vəziyyəti yaxşıdır.",
+      "topic_key": "us-f16-crash-strait-of-hormuz",
+      "sources": [
+        "Oxu.az",
+        "AzerNews",
+        "Google News AZ",
+        "BBC World"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "İngiltərədə fövqəladə xəbərdarlıq: Əhaliyə 3 günlük ehtiyat toplamaq tapşirıldı",
+      "summary_az": "Böyük Britaniya hökuməti kiberhücumlar, xarici təhdidlər və ekstremal hava şəraiti riskinə qarşı vətəndaşlara çağırış edib. Hər kəsdən ən azı üç günlük qida və su ehtiyatı saxlamaq tələb olunur.",
+      "category": "Dünya",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "uk-emergency-preparedness-warning",
+      "source_indices": [
+        13
+      ],
+      "sources": [
+        {
+          "name": "CNN Türk",
+          "url": "https://www.cnnturk.com/video/dunya/ingilterede-alarm-veren-cagri-halktan-uc-gunluk-hazirlik-istendi-3502011"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-05T06:00:52.362600+00:00"
+    },
     {
       "headline_az": "Pakistanın qızıl mədənində silahlı basqın: Xarici vətəndaşlar girov götürüldü",
       "summary_az": "Pakistan ərazisində yerləşən \"Barrick\" qızıl və mis mədəni silahlı şəxslərin hücumuna məruz qalıb. Hücum nəticəsində aralarında avstraliyalıların da olduğu xarici mədən işçiləri girov götürülüblər.",
