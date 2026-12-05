@@ -11402,7 +11402,47 @@
     "a537067b32aaeca8": "2026-12-05T13:00:39.007832+00:00",
     "d54ce874c3653586": "2026-12-05T13:00:39.007832+00:00",
     "6fcfe14b18237bfd": "2026-12-05T13:00:39.007832+00:00",
-    "4793d4465241a779": "2026-12-05T13:00:39.007832+00:00"
+    "4793d4465241a779": "2026-12-05T13:00:39.007832+00:00",
+    "25d74e858abaf64e": "2026-12-05T14:00:39.764433+00:00",
+    "66cfc6514a8d23a5": "2026-12-05T14:00:39.764433+00:00",
+    "e06721c6b252d5dd": "2026-12-05T14:00:39.764433+00:00",
+    "8e18a3c7aef73737": "2026-12-05T14:00:39.764433+00:00",
+    "f3149ba465d8ee1c": "2026-12-05T14:00:39.764433+00:00",
+    "73af928ee0663094": "2026-12-05T14:00:39.764433+00:00",
+    "c52c16a065961d5c": "2026-12-05T14:00:39.764433+00:00",
+    "8f1159226b6d0bef": "2026-12-05T14:00:39.764433+00:00",
+    "aabc35d466b6730d": "2026-12-05T14:00:39.764433+00:00",
+    "2d782c042b313d54": "2026-12-05T14:00:39.764433+00:00",
+    "38a0a8b91e234e4a": "2026-12-05T14:00:39.764433+00:00",
+    "60f4db0cc9d2a2a8": "2026-12-05T14:00:39.764433+00:00",
+    "c86d13abf7f302a2": "2026-12-05T14:00:39.764433+00:00",
+    "16e69b101efb8ca3": "2026-12-05T14:00:39.764433+00:00",
+    "abc26d6cdda2392f": "2026-12-05T14:00:39.764433+00:00",
+    "aa76084a5cfce6d6": "2026-12-05T14:00:39.764433+00:00",
+    "49141194fe15d643": "2026-12-05T14:00:39.764433+00:00",
+    "aece7fc7e4e34fa5": "2026-12-05T14:00:39.764433+00:00",
+    "26667a592c0cc7a5": "2026-12-05T14:00:39.764433+00:00",
+    "b1ad948e5a187ce6": "2026-12-05T14:00:39.764433+00:00",
+    "6589da96c5fc6c57": "2026-12-05T14:00:39.764433+00:00",
+    "8f51608c152d202b": "2026-12-05T14:00:39.764433+00:00",
+    "bdeef9ef26316080": "2026-12-05T14:00:39.764433+00:00",
+    "11a6948931b800b4": "2026-12-05T14:00:39.764433+00:00",
+    "6984b22cf3e2a314": "2026-12-05T14:00:39.764433+00:00",
+    "b4999765af571192": "2026-12-05T14:00:39.764433+00:00",
+    "656b2761ce4f82eb": "2026-12-05T14:00:39.764433+00:00",
+    "94d79f1986ee5d97": "2026-12-05T14:00:39.764433+00:00",
+    "055365b27d93f180": "2026-12-05T14:00:39.764433+00:00",
+    "81a806230f3e7302": "2026-12-05T14:00:39.764433+00:00",
+    "a3d6d7401963f117": "2026-12-05T14:00:39.764433+00:00",
+    "ba9ef35f71b11b9c": "2026-12-05T14:00:39.764433+00:00",
+    "292e054c974a544c": "2026-12-05T14:00:39.764433+00:00",
+    "2aa977ac90d6251d": "2026-12-05T14:00:39.764433+00:00",
+    "b42f28c430613c5e": "2026-12-05T14:00:39.764433+00:00",
+    "5dea3d8994e16372": "2026-12-05T14:00:39.764433+00:00",
+    "772d156aab6073ed": "2026-12-05T14:00:39.764433+00:00",
+    "f84f442e2ce1f48e": "2026-12-05T14:00:39.764433+00:00",
+    "77814c7cc235f572": "2026-12-05T14:00:39.764433+00:00",
+    "ab8a254676ed8ef5": "2026-12-05T14:00:39.764433+00:00"
   },
   "published_stories": [
     {
@@ -17616,9 +17656,62 @@
         "Oxu.az",
         "AzerNews"
       ]
+    },
+    {
+      "published_at": "2026-12-05T14:00:44.164048+00:00",
+      "headline_az": "BP və XRG-dən Babək yatağı addımı: İngiltərədə yeni şirkətlər təsis edildi",
+      "summary_az": "Azərbaycanın zəngin Babək qaz yatağı ilə əlaqəli üç yeni şirkət Böyük Britaniyanın rəsmi korporativ reyestrində qeydiyyata alınıb. Bu addım yatağın işlənməsi istiqamətində növbəti mühüm addım kimi qiymətləndirilir.",
+      "topic_key": "bp-xrg-babek-gas-field",
+      "sources": [
+        "AzerNews"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Dünya Bankından yoxsul ölkələr üçün nəhəng 100 milyard dollarlıq paket",
+      "summary_az": "Dünya Bankı ən yoxsul ölkələrə dəstək məqsədilə həyata keçiriləcək növbəti üç illik maliyyələşmə proqramında 100 milyard dollarlıq rekord həddə çatmağı hədəfləyir. Vəsait qlobal miqyasda iqtisadi dayanıqlığın artırılmasına yönəldiləcək.",
+      "category": "İqtisadiyyat",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "world-bank-poorest-countries-fund",
+      "source_indices": [
+        14
+      ],
+      "sources": [
+        {
+          "name": "NTV Dünya",
+          "url": "https://www.ntv.com.tr/dunya/dunya-bankasi-en-yoksul-ulkeler-icin-100-milyar-dolarlik-kaynak-ayiracak-1754103"
+        }
+      ],
+      "importance": 8,
+      "image_url": "https://images.ntv.com.tr/images/5CGGB6HYVNPMNKBIQP6JCPBISU-460994.jpg",
+      "queued_at": "2026-12-05T14:00:39.755005+00:00"
+    },
+    {
+      "headline_az": "Baykardan təsirli sınaq: K2 Kamikaze İHA yeni konsepti sahədə sınaqdan keçirdi",
+      "summary_az": "Türkiyənin texnologiya nəhəngi Baykar tərəfindən hazırlanan K2 Kamikaze İHA AZAK E6 mühimmatı ilə həyata keçirdiyi uğurlu sınaqla kamikaze istifadəsində yeni dövr açdı. Yeni nəsil sistemlərin sahədəki effektivliyi bir daha nümayiş etdirildi.",
+      "category": "Texnologiya",
+      "region": "tr",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "baykar-k2-kamikaze-ihia-test",
+      "source_indices": [
+        11
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/gundem/k2-kamikaze-iha-kamikaze-kullanimina-yeni-bir-boyut-katti-965555.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-05T14:00:39.755005+00:00"
+    },
     {
       "headline_az": "Skype-ın həmtəsisçisindən şok xəbərdarlıq: Süni intellekt bəşəriyyəti məhv edə bilər",
       "summary_az": "Milyarder investor və \"Anthropic\"in əsas dəstəkçilərindən olan Jaan Tallinn süni intellektin tənzimlənməsi ilə bağlı təcili tədbirlər görülməzsə, yaxın illərdə bəşəriyyətin varoluş təhlükəsi ilə üzləşə biləcəyini açıqlayıb.",
@@ -17706,28 +17799,6 @@
       "importance": 8,
       "image_url": "",
       "queued_at": "2026-12-05T06:00:52.362600+00:00"
-    },
-    {
-      "headline_az": "Pakistanın qızıl mədənində silahlı basqın: Xarici vətəndaşlar girov götürüldü",
-      "summary_az": "Pakistan ərazisində yerləşən \"Barrick\" qızıl və mis mədəni silahlı şəxslərin hücumuna məruz qalıb. Hücum nəticəsində aralarında avstraliyalıların da olduğu xarici mədən işçiləri girov götürülüblər.",
-      "category": "Dünya",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "pakistan-mine-attack-hostages",
-      "source_indices": [
-        17
-      ],
-      "sources": [
-        {
-          "name": "Google News World",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVWhiWXlnV1RSUGppTkFRSDEteUdMeGJhWkhSaHlqWUwwSE5pdGtFeUdlM3E5X0tnVkE4alpGMTBCWG1qZEFfRW9sMGxHUlZqU2E2Ty1pdW1NdFNVbnc3elc3NE53cTNoQzdDM29sdndfMy1OcEV3QnZJUXJXeVVRWDl6Mlk3YVplM1BXbkFVWkFHZVRvZEJwdEtQWlNSRWlyYjBXS25IRHl0dW1WVmdoWHZ6SUZJbW5Vd3I2WQ?oc=5"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-05T05:00:42.495544+00:00"
     }
   ]
 }
