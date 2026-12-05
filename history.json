@@ -11538,7 +11538,34 @@
     "56730ccaa4d9718f": "2026-12-05T17:00:42.731505+00:00",
     "6006ed602d69be6e": "2026-12-05T17:00:42.731505+00:00",
     "79579d81efeecfa5": "2026-12-05T17:00:42.731505+00:00",
-    "8fb17cd24512f8ec": "2026-12-05T17:00:42.731505+00:00"
+    "8fb17cd24512f8ec": "2026-12-05T17:00:42.731505+00:00",
+    "4c08d1fd413d39e7": "2026-12-05T18:00:37.754743+00:00",
+    "082feb2418ed9665": "2026-12-05T18:00:37.754743+00:00",
+    "3ea1ef615ed52eae": "2026-12-05T18:00:37.754743+00:00",
+    "61dbdc83afebb811": "2026-12-05T18:00:37.754743+00:00",
+    "074a772df4d9f71e": "2026-12-05T18:00:37.754743+00:00",
+    "2d240ceb6fe2c049": "2026-12-05T18:00:37.754743+00:00",
+    "a6acc56075fc334e": "2026-12-05T18:00:37.754743+00:00",
+    "8dea7f3db828244a": "2026-12-05T18:00:37.754743+00:00",
+    "c7949e58962d11f0": "2026-12-05T18:00:37.754743+00:00",
+    "8ffd8fc69dadaf40": "2026-12-05T18:00:37.754743+00:00",
+    "466e0fc6188280ba": "2026-12-05T18:00:37.754743+00:00",
+    "b9c59234c2116bd1": "2026-12-05T18:00:37.754743+00:00",
+    "f57ca06dcc4aae8c": "2026-12-05T18:00:37.754743+00:00",
+    "2b3495be23d1afa1": "2026-12-05T18:00:37.754743+00:00",
+    "44ac385fb0b7f063": "2026-12-05T18:00:37.754743+00:00",
+    "cab8b8b9346b449e": "2026-12-05T18:00:37.754743+00:00",
+    "22325182f316d18c": "2026-12-05T18:00:37.754743+00:00",
+    "0c33a28cc0e7c605": "2026-12-05T18:00:37.754743+00:00",
+    "13719b3e7e9d4a72": "2026-12-05T18:00:37.754743+00:00",
+    "94634e28de07dd39": "2026-12-05T18:00:37.754743+00:00",
+    "1827e6d08375032a": "2026-12-05T18:00:37.754743+00:00",
+    "8e33af754395540a": "2026-12-05T18:00:37.754743+00:00",
+    "0dab9562c340b1fa": "2026-12-05T18:00:37.754743+00:00",
+    "14967ab3f278fb43": "2026-12-05T18:00:37.754743+00:00",
+    "2371d76326e93da9": "2026-12-05T18:00:37.754743+00:00",
+    "e060dedd94efa9d2": "2026-12-05T18:00:37.754743+00:00",
+    "4d95ed27dbfac4db": "2026-12-05T18:00:37.754743+00:00"
   },
   "published_stories": [
     {
@@ -17790,9 +17817,41 @@
         "Oxu.az",
         "AzerNews"
       ]
+    },
+    {
+      "published_at": "2026-12-05T18:00:38.404964+00:00",
+      "headline_az": "Hürmüz boğazında gərginlik: İran ABŞ-nin F-16 qırıcı təyyarəsi ilə bağlı iddia irəli sürdü",
+      "summary_az": "Hürmüz boğazı yaxınlığında baş verən F-16 qəzasından sonra İran tərəfindən diqqətçəkən açıqlama gəlib. İran Devrim Muhafızları Ordusu qırıcının başqa bir ABŞ savaş uçağından atılan füzeylə vurulduğunu iddia edib.",
+      "topic_key": "us-f16-crash-strait-of-hormuz",
+      "sources": [
+        "CNN Türk",
+        "Google News TR"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Çində dəhşətli tunel yanğını: Onlarla insan həyatını itirdi",
+      "summary_az": "Çində avtomobil tunelində baş verən yük maşını yanğını nəticəsində 26 nəfər həlak olub. Hadisə son illərdə ölkədə baş verən ən ölümcül tunel qəzalarından biri kimi qeydə alınıb.",
+      "category": "Dünya",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "china-road-tunnel-fire",
+      "source_indices": [
+        22
+      ],
+      "sources": [
+        {
+          "name": "Google News World",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1zVEpXVEZOVWhONzhEQ1AtR0E4WENUTkxaZElSUG9zUnF5b3JjZFR5dVM0ZzVKUzE2Y0RKUkdKZm9uSnFoNnd0UXM1Y0hMVGY3dlJKcVRoZ2d0d1ZWeEhjRlR6UExsZVplSjVwOWx3RQ?oc=5"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-05T18:00:37.745061+00:00"
+    },
     {
       "headline_az": "Baykardan təsirli sınaq: K2 Kamikaze İHA yeni konsepti sahədə sınaqdan keçirdi",
       "summary_az": "Türkiyənin texnologiya nəhəngi Baykar tərəfindən hazırlanan K2 Kamikaze İHA AZAK E6 mühimmatı ilə həyata keçirdiyi uğurlu sınaqla kamikaze istifadəsində yeni dövr açdı. Yeni nəsil sistemlərin sahədəki effektivliyi bir daha nümayiş etdirildi.",
