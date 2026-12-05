@@ -11324,7 +11324,47 @@
     "58be5436bc24419b": "2026-12-05T11:00:48.748265+00:00",
     "d834cf8cc498fa17": "2026-12-05T11:00:48.748265+00:00",
     "fa5c4e64aed2e81a": "2026-12-05T11:00:48.748265+00:00",
-    "693dffb5038fbb09": "2026-12-05T11:00:48.748265+00:00"
+    "693dffb5038fbb09": "2026-12-05T11:00:48.748265+00:00",
+    "c540bcfbaa447ddf": "2026-12-05T12:00:41.776076+00:00",
+    "2d850085585dfca8": "2026-12-05T12:00:41.776076+00:00",
+    "a03da92269b636c0": "2026-12-05T12:00:41.776076+00:00",
+    "665529bbf787e611": "2026-12-05T12:00:41.776076+00:00",
+    "12474776b9788c0a": "2026-12-05T12:00:41.776076+00:00",
+    "7815919f861fcc47": "2026-12-05T12:00:41.776076+00:00",
+    "b5e8d12630c6ac05": "2026-12-05T12:00:41.776076+00:00",
+    "30d2353584cc7206": "2026-12-05T12:00:41.776076+00:00",
+    "c80cbd6e305f8a3a": "2026-12-05T12:00:41.776076+00:00",
+    "75f9fb48f6fac94f": "2026-12-05T12:00:41.776076+00:00",
+    "8f44edf89d6b0148": "2026-12-05T12:00:41.776076+00:00",
+    "0dd83b7b7d3d37be": "2026-12-05T12:00:41.776076+00:00",
+    "9d21bc85887daa37": "2026-12-05T12:00:41.776076+00:00",
+    "89d7f2cb58aaa7d7": "2026-12-05T12:00:41.776076+00:00",
+    "56bd9a8147b66bff": "2026-12-05T12:00:41.776076+00:00",
+    "a14e15b6ff854c43": "2026-12-05T12:00:41.776076+00:00",
+    "1b0fcb74ea78674f": "2026-12-05T12:00:41.776076+00:00",
+    "31aafdd99073d0da": "2026-12-05T12:00:41.776076+00:00",
+    "786e6e9da5723ac3": "2026-12-05T12:00:41.776076+00:00",
+    "1c52f8ae7e9b1111": "2026-12-05T12:00:41.776076+00:00",
+    "227b8c64981551dc": "2026-12-05T12:00:41.776076+00:00",
+    "ef44bf457c5b197c": "2026-12-05T12:00:41.776076+00:00",
+    "ad8599213b9bc8d6": "2026-12-05T12:00:41.776076+00:00",
+    "0262242ac3001159": "2026-12-05T12:00:41.776076+00:00",
+    "b2efff80d4c43f4b": "2026-12-05T12:00:41.776076+00:00",
+    "61f7b29b962567c0": "2026-12-05T12:00:41.776076+00:00",
+    "1573247ddf9e9872": "2026-12-05T12:00:41.776076+00:00",
+    "75b5563df675c2bf": "2026-12-05T12:00:41.776076+00:00",
+    "23e0726beeac7f75": "2026-12-05T12:00:41.776076+00:00",
+    "d467c08e96bd0818": "2026-12-05T12:00:41.776076+00:00",
+    "d6aa11a9a247bda7": "2026-12-05T12:00:41.776076+00:00",
+    "46f34d72664962a4": "2026-12-05T12:00:41.776076+00:00",
+    "4148ddd94ea90e07": "2026-12-05T12:00:41.776076+00:00",
+    "8b3b391cdecb6fd1": "2026-12-05T12:00:41.776076+00:00",
+    "85eb0feb213bab4f": "2026-12-05T12:00:41.776076+00:00",
+    "1b74ec296743ec08": "2026-12-05T12:00:41.776076+00:00",
+    "29eb986efc6ca2cf": "2026-12-05T12:00:41.776076+00:00",
+    "fa9e9d1d15c9ec53": "2026-12-05T12:00:41.776076+00:00",
+    "82b479a8cc7d6ee2": "2026-12-05T12:00:41.776076+00:00",
+    "24a13af66a7f6001": "2026-12-05T12:00:41.776076+00:00"
   },
   "published_stories": [
     {
@@ -17519,6 +17559,15 @@
       "sources": [
         "TRT Haber"
       ]
+    },
+    {
+      "published_at": "2026-12-05T12:00:42.868388+00:00",
+      "headline_az": "Binance-dən süni intellekt təhlükələrinə qarşı 10 milyon dollarlıq addım",
+      "summary_az": "Dünyanın nəhəng kriptovalyuta birjası Binance süni intellekt sahəsindəki sürətli irəliləyişlərin şifrələmə sistemlərinə yarada biləcəyi potensial təhdidlərin qarşısını almaq üçün 10 milyon dollar dəyərində xüsusi proqram başladıb. Təşəbbüs rəqəmsal təhlükəsizliyin gücləndirilməsini hədəfləyir.",
+      "topic_key": "binance-ai-security-program",
+      "sources": [
+        "NTV Dünya"
+      ]
     }
   ],
   "pending_queue": [
@@ -17609,28 +17658,6 @@
       "importance": 8,
       "image_url": "",
       "queued_at": "2026-12-05T05:00:42.495544+00:00"
-    },
-    {
-      "headline_az": "Tramp açıqladı: \"Dünyanın ən güclü silahı mikroçiplərdir\"",
-      "summary_az": "ABŞ Prezidenti Donald Tramp çıxışı zamanı kompüter mikroçiplərini müasir dövrün ən güclü silahı adlandırıb. O, texnoloji üstünlüyün qlobal siyasətdəki roluna diqqət çəkib.",
-      "category": "Texnologiya",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "trump-microchips-powerful-weapon",
-      "source_indices": [
-        5
-      ],
-      "sources": [
-        {
-          "name": "Oxu.az",
-          "url": "https://oxu.az/dunya/tramp-dunyanin-en-guclu-silahinin-adini-aciqladi-video"
-        }
-      ],
-      "importance": 8,
-      "image_url": "https://images.oxu.az/2026/12/04/qXMTPsg0F6TFrOya1zzS7p0dlq5oGOylPTZ33HA5:640.jpg",
-      "queued_at": "2026-12-05T04:00:38.163529+00:00"
     }
   ]
 }
