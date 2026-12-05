@@ -11442,7 +11442,37 @@
     "772d156aab6073ed": "2026-12-05T14:00:39.764433+00:00",
     "f84f442e2ce1f48e": "2026-12-05T14:00:39.764433+00:00",
     "77814c7cc235f572": "2026-12-05T14:00:39.764433+00:00",
-    "ab8a254676ed8ef5": "2026-12-05T14:00:39.764433+00:00"
+    "ab8a254676ed8ef5": "2026-12-05T14:00:39.764433+00:00",
+    "718a45d683ad6434": "2026-12-05T15:00:42.748007+00:00",
+    "19a81a3b542ee0ce": "2026-12-05T15:00:42.748007+00:00",
+    "f03e34576b4fdb07": "2026-12-05T15:00:42.748007+00:00",
+    "fc178d16c24494e4": "2026-12-05T15:00:42.748007+00:00",
+    "4888e052d93dd041": "2026-12-05T15:00:42.748007+00:00",
+    "5ada2ddf2ab263ef": "2026-12-05T15:00:42.748007+00:00",
+    "1ac741e82994ca76": "2026-12-05T15:00:42.748007+00:00",
+    "e90bbf7c5a97d873": "2026-12-05T15:00:42.748007+00:00",
+    "d68455913a96b96f": "2026-12-05T15:00:42.748007+00:00",
+    "d9578bc58aa9e0e0": "2026-12-05T15:00:42.748007+00:00",
+    "335c88fafdebace8": "2026-12-05T15:00:42.748007+00:00",
+    "3e4dfda8e7ca4eb1": "2026-12-05T15:00:42.748007+00:00",
+    "cd010023d9723585": "2026-12-05T15:00:42.748007+00:00",
+    "3b4ff6a3484fc85b": "2026-12-05T15:00:42.748007+00:00",
+    "19705b775919051d": "2026-12-05T15:00:42.748007+00:00",
+    "43354396ca29fd96": "2026-12-05T15:00:42.748007+00:00",
+    "de909d50d1dc4ab7": "2026-12-05T15:00:42.748007+00:00",
+    "e76dd0d323d33682": "2026-12-05T15:00:42.748007+00:00",
+    "e40cf20f251f90f4": "2026-12-05T15:00:42.748007+00:00",
+    "0e7925b1ef65cadd": "2026-12-05T15:00:42.748007+00:00",
+    "351be02523e0fe42": "2026-12-05T15:00:42.748007+00:00",
+    "2b1e09fd367385b4": "2026-12-05T15:00:42.748007+00:00",
+    "3484b91324a253e7": "2026-12-05T15:00:42.748007+00:00",
+    "4f3b88cd3864cfcb": "2026-12-05T15:00:42.748007+00:00",
+    "51e925431c9e45c6": "2026-12-05T15:00:42.748007+00:00",
+    "fa49c14a06aa8746": "2026-12-05T15:00:42.748007+00:00",
+    "9f4c5b3a363371b3": "2026-12-05T15:00:42.748007+00:00",
+    "3175a0e8935ca673": "2026-12-05T15:00:42.748007+00:00",
+    "005d5a42baa5ed24": "2026-12-05T15:00:42.748007+00:00",
+    "881fff0f8efbb388": "2026-12-05T15:00:42.748007+00:00"
   },
   "published_stories": [
     {
@@ -17665,31 +17695,18 @@
       "sources": [
         "AzerNews"
       ]
+    },
+    {
+      "published_at": "2026-12-05T15:00:44.117806+00:00",
+      "headline_az": "Dünya Bankından yoxsul ölkələr üçün nəhəng 100 milyard dollarlıq paket",
+      "summary_az": "Dünya Bankı ən yoxsul ölkələrə dəstək məqsədilə həyata keçiriləcək növbəti üç illik maliyyələşmə proqramında 100 milyard dollarlıq rekord həddə çatmağı hədəfləyir. Vəsait qlobal miqyasda iqtisadi dayanıqlığın artırılmasına yönəldiləcək.",
+      "topic_key": "world-bank-poorest-countries-fund",
+      "sources": [
+        "NTV Dünya"
+      ]
     }
   ],
   "pending_queue": [
-    {
-      "headline_az": "Dünya Bankından yoxsul ölkələr üçün nəhəng 100 milyard dollarlıq paket",
-      "summary_az": "Dünya Bankı ən yoxsul ölkələrə dəstək məqsədilə həyata keçiriləcək növbəti üç illik maliyyələşmə proqramında 100 milyard dollarlıq rekord həddə çatmağı hədəfləyir. Vəsait qlobal miqyasda iqtisadi dayanıqlığın artırılmasına yönəldiləcək.",
-      "category": "İqtisadiyyat",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "world-bank-poorest-countries-fund",
-      "source_indices": [
-        14
-      ],
-      "sources": [
-        {
-          "name": "NTV Dünya",
-          "url": "https://www.ntv.com.tr/dunya/dunya-bankasi-en-yoksul-ulkeler-icin-100-milyar-dolarlik-kaynak-ayiracak-1754103"
-        }
-      ],
-      "importance": 8,
-      "image_url": "https://images.ntv.com.tr/images/5CGGB6HYVNPMNKBIQP6JCPBISU-460994.jpg",
-      "queued_at": "2026-12-05T14:00:39.755005+00:00"
-    },
     {
       "headline_az": "Baykardan təsirli sınaq: K2 Kamikaze İHA yeni konsepti sahədə sınaqdan keçirdi",
       "summary_az": "Türkiyənin texnologiya nəhəngi Baykar tərəfindən hazırlanan K2 Kamikaze İHA AZAK E6 mühimmatı ilə həyata keçirdiyi uğurlu sınaqla kamikaze istifadəsində yeni dövr açdı. Yeni nəsil sistemlərin sahədəki effektivliyi bir daha nümayiş etdirildi.",
@@ -17777,28 +17794,6 @@
       "importance": 8,
       "image_url": "",
       "queued_at": "2026-12-05T10:00:40.395692+00:00"
-    },
-    {
-      "headline_az": "İngiltərədə fövqəladə xəbərdarlıq: Əhaliyə 3 günlük ehtiyat toplamaq tapşirıldı",
-      "summary_az": "Böyük Britaniya hökuməti kiberhücumlar, xarici təhdidlər və ekstremal hava şəraiti riskinə qarşı vətəndaşlara çağırış edib. Hər kəsdən ən azı üç günlük qida və su ehtiyatı saxlamaq tələb olunur.",
-      "category": "Dünya",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "uk-emergency-preparedness-warning",
-      "source_indices": [
-        13
-      ],
-      "sources": [
-        {
-          "name": "CNN Türk",
-          "url": "https://www.cnnturk.com/video/dunya/ingilterede-alarm-veren-cagri-halktan-uc-gunluk-hazirlik-istendi-3502011"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-05T06:00:52.362600+00:00"
     }
   ]
 }
