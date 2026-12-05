@@ -11252,7 +11252,44 @@
     "89e273b55dc1d72d": "2026-12-05T09:00:39.137106+00:00",
     "53e0cd95fb18a186": "2026-12-05T09:00:39.137106+00:00",
     "74557ae34119b7c3": "2026-12-05T09:00:39.137106+00:00",
-    "c697e9f7f03de7ff": "2026-12-05T09:00:39.137106+00:00"
+    "c697e9f7f03de7ff": "2026-12-05T09:00:39.137106+00:00",
+    "ce1921e7e599c1a6": "2026-12-05T10:00:40.413785+00:00",
+    "3be1f5f11f938fe0": "2026-12-05T10:00:40.413785+00:00",
+    "4a483d8736a73ec7": "2026-12-05T10:00:40.413785+00:00",
+    "8f4e454226e9bf7e": "2026-12-05T10:00:40.413785+00:00",
+    "74bc3346a74fa324": "2026-12-05T10:00:40.413785+00:00",
+    "1fb59a54b124f878": "2026-12-05T10:00:40.413785+00:00",
+    "98da7b236538ca97": "2026-12-05T10:00:40.413785+00:00",
+    "7bb54394a16e8c42": "2026-12-05T10:00:40.413785+00:00",
+    "db7478ae5fd8d124": "2026-12-05T10:00:40.413785+00:00",
+    "783f6b0894c6b14f": "2026-12-05T10:00:40.413785+00:00",
+    "e5a66b584122e3f8": "2026-12-05T10:00:40.413785+00:00",
+    "8dac05a7f1e3b8b6": "2026-12-05T10:00:40.413785+00:00",
+    "f27fd3945cf6b9d5": "2026-12-05T10:00:40.413785+00:00",
+    "1c1c9cc868a9d1ae": "2026-12-05T10:00:40.413785+00:00",
+    "f8f3647941338739": "2026-12-05T10:00:40.413785+00:00",
+    "e0f3c968903ca805": "2026-12-05T10:00:40.413785+00:00",
+    "27a9c0b19a3e5a64": "2026-12-05T10:00:40.413785+00:00",
+    "d714eed76a3efc08": "2026-12-05T10:00:40.413785+00:00",
+    "48165785accf9811": "2026-12-05T10:00:40.413785+00:00",
+    "2e819229d4879f92": "2026-12-05T10:00:40.413785+00:00",
+    "6dbc5d4520ba7516": "2026-12-05T10:00:40.413785+00:00",
+    "b9c79c2ef7d108a4": "2026-12-05T10:00:40.413785+00:00",
+    "01f8ae3f8439d3ac": "2026-12-05T10:00:40.413785+00:00",
+    "d26b4886a9db5ee2": "2026-12-05T10:00:40.413785+00:00",
+    "6e51ad5ef132f3f8": "2026-12-05T10:00:40.413785+00:00",
+    "38a367bace8f3a0d": "2026-12-05T10:00:40.413785+00:00",
+    "5f38d0dc926375c7": "2026-12-05T10:00:40.413785+00:00",
+    "1b75866be99bcee6": "2026-12-05T10:00:40.413785+00:00",
+    "ae9e782d05c2b330": "2026-12-05T10:00:40.413785+00:00",
+    "3ca56ee92fcfa29d": "2026-12-05T10:00:40.413785+00:00",
+    "94c4461a7666af6f": "2026-12-05T10:00:40.413785+00:00",
+    "4e520d83c2898f50": "2026-12-05T10:00:40.413785+00:00",
+    "29736c0cc5db0efa": "2026-12-05T10:00:40.413785+00:00",
+    "f0a7745034d912d2": "2026-12-05T10:00:40.413785+00:00",
+    "07cc9f408c22cfad": "2026-12-05T10:00:40.413785+00:00",
+    "4408ea9a04558da2": "2026-12-05T10:00:40.413785+00:00",
+    "9e7dc840ad8d186e": "2026-12-05T10:00:40.413785+00:00"
   },
   "published_stories": [
     {
@@ -17429,9 +17466,62 @@
         "AzerNews",
         "NTV Dünya"
       ]
+    },
+    {
+      "published_at": "2026-12-05T10:00:41.454277+00:00",
+      "headline_az": "Qlobal bazarlarda şok: Kriptovalyuta birjalarından 3.9 milyard dollar silindi",
+      "summary_az": "Bitkoinin rəhbərlik etdiyi kəskin ucuzlaşma dalğası fonunda qlobal kriptovalyuta birjalarında 530 mindən çox treyderin mövqeyi məcburi şəkildə ləğv edilib. Son 24 saat ərzində bazardan silinən vəsaitin ümumi dəyəri 3.92 milyard dollara çatıb.",
+      "topic_key": "crypto-market-mass-liquidations-december",
+      "sources": [
+        "AzerNews"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Bakının simasını dəyişəcək 591 milyon dollarlıq layihədə yeni tarix",
+      "summary_az": "Dünya Bankı Azərbaycanda həyata keçiriləcək irimiqyaslı \"Yaşamaq üçün əlverişli Bakı\" (\"Livable Baku\") layihəsinin təsdiqlənmə tarixini dəyişib. Paytaxtın infrastrukturunu və ekoloji mühitini yaxşılaşdırmağa hədəflənən layihə yaxın vaxtlarda müzakirə olunacaq.",
+      "category": "İqtisadiyyat",
+      "region": "az",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "livable-baku-world-bank-project",
+      "source_indices": [
+        4
+      ],
+      "sources": [
+        {
+          "name": "Oxu.az",
+          "url": "https://oxu.az/iqtisadiyyat/bakinin-simasini-deyisecek-591-milyon-dollarliq-layihe-yeni-tarix"
+        }
+      ],
+      "importance": 8,
+      "image_url": "https://images.oxu.az/2026/12/05/OdnQPGalWrNnyyq9ULmE2zIcYnJkLfiBTbMiL5cp:640.png",
+      "queued_at": "2026-12-05T10:00:40.395692+00:00"
+    },
+    {
+      "headline_az": "Çindən növbəti kibercəhd: CIA və FBI şəbəkələrinə sızıldığı iddia edilir",
+      "summary_az": "Çinlə əlaqəli hackerlərin süni intellekt alətlərindən istifadə edərək ABŞ Mərkəzi Kəşfiyyat İdarəsi (CIA) və Federal Təhqiqat Bürosunun (FBI) istifadə etdiyi şəbəkələrə sızdığı irəli sürülür. Vaşinqton hadisə ilə bağlı təhlükəsizlik tədbirlərini gücləndirib.",
+      "category": "Texnologiya",
+      "region": "world",
+      "verified": false,
+      "verification_note": "Tək mənbə / Yoxlanılmalıdır",
+      "is_update": false,
+      "topic_key": "china-hackers-us-intelligence-networks",
+      "source_indices": [
+        16
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/dunya/cin-baglantili-hackerlarin-yapay-zeka-kullanarak-bazi-abd-kurumlarina-sizmis-olabilecegi-iddiasi-965531.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-05T10:00:40.395692+00:00"
+    },
     {
       "headline_az": "İngiltərədə fövqəladə xəbərdarlıq: Əhaliyə 3 günlük ehtiyat toplamaq tapşirıldı",
       "summary_az": "Böyük Britaniya hökuməti kiberhücumlar, xarici təhdidlər və ekstremal hava şəraiti riskinə qarşı vətəndaşlara çağırış edib. Hər kəsdən ən azı üç günlük qida və su ehtiyatı saxlamaq tələb olunur.",
