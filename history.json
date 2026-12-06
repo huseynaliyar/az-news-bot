@@ -12117,7 +12117,49 @@
     "53b8fcb99dabebb3": "2026-12-06T18:00:40.265375+00:00",
     "8d48883410829fe8": "2026-12-06T18:00:40.265375+00:00",
     "e1b226ceba425f04": "2026-12-06T18:00:40.265375+00:00",
-    "bce88c8f927e6255": "2026-12-06T18:00:40.265375+00:00"
+    "bce88c8f927e6255": "2026-12-06T18:00:40.265375+00:00",
+    "8e331efaa2cd25ab": "2026-12-06T19:00:41.472882+00:00",
+    "62ad2a690bc11c54": "2026-12-06T19:00:41.472882+00:00",
+    "ce048df61fd235a7": "2026-12-06T19:00:41.472882+00:00",
+    "375c84dfdb98d57b": "2026-12-06T19:00:41.472882+00:00",
+    "8b6267c3b1d7dff8": "2026-12-06T19:00:41.472882+00:00",
+    "fd015f33725b40ca": "2026-12-06T19:00:41.472882+00:00",
+    "0250414c39ee6ef3": "2026-12-06T19:00:41.472882+00:00",
+    "2a6ff5bf09561d94": "2026-12-06T19:00:41.472882+00:00",
+    "aeef5543bd154031": "2026-12-06T19:00:41.472882+00:00",
+    "2d6644234f8656c2": "2026-12-06T19:00:41.472882+00:00",
+    "9a2605fd3f26a5cd": "2026-12-06T19:00:41.472882+00:00",
+    "179e1e85c1c0569b": "2026-12-06T19:00:41.472882+00:00",
+    "729ef5e6811cee23": "2026-12-06T19:00:41.472882+00:00",
+    "32e90222ed8ae548": "2026-12-06T19:00:41.472882+00:00",
+    "0ae877f65d2c5dc3": "2026-12-06T19:00:41.472882+00:00",
+    "9828b125fd959424": "2026-12-06T19:00:41.472882+00:00",
+    "a050588536548460": "2026-12-06T19:00:41.472882+00:00",
+    "16e5725809b4bdb5": "2026-12-06T19:00:41.472882+00:00",
+    "81a182ea22f67c8b": "2026-12-06T19:00:41.472882+00:00",
+    "9e24b891af697151": "2026-12-06T19:00:41.472882+00:00",
+    "2c92a63086b5b320": "2026-12-06T19:00:41.472882+00:00",
+    "0140be94276da0c0": "2026-12-06T19:00:41.472882+00:00",
+    "a43920d0702ed267": "2026-12-06T19:00:41.472882+00:00",
+    "9b2281991c6a530b": "2026-12-06T19:00:41.472882+00:00",
+    "dea7ebea201b4f0c": "2026-12-06T19:00:41.472882+00:00",
+    "3b5c6b92e3598a73": "2026-12-06T19:00:41.472882+00:00",
+    "2d2acf9a5a09d9c3": "2026-12-06T19:00:41.472882+00:00",
+    "0de2e2e2c3f89bb1": "2026-12-06T19:00:41.472882+00:00",
+    "2136db60a6577d21": "2026-12-06T19:00:41.472882+00:00",
+    "160f63cf4c5d99bf": "2026-12-06T19:00:41.472882+00:00",
+    "a4810f2e19057d3b": "2026-12-06T19:00:41.472882+00:00",
+    "bc160cc63ed3a67d": "2026-12-06T19:00:41.472882+00:00",
+    "ca6d346bddf7f52c": "2026-12-06T19:00:41.472882+00:00",
+    "0371f825b4eb12b2": "2026-12-06T19:00:41.472882+00:00",
+    "c633458fd0e45a2b": "2026-12-06T19:00:41.472882+00:00",
+    "e23393a67097fad2": "2026-12-06T19:00:41.472882+00:00",
+    "51695d5016994831": "2026-12-06T19:00:41.472882+00:00",
+    "1a1bc9098717762a": "2026-12-06T19:00:41.472882+00:00",
+    "8f11e04df3666661": "2026-12-06T19:00:41.472882+00:00",
+    "813430763f3dbd3c": "2026-12-06T19:00:41.472882+00:00",
+    "c4f0873344694aaa": "2026-12-06T19:00:41.472882+00:00",
+    "ead0e370247757cf": "2026-12-06T19:00:41.472882+00:00"
   },
   "published_stories": [
     {
@@ -18528,31 +18570,18 @@
         "Oxu.az",
         "TRT Haber"
       ]
+    },
+    {
+      "published_at": "2026-12-06T19:00:42.543196+00:00",
+      "headline_az": "Türkiyə XİN başçısı: Bölgədəki müharibələr bir an əvvəl dayanmalıdır",
+      "summary_az": "Türkiyənin xarici işlər naziri Hakan Fidan ABŞ-İran gərginliyi və Rusiya-Ukrayna müharibəsinin yayılmasından narahatlıq duyduqlarını bildirib. O, hər iki münaqişənin ən qısa zamanda sülh yolu ilə başa çatmasını arzuladıqlarını vurğulayıb.",
+      "topic_key": "hakan-fidan-global-wars-peace",
+      "sources": [
+        "TRT Haber"
+      ]
     }
   ],
   "pending_queue": [
-    {
-      "headline_az": "Türkiyə XİN başçısı: Bölgədəki müharibələr bir an əvvəl dayanmalıdır",
-      "summary_az": "Türkiyənin xarici işlər naziri Hakan Fidan ABŞ-İran gərginliyi və Rusiya-Ukrayna müharibəsinin yayılmasından narahatlıq duyduqlarını bildirib. O, hər iki münaqişənin ən qısa zamanda sülh yolu ilə başa çatmasını arzuladıqlarını vurğulayıb.",
-      "category": "Siyasət",
-      "region": "tr",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "hakan-fidan-global-wars-peace",
-      "source_indices": [
-        8
-      ],
-      "sources": [
-        {
-          "name": "TRT Haber",
-          "url": "https://www.trthaber.com/haber/gundem/bakan-fidan-abd-iran-ve-rusya-ukrayna-savaslarinin-sona-ermesini-istiyoruz-965632.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-06T18:00:40.259102+00:00"
-    },
     {
       "headline_az": "Kongo Demokratik Respublikasразı: Silahlı münaqişə Ebola epidemiyasını alovlandırır",
       "summary_az": "Ümumdünya Səhiyyə Təşkilatının rəhbəri bildirib ki, bölgədəki davamlı silahlı qarşıdurmalar və şiddət epidemiyanın mərkəzində Ebola ilə mübarizə tədbirlərini tamamilə pozur. Humanitar böhran xəstəliyin yayılma riskini daha da artırır.",
