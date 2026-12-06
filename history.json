@@ -12055,7 +12055,39 @@
     "ec72ecfa92125d36": "2026-12-06T16:00:39.637413+00:00",
     "3052a53a0396fcf7": "2026-12-06T16:00:39.637413+00:00",
     "05db621734591391": "2026-12-06T16:00:39.637413+00:00",
-    "f599b8dbba357ee3": "2026-12-06T16:00:39.637413+00:00"
+    "f599b8dbba357ee3": "2026-12-06T16:00:39.637413+00:00",
+    "fe8aa3fd3e4e7b00": "2026-12-06T17:00:51.348225+00:00",
+    "a6c3207a55d4573c": "2026-12-06T17:00:51.348225+00:00",
+    "d7b8902d7eccbd50": "2026-12-06T17:00:51.348225+00:00",
+    "9dcf2717a0aea745": "2026-12-06T17:00:51.348225+00:00",
+    "83cf8206b759afda": "2026-12-06T17:00:51.348225+00:00",
+    "5caf96ddaf05537e": "2026-12-06T17:00:51.348225+00:00",
+    "43bce0d74c426a99": "2026-12-06T17:00:51.348225+00:00",
+    "3c99038beae145b8": "2026-12-06T17:00:51.348225+00:00",
+    "88f072218f7f2a5e": "2026-12-06T17:00:51.348225+00:00",
+    "871e417a7c40036b": "2026-12-06T17:00:51.348225+00:00",
+    "3958d6c46f987df0": "2026-12-06T17:00:51.348225+00:00",
+    "5de370f0170112a4": "2026-12-06T17:00:51.348225+00:00",
+    "32d5921ff934a3b9": "2026-12-06T17:00:51.348225+00:00",
+    "ffa4bfff19824b92": "2026-12-06T17:00:51.348225+00:00",
+    "02a104e76c2c442a": "2026-12-06T17:00:51.348225+00:00",
+    "04f5be27614057bf": "2026-12-06T17:00:51.348225+00:00",
+    "ae8f670a870901ec": "2026-12-06T17:00:51.348225+00:00",
+    "e75c9fe30534a992": "2026-12-06T17:00:51.348225+00:00",
+    "b5420e8b03da8d35": "2026-12-06T17:00:51.348225+00:00",
+    "d9d7ff00c41bd3a3": "2026-12-06T17:00:51.348225+00:00",
+    "5ca97fd2359d7df0": "2026-12-06T17:00:51.348225+00:00",
+    "bb4d5605ba5dc990": "2026-12-06T17:00:51.348225+00:00",
+    "b6943e545f3633f9": "2026-12-06T17:00:51.348225+00:00",
+    "d28c77539845404f": "2026-12-06T17:00:51.348225+00:00",
+    "848b8286cfc694d5": "2026-12-06T17:00:51.348225+00:00",
+    "73c989409770234b": "2026-12-06T17:00:51.348225+00:00",
+    "75b3d0f6b70d174f": "2026-12-06T17:00:51.348225+00:00",
+    "463b3c67646235b0": "2026-12-06T17:00:51.348225+00:00",
+    "5b7574055ebb7492": "2026-12-06T17:00:51.348225+00:00",
+    "4a2e47593504bf01": "2026-12-06T17:00:51.348225+00:00",
+    "37a15557d782a080": "2026-12-06T17:00:51.348225+00:00",
+    "bbe95afe9dfcfd82": "2026-12-06T17:00:51.348225+00:00"
   },
   "published_stories": [
     {
@@ -18446,9 +18478,41 @@
       "sources": [
         "CNN Türk"
       ]
+    },
+    {
+      "published_at": "2026-12-06T17:00:52.525469+00:00",
+      "headline_az": "İstanbulda qarın fırtınası həyəcanı: Valilikdən xəbərdarlıq gəldi",
+      "summary_az": "İstanbul Valiliyi şəhərdə gözlənilən güclü qar yağışına qarşı bütün zəruri tədbirlərin görüldüyünü açıqlayıb. Bu gecədən etibarən ərazidə qarın təsirini artıracağı və bəzi bölgələrdə həyatı çətinləşdirəcəyi gözlənilir.",
+      "topic_key": "istanbul-snow-storm-warnings",
+      "sources": [
+        "TRT Haber",
+        "Google News TR"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Kongo Demokratik Respublikasразı: Silahlı münaqişə Ebola epidemiyasını alovlandırır",
+      "summary_az": "Ümumdünya Səhiyyə Təşkilatının rəhbəri bildirib ki, bölgədəki davamlı silahlı qarşıdurmalar və şiddət epidemiyanın mərkəzində Ebola ilə mübarizə tədbirlərini tamamilə pozur. Humanitar böhran xəstəliyin yayılma riskini daha da artırır.",
+      "category": "Dünya",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "congo-ebola-outbreak-conflict",
+      "source_indices": [
+        20
+      ],
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "importance": 8,
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f86/live/d6036060-f171-11f1-99a1-253766e7ad8b.jpg",
+      "queued_at": "2026-12-06T17:00:51.343753+00:00"
+    },
     {
       "headline_az": "Yerli hərbi texnologiyada yeni mərhələ: K2 Kamikaze sınaqdan keçdi",
       "summary_az": "Türkiyənin müdafiə sənayesi uğurlarına bir yenisini də əlavə edib. Baykar tərəfindən hazırlanan K2 Kamikaze İHA ilk canlı atış testini uğurla başa vuraraq bazaya geri qayıdıb.",
@@ -18514,28 +18578,6 @@
       "importance": 8,
       "image_url": "https://images.ntv.com.tr/images/AA-20261123-43158264-43158255-CUMHURBASKANLIGI_KABINESI_TOPLANDI-588444.jpg",
       "queued_at": "2026-12-06T12:00:41.931970+00:00"
-    },
-    {
-      "headline_az": "Türk həkimin inqilabi metodu dünya elmi ədəbiyyatına düşdü",
-      "summary_az": "Xalq arasında 'köpək kisti' kimi tanınan kist hidatik xəstəliyi üzərində uğurlu elmi araşdırmalar aparan türkiyəli professor Yener Aydın öz adıyla yeni texnika formalaşdırıb. Onun inkişaf etdirdiyi üsul beynəlxalq tibb ədəbiyyatında rəsmən qəbul edilib.",
-      "category": "Elm",
-      "region": "tr",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "turkish-doctor-medical-technique",
-      "source_indices": [
-        16
-      ],
-      "sources": [
-        {
-          "name": "TRT Haber",
-          "url": "https://www.trthaber.com/haber/saglik/turk-doktorun-gelistirdigi-aydin-teknigi-uluslararasi-literature-girdi-965592.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-06T09:00:38.838453+00:00"
     }
   ]
 }
