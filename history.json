@@ -12087,7 +12087,37 @@
     "5b7574055ebb7492": "2026-12-06T17:00:51.348225+00:00",
     "4a2e47593504bf01": "2026-12-06T17:00:51.348225+00:00",
     "37a15557d782a080": "2026-12-06T17:00:51.348225+00:00",
-    "bbe95afe9dfcfd82": "2026-12-06T17:00:51.348225+00:00"
+    "bbe95afe9dfcfd82": "2026-12-06T17:00:51.348225+00:00",
+    "f3bf17474902cc60": "2026-12-06T18:00:40.265375+00:00",
+    "126821d49ca02fdd": "2026-12-06T18:00:40.265375+00:00",
+    "8232b49c456bba50": "2026-12-06T18:00:40.265375+00:00",
+    "6d9d7c92f9095ec5": "2026-12-06T18:00:40.265375+00:00",
+    "c89b22dfb4152587": "2026-12-06T18:00:40.265375+00:00",
+    "c9a437a68f592643": "2026-12-06T18:00:40.265375+00:00",
+    "0eafa8594fd727f7": "2026-12-06T18:00:40.265375+00:00",
+    "3d7fbfcf81b70b6c": "2026-12-06T18:00:40.265375+00:00",
+    "4d805ae61628181a": "2026-12-06T18:00:40.265375+00:00",
+    "9246c195ac3a67f4": "2026-12-06T18:00:40.265375+00:00",
+    "ca2fd51ae488b0a0": "2026-12-06T18:00:40.265375+00:00",
+    "18dc853ea17d81d3": "2026-12-06T18:00:40.265375+00:00",
+    "319c27eead06e437": "2026-12-06T18:00:40.265375+00:00",
+    "494b9eeaf2ce75ee": "2026-12-06T18:00:40.265375+00:00",
+    "ed6dce87dbb50b90": "2026-12-06T18:00:40.265375+00:00",
+    "55a249f730dad6e5": "2026-12-06T18:00:40.265375+00:00",
+    "9f91e31365d7ecdf": "2026-12-06T18:00:40.265375+00:00",
+    "e2178420828742d1": "2026-12-06T18:00:40.265375+00:00",
+    "db60dd3872e8572a": "2026-12-06T18:00:40.265375+00:00",
+    "4d7d680420a15704": "2026-12-06T18:00:40.265375+00:00",
+    "d9e7646d830c6a25": "2026-12-06T18:00:40.265375+00:00",
+    "8506ae9e444a904e": "2026-12-06T18:00:40.265375+00:00",
+    "e62fb43ae96eaa54": "2026-12-06T18:00:40.265375+00:00",
+    "49da557deb91c6cb": "2026-12-06T18:00:40.265375+00:00",
+    "8948fbf4d99db653": "2026-12-06T18:00:40.265375+00:00",
+    "2d5d02bb4a4e146e": "2026-12-06T18:00:40.265375+00:00",
+    "53b8fcb99dabebb3": "2026-12-06T18:00:40.265375+00:00",
+    "8d48883410829fe8": "2026-12-06T18:00:40.265375+00:00",
+    "e1b226ceba425f04": "2026-12-06T18:00:40.265375+00:00",
+    "bce88c8f927e6255": "2026-12-06T18:00:40.265375+00:00"
   },
   "published_stories": [
     {
@@ -18488,9 +18518,41 @@
         "TRT Haber",
         "Google News TR"
       ]
+    },
+    {
+      "published_at": "2026-12-06T18:00:41.259014+00:00",
+      "headline_az": "AVRO-2028-in seçmə mərhələsində millimizin rəqibləri bəlli oldu",
+      "summary_az": "Futbol üzrə 2028-ci il Avropa çempionatının seçmə mərhələsinin püşkatma mərasimi keçirilib. Azərbaycan millisi I qrupunda Belçika-Almaniya cütlüyünün məğlubi, Slovakiya və San-Marino ilə mübarizə aparacaq.",
+      "topic_key": "euro-2028-qualifiers-azerbaijan-group",
+      "sources": [
+        "Oxu.az",
+        "TRT Haber"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Türkiyə XİN başçısı: Bölgədəki müharibələr bir an əvvəl dayanmalıdır",
+      "summary_az": "Türkiyənin xarici işlər naziri Hakan Fidan ABŞ-İran gərginliyi və Rusiya-Ukrayna müharibəsinin yayılmasından narahatlıq duyduqlarını bildirib. O, hər iki münaqişənin ən qısa zamanda sülh yolu ilə başa çatmasını arzuladıqlarını vurğulayıb.",
+      "category": "Siyasət",
+      "region": "tr",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "hakan-fidan-global-wars-peace",
+      "source_indices": [
+        8
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/gundem/bakan-fidan-abd-iran-ve-rusya-ukrayna-savaslarinin-sona-ermesini-istiyoruz-965632.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-06T18:00:40.259102+00:00"
+    },
     {
       "headline_az": "Kongo Demokratik Respublikasразı: Silahlı münaqişə Ebola epidemiyasını alovlandırır",
       "summary_az": "Ümumdünya Səhiyyə Təşkilatının rəhbəri bildirib ki, bölgədəki davamlı silahlı qarşıdurmalar və şiddət epidemiyanın mərkəzində Ebola ilə mübarizə tədbirlərini tamamilə pozur. Humanitar böhran xəstəliyin yayılma riskini daha da artırır.",
