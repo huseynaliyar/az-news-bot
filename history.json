@@ -11673,7 +11673,37 @@
     "08bcd3ad9b30ddc8": "2026-12-06T05:00:37.990831+00:00",
     "b6e3b3eb3db432ee": "2026-12-06T05:00:37.990831+00:00",
     "d4f5007dd40d34ac": "2026-12-06T05:00:37.990831+00:00",
-    "0707744466c78328": "2026-12-06T05:00:37.990831+00:00"
+    "0707744466c78328": "2026-12-06T05:00:37.990831+00:00",
+    "764a6cb04f12b430": "2026-12-06T06:00:37.896347+00:00",
+    "2a61ccd14d3c7fb5": "2026-12-06T06:00:37.896347+00:00",
+    "09105dcf995f97a8": "2026-12-06T06:00:37.896347+00:00",
+    "be5a9ced36ceed66": "2026-12-06T06:00:37.896347+00:00",
+    "2a9d819c111b5fb8": "2026-12-06T06:00:37.896347+00:00",
+    "358125225c112c0b": "2026-12-06T06:00:37.896347+00:00",
+    "b309b715d52cbf81": "2026-12-06T06:00:37.896347+00:00",
+    "05ac2ee66918134b": "2026-12-06T06:00:37.896347+00:00",
+    "29281e32a2a479aa": "2026-12-06T06:00:37.896347+00:00",
+    "b119760e8030e6b0": "2026-12-06T06:00:37.896347+00:00",
+    "e880e92cd78eaf38": "2026-12-06T06:00:37.896347+00:00",
+    "ba9f62684df4f430": "2026-12-06T06:00:37.896347+00:00",
+    "20420ead79a3e499": "2026-12-06T06:00:37.896347+00:00",
+    "99fed90f219a024b": "2026-12-06T06:00:37.896347+00:00",
+    "b259108f1d3f5835": "2026-12-06T06:00:37.896347+00:00",
+    "ba604bd4dcc7086e": "2026-12-06T06:00:37.896347+00:00",
+    "e5a1f33df9e8bc65": "2026-12-06T06:00:37.896347+00:00",
+    "82539d2ab7d24c47": "2026-12-06T06:00:37.896347+00:00",
+    "2985f1f876fb3179": "2026-12-06T06:00:37.896347+00:00",
+    "7186a9cea34c0624": "2026-12-06T06:00:37.896347+00:00",
+    "6180a700edf930dc": "2026-12-06T06:00:37.896347+00:00",
+    "3fcb15eb91d736ba": "2026-12-06T06:00:37.896347+00:00",
+    "2c73104a872fbfa6": "2026-12-06T06:00:37.896347+00:00",
+    "9d250f0c64fef8b3": "2026-12-06T06:00:37.896347+00:00",
+    "095e368ce2f54ef9": "2026-12-06T06:00:37.896347+00:00",
+    "116475fd2923935b": "2026-12-06T06:00:37.896347+00:00",
+    "a4650a43da6606c6": "2026-12-06T06:00:37.896347+00:00",
+    "7e059ae8239f7d55": "2026-12-06T06:00:37.896347+00:00",
+    "49f4aa7e75b120e9": "2026-12-06T06:00:37.896347+00:00",
+    "15daf91214d89b48": "2026-12-06T06:00:37.896347+00:00"
   },
   "published_stories": [
     {
@@ -17962,31 +17992,18 @@
       "sources": [
         "Oxu.az"
       ]
+    },
+    {
+      "published_at": "2026-12-06T06:00:38.779149+00:00",
+      "headline_az": "Çindən yeni hərbi texnologiya: Robot əsgərlər və mexaniki canavarlar",
+      "summary_az": "Çin ordusu süni intellektlə idarə olunan humanoid \"robot əsgərlər\"in və dördayaqlı mexaniki \"canavarların\" birgə iştirakı ilə simulyasiya edilmiş döyüş tapşırıqlarını nümayiş etdirib. Bu addım pilotsuz yerüstü döyüş sistemlərində yeni mərhələnin başlanğıcı kimi qiymətləndirilir.",
+      "topic_key": "china-humanoid-robot-soldiers-test",
+      "sources": [
+        "AzerNews"
+      ]
     }
   ],
   "pending_queue": [
-    {
-      "headline_az": "Çindən yeni hərbi texnologiya: Robot əsgərlər və mexaniki canavarlar",
-      "summary_az": "Çin ordusu süni intellektlə idarə olunan humanoid \"robot əsgərlər\"in və dördayaqlı mexaniki \"canavarların\" birgə iştirakı ilə simulyasiya edilmiş döyüş tapşırıqlarını nümayiş etdirib. Bu addım pilotsuz yerüstü döyüş sistemlərində yeni mərhələnin başlanğıcı kimi qiymətləndirilir.",
-      "category": "Texnologiya",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "china-humanoid-robot-soldiers-test",
-      "source_indices": [
-        10
-      ],
-      "sources": [
-        {
-          "name": "AzerNews",
-          "url": "https://www.azernews.az/region/268735.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "https://www.azernews.az/media/2026/12/05/17964746451685028244_1200x630.jpg",
-      "queued_at": "2026-12-06T04:00:40.293938+00:00"
-    },
     {
       "headline_az": "Macarıstan 2027-ci ilə qədər Rusiyanın təbii qazından imtina edəcək",
       "summary_az": "Macarıstan hökuməti enerji təhlükəsizliyini gücləndirmək məqsədilə Rusiya təbii qazının idxalını 2027-ci ilin noyabr ayına qədər tamamilə dayandırmağa hazırlaşır. Ölkə bu ehtiyacı alternatif təchizatçılar hesabına qarşılamağı planlaşdırır.",
