@@ -11661,7 +11661,19 @@
     "f7e17d3da6620d48": "2026-12-06T04:00:40.304076+00:00",
     "2ee064b6d0cd2f98": "2026-12-06T04:00:40.304076+00:00",
     "ba328ad162d29194": "2026-12-06T04:00:40.304076+00:00",
-    "6dbe94384a0fef01": "2026-12-06T04:00:40.304076+00:00"
+    "6dbe94384a0fef01": "2026-12-06T04:00:40.304076+00:00",
+    "d007a31f72f1a1b4": "2026-12-06T05:00:37.990831+00:00",
+    "ffefae131cc93c09": "2026-12-06T05:00:37.990831+00:00",
+    "888ca374aead8fcb": "2026-12-06T05:00:37.990831+00:00",
+    "4551fc6af45f8573": "2026-12-06T05:00:37.990831+00:00",
+    "3d5e538b823695db": "2026-12-06T05:00:37.990831+00:00",
+    "30a2f8181c839bd3": "2026-12-06T05:00:37.990831+00:00",
+    "ff9b4e155ae51db3": "2026-12-06T05:00:37.990831+00:00",
+    "1728342f84105ed9": "2026-12-06T05:00:37.990831+00:00",
+    "08bcd3ad9b30ddc8": "2026-12-06T05:00:37.990831+00:00",
+    "b6e3b3eb3db432ee": "2026-12-06T05:00:37.990831+00:00",
+    "d4f5007dd40d34ac": "2026-12-06T05:00:37.990831+00:00",
+    "0707744466c78328": "2026-12-06T05:00:37.990831+00:00"
   },
   "published_stories": [
     {
@@ -17938,6 +17950,15 @@
       "headline_az": "Mercedes-Benz Almaniyadakı zavodlarını bağlamaqdan vaz keçdi",
       "summary_az": "Alman avtomobil nəhəngi \"Mercedes-Benz\" işçilərlə əldə olunan razılaşma və güzəştlər nəticəsində ölkədəki zavodların bağlanması planını ləğv edib. Şirkət yerli müəssisələrə 7 milyard avrodan çox sərmayə yatırmağı hədəfləyir.",
       "topic_key": "mercedes-benz-germany-plants-investment",
+      "sources": [
+        "Oxu.az"
+      ]
+    },
+    {
+      "published_at": "2026-12-06T05:00:38.423932+00:00",
+      "headline_az": "Çin kosmosda növbəti inqilaba imza atdı: Asteroiddən nümunələr toplandı",
+      "summary_az": "Çinin \"Tyanven-2\" kosmik aparatı Yer kürəsinin kvazi-peyki hesab olunan Kamoaleva asteroidindən ilk dəfə nümunələr toplamağı bacarıb. Bu tarixi uğur kosmosun tədqiqində yeni mərhələnin başlanğıcı kimi qiymətləndirilir.",
+      "topic_key": "china-tianwen-2-asteroid-samples",
       "sources": [
         "Oxu.az"
       ]
