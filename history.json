@@ -11920,7 +11920,37 @@
     "06b548dbab891071": "2026-12-06T12:00:41.942405+00:00",
     "8f34e29cbb7ac69a": "2026-12-06T12:00:41.942405+00:00",
     "d961283258d99575": "2026-12-06T12:00:41.942405+00:00",
-    "deb163f35d1cd118": "2026-12-06T12:00:41.942405+00:00"
+    "deb163f35d1cd118": "2026-12-06T12:00:41.942405+00:00",
+    "0bcacb670dbe0895": "2026-12-06T13:00:48.873373+00:00",
+    "c9f85f87f48a36b0": "2026-12-06T13:00:48.873373+00:00",
+    "8631875b7bcecb21": "2026-12-06T13:00:48.873373+00:00",
+    "f332f04db5054763": "2026-12-06T13:00:48.873373+00:00",
+    "d7e7ccf39b3c55d2": "2026-12-06T13:00:48.873373+00:00",
+    "1ae27e9e8c467874": "2026-12-06T13:00:48.873373+00:00",
+    "7fd106ba6c7b4892": "2026-12-06T13:00:48.873373+00:00",
+    "4655eae1e0c4d02e": "2026-12-06T13:00:48.873373+00:00",
+    "ffed8159c72cae72": "2026-12-06T13:00:48.873373+00:00",
+    "4a65800b91fb448a": "2026-12-06T13:00:48.873373+00:00",
+    "f415576baeabd7c4": "2026-12-06T13:00:48.873373+00:00",
+    "8de2041133f784bc": "2026-12-06T13:00:48.873373+00:00",
+    "007195c21df4ee37": "2026-12-06T13:00:48.873373+00:00",
+    "bbe58126f0bbbd92": "2026-12-06T13:00:48.873373+00:00",
+    "473cee5cb2f895ed": "2026-12-06T13:00:48.873373+00:00",
+    "a1a90432a29d7188": "2026-12-06T13:00:48.873373+00:00",
+    "917380528b699369": "2026-12-06T13:00:48.873373+00:00",
+    "e293434fd403a7a0": "2026-12-06T13:00:48.873373+00:00",
+    "3e36e53175f4a266": "2026-12-06T13:00:48.873373+00:00",
+    "faf4b18d599b3d9f": "2026-12-06T13:00:48.873373+00:00",
+    "b9cbfb15dd886078": "2026-12-06T13:00:48.873373+00:00",
+    "00b9dcfb066bf649": "2026-12-06T13:00:48.873373+00:00",
+    "a7ba929ae3713e91": "2026-12-06T13:00:48.873373+00:00",
+    "22dc2004229885ca": "2026-12-06T13:00:48.873373+00:00",
+    "dcf77cc7a43e1b40": "2026-12-06T13:00:48.873373+00:00",
+    "a77bafeba14f6b47": "2026-12-06T13:00:48.873373+00:00",
+    "bb50f1d73c469ff6": "2026-12-06T13:00:48.873373+00:00",
+    "e7ff6923a9930332": "2026-12-06T13:00:48.873373+00:00",
+    "ce12f926c5d19275": "2026-12-06T13:00:48.873373+00:00",
+    "070c60c7599b03f5": "2026-12-06T13:00:48.873373+00:00"
   },
   "published_stories": [
     {
@@ -18274,9 +18304,40 @@
       "sources": [
         "TRT Haber"
       ]
+    },
+    {
+      "published_at": "2026-12-06T13:00:49.804716+00:00",
+      "headline_az": "Birlik və İnkişaf: Birecik-Halep elektrik xətti işə düşdü",
+      "summary_az": "Türkiyənin Suriyaya elektrik ixracı imkanlarını artıran 500 meqavatlıq Birecik-Halep elektrik ötürücü xətti rəsmi mərasimlə istifadəyə verilib. Bu addım sayəsində Suriyada 1 milyondan çox evin elektrik enerjisi ehtiyacı birbaşa qarşılanacaq.",
+      "topic_key": "turkey-syria-birecik-halep-electricity",
+      "sources": [
+        "CNN Türk"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Yerli hərbi texnologiyada yeni mərhələ: K2 Kamikaze sınaqdan keçdi",
+      "summary_az": "Türkiyənin müdafiə sənayesi uğurlarına bir yenisini də əlavə edib. Baykar tərəfindən hazırlanan K2 Kamikaze İHA ilk canlı atış testini uğurla başa vuraraq bazaya geri qayıdıb.",
+      "category": "Texnologiya",
+      "region": "tr",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "baykar-k2-kamikaze-iha-test",
+      "source_indices": [
+        16
+      ],
+      "sources": [
+        {
+          "name": "CNN Türk",
+          "url": "https://www.cnnturk.com/video/turkiye/k2-kamikaze-iha-ilk-canli-atisi-yapti-3502543"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-06T13:00:48.868357+00:00"
+    },
     {
       "headline_az": "Meta-dan sərt addım: 1,5 milyon hesab birdəfəyə bağlandı",
       "summary_az": "Texnologiya nəhəngi Meta Avustralyada qüvvəyə minən yeni qanunvericilik çərçivəsində 16 yaşından kiçik istifadəçilərə məxsus 1,5 milyondan çox Instagram və Facebook hesabına girişi dayandırdı.",
