@@ -11882,7 +11882,45 @@
     "11de891940073c5a": "2026-12-06T11:00:48.135890+00:00",
     "76d2c948885bee97": "2026-12-06T11:00:48.135890+00:00",
     "3c7b17b52d0d0f6e": "2026-12-06T11:00:48.135890+00:00",
-    "7584026c236ad119": "2026-12-06T11:00:48.135890+00:00"
+    "7584026c236ad119": "2026-12-06T11:00:48.135890+00:00",
+    "9c7f1204949f8725": "2026-12-06T12:00:41.942405+00:00",
+    "b6d216763a5d09ab": "2026-12-06T12:00:41.942405+00:00",
+    "dcf1bd96fbf4bcab": "2026-12-06T12:00:41.942405+00:00",
+    "0488c64bc2ac18da": "2026-12-06T12:00:41.942405+00:00",
+    "2dc55aad7c6d96fb": "2026-12-06T12:00:41.942405+00:00",
+    "b22be79a5f429699": "2026-12-06T12:00:41.942405+00:00",
+    "c4e2875f1233af60": "2026-12-06T12:00:41.942405+00:00",
+    "82f2fdeb76c1d504": "2026-12-06T12:00:41.942405+00:00",
+    "a10a2940121542ec": "2026-12-06T12:00:41.942405+00:00",
+    "634261dda6ed56f2": "2026-12-06T12:00:41.942405+00:00",
+    "f1b0843497fd3f25": "2026-12-06T12:00:41.942405+00:00",
+    "00ab1c513a7a3b32": "2026-12-06T12:00:41.942405+00:00",
+    "9f60438ea3d3b9b9": "2026-12-06T12:00:41.942405+00:00",
+    "26c28f3c1c431ad2": "2026-12-06T12:00:41.942405+00:00",
+    "e1f6df907c8541bb": "2026-12-06T12:00:41.942405+00:00",
+    "67ba256c86b431ad": "2026-12-06T12:00:41.942405+00:00",
+    "9474d470050fec9a": "2026-12-06T12:00:41.942405+00:00",
+    "74dddd4af3a73a6f": "2026-12-06T12:00:41.942405+00:00",
+    "73733d87eda0dca3": "2026-12-06T12:00:41.942405+00:00",
+    "9fd106b6ee1e664b": "2026-12-06T12:00:41.942405+00:00",
+    "3d5987c8a9c88fbb": "2026-12-06T12:00:41.942405+00:00",
+    "58509600938bd1ee": "2026-12-06T12:00:41.942405+00:00",
+    "153c4ba4564862ea": "2026-12-06T12:00:41.942405+00:00",
+    "3354d8d34c2e775b": "2026-12-06T12:00:41.942405+00:00",
+    "bd16200e3b3fd761": "2026-12-06T12:00:41.942405+00:00",
+    "63f0afde3eb89ad4": "2026-12-06T12:00:41.942405+00:00",
+    "0913ff545e22cb54": "2026-12-06T12:00:41.942405+00:00",
+    "59afe5d2eaf2bf50": "2026-12-06T12:00:41.942405+00:00",
+    "b0ca96af024f2d39": "2026-12-06T12:00:41.942405+00:00",
+    "63d71ab8001eedc4": "2026-12-06T12:00:41.942405+00:00",
+    "7c5a480f919cffcc": "2026-12-06T12:00:41.942405+00:00",
+    "cc96f4e0924db413": "2026-12-06T12:00:41.942405+00:00",
+    "63aa510b428ddb45": "2026-12-06T12:00:41.942405+00:00",
+    "c4a69993c274a77f": "2026-12-06T12:00:41.942405+00:00",
+    "06b548dbab891071": "2026-12-06T12:00:41.942405+00:00",
+    "8f34e29cbb7ac69a": "2026-12-06T12:00:41.942405+00:00",
+    "d961283258d99575": "2026-12-06T12:00:41.942405+00:00",
+    "deb163f35d1cd118": "2026-12-06T12:00:41.942405+00:00"
   },
   "published_stories": [
     {
@@ -18227,9 +18265,62 @@
         "Oxu.az",
         "Google News AZ"
       ]
+    },
+    {
+      "published_at": "2026-12-06T12:00:43.181104+00:00",
+      "headline_az": "Milli üzgüçümüz Emre Sakçı dünya çempionu oldu!",
+      "summary_az": "Türkiyəni təmsil edən milli idmançı Emre Sakçı Çində keçirilən Dünya Kısa Kulvar Yüzme Şampiyonasında 50 metr məsafəyə kurbağalama üzrə qızıl medal qazanaraq adını tarixə yazdı.",
+      "topic_key": "emre-sakci-world-champion",
+      "sources": [
+        "TRT Haber"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Meta-dan sərt addım: 1,5 milyon hesab birdəfəyə bağlandı",
+      "summary_az": "Texnologiya nəhəngi Meta Avustralyada qüvvəyə minən yeni qanunvericilik çərçivəsində 16 yaşından kiçik istifadəçilərə məxsus 1,5 milyondan çox Instagram və Facebook hesabına girişi dayandırdı.",
+      "category": "Texnologiya",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "meta-australia-underage-accounts-ban",
+      "source_indices": [
+        13
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/dunya/meta-avustralyada-16-yas-alti-kullanicilara-ait-15-milyon-sosyal-medya-hesabini-kapatti-965608.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-06T12:00:41.931970+00:00"
+    },
+    {
+      "headline_az": "Türkiyədə kabinet toplanır: Gündəmdə maaşlar var",
+      "summary_az": "Türkiyə Prezidenti Rəcəb Tayyib Ərdoğanın rəhbərliyi ilə keçiriləcək növbəti Kabinet toplantısında minimum əmək haqqı və pensiya artımları ilə bağlı planlaşdırılan rəqəmlər müzakirə olunacaq.",
+      "category": "Türkiyə",
+      "region": "tr",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "turkey-cabinet-meeting-economy",
+      "source_indices": [
+        15
+      ],
+      "sources": [
+        {
+          "name": "NTV Gündem",
+          "url": "https://www.ntv.com.tr/turkiye/kabine-yarin-toplaniyor-asgari-ucret-ve-emekli-ayliklarina-planlanan-zam-ele-alinacak-1754213"
+        }
+      ],
+      "importance": 8,
+      "image_url": "https://images.ntv.com.tr/images/AA-20261123-43158264-43158255-CUMHURBASKANLIGI_KABINESI_TOPLANDI-588444.jpg",
+      "queued_at": "2026-12-06T12:00:41.931970+00:00"
+    },
     {
       "headline_az": "Türk həkimin inqilabi metodu dünya elmi ədəbiyyatına düşdü",
       "summary_az": "Xalq arasında 'köpək kisti' kimi tanınan kist hidatik xəstəliyi üzərində uğurlu elmi araşdırmalar aparan türkiyəli professor Yener Aydın öz adıyla yeni texnika formalaşdırıb. Onun inkişaf etdirdiyi üsul beynəlxalq tibb ədəbiyyatında rəsmən qəbul edilib.",
@@ -18251,28 +18342,6 @@
       "importance": 8,
       "image_url": "",
       "queued_at": "2026-12-06T09:00:38.838453+00:00"
-    },
-    {
-      "headline_az": "Macarıstan 2027-ci ilə qədər Rusiyanın təbii qazından imtina edəcək",
-      "summary_az": "Macarıstan hökuməti enerji təhlükəsizliyini gücləndirmək məqsədilə Rusiya təbii qazının idxalını 2027-ci ilin noyabr ayına qədər tamamilə dayandırmağa hazırlaşır. Ölkə bu ehtiyacı alternatif təchizatçılar hesabına qarşılamağı planlaşdırır.",
-      "category": "Dünya",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "hungary-russian-gas-import-phaseout",
-      "source_indices": [
-        11
-      ],
-      "sources": [
-        {
-          "name": "AzerNews",
-          "url": "https://www.azernews.az/region/268748.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "https://www.azernews.az/media/2026/12/05/17964896071925818869_1200x630.jpg",
-      "queued_at": "2026-12-06T04:00:40.293938+00:00"
     }
   ]
 }
