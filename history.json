@@ -11768,7 +11768,46 @@
     "f0adbca326f550d2": "2026-12-06T08:00:40.651755+00:00",
     "086205d79c83bc1a": "2026-12-06T08:00:40.651755+00:00",
     "be965a6d2576ef99": "2026-12-06T08:00:40.651755+00:00",
-    "47c3600949fc5809": "2026-12-06T08:00:40.651755+00:00"
+    "47c3600949fc5809": "2026-12-06T08:00:40.651755+00:00",
+    "a24c29ad4604504e": "2026-12-06T09:00:38.846022+00:00",
+    "a1d0894b2605953d": "2026-12-06T09:00:38.846022+00:00",
+    "bd6ae2408d781c53": "2026-12-06T09:00:38.846022+00:00",
+    "de918f4868f93183": "2026-12-06T09:00:38.846022+00:00",
+    "e93cd25e248aea8d": "2026-12-06T09:00:38.846022+00:00",
+    "e96023f4769a2cf0": "2026-12-06T09:00:38.846022+00:00",
+    "9e72826a7f63b83f": "2026-12-06T09:00:38.846022+00:00",
+    "869248bd116532c4": "2026-12-06T09:00:38.846022+00:00",
+    "b2307d3c908f67c7": "2026-12-06T09:00:38.846022+00:00",
+    "a0d9a63a8c809c92": "2026-12-06T09:00:38.846022+00:00",
+    "ee7eeb12bb5eca71": "2026-12-06T09:00:38.846022+00:00",
+    "a0aaabb02af84e43": "2026-12-06T09:00:38.846022+00:00",
+    "09ab726989bdba41": "2026-12-06T09:00:38.846022+00:00",
+    "e989d1b92ec76b7c": "2026-12-06T09:00:38.846022+00:00",
+    "e33663a1db8308fc": "2026-12-06T09:00:38.846022+00:00",
+    "9af2c9c4b8cf36d5": "2026-12-06T09:00:38.846022+00:00",
+    "46e4e8c5fd9fcaeb": "2026-12-06T09:00:38.846022+00:00",
+    "d477d2bd163535d1": "2026-12-06T09:00:38.846022+00:00",
+    "39f224ab0c05804f": "2026-12-06T09:00:38.846022+00:00",
+    "39044d4d56344482": "2026-12-06T09:00:38.846022+00:00",
+    "85da95d05226e14f": "2026-12-06T09:00:38.846022+00:00",
+    "6d9f9a589cff7a9f": "2026-12-06T09:00:38.846022+00:00",
+    "2e5985e7962a1253": "2026-12-06T09:00:38.846022+00:00",
+    "980d0632d923bcbc": "2026-12-06T09:00:38.846022+00:00",
+    "0559ae8b19784ec6": "2026-12-06T09:00:38.846022+00:00",
+    "75c9ad29f02ba0b6": "2026-12-06T09:00:38.846022+00:00",
+    "71606cc908700b77": "2026-12-06T09:00:38.846022+00:00",
+    "54d5bea38784133b": "2026-12-06T09:00:38.846022+00:00",
+    "5de08267522d9cca": "2026-12-06T09:00:38.846022+00:00",
+    "99c89aa310891db3": "2026-12-06T09:00:38.846022+00:00",
+    "d2a76bbfcb45ea51": "2026-12-06T09:00:38.846022+00:00",
+    "7e5bef8501466355": "2026-12-06T09:00:38.846022+00:00",
+    "5bad76dedd80b6cf": "2026-12-06T09:00:38.846022+00:00",
+    "1c8cc11822679dd2": "2026-12-06T09:00:38.846022+00:00",
+    "b3fc765e6940bcd3": "2026-12-06T09:00:38.846022+00:00",
+    "2c9c3e21101ae930": "2026-12-06T09:00:38.846022+00:00",
+    "11d09c1c00863413": "2026-12-06T09:00:38.846022+00:00",
+    "659d89934118d198": "2026-12-06T09:00:38.846022+00:00",
+    "4ff5ba964b8ac4c1": "2026-12-06T09:00:38.846022+00:00"
   },
   "published_stories": [
     {
@@ -18084,9 +18123,41 @@
       "sources": [
         "Oxu.az"
       ]
+    },
+    {
+      "published_at": "2026-12-06T09:00:39.503223+00:00",
+      "headline_az": "HƏMAS komandiri Qəzzada məhv edildi",
+      "summary_az": "İsrail Müdafiə Ordusu HƏMAS-ın hərbi qanadının Qəzzadakı rəhbəri Nafez Sabihin həyata keçirilən hücum zamanı öldürüldüyünü rəsmən təsdiqləyib. Bu addım bölgədə gərginliyi daha da artırıb.",
+      "topic_key": "hamas-commander-killed-gaza",
+      "sources": [
+        "Oxu.az",
+        "NTV Dünya"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Türk həkimin inqilabi metodu dünya elmi ədəbiyyatına düşdü",
+      "summary_az": "Xalq arasında 'köpək kisti' kimi tanınan kist hidatik xəstəliyi üzərində uğurlu elmi araşdırmalar aparan türkiyəli professor Yener Aydın öz adıyla yeni texnika formalaşdırıb. Onun inkişaf etdirdiyi üsul beynəlxalq tibb ədəbiyyatında rəsmən qəbul edilib.",
+      "category": "Elm",
+      "region": "tr",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "turkish-doctor-medical-technique",
+      "source_indices": [
+        16
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/saglik/turk-doktorun-gelistirdigi-aydin-teknigi-uluslararasi-literature-girdi-965592.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-06T09:00:38.838453+00:00"
+    },
     {
       "headline_az": "Macarıstan 2027-ci ilə qədər Rusiyanın təbii qazından imtina edəcək",
       "summary_az": "Macarıstan hökuməti enerji təhlükəsizliyini gücləndirmək məqsədilə Rusiya təbii qazının idxalını 2027-ci ilin noyabr ayına qədər tamamilə dayandırmağa hazırlaşır. Ölkə bu ehtiyacı alternatif təchizatçılar hesabına qarşılamağı planlaşdırır.",
