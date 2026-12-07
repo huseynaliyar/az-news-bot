@@ -1,37 +1,5 @@
 {
   "seen_urls": {
-    "3efdca4bdc8fce44": "2026-11-23T04:02:29.093489+00:00",
-    "f98c810ef619cbe0": "2026-11-23T04:04:30.937016+00:00",
-    "9653439da12433b5": "2026-11-23T04:06:23.105873+00:00",
-    "8dbe2142ecd89d38": "2026-11-23T04:18:29.683172+00:00",
-    "c8bf503a4a646b1c": "2026-11-23T04:18:29.683172+00:00",
-    "abd1483c48768d96": "2026-11-23T04:20:27.267637+00:00",
-    "45fa1822606331e3": "2026-11-23T04:24:20.275267+00:00",
-    "102537eabb79b510": "2026-11-23T04:24:20.275267+00:00",
-    "236f5c4d2d386501": "2026-11-23T04:24:20.275267+00:00",
-    "779b0d3be45d1412": "2026-11-23T04:26:29.909874+00:00",
-    "a0eccb1934e38d34": "2026-11-23T04:26:29.909874+00:00",
-    "327c4100e104745a": "2026-11-23T04:26:29.909874+00:00",
-    "cf9ea893d908d43e": "2026-11-23T04:26:29.909874+00:00",
-    "5c14cf1d9e15b823": "2026-11-23T04:30:34.588856+00:00",
-    "4fc130b3e831ca5c": "2026-11-23T04:30:34.588856+00:00",
-    "445b54b344b7aa28": "2026-11-23T04:34:23.165101+00:00",
-    "2404c3516a2daba8": "2026-11-23T04:34:23.165101+00:00",
-    "21ed00e5a2eb00c1": "2026-11-23T04:38:22.081458+00:00",
-    "c36fe291528b3b53": "2026-11-23T04:40:26.829782+00:00",
-    "990ed7c9cd5697a6": "2026-11-23T04:42:27.014122+00:00",
-    "f533361b4769f18a": "2026-11-23T04:42:27.014122+00:00",
-    "a2a442e0e777ab04": "2026-11-23T04:46:21.792227+00:00",
-    "765a6fc865113225": "2026-11-23T04:48:20.655743+00:00",
-    "48a67c5205ae214c": "2026-11-23T04:48:20.655743+00:00",
-    "2bbed429bff67971": "2026-11-23T04:50:27.349853+00:00",
-    "954474cdd993f13b": "2026-11-23T04:52:19.916603+00:00",
-    "72070b6a19838555": "2026-11-23T04:54:20.339491+00:00",
-    "e6ba7cbefba9bcdd": "2026-11-23T04:54:20.339491+00:00",
-    "b46f94b191a6614a": "2026-11-23T04:54:20.339491+00:00",
-    "71ddf6d0de49e3a2": "2026-11-23T04:56:22.394636+00:00",
-    "7d6fb53e441a2fff": "2026-11-23T05:00:37.314531+00:00",
-    "e4b6b60e1d5d994d": "2026-11-23T05:00:37.314531+00:00",
     "e44b910d30e2a733": "2026-11-23T05:02:27.545782+00:00",
     "c222c346ddc138f8": "2026-11-23T05:08:35.555004+00:00",
     "cddd379eb0dd1b70": "2026-11-23T05:08:35.555004+00:00",
@@ -11992,189 +11960,36 @@
     "fe6f2e493e4cc2d6": "2026-12-07T04:00:47.854378+00:00",
     "afc623dac5f39861": "2026-12-07T04:00:47.854378+00:00",
     "92c26ec4304d4f95": "2026-12-07T04:00:47.854378+00:00",
-    "653d8e23fc2c2d6e": "2026-12-07T04:00:47.854378+00:00"
+    "653d8e23fc2c2d6e": "2026-12-07T04:00:47.854378+00:00",
+    "41e3c3118837c613": "2026-12-07T05:00:47.582922+00:00",
+    "b456aa0a5f4070e2": "2026-12-07T05:00:47.582922+00:00",
+    "8e61e7cba777bd0b": "2026-12-07T05:00:47.582922+00:00",
+    "76a4a06892f445a3": "2026-12-07T05:00:47.582922+00:00",
+    "5173ca879e72066a": "2026-12-07T05:00:47.582922+00:00",
+    "37e7b9b0031145d5": "2026-12-07T05:00:47.582922+00:00",
+    "a4879c9c63b291df": "2026-12-07T05:00:47.582922+00:00",
+    "0d39943f49cc3009": "2026-12-07T05:00:47.582922+00:00",
+    "453d9365eab54560": "2026-12-07T05:00:47.582922+00:00",
+    "cb35eadaf9e6ec9a": "2026-12-07T05:00:47.582922+00:00",
+    "ccce806bd4eb960a": "2026-12-07T05:00:47.582922+00:00",
+    "c5d37eaf888b5057": "2026-12-07T05:00:47.582922+00:00",
+    "41a6a5c13375dbe9": "2026-12-07T05:00:47.582922+00:00",
+    "4bab054989162340": "2026-12-07T05:00:47.582922+00:00",
+    "681b09043d941ea2": "2026-12-07T05:00:47.582922+00:00",
+    "5df3a21d93eb4bc0": "2026-12-07T05:00:47.582922+00:00",
+    "0d9cd5a8eab66c70": "2026-12-07T05:00:47.582922+00:00",
+    "7ca476845fbc1586": "2026-12-07T05:00:47.582922+00:00",
+    "d01942bc1b71a4ff": "2026-12-07T05:00:47.582922+00:00",
+    "ef7ab3297b257b0b": "2026-12-07T05:00:47.582922+00:00",
+    "4ddc08555cce42dd": "2026-12-07T05:00:47.582922+00:00",
+    "149f3fe776d5c2ee": "2026-12-07T05:00:47.582922+00:00",
+    "4f1d4006690b40f5": "2026-12-07T05:00:47.582922+00:00",
+    "da2196167168aa1c": "2026-12-07T05:00:47.582922+00:00",
+    "f2f6e299feae403f": "2026-12-07T05:00:47.582922+00:00",
+    "8c2a7da72871859b": "2026-12-07T05:00:47.582922+00:00",
+    "4e3fc57d7ddc0222": "2026-12-07T05:00:47.582922+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-11-23T04:02:29.458397+00:00",
-      "headline_az": "Mauricio Pochettino-nun 'Mançester Yunayted'də kabuslu debütü",
-      "summary_az": "Mauricio Pochettino \"Mançester Yunayted\"in baş məşqçisi kimi ilk oyununda ağır məğlubiyyətlə üzləşib. Komanda \"Liverpul\"a 0-4 hesabı ilə uduzaraq mövsümə uğursuz start çəkib.",
-      "topic_key": "pochettino-man-utd-liverpool-defeat",
-      "sources": [
-        "Al Jazeera"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T04:04:32.056350+00:00",
-      "headline_az": "Corc Vaşinqtonun saç teli hərracda satılıb",
-      "summary_az": "ABŞ-nin ilk prezidenti Corc Vaşinqtonun iki əsrdən artıq müddət ərzində çərçivədə saxlanılan saç teli hərracda 4 min dollara alıcı tapıb. Nadir tarixi relikt kolleksiyaçıların marağına səbəb olub.",
-      "topic_key": "george-washington-hair-auction",
-      "sources": [
-        "Oxu.az"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T04:06:23.640275+00:00",
-      "headline_az": "BMT-nin ali məhkəməsi Myanmanı soyqırımda məsuliyyətli görüb",
-      "summary_az": "BMT-nin ən ali məhkəməsi tarixində ilk dəfə olaraq bir ölkəni soyqırımda məsuliyyətli hesab edib. Qərardan sonra ABŞ-nin Nobel mükafatlı hakimə qarşı sanksiya tətbiq edə biləcəyi ilə bağlı narahatlıqlar artır. Beynəlxalq ictimaiyyət rohingya qaçqınlarına dəstək ifadə edərək addımlar atmağa çağırır.",
-      "topic_key": "myanmar-genocide-ruling-un",
-      "sources": [
-        "Google News World"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T04:18:30.824195+00:00",
-      "headline_az": "Merkürün yörüngəsinə daxil olan kosmik aparatda problem yaranıb",
-      "summary_az": "Avropa və Yaponiyanın birgə istehsalı olan 'BepiColombo' kosmik aparatı səkkiz illik səyahətdən sonra Merkürün yörüngəsinə çatan ikinci aparat olub. Lakin mütəxəssislər aparatın itkilərində texniki nasazlığın baş verdiyini bildiriblər.",
-      "topic_key": "bepicolombo-mercury-orbit-issue",
-      "sources": [
-        "TRT Haber"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T04:20:27.731244+00:00",
-      "headline_az": "Türkiyənin Karaman şəhərində qız istəmə mərasimi qanlı bitib",
-      "summary_az": "Karaman şəhərində qız istəmə məsələsi üzrə baş verən silahlı və bıçaqlı qovğada 1 nəfər həlak olub, 5 nəfər yaralanıb. Hadisə yerinə çoxsaylı polis və tibb qrupları cəlb edilib, araşdırma aparılır.",
-      "topic_key": "karaman-girl-proposal-fight",
-      "sources": [
-        "Google News TR"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T04:24:21.104386+00:00",
-      "headline_az": "Türkiyə Kabineti mühüm gündəm maddələri ilə toplanır",
-      "summary_az": "Türkiyə Prezidenti Rəcəb Tayyib Ərdoğanın sədrliyi ilə keçiriləcək Kabinet toplantısının əsas gündəmini pensiyaçıların rifah payı tənzimləmələri və fond araşdırmaları təşkil edir. İclasda həmçinin ABŞ-İran gərginliyi və regional proseslər ətraflı müzakirə olunacaq.",
-      "topic_key": "turkey-cabinet-meeting-agenda",
-      "sources": [
-        "CNN Türk"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T04:26:30.598110+00:00",
-      "headline_az": "\"GTA VI\" ilk gün satışları ilə bütün rekordları qırıb",
-      "summary_az": "\"Grand Theft Auto VI\" oyunu çıxış etdiyi ilk gündə 3,79 milyar dollarlıq gəlir əldə edərək əyləncə sektorunda tarix yazdı. Oyun həm əvvəlki versiyanın, həm də \"Avengers: Endgame\" filminin rekordunu geridə qoyub.",
-      "topic_key": "gta-vi-record-sales-launch",
-      "sources": [
-        "TRT Haber"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T04:28:30.837226+00:00",
-      "headline_az": "Prezident İlham Əliyev azərbaycançılıq məfkurəsi ilə bağlı videoçarx paylaşıb",
-      "summary_az": "Azərbaycan Respublikasının Prezidenti İlham Əliyevin sosial media hesablarında azərbaycançılıq ənənələri və bu məfkurənin uğurların təməlində dayanması ilə bağlı videoçarx yayımlanıb.",
-      "topic_key": "azerbaijanism-ideology-video-aliyev",
-      "sources": [
-        "Oxu.az"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T04:30:36.259370+00:00",
-      "headline_az": "COP31 İqlim Sammiti qlobal razılaşma uğursuzluğu ilə başa çatıb",
-      "summary_az": "İrlandiyada keçirilən COP31 İqlim Sammiti əsas saziş əldə olunmadan, fosil yanacaqlar üzrə dərin fikir ayrılıqları fonunda yekunlaşdı. Ekspertlər Bakıdakı COP29 təcrübəsinin bu kontekstdə fərqli və göstərici alternativ olduğunu qeyd edirlər.",
-      "topic_key": "cop31-climate-summit-antalya",
-      "sources": [
-        "AzerNews"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T04:32:19.966804+00:00",
-      "headline_az": "Jandarma Komandanlığı 9 min uzman erbaş qəbul edəcək",
-      "summary_az": "Jandarma və Sahil Təhlükəsizlik Akademiyası Başçılığı tərəfindən verilən açıqlamaya əsasən, Jandarma Baş Komandanlığına 9 min uzman erbaş qəbul ediləcək.",
-      "topic_key": "turkey-jandarma-expert-sergeant-recruitment",
-      "sources": [
-        "TRT Haber"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T04:34:24.331472+00:00",
-      "headline_az": "Trabzonsporun baş məşqçisi Tomas Reis 35 illik rekordu yeniləyib",
-      "summary_az": "Alman mütəxəssis Tomas Reis Trabzonsporun başında çıxdığı son 7 Super Liqa matçının hamısında qələbə qazanaraq tarixi seriyaya imza atıb. O, 1991-92 mövsümündə Urbain Braemsin 6 oyunluq seriyasını geridə qoyaraq klub tarixində ən uzun qələbə seriyası qazanan əcnəbi məşqçi olub.",
-      "topic_key": "trabzonspor-thomas-reis-record",
-      "sources": [
-        "CNN Türk"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T04:36:27.500933+00:00",
-      "headline_az": "Egey dənizində 4,2 bal gücündə zəlzələ olub",
-      "summary_az": "Türkiyənin Egey dənizi sahillərində, Bodrum yaxınlığında 4,2 bal gücündə zəlzələ qeydə alınıb. İlkin məlumatlara görə, yeraltı təkanlar nəticəsində hər hansı bir neqativ hal və ya dağıntı qeydə alınmayıb.",
-      "topic_key": "aegean-sea-earthquake-4-2",
-      "sources": [
-        "CNN Türk"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T04:38:23.246406+00:00",
-      "headline_az": "Azərbaycanlı keçmiş televiziya aparıcısı Ada Süleyman vəfat edib",
-      "summary_az": "ARB TV-nin keçmiş aparıcısı Ada Süleyman doğum gününü qeyd edərkən faciəli şəkildə dünyasını dəyişib. Hadisə ictimaiyyət arasında kədərlə qarşılanıb və hüquq-mühafizə orqanları tərəfindən araşdırma aparılır.",
-      "topic_key": "ada-suleyman-passed-away",
-      "sources": [
-        "Oxu.az"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T04:42:28.147210+00:00",
-      "headline_az": "OpenAI süni intellektin inkişafı üçün ortaq sərhədlər təklif edib",
-      "summary_az": "OpenAI-ın baş alimi Yakub Paçotski sürətlə inkişaf edən süni intellekt modellərinin yaratdığı risklərə qarşı sektorda ortaq təhlükəsizlik sərhədlərinin müəyyən edilməsini təklif edib. O, yeni meyarlar əsasında qlobal tənzimləmə mexanizmlərinin vacibliyini vurğulayıb.",
-      "topic_key": "openai-ai-safety-limits",
-      "sources": [
-        "TRT Haber"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T04:46:22.251352+00:00",
-      "headline_az": "Türkiyə Kabinetinin əsas gündəmi: Təqaüdçülərin və məmurların maaş artımı müzakirə olunur",
-      "summary_az": "Türkiyə Kabinetinin növbəti iclasında əsas müzakirə mövzusu milyonlarla insanı maraqlandıran təqaüdçü və məmur maaşlarının artırılması olub. Hökumət tərəfindən 17 milyon vətəndaş üçün nəzərdə tutulan refah payı və yeni il zammı ilə bağlı mexanizmlər masadadır.",
-      "topic_key": "turkey-cabinet-meeting-agenda",
-      "sources": [
-        "Google News TR"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T04:48:21.289975+00:00",
-      "headline_az": "İstanbulun Sarıyer rayonunda aslan həyəcanı: Vətəndaşlara evdən çıxmamaq xəbərdarlığı edilib",
-      "summary_az": "Türkiyənin İstanbul şəhərinin Sarıyer rayonunda dişi bir aslanın görüldüyü barədə təcili xəbərdarlıq daxil olub. Təhlükəsizlik kameralarından əldə edilən görüntülər iddianı təsdiqləyib və aidiyyəti qurumlar heyvanın tutulması üçün əməliyyat başlanıb. Yerli sakinlərdən ehtiyat tədbiri olaraq çölə çıxmamaq tələb olunub.",
-      "topic_key": "sariyer-lion-alarm-turkey",
-      "sources": [
-        "CNN Türk"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T04:54:20.879269+00:00",
-      "headline_az": "Ukraynada dron hücumu zamanı dağıntılar altında qalan 7 yaşlı uşaq xilas edilib",
-      "summary_az": "Ukraynada yaşayış binasına edilən hücum nəticəsində baş verən dağıntılar altından 7 yaşlı uşaq sağ xilas olunub. Xilasetmə əməliyyatı 14 saat davam edib.",
-      "topic_key": "ukraine-residential-strike-survivor",
-      "sources": [
-        "Al Jazeera"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T04:56:23.192213+00:00",
-      "headline_az": "İndoneziyadakı fabrik yanğınında ölənlərin sayı 24-ə çatıb",
-      "summary_az": "İndoneziyanın Banten bölgəsində yerləşən şirniyyat fabrikində baş verən güclü yanğın nəticəsində ölənlərin sayı 24 nəfərə yüksəlib. Xilasetmə qrupları dağılma təhlükəsi olan yanmış ərazidə itkin düşən təxminən 30 nəfərin axtarışlarını davam etdirirlər.",
-      "topic_key": "indonesia-factory-fire-casualties",
-      "sources": [
-        "TRT Haber"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T04:58:21.189165+00:00",
-      "headline_az": "Çində qanadları olmayan uçan avtomobil sınaqdan keçirilib",
-      "summary_az": "Çinin Hunan əyalətinin Çanşa şəhərində yenilikçi nəqliyyat vasitəsinin prototipi ilk uğurlu uçuşunu həyata keçirib. Qanadları olmayan uçan avtomobil mütəxəssislərin və vətəndaşların marağına səbəb olub.",
-      "topic_key": "china-flying-car-test",
-      "sources": [
-        "Oxu.az"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T05:00:37.961624+00:00",
-      "headline_az": "İstanbulun Sarıyer rayonunda aslan həyəcanı davam edir",
-      "summary_az": "İstanbulun Sarıyer rayonunda aslan görüldüyü barədə edilən ihbar üzrə təcili xilasetmə və axtarış qrupları səfərbər edilib. Vətəndaşlara ehtiyatlı olmaq və bölgədə diqqətli davranmaq barədə xəbərdarlıq edilib.",
-      "topic_key": "sariyer-lion-alarm-turkey",
-      "sources": [
-        "Google News TR"
-      ]
-    },
     {
       "published_at": "2026-11-23T05:02:28.848892+00:00",
       "headline_az": "Avstraliya ABŞ-ın AUKUS sualtı qayığı ilə bağlı iddialarını təkzib edib",
