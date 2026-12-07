@@ -1,69 +1,5 @@
 {
   "seen_urls": {
-    "c6f0f7eb096e95b1": "2026-11-23T10:15:38.812690+00:00",
-    "1123b5d967c76d6c": "2026-11-23T10:15:38.812690+00:00",
-    "5a5efff9fc2d7f09": "2026-11-23T10:15:38.812690+00:00",
-    "f089f395e7bfad37": "2026-11-23T10:15:38.812690+00:00",
-    "017b8bf24db1d2f6": "2026-11-23T10:15:38.812690+00:00",
-    "3b064a3512a2a85e": "2026-11-23T10:15:38.812690+00:00",
-    "18ab703d02d57507": "2026-11-23T10:15:38.812690+00:00",
-    "18ba7015b2897eb3": "2026-11-23T10:15:38.812690+00:00",
-    "ae935bfae4467983": "2026-11-23T10:15:38.812690+00:00",
-    "a0657e11861d4beb": "2026-11-23T10:15:38.812690+00:00",
-    "d547993621f83a21": "2026-11-23T10:15:38.812690+00:00",
-    "c7e0f3184eb50282": "2026-11-23T10:15:38.812690+00:00",
-    "e67efbb701ab6179": "2026-11-23T10:15:38.812690+00:00",
-    "3f37840b43c34975": "2026-11-23T10:15:38.812690+00:00",
-    "bb55b9a03c66f195": "2026-11-23T10:15:38.812690+00:00",
-    "ec876cd8c41a1284": "2026-11-23T10:15:38.812690+00:00",
-    "4d1188367b36b9f2": "2026-11-23T10:15:38.812690+00:00",
-    "59adb0d7d219917a": "2026-11-23T10:15:38.812690+00:00",
-    "45a7bdadb0797581": "2026-11-23T10:15:38.812690+00:00",
-    "01a8a27cc1250dd8": "2026-11-23T10:15:38.812690+00:00",
-    "6b7f34868cbdf721": "2026-11-23T10:30:47.476763+00:00",
-    "bdc522eeb8e5cf2e": "2026-11-23T10:30:47.476763+00:00",
-    "e4fcab5f22b39274": "2026-11-23T10:30:47.476763+00:00",
-    "8dc92a4c6a903ad3": "2026-11-23T10:30:47.476763+00:00",
-    "34351ca58a90e583": "2026-11-23T10:30:47.476763+00:00",
-    "b56962d620819fb2": "2026-11-23T10:30:47.476763+00:00",
-    "66662c494d95b444": "2026-11-23T10:30:47.476763+00:00",
-    "05aa04955706ad2d": "2026-11-23T10:30:47.476763+00:00",
-    "c5e5c1994d58ab53": "2026-11-23T10:30:47.476763+00:00",
-    "f14f4d2cf482a320": "2026-11-23T10:30:47.476763+00:00",
-    "dc10e93a4e5353f3": "2026-11-23T10:30:47.476763+00:00",
-    "055274a426af5cf4": "2026-11-23T10:30:47.476763+00:00",
-    "ac47e3eaf48cad49": "2026-11-23T10:30:47.476763+00:00",
-    "857a2378fc4b449d": "2026-11-23T10:30:47.476763+00:00",
-    "c4d0f27ed152e26d": "2026-11-23T10:30:47.476763+00:00",
-    "56df108322f8923d": "2026-11-23T10:30:47.476763+00:00",
-    "d3e8abaee38c16d6": "2026-11-23T10:30:47.476763+00:00",
-    "53ed2bcff02aec2e": "2026-11-23T10:30:47.476763+00:00",
-    "f0b26b7d0f743f3f": "2026-11-23T10:30:47.476763+00:00",
-    "3f7fc8e1172fbefc": "2026-11-23T10:45:42.779445+00:00",
-    "05e568dfa5d48f17": "2026-11-23T10:45:42.779445+00:00",
-    "ec55b09d029f61cf": "2026-11-23T10:45:42.779445+00:00",
-    "267df6a8b2ba6ec9": "2026-11-23T10:45:42.779445+00:00",
-    "6fca3501508c36bf": "2026-11-23T10:45:42.779445+00:00",
-    "e2fb6360a5b66e47": "2026-11-23T10:45:42.779445+00:00",
-    "76954b1496936e57": "2026-11-23T10:45:42.779445+00:00",
-    "776e97ba73e39655": "2026-11-23T10:45:42.779445+00:00",
-    "8af08347cd31c2cf": "2026-11-23T10:45:42.779445+00:00",
-    "a46a127ec68d5f3a": "2026-11-23T10:45:42.779445+00:00",
-    "ef35ec2042e6daf8": "2026-11-23T10:45:42.779445+00:00",
-    "49dd569045e02bad": "2026-11-23T10:45:42.779445+00:00",
-    "6b875e0de4bcf0eb": "2026-11-23T10:45:42.779445+00:00",
-    "9b0cc2d11fd6bf7b": "2026-11-23T10:45:42.779445+00:00",
-    "476b08114081642e": "2026-11-23T11:00:46.450967+00:00",
-    "c87cc960ce9545ef": "2026-11-23T11:00:46.450967+00:00",
-    "951be32ab33ed8f3": "2026-11-23T11:00:46.450967+00:00",
-    "7d7b3a50527723f2": "2026-11-23T11:00:46.450967+00:00",
-    "f5156e7c2d2cb94e": "2026-11-23T11:00:46.450967+00:00",
-    "392ae0b5d71ec24f": "2026-11-23T11:00:46.450967+00:00",
-    "3f2a774a4f6024f8": "2026-11-23T11:00:46.450967+00:00",
-    "a807e5b7a0449c70": "2026-11-23T11:00:46.450967+00:00",
-    "53e71061f78cf72c": "2026-11-23T11:00:46.450967+00:00",
-    "599ec3a9c12f02c6": "2026-11-23T11:00:46.450967+00:00",
-    "06a976236340c3bf": "2026-11-23T11:00:46.450967+00:00",
     "904fcae2f7a7bd3b": "2026-11-23T11:15:33.940112+00:00",
     "79bc77ae5ba36845": "2026-11-23T11:15:33.940112+00:00",
     "2314e4857e350153": "2026-11-23T11:15:33.940112+00:00",
@@ -11893,57 +11829,56 @@
     "7338a7bebb1e2500": "2026-12-07T10:00:46.611846+00:00",
     "77348eeb6a1a2b03": "2026-12-07T10:00:46.611846+00:00",
     "7fa2a1b0d1898dc3": "2026-12-07T10:00:46.611846+00:00",
-    "1834dbaa30721452": "2026-12-07T10:00:46.611846+00:00"
+    "1834dbaa30721452": "2026-12-07T10:00:46.611846+00:00",
+    "a4e4726c2a3ea713": "2026-12-07T11:00:55.642918+00:00",
+    "19ec6d438b167388": "2026-12-07T11:00:55.642918+00:00",
+    "bf28fd5f3599fedf": "2026-12-07T11:00:55.642918+00:00",
+    "dcf5a2796fa90096": "2026-12-07T11:00:55.642918+00:00",
+    "d64a150195346d56": "2026-12-07T11:00:55.642918+00:00",
+    "d8a296f8c187913e": "2026-12-07T11:00:55.642918+00:00",
+    "d957976fe74852f7": "2026-12-07T11:00:55.642918+00:00",
+    "30b21d6d269b8cba": "2026-12-07T11:00:55.642918+00:00",
+    "e6ad289e707b2489": "2026-12-07T11:00:55.642918+00:00",
+    "4412ecdd7c68945b": "2026-12-07T11:00:55.642918+00:00",
+    "e2629b394e99acdd": "2026-12-07T11:00:55.642918+00:00",
+    "a877a2738707fe16": "2026-12-07T11:00:55.642918+00:00",
+    "4bfb0add8b265d8f": "2026-12-07T11:00:55.642918+00:00",
+    "7de58099a3309797": "2026-12-07T11:00:55.642918+00:00",
+    "f89b4669d5712907": "2026-12-07T11:00:55.642918+00:00",
+    "21cea18480774531": "2026-12-07T11:00:55.642918+00:00",
+    "355d65f2773b2861": "2026-12-07T11:00:55.642918+00:00",
+    "3bc108e859fafa8b": "2026-12-07T11:00:55.642918+00:00",
+    "748226fea705da53": "2026-12-07T11:00:55.642918+00:00",
+    "88888e2c270639cb": "2026-12-07T11:00:55.642918+00:00",
+    "4fa28019ded1026f": "2026-12-07T11:00:55.642918+00:00",
+    "0f3c7a27fe3ef55f": "2026-12-07T11:00:55.642918+00:00",
+    "1aa1faa448b2a977": "2026-12-07T11:00:55.642918+00:00",
+    "92a34600b9c90633": "2026-12-07T11:00:55.642918+00:00",
+    "248c6a55c277addf": "2026-12-07T11:00:55.642918+00:00",
+    "1c575b2f8c0e735a": "2026-12-07T11:00:55.642918+00:00",
+    "259d8cd1d386354d": "2026-12-07T11:00:55.642918+00:00",
+    "9b3a69aeeeb5b31a": "2026-12-07T11:00:55.642918+00:00",
+    "4630647cf4c43bf0": "2026-12-07T11:00:55.642918+00:00",
+    "f62f3a499b1fa1e0": "2026-12-07T11:00:55.642918+00:00",
+    "cf3dea7efec4c33e": "2026-12-07T11:00:55.642918+00:00",
+    "10c24d746fe8e078": "2026-12-07T11:00:55.642918+00:00",
+    "f624d0910d3aa7a9": "2026-12-07T11:00:55.642918+00:00",
+    "f6bf013ddf4a686a": "2026-12-07T11:00:55.642918+00:00",
+    "a8d9e0700fe00477": "2026-12-07T11:00:55.642918+00:00",
+    "63481b315df9ea67": "2026-12-07T11:00:55.642918+00:00",
+    "d6897013ac94a648": "2026-12-07T11:00:55.642918+00:00",
+    "190e8c808c1d6715": "2026-12-07T11:00:55.642918+00:00",
+    "46dd568ef29eddd7": "2026-12-07T11:00:55.642918+00:00",
+    "bd5e7c6ee85144fe": "2026-12-07T11:00:55.642918+00:00",
+    "1283e04047777f56": "2026-12-07T11:00:55.642918+00:00",
+    "1ab33d594709024d": "2026-12-07T11:00:55.642918+00:00",
+    "4bb9aec2571772c9": "2026-12-07T11:00:55.642918+00:00",
+    "833caf3af3f42a06": "2026-12-07T11:00:55.642918+00:00",
+    "12d70ca1664e885b": "2026-12-07T11:00:55.642918+00:00",
+    "932723f08bf607d1": "2026-12-07T11:00:55.642918+00:00",
+    "f6e1d89f4efede82": "2026-12-07T11:00:55.642918+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-11-23T10:15:43.154179+00:00",
-      "headline_az": "Liviya sahilində Rusiya hərbi gəmisinin vurulması təsdiqləndi",
-      "summary_az": "Ukrayna Prezidenti Volodimir Zelenskiy Liviya sahilində Rusiya donanmasına məxsus \"Merkuriy\" korvetinə və yük gəmisinə uğurlu PUA zərbəsi endirildiyini açıqlayıb. Beynəlxalq mediada geniş əks səda doğuran əməliyyat dəniz müharibəsində yeni mərhələ kimi qiymətləndirilir.",
-      "topic_key": "russia-ship-attack-mediterranean",
-      "sources": [
-        "Google News AZ",
-        "NTV Dünya",
-        "CNBC World"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T10:15:43.154191+00:00",
-      "headline_az": "COP31 iqlim sammiti fiasko ilə başa çatdı",
-      "summary_az": "Fosil yanacaqlar və maliyyə məsələləri üzrə kəskin fikir ayrılıqları səbəbindən COP31 iqlim danışıqları heç bir razılaşma əldə olunmadan çöküb. Ekspertlər sammiti tarixə \"ən pis COP\" kimi düşdüyünü qeyd edərək əsas tərəflər arasında barışmaz xətlərin qaldığını bildirirlər.",
-      "topic_key": "cop31-climate-talks-collapse",
-      "sources": [
-        "Google News World",
-        "CNBC World"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T10:30:49.185393+00:00",
-      "headline_az": "Bakıda tarixi qarşılaşma: «Sabah» «Barselona»nı qəbul edir",
-      "summary_az": "Çempionlar Liqasının beşinci turu çərçivəsində Bakıda baş tutacaq «Sabah» - «Barselona» matçı ərəfəsində maraqlı statistikalar və hazırlıq prosesi diqqət çəkir. Futbolsevərlər bu tarixi qarşılaşmanı böyük maraqla gözləyir.",
-      "topic_key": "sabah-barcelona-clash",
-      "sources": [
-        "AzerNews"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T10:45:43.930060+00:00",
-      "headline_az": "Azərbaycan bank kartlarından milyonlar oğurlandı: Milyonluq fırıldaq",
-      "summary_az": "2026-cı ilin üçüncü rübündə ölkə banklarının kartları ilə bağlı 13 mindən çox fırıldaqçılıq əməliyyatı qeydə alınıb. Ümumi zərər 2 milyon manatı ötüb, kibercinayətkarlar vətənşilərin vəsaitlərini hədəfə almağa davam edir.",
-      "topic_key": "azerbaijan-card-fraud-q3",
-      "sources": [
-        "Oxu.az"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T11:00:46.946526+00:00",
-      "headline_az": "CrowdStrike-dan nəhəng alış: Zscaler 43.9 milyard dollara alınır",
-      "summary_az": "Kibertəhlükəsizlik bazarında ilin en səs-küylü anlaşması baş tutub. CrowdStrike şəbəkə təhlükəsizliyini gücləndirmək məqsədilə Zscaler şirkətini 43.9 milyard dollarlıq səhm mübadiləsi ilə satın alacağını açıqlayıb.",
-      "topic_key": "crowdstrike-zscaler-acquisition",
-      "sources": [
-        "CNBC World"
-      ]
-    },
     {
       "published_at": "2026-11-23T11:15:36.185528+00:00",
       "headline_az": "Ermənistanın konstitusiya layihəsində ərazi iddialarının olmaması müsbət qiymətləndirilir",
@@ -16915,9 +16850,63 @@
       "sources": [
         "Oxu.az"
       ]
+    },
+    {
+      "published_at": "2026-12-07T11:00:56.855126+00:00",
+      "headline_az": "İsraildə Netanyahu dövrü başa çatır",
+      "summary_az": "İsrailin uzun müddətdir baş naziri olan Binyamin Netanyahu, rəqibi Qadi Ayzenkotun yeni hökuməti quracağını elan etməsi ilə hakimiyyətdən kənarlaşır. Bu dəyişiklik ölkədəki siyasi böhran və müharibə fonunda baş verir.",
+      "topic_key": "netanyahu-government-fall",
+      "sources": [
+        "TRT Haber"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "ADPU-da kimyəvi təhlükə: Tələbə və müəllimlər zəhərləndi",
+      "summary_az": "Azərbaycan Dövlət Pedaqoji Universitetində naməlum kimyəvi maddənin yayılması ciddi narahatlıq yaradıb. Hadisə nəticəsində 10-dan çox insan zəhərlənərək səhhətində problemlər yaşayıb.",
+      "category": "Azərbaycan",
+      "region": "az",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "adpu-chemical-incident",
+      "source_indices": [
+        3,
+        7
+      ],
+      "sources": [
+        {
+          "name": "Oxu.az",
+          "url": "https://oxu.az/cemiyyet/keskin-qoxu-universiteti-iflic-edib-adpu-da-ne-bas-verir-ozel-foto"
+        }
+      ],
+      "importance": 8,
+      "image_url": "https://images.oxu.az/2026/12/07/ZfaKnGR6cIO7V12zChI53zeIhNKuF7a0zZ4PCsFo:640.webp",
+      "queued_at": "2026-12-07T11:00:55.636768+00:00"
+    },
+    {
+      "headline_az": "OpenAI rəhbəri: Texnoloji inqilabın astanasındayıq",
+      "summary_az": "OpenAI-ın CEO-su Sem Altman bəyan edib ki, bəşəriyyət süni intellektin insan zəkasını üstələyəcəyi və texnoloji tərəqqinin inanılmaz sürətlənəcəyi yeni bir dövrə qədəm qoyur.",
+      "category": "Texnologiya",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "openai-technological-singularity",
+      "source_indices": [
+        24
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/dunya/openai-ceosu-altman-insanligin-teknolojik-tekillik-doneminin-esiginde-oldugunu-soyledi-965705.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-07T11:00:55.636768+00:00"
+    },
     {
       "headline_az": "SpaceX-in yeni hədəfi: 5-6 ilə Marsa enəcəklər",
       "summary_az": "İlon Maskın rəhbərlik etdiyi SpaceX yaxın 5-6 il ərzində Marsa pilotecsiz \"Starship\" aparatını endirməyi planlaşdırır. Şirkət həmçinin 2028-ci ilə qədər Aya çat olmağı hədəfləyir.",
