@@ -1,41 +1,5 @@
 {
   "seen_urls": {
-    "e44b910d30e2a733": "2026-11-23T05:02:27.545782+00:00",
-    "c222c346ddc138f8": "2026-11-23T05:08:35.555004+00:00",
-    "cddd379eb0dd1b70": "2026-11-23T05:08:35.555004+00:00",
-    "fc3011511b723a6e": "2026-11-23T05:08:35.555004+00:00",
-    "85ea5eb61f7f942f": "2026-11-23T05:16:29.399560+00:00",
-    "6173817f566019a2": "2026-11-23T05:18:19.555626+00:00",
-    "aef46205cd67dc84": "2026-11-23T05:18:19.555626+00:00",
-    "654c3a52be390cee": "2026-11-23T05:20:28.919260+00:00",
-    "f180917627445265": "2026-11-23T05:24:23.653814+00:00",
-    "5f020f19736c4615": "2026-11-23T05:24:23.653814+00:00",
-    "9aae0db974dad61c": "2026-11-23T05:24:23.653814+00:00",
-    "06d2c560ec885018": "2026-11-23T05:26:22.071515+00:00",
-    "8107d02eb378a978": "2026-11-23T05:26:22.071515+00:00",
-    "fd4caf3aec721365": "2026-11-23T05:26:22.071515+00:00",
-    "2cd745f7f235ea59": "2026-11-23T05:30:36.003002+00:00",
-    "5a252a02238b811d": "2026-11-23T05:32:25.258344+00:00",
-    "51fb29cdeb847938": "2026-11-23T05:34:25.503168+00:00",
-    "47fb9342922fb89b": "2026-11-23T05:36:23.268352+00:00",
-    "1b0a61a6f517d28a": "2026-11-23T05:36:23.268352+00:00",
-    "d9739bbb345c61ce": "2026-11-23T05:40:25.524689+00:00",
-    "10b6b04ecee27ed7": "2026-11-23T05:42:23.097071+00:00",
-    "843a43ced1cc0806": "2026-11-23T05:44:19.038500+00:00",
-    "86580df5f36aca08": "2026-11-23T05:44:19.038500+00:00",
-    "76d433e5734bd0a8": "2026-11-23T05:48:27.586744+00:00",
-    "4a665209cbf731f7": "2026-11-23T05:48:27.586744+00:00",
-    "63b3fde43a63e760": "2026-11-23T05:48:27.586744+00:00",
-    "50cac082e08a295f": "2026-11-23T05:48:27.586744+00:00",
-    "620fae6705032e5a": "2026-11-23T05:50:28.974875+00:00",
-    "0ac05bd1e466c433": "2026-11-23T05:50:28.974875+00:00",
-    "b618f13e869e5784": "2026-11-23T05:52:21.815517+00:00",
-    "acc97403fc3ae2fd": "2026-11-23T05:52:21.815517+00:00",
-    "dadfbd50c30dbbd1": "2026-11-23T06:00:48.027573+00:00",
-    "56156e90051e245d": "2026-11-23T06:00:48.027573+00:00",
-    "7ad811a6af7432e4": "2026-11-23T06:00:48.027573+00:00",
-    "30c2af910c8bcc40": "2026-11-23T06:00:48.027573+00:00",
-    "bcb6a995f86c0d25": "2026-11-23T06:00:48.027573+00:00",
     "39673b8508aaea2a": "2026-11-23T06:06:26.409206+00:00",
     "6d84396741bde3d4": "2026-11-23T06:06:26.409206+00:00",
     "33744c8240c62bb1": "2026-11-23T06:06:26.409206+00:00",
@@ -11987,180 +11951,48 @@
     "da2196167168aa1c": "2026-12-07T05:00:47.582922+00:00",
     "f2f6e299feae403f": "2026-12-07T05:00:47.582922+00:00",
     "8c2a7da72871859b": "2026-12-07T05:00:47.582922+00:00",
-    "4e3fc57d7ddc0222": "2026-12-07T05:00:47.582922+00:00"
+    "4e3fc57d7ddc0222": "2026-12-07T05:00:47.582922+00:00",
+    "1996d857fe1e1876": "2026-12-07T06:00:47.115536+00:00",
+    "fb7d2ac56e346910": "2026-12-07T06:00:47.115536+00:00",
+    "4737f8fc55e1db96": "2026-12-07T06:00:47.115536+00:00",
+    "27d20a9a2bd498ea": "2026-12-07T06:00:47.115536+00:00",
+    "a6fa2cc909edc03a": "2026-12-07T06:00:47.115536+00:00",
+    "f58040b029433663": "2026-12-07T06:00:47.115536+00:00",
+    "c25b7ff437ab7f37": "2026-12-07T06:00:47.115536+00:00",
+    "50489ff77adc44dc": "2026-12-07T06:00:47.115536+00:00",
+    "690727d0a5948782": "2026-12-07T06:00:47.115536+00:00",
+    "7a7b0af45c6246f6": "2026-12-07T06:00:47.115536+00:00",
+    "8c7e7db9df6839da": "2026-12-07T06:00:47.115536+00:00",
+    "6bfc6f50a26617fa": "2026-12-07T06:00:47.115536+00:00",
+    "5c7979d5300b25e9": "2026-12-07T06:00:47.115536+00:00",
+    "823882daf8ecbad6": "2026-12-07T06:00:47.115536+00:00",
+    "695480b40123fe93": "2026-12-07T06:00:47.115536+00:00",
+    "27edf9cf9fc6d800": "2026-12-07T06:00:47.115536+00:00",
+    "abbe3ea12a14a230": "2026-12-07T06:00:47.115536+00:00",
+    "4c0ce7806086ee64": "2026-12-07T06:00:47.115536+00:00",
+    "3e01d0d1d72865bd": "2026-12-07T06:00:47.115536+00:00",
+    "d65ab49c6c237fe9": "2026-12-07T06:00:47.115536+00:00",
+    "2f6936296725ae67": "2026-12-07T06:00:47.115536+00:00",
+    "00d53eb5398b54ae": "2026-12-07T06:00:47.115536+00:00",
+    "85f333dd5a450665": "2026-12-07T06:00:47.115536+00:00",
+    "6a725b65989b575b": "2026-12-07T06:00:47.115536+00:00",
+    "3458a1c4f850c54a": "2026-12-07T06:00:47.115536+00:00",
+    "84f78b5598701312": "2026-12-07T06:00:47.115536+00:00",
+    "4b60823d49a3ae5c": "2026-12-07T06:00:47.115536+00:00",
+    "3e0735968a6b8cab": "2026-12-07T06:00:47.115536+00:00",
+    "a5df092e46fcc8ca": "2026-12-07T06:00:47.115536+00:00",
+    "bb331d1f5a789b90": "2026-12-07T06:00:47.115536+00:00",
+    "2826678011ad05c7": "2026-12-07T06:00:47.115536+00:00",
+    "5a269b1d9b430266": "2026-12-07T06:00:47.115536+00:00",
+    "964985acea68b4ad": "2026-12-07T06:00:47.115536+00:00",
+    "f0dace4156cf68f4": "2026-12-07T06:00:47.115536+00:00",
+    "de67c0f01ddbf1a1": "2026-12-07T06:00:47.115536+00:00",
+    "a33669752ca157f0": "2026-12-07T06:00:47.115536+00:00",
+    "6885f6a01ef4d491": "2026-12-07T06:00:47.115536+00:00",
+    "a9bd9b108c67ebcc": "2026-12-07T06:00:47.115536+00:00",
+    "2c91cd0bb39823e3": "2026-12-07T06:00:47.115536+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-11-23T05:02:28.848892+00:00",
-      "headline_az": "Avstraliya ABŞ-ın AUKUS sualtı qayığı ilə bağlı iddialarını təkzib edib",
-      "summary_az": "Avstraliyanın müdafiə naziri Riçard Marls ABŞ-ın nüvə mühərrikli sualtı qayıqların satışının ABŞ Hərbi Dəniz Qüvvələrinin imkanlarını azaldacağı ilə bağlı iddialarını rədd edib. O, AUKUS sazişinin hər iki ölkənin maraqlarına xidmət etdiyini vurğulayıb.",
-      "topic_key": "australia-denies-us-aukus-claims",
-      "sources": [
-        "AzerNews"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T05:08:36.707772+00:00",
-      "headline_az": "Türkiyə Daxili İşlər Nazirliyi 1170 müqaviləli işçi qəbul edəcək",
-      "summary_az": "Türkiyənin Daxili İşlər Nazirliyi mərkəzi və regional strukturlarında çalışmaq üçün şifahi imtahanla 1170 nəfər müqaviləli personal qəbul edəcəyini açıqlayıb. Namizədlər üçün müraciət şərtləri və tələb olunan sənədlərlə bağlı rəsmi məlumat yaxın vaxtlarda ictimaiyyətə təqdim olunacaq.",
-      "topic_key": "turkey-interior-ministry-personnel-recruitment",
-      "sources": [
-        "TRT Haber"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T05:10:29.835835+00:00",
-      "headline_az": "Qızıl qiymətləri yeni həftəyə yüksəlişlə başlayıb",
-      "summary_az": "Ötən həftəni kəskin enişlə bağlayan qızıl bazarı yeni həftənin ilk əməliyyat günündə bahalaşma tendensiyası nümayiş etdirib. İnvestorlar qlobal bazarlardakı iqtisadi dalğalanmaları və qiymətli metalların növbəti hədəflərini diqqətlə izləyirlər.",
-      "topic_key": "gold-price-rise-markets",
-      "sources": [
-        "CNN Türk"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T05:12:22.885303+00:00",
-      "headline_az": "Fərdi Pensiya Sistemində dövlət dəstəyi artırılıb",
-      "summary_az": "Fərdi Pensiya Sistemində (BES) 20 il üçün 79 min 272 türk lirəsinə qədər yüksək məbləğdə dövlət dəstəyindən yararlanmaq üçün kritik dövr başlayıb. Mütəxəssislər xüsusilə kredit kartı ilə ödəniş edən iştirakçıların valör müddətlərinə diqqət etməli olduğunu vurğulayırlar.",
-      "topic_key": "turkey-bes-state-contribution",
-      "sources": [
-        "CNN Türk"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T05:16:30.312787+00:00",
-      "headline_az": "İngiltərə çempionatında gözlənilməz nəticə: \"Hull City\" \"Brighton\"u məğlub edib",
-      "summary_az": "İngiltərə Premyer Liqasının 11-ci turunda \"Hull City\" öz meydanında ikinci pillədə qərarlaşan \"Brighton\" kollektivini 2-0 hesabı ilə üstələyib. Uzun müddətdir qələbə qazana bilməyən ev sahibi komanda bu uğurla uğursuz seriyasına son qoyub.",
-      "topic_key": "hull-city-brighton-match",
-      "sources": [
-        "CNN Türk"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T05:18:20.344284+00:00",
-      "headline_az": "Dieqo Simeone İspaniya çempionatında yeni rekorda imza atıb",
-      "summary_az": "\"Atletiko Madrid\" klubunun argentinalı baş məşqçisi Dieqo Simeone İspaniya çempionatında qazandığı qələbələrin sayına görə tarixi rekorda imza atıb. O, La Liqada ən çox qələbə qazanan məşqçilər sırasındakı mövqeyini daha da möhkəmlədib.",
-      "topic_key": "diego-simeone-laliga-record",
-      "sources": [
-        "Oxu.az"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T05:24:24.698354+00:00",
-      "headline_az": "Bərdədə həyat yoldaşının ölümünə səbəb olan sürücü barəsində məhkəmə hökmü oxunub",
-      "summary_az": "Bərdə rayonunda həyat yoldaşının ölümü ilə nəticələnən yol-nəqliyyat hadisəsini törədən Nadir Həsənovun cinayət işi üzrə məhkəmə prosesi yekunlaşıb. Məhkəmənin qərarı ilə təqsirləndirilən şəxsə müvafiq cəza təyin edilib. Hadisənin təfərrüatları və məhkəmənin hökmü ilə bağlı digər detallar açıqlanıb.",
-      "topic_key": "barda-wife-death-driver-sentenced",
-      "sources": [
-        "Oxu.az"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T05:26:22.822701+00:00",
-      "headline_az": "Nvidia-nın keçmiş rəhbəri ilə əlaqəli skandalda Çin kəşfiyyatı izi",
-      "summary_az": "New York Times qəzetinin məlumatına görə, Nvidia qalmaqalının mərkəzində duran Alice Huang şirkətin sabiq baş direktoru Jensen Huang ilə münasibətdə olarkən Çinin ali kəşfiyyat qurumunun rəsmisi ilə təmasda olub. Bu fakt texnologiya nəhənginin təhlükəsizlik və casusluq iddiaları ilə bağlı müzakirələri yenidən alovlandırıb.",
-      "topic_key": "nvidia-alice-huang-china-intelligence",
-      "sources": [
-        "TRT Haber"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T05:28:18.699253+00:00",
-      "headline_az": "İstanbulda payız tətilinin başa çatması ilə yollarda sıxlıq yaranıb",
-      "summary_az": "Türkiyənin İstanbul şəhərində məktəblərdə payız tətilinin başa çatmasından sonra yeni həftənin ilk iş günündə böyük tıxaclar qeydə alınıb. Səhər saatlarından etibarən şəhər üzrə nəqliyyatın sıxlığı əhəmiyyətli dərəcədə artaraq yüksək həddə çatıb. Sürücülərə alternativ marşrutlardan istifadə etmək tövsiyə olunub.",
-      "topic_key": "istanbul-traffic-congestion-after-break",
-      "sources": [
-        "CNN Türk"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T05:30:37.159192+00:00",
-      "headline_az": "Ermənistanda yeni Konstitusiya layihəsi ictimaiyyətə təqdim edilib",
-      "summary_az": "Ermənistanda hazırlanan yeni Konstitusiya layihəsinin mətni rəsmən dərc olunub. Diqqət çəkən əsas məqam odur ki, sənəddən Müstəqillik Bəyannaməsinə edilən istinadlar çıxarılıb.",
-      "topic_key": "armenia-new-constitution-draft",
-      "sources": [
-        "Oxu.az"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T05:32:25.700057+00:00",
-      "headline_az": "Türkiyədə tanınmış aparıcı Merve Dinçkol və körpəsi yol qəzasına düşüblər",
-      "summary_az": "Türkiyənin tanınmış simalarından olan aparıcı Merve Dinçkol Şerifoğlu 4 aylıq qızı Defne Yaz ilə birlikdə yol qəzası keçirib. Bir neçə aparıcı media qurumunun təsdiqlədiyi məlumata görə, ana və körpəsinin səhhəti nəzarət altındadır və xəsarət alanların vəziyyəti ilə bağlı araşdırmalar aparılır.",
-      "topic_key": "merve-dinckol-traffic-accident",
-      "sources": [
-        "Google News TR"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T05:34:26.250034+00:00",
-      "headline_az": "Süni Ay torpağında patates yetişdirilib",
-      "summary_az": "NASA-nın dəstəklədiyi araşdırmada elm adamları üzvi maddə ilə zənginləşdirilmiş süni Ay torpağında patates yetişdirməyə müvəffəq olublar. Bu elmi nailiyyət gələcəkdə Ay bazalarında çalışacaq astronavtların yerli qida ilə təmin olunması istiqamətində mühüm addımdır.",
-      "topic_key": "artificial-moon-soil-potatoes",
-      "sources": [
-        "TRT Haber"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T05:36:23.667141+00:00",
-      "headline_az": "Türkiyə Kabinetinin gündəmində təqaüdçülərin maaş artımı və yeni formullar var",
-      "summary_az": "Türkiyə Kabineti ən aşağı pensiya məbləği və təqaüdçülərin refah payı ilə bağlı müzakirələrə başlayıb. Masada müxtəlif artım formulları nəzərdən keçirilir.",
-      "topic_key": "turkey-cabinet-meeting-agenda",
-      "sources": [
-        "Google News TR"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T05:38:18.490555+00:00",
-      "headline_az": "Türkiyədə ailə hakiminin evində baş verən insident hiddət doğurub",
-      "summary_az": "Türkiyədə ailə hakiminin evində baş verən şiddət hadisəsi və yayılan çığlıq səsləri lojmanda narahatlıq yaradıb. Hüquq-mühafizə orqanları məsələ ilə bağlı araşdırmalara başlayıb.",
-      "topic_key": "family-judge-house-incident",
-      "sources": [
-        "Google News TR"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T05:40:26.381097+00:00",
-      "headline_az": "İşğal olunmuş İordan çayının qərb sahilində tibb işçilərinə qarşı hücumlar artıb",
-      "summary_az": "Hüquq müdafiə təşkilatlarının hesabatına görə, İordan çayının qərb sahilində hərbçilər və məskunlaşanlar tərəfindən tibb işçilərinə edilən hücumlar 350 faiz artıb. Həkimlər bölgədə zorakılığın təhlükəli həddə çatdığını bildirirlər.",
-      "topic_key": "israeli-attacks-medics-west-bank",
-      "sources": [
-        "Al Jazeera"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T05:44:19.953043+00:00",
-      "headline_az": "Türkiyədə payız tətili başa çatdı, milyonlarla şagird dərsə başladı",
-      "summary_az": "Türkiyənin Milli Təhsil Nazirliyinə bağlı məktəblərdə ilk payız tətili başa çatıb. Bu səhərdən etibarən milyonlarla şagird və müəllim yenidən sinif otaqlarına qayıdaraq dərslərə başlayıb.",
-      "topic_key": "turkey-school-break-ended",
-      "sources": [
-        "NTV Gündem"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T05:48:28.128640+00:00",
-      "headline_az": "Liviya limanında Rusiya gəmisinin hücuma məruz qalması araşdırılır",
-      "summary_az": "Liviyanın Benqazi limanında dayanan Rusiya hərbi gəmisinin ehtimal olunan Ukrayna dron zərbəsi nəticəsində partlayışa məruz qaldığı bildirilir. Hadisə ilə bağlı Liviyanın şərqi hökuməti tərəfindən araşdırmalara başlanılıb və beynəlxalq KİV-də müxtəlif təsdiqlənməmiş detallar yayılıb.",
-      "topic_key": "russia-ship-attack-mediterranean",
-      "sources": [
-        "Google News World"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T05:50:30.241287+00:00",
-      "headline_az": "Braziliyada elm adamları xəstəlik yayan ağcaqanadlara qarşı yeni üsul tapıblar",
-      "summary_az": "Aparılan yeni araşdırma göstərib ki, 'Wolbachia' bakteriyası daşıyan xüsusi ağcaqanad növü dang humması və çikunqunya kimi təhlükəli infeksiyaların yayılmasını təxminən 69 faiz azaldır. Bu təbii üsul virusların ötürülməsinin qarşısını almaqda mühüm irəliləyiş hesab olunur.",
-      "topic_key": "wolbachia-mosquito-disease-reduction",
-      "sources": [
-        "TRT Haber"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T05:52:22.164103+00:00",
-      "headline_az": "Tatyana Kim \"Wildberries\" şirkətinin baş direktoru vəzifəsindən ayrılıb",
-      "summary_az": "Məşhur e-ticarət nəhəngi \"Wildberries\"də rəhbərlik dəyişikliyi baş verib və Tatyana Kim baş direktor postunu tərk edib. Onun yerinə \"Russ\" şirkətindən olan nümayəndə təyin olunub, həmçinin şirkətin pay bölgüsündə dəyişikliklər qeydə alınıb.",
-      "topic_key": "tatyana-kim-leaves-wildberries-ceo",
-      "sources": [
-        "Google News AZ"
-      ]
-    },
     {
       "published_at": "2026-11-23T06:00:48.498208+00:00",
       "headline_az": "Tataristanda PUA təhlükəsi: 8 şəhərdə hava limanlarının fəaliyyəti dayandırılıb",
@@ -17574,7 +17406,39 @@
       "sources": [
         "AzerNews"
       ]
+    },
+    {
+      "published_at": "2026-12-07T06:00:48.067016+00:00",
+      "headline_az": "SpaceX-dən növbəti inanılmaz plan: Kosmosa bir milyon uydu yerləşdiriləcək",
+      "summary_az": "Şirkətin alçaq Yer orbitinə bir milyon uydu veri mərkəzi yerləşdirmə təşəbbüsü elmi aləmdə ciddi müzakirələrə səbəb olub. Mütəxəssislər uyduların yarada biləcəyi kosmik zibil və təhlükələrə qarşı xəbərdarlıq edirlər.",
+      "topic_key": "spacex-million-satellite-datacenter",
+      "sources": [
+        "TRT Haber"
+      ]
     }
   ],
-  "pending_queue": []
+  "pending_queue": [
+    {
+      "headline_az": "BMT-dən qlobal yardım çağrısı: 148 milyon insan üçün 37 milyard dollar lazımdır",
+      "summary_az": "Birləşmiş Millətlər Təşkilatı və tərəfdaşları 2027-ci ildə həyati vacib yardımlara ehtiyacı olan milyonlarla insana dəstək olmaq üçün nəhəng maliyyə kampaniyasına start verib. Vəsait dünyanın müxtəlif bölgələrindəki böhran bölgələrinə yönəldiləcək.",
+      "category": "Dünya",
+      "region": "tr",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "un-global-aid-appeal-2027",
+      "source_indices": [
+        19
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/dunya/bm-ve-ortaklari-2027de-148-milyon-kisi-icin-37-milyar-dolarlik-yardim-cagrisi-baslatti-965660.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-07T06:00:47.111176+00:00"
+    }
+  ]
 }
