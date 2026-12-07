@@ -1,258 +1,5 @@
 {
   "seen_urls": {
-    "bd702481a9231dc0": "2026-11-22T20:09:20.630667+00:00",
-    "e13aba2e74dd76e6": "2026-11-22T20:09:20.630667+00:00",
-    "5be97fd41bdf832b": "2026-11-22T20:09:20.630667+00:00",
-    "c2c3fce8a20d9558": "2026-11-22T20:09:20.630667+00:00",
-    "d2fa9c8c218a1928": "2026-11-22T20:09:20.630667+00:00",
-    "a7ea01678c5f39d9": "2026-11-22T20:09:20.630667+00:00",
-    "d8a3caa7cee796ef": "2026-11-22T20:09:20.630667+00:00",
-    "aa1715b42b030df7": "2026-11-22T20:09:20.630667+00:00",
-    "6c091114456628b5": "2026-11-22T20:09:20.630667+00:00",
-    "897e30416b32dd5a": "2026-11-22T20:09:20.630667+00:00",
-    "6c99f2d6c3fdd9d8": "2026-11-22T20:09:20.630667+00:00",
-    "33f6da00b29eebf2": "2026-11-22T20:09:20.630667+00:00",
-    "4a66243b15a97ab9": "2026-11-22T20:09:20.630667+00:00",
-    "9b24891f118fc9f5": "2026-11-22T20:09:20.630667+00:00",
-    "96f6cc18d4b654c5": "2026-11-22T20:09:20.630667+00:00",
-    "9268e91e6f2f019c": "2026-11-22T20:09:20.630667+00:00",
-    "297ac12c054d1821": "2026-11-22T20:09:20.630667+00:00",
-    "fe7d20b994055366": "2026-11-22T20:09:20.630667+00:00",
-    "6aa18436b967e2bf": "2026-11-22T20:09:20.630667+00:00",
-    "e113782b3eed906d": "2026-11-22T20:09:20.630667+00:00",
-    "0e7f8b1fa5f7ee88": "2026-11-22T20:09:20.630667+00:00",
-    "3bcd6d23515b9565": "2026-11-22T20:09:20.630667+00:00",
-    "ba0f67e90422b73d": "2026-11-22T20:09:20.630667+00:00",
-    "38b338fb43600275": "2026-11-22T20:09:20.630667+00:00",
-    "a90ea0406aba74b1": "2026-11-22T20:09:20.630667+00:00",
-    "00ae30f446631f0d": "2026-11-22T20:09:20.630667+00:00",
-    "024456bb31fb59e8": "2026-11-22T20:09:20.630667+00:00",
-    "4efdae4cea3d07c2": "2026-11-22T20:09:20.630667+00:00",
-    "f95b4cccd6f2533a": "2026-11-22T20:09:20.630667+00:00",
-    "125e1c55873b1602": "2026-11-22T20:09:20.630667+00:00",
-    "0e211b36c0e9a72e": "2026-11-22T20:09:20.630667+00:00",
-    "06459c2b3155c22c": "2026-11-22T20:09:20.630667+00:00",
-    "c5c7206c9caffa62": "2026-11-22T20:09:20.630667+00:00",
-    "0fb6d20ea62f3ee7": "2026-11-22T20:09:20.630667+00:00",
-    "f1d311e1b8616e74": "2026-11-22T20:09:20.630667+00:00",
-    "8bf63b85394483e5": "2026-11-22T20:09:20.630667+00:00",
-    "0aaddf86c565aec1": "2026-11-22T20:09:20.630667+00:00",
-    "8f9a1df8d79d474a": "2026-11-22T20:09:20.630667+00:00",
-    "2bd60afef0f15c05": "2026-11-22T20:09:20.630667+00:00",
-    "541e1553e555b348": "2026-11-22T20:09:20.630667+00:00",
-    "df8df104751a0da4": "2026-11-22T20:09:20.630667+00:00",
-    "fc8759d4360f400f": "2026-11-22T20:09:20.630667+00:00",
-    "ec38e93854f1eae5": "2026-11-22T20:09:20.630667+00:00",
-    "ad7905fe3951f54e": "2026-11-22T20:09:20.630667+00:00",
-    "63ad5b1e68131b26": "2026-11-22T20:09:20.630667+00:00",
-    "6d2080c747c1a412": "2026-11-22T20:09:20.630667+00:00",
-    "c4c3c71657ea6b4f": "2026-11-22T20:09:20.630667+00:00",
-    "a0a280a23f62e9a7": "2026-11-22T20:09:20.630667+00:00",
-    "503ab4335747ddb3": "2026-11-22T20:09:20.630667+00:00",
-    "ac31be13be1ac94f": "2026-11-22T20:09:20.630667+00:00",
-    "b58832724dd25bf3": "2026-11-22T20:09:20.630667+00:00",
-    "9a94c366cfc806b3": "2026-11-22T20:09:20.630667+00:00",
-    "736b0a5435b11ae9": "2026-11-22T20:09:20.630667+00:00",
-    "66b75290d9cf805a": "2026-11-22T20:09:20.630667+00:00",
-    "4a888db272f2fdf5": "2026-11-22T20:09:20.630667+00:00",
-    "4962c9462e5d37ff": "2026-11-22T20:09:20.630667+00:00",
-    "7e21e94cd98d44e8": "2026-11-22T20:09:20.630667+00:00",
-    "cabc35937dc2d7d4": "2026-11-22T20:09:20.630667+00:00",
-    "3003c05a8b5251d2": "2026-11-22T20:09:20.630667+00:00",
-    "1cf7a61bdd16597d": "2026-11-22T20:09:20.630667+00:00",
-    "9c33cfd9862cd75f": "2026-11-22T20:09:20.630667+00:00",
-    "807a3c4f53609171": "2026-11-22T20:09:20.630667+00:00",
-    "ec38da3d89ad1880": "2026-11-22T20:09:20.630667+00:00",
-    "2338fa475ca0c201": "2026-11-22T20:09:20.630667+00:00",
-    "fa862fdd4041b2fb": "2026-11-22T20:09:20.630667+00:00",
-    "0a59d42e8fd3ad7f": "2026-11-22T20:09:20.630667+00:00",
-    "a336b6fa58eb18f7": "2026-11-22T20:09:20.630667+00:00",
-    "5a277f37c52b0508": "2026-11-22T20:09:20.630667+00:00",
-    "ac8ca51f4ab0f6fa": "2026-11-22T20:09:20.630667+00:00",
-    "b88bc033fc96aedc": "2026-11-22T20:09:20.630667+00:00",
-    "75b05e424c04ff8b": "2026-11-22T20:09:20.630667+00:00",
-    "a6cb7f34c1a38195": "2026-11-22T20:09:20.630667+00:00",
-    "701f0e3ac787e030": "2026-11-22T20:09:20.630667+00:00",
-    "af03152dc20c399a": "2026-11-22T20:09:20.630667+00:00",
-    "803a03ebadad201f": "2026-11-22T20:09:20.630667+00:00",
-    "070f57dd9d3e0c29": "2026-11-22T20:09:20.630667+00:00",
-    "df00bf166771129e": "2026-11-22T20:09:20.630667+00:00",
-    "ca73289b45750cef": "2026-11-22T20:09:20.630667+00:00",
-    "8678a8d829b52c5f": "2026-11-22T20:09:20.630667+00:00",
-    "f5877708c84d88d0": "2026-11-22T20:09:20.630667+00:00",
-    "e4dc3fa8f4ea0ce6": "2026-11-22T20:09:20.630667+00:00",
-    "4d2dfd34c10fd72a": "2026-11-22T20:09:20.630667+00:00",
-    "cb29a20e38ef835b": "2026-11-22T20:09:20.630667+00:00",
-    "3a79b8d5c4b42531": "2026-11-22T20:09:20.630667+00:00",
-    "a9bb7c6e29da205c": "2026-11-22T20:09:20.630667+00:00",
-    "1702b449ef0b09d7": "2026-11-22T20:09:20.630667+00:00",
-    "737a9facdd26faa1": "2026-11-22T20:09:20.630667+00:00",
-    "7ca3eed99935d152": "2026-11-22T20:09:20.630667+00:00",
-    "a107945cc9c74b63": "2026-11-22T20:09:20.630667+00:00",
-    "f52c822b3d4b2383": "2026-11-22T20:09:20.630667+00:00",
-    "e94a1544cb603a6a": "2026-11-22T20:09:20.630667+00:00",
-    "a07c7e43070a6668": "2026-11-22T20:09:20.630667+00:00",
-    "882332bcc32ef83c": "2026-11-22T20:09:20.630667+00:00",
-    "6ec6a3bdb5fa771e": "2026-11-22T20:09:20.630667+00:00",
-    "7c5cd4a35035eeb2": "2026-11-22T20:09:20.630667+00:00",
-    "e2d52f541ccfcfda": "2026-11-22T20:09:20.630667+00:00",
-    "d84625d68923cd6b": "2026-11-22T20:09:20.630667+00:00",
-    "8f5de30604270c93": "2026-11-22T20:09:20.630667+00:00",
-    "c1a2251894f3b432": "2026-11-22T20:09:20.630667+00:00",
-    "2946cafc565dae2d": "2026-11-22T20:09:20.630667+00:00",
-    "75e9a38acc22e2ee": "2026-11-22T20:09:20.630667+00:00",
-    "84fea740ae17edcb": "2026-11-22T20:09:20.630667+00:00",
-    "b23edbc6d1c4beaa": "2026-11-22T20:09:20.630667+00:00",
-    "03fb1c1a141c632b": "2026-11-22T20:09:20.630667+00:00",
-    "ad8f4c7cc5b2c0c0": "2026-11-22T20:09:20.630667+00:00",
-    "5c30a2b082f2358c": "2026-11-22T20:09:20.630667+00:00",
-    "9f1c3f7282deecc5": "2026-11-22T20:09:20.630667+00:00",
-    "4b7a62a76bfd43d7": "2026-11-22T20:09:20.630667+00:00",
-    "f7b14a635cb22223": "2026-11-22T20:09:20.630667+00:00",
-    "76bab2f13ac1eff8": "2026-11-22T20:09:20.630667+00:00",
-    "153c975c3ea93f2d": "2026-11-22T20:18:55.014404+00:00",
-    "1305f5b34f6a1d27": "2026-11-22T20:18:55.014404+00:00",
-    "230ef9cf77e9a60d": "2026-11-22T20:18:55.014404+00:00",
-    "f5e90d9ddba19c4e": "2026-11-22T20:18:55.014404+00:00",
-    "f5ec860e9a3d5a86": "2026-11-22T20:18:55.014404+00:00",
-    "b4b23019f6117375": "2026-11-22T20:18:55.014404+00:00",
-    "ba2a8b8781dfce57": "2026-11-22T20:18:55.014404+00:00",
-    "c1a52ed6ffaba0a3": "2026-11-22T20:18:55.014404+00:00",
-    "ab6b9e33c8108546": "2026-11-22T20:18:55.014404+00:00",
-    "e3f6e88e46b54086": "2026-11-22T20:29:31.020237+00:00",
-    "214a84beb19a674d": "2026-11-22T20:29:31.020237+00:00",
-    "6898e800af5a36d9": "2026-11-22T20:29:31.020237+00:00",
-    "10974900251ad671": "2026-11-22T20:29:31.020237+00:00",
-    "1e8fe8b4de1952ed": "2026-11-22T20:29:31.020237+00:00",
-    "d85aba9877329861": "2026-11-22T20:29:31.020237+00:00",
-    "ba748d5db688a113": "2026-11-22T20:29:31.020237+00:00",
-    "df97b235cf2a1c23": "2026-11-22T21:10:29.339940+00:00",
-    "6cea3897e0a62d49": "2026-11-22T21:10:29.339940+00:00",
-    "295f507ed21493ad": "2026-11-22T21:10:29.339940+00:00",
-    "7c39643ebb73c120": "2026-11-22T21:10:29.339940+00:00",
-    "848d0170d761385e": "2026-11-22T21:10:29.339940+00:00",
-    "b9f581fc5f2c4349": "2026-11-22T21:10:29.339940+00:00",
-    "2265118159795576": "2026-11-22T21:10:29.339940+00:00",
-    "9ce07611925eb419": "2026-11-22T21:10:29.339940+00:00",
-    "a2f306c7a4470585": "2026-11-22T21:10:29.339940+00:00",
-    "9f05c5f38553a9a6": "2026-11-22T21:10:29.339940+00:00",
-    "33e3e1487a2c390f": "2026-11-22T21:10:29.339940+00:00",
-    "be5d355559f93efc": "2026-11-22T21:10:29.339940+00:00",
-    "dad9ca29691131f9": "2026-11-22T21:10:29.339940+00:00",
-    "6e09782ddd5a5816": "2026-11-22T21:10:29.339940+00:00",
-    "4f331a07270869a9": "2026-11-22T21:10:29.339940+00:00",
-    "47e11b2c3dc2f0a4": "2026-11-22T21:10:29.339940+00:00",
-    "875a92d56976bb10": "2026-11-22T21:10:29.339940+00:00",
-    "4e80abb9b19107bb": "2026-11-22T21:10:29.339940+00:00",
-    "7e5383763bcf3b01": "2026-11-22T21:10:29.339940+00:00",
-    "eeaa167881a0e424": "2026-11-22T21:10:29.339940+00:00",
-    "df1060e0ee98314d": "2026-11-22T21:10:29.339940+00:00",
-    "a97059c26fba36a7": "2026-11-22T21:10:29.339940+00:00",
-    "f8c6e32bc6a087c7": "2026-11-22T21:10:29.339940+00:00",
-    "965b876a0f7bc356": "2026-11-22T21:18:47.112108+00:00",
-    "abe4ba7599d9b125": "2026-11-22T21:18:47.112108+00:00",
-    "ca6866dc17293828": "2026-11-22T21:18:47.112108+00:00",
-    "8f5b79972da70b55": "2026-11-22T21:23:53.007511+00:00",
-    "33d1aaa1010d5faf": "2026-11-22T21:23:53.007511+00:00",
-    "076caadb309e0b33": "2026-11-22T21:43:42.644066+00:00",
-    "cf76b575dbfe45b3": "2026-11-22T21:43:42.644066+00:00",
-    "e87cc64592a1d882": "2026-11-22T21:43:42.644066+00:00",
-    "739cfb30b5e3d6c1": "2026-11-22T21:43:42.644066+00:00",
-    "17a73b9ea879c8ee": "2026-11-22T21:43:42.644066+00:00",
-    "5a1590ddc110a893": "2026-11-22T21:43:42.644066+00:00",
-    "048754c21aeaf397": "2026-11-22T21:43:42.644066+00:00",
-    "586be1da7cf04e04": "2026-11-22T21:43:42.644066+00:00",
-    "ba5564e687980bf9": "2026-11-22T21:43:42.644066+00:00",
-    "a47e27badb3d3314": "2026-11-22T21:46:37.123195+00:00",
-    "98f87a6f8bcb70d8": "2026-11-22T21:46:37.123195+00:00",
-    "c42da997497daa0e": "2026-11-22T21:48:32.020140+00:00",
-    "9c040fc8d490d09a": "2026-11-22T21:54:20.482971+00:00",
-    "e14bbb90f793b781": "2026-11-22T21:56:51.392260+00:00",
-    "b0ecc372639ecd3d": "2026-11-22T21:56:51.392260+00:00",
-    "eec4c9928ad45e94": "2026-11-22T21:58:23.016645+00:00",
-    "761e79efc6020070": "2026-11-22T22:00:40.217566+00:00",
-    "56e622bc084c0941": "2026-11-22T22:12:31.868312+00:00",
-    "697e549f39328247": "2026-11-22T22:14:22.322731+00:00",
-    "43429586e447b223": "2026-11-22T22:16:24.442253+00:00",
-    "2de2883008ee3d93": "2026-11-22T22:16:24.442253+00:00",
-    "2a4208270a3a06a1": "2026-11-22T22:16:24.442253+00:00",
-    "4876b9bf61431070": "2026-11-22T22:20:26.262536+00:00",
-    "4e62ec3eb480816d": "2026-11-22T22:24:27.779525+00:00",
-    "c38aa7af8cc19eae": "2026-11-22T22:26:23.739077+00:00",
-    "cb79ad179a3a262f": "2026-11-22T22:28:26.173275+00:00",
-    "81f7022ff6cdf12c": "2026-11-22T22:28:26.173275+00:00",
-    "fe6ff60ff1cdd081": "2026-11-22T22:32:19.996814+00:00",
-    "d69c702b141d4d62": "2026-11-22T22:48:22.343245+00:00",
-    "f1623af6f3899268": "2026-11-22T22:56:23.223779+00:00",
-    "bca7b64bc47e8ee6": "2026-11-22T22:58:27.689404+00:00",
-    "8ff62edbe7d6c4ba": "2026-11-22T23:00:38.316582+00:00",
-    "1b2379afc3248b0f": "2026-11-22T23:04:23.295413+00:00",
-    "590df852fa2c445e": "2026-11-22T23:06:42.321528+00:00",
-    "4b3f7aad84e9ad15": "2026-11-22T23:08:28.249223+00:00",
-    "91076fb5f22a57c9": "2026-11-22T23:10:32.797510+00:00",
-    "e04732b322d3153d": "2026-11-22T23:18:31.470247+00:00",
-    "ba3de24ab8f09d90": "2026-11-22T23:20:29.466530+00:00",
-    "cb73f31fd0ea28d4": "2026-11-22T23:20:29.466530+00:00",
-    "9a10bafbed267c62": "2026-11-22T23:36:25.098010+00:00",
-    "de8531dc25518f2d": "2026-11-22T23:36:25.098010+00:00",
-    "c0f36e118b8021df": "2026-11-22T23:38:20.169168+00:00",
-    "0a4af7407b6cb880": "2026-11-22T23:42:24.932521+00:00",
-    "ee453784fbf6e923": "2026-11-22T23:44:20.669280+00:00",
-    "6d7662e94b08a5fc": "2026-11-22T23:44:20.669280+00:00",
-    "f15d991e3eef894c": "2026-11-22T23:48:23.920197+00:00",
-    "4424eaa0e33d14eb": "2026-11-22T23:50:43.716559+00:00",
-    "c9917ea98dc948a1": "2026-11-22T23:50:43.716559+00:00",
-    "3cf133f15cecda71": "2026-11-22T23:56:30.463330+00:00",
-    "3a49a5c9adad9bca": "2026-11-23T00:02:22.074667+00:00",
-    "06059ffd2c091845": "2026-11-23T00:08:58.698279+00:00",
-    "77ea94995dc52567": "2026-11-23T00:08:58.698279+00:00",
-    "c4de91d4ac5b374d": "2026-11-23T00:11:04.365931+00:00",
-    "408e825ba5315210": "2026-11-23T00:11:04.365931+00:00",
-    "c60435f0a8e629e4": "2026-11-23T00:12:19.877243+00:00",
-    "2cc503b3ce688ad6": "2026-11-23T00:12:19.877243+00:00",
-    "d261340b7ee964fd": "2026-11-23T00:20:32.143535+00:00",
-    "68381f78beeb7f14": "2026-11-23T00:24:20.831027+00:00",
-    "9d3363f4e53a1c0f": "2026-11-23T00:32:21.575643+00:00",
-    "fcd73df2673a39ec": "2026-11-23T00:34:23.411778+00:00",
-    "88506ad090139691": "2026-11-23T00:36:19.655624+00:00",
-    "4ddeb0f3bd5e75fd": "2026-11-23T00:44:18.469907+00:00",
-    "b0ef54c743b348f2": "2026-11-23T01:00:47.464942+00:00",
-    "62d542083be1dd37": "2026-11-23T01:06:37.964135+00:00",
-    "ffeb10b31b73a9c6": "2026-11-23T01:12:24.123149+00:00",
-    "8e381e3a9ebd047a": "2026-11-23T01:12:24.123149+00:00",
-    "30ff5b12a92410bf": "2026-11-23T01:14:24.782012+00:00",
-    "6e7bdc17532d285b": "2026-11-23T01:14:24.782012+00:00",
-    "abaf01c811553a67": "2026-11-23T01:24:20.712119+00:00",
-    "6e6471375bc1bc5d": "2026-11-23T01:32:29.266199+00:00",
-    "f371cb10a006c747": "2026-11-23T01:42:19.025440+00:00",
-    "5cbc7758b22fe1b7": "2026-11-23T01:48:21.657294+00:00",
-    "4221c3a1682df224": "2026-11-23T01:50:25.872794+00:00",
-    "5dde6b9f07092779": "2026-11-23T02:04:24.779106+00:00",
-    "4a78beca74d536d0": "2026-11-23T02:08:23.137807+00:00",
-    "44f336840b6d2d1f": "2026-11-23T02:08:23.137807+00:00",
-    "00b54d0a0ffbf31a": "2026-11-23T02:20:38.638647+00:00",
-    "ad1100d21d262751": "2026-11-23T02:26:20.462247+00:00",
-    "88c733fd76be2f9c": "2026-11-23T02:36:24.873650+00:00",
-    "aec4cf7aa0669578": "2026-11-23T02:40:28.099212+00:00",
-    "2dced9a8b0d3a12c": "2026-11-23T02:42:20.638001+00:00",
-    "87af84c9f5ec4a53": "2026-11-23T02:46:32.565579+00:00",
-    "be09cc46d74d570e": "2026-11-23T03:00:41.948363+00:00",
-    "88ba4b4797cf6601": "2026-11-23T03:10:30.305113+00:00",
-    "6352bd0d59b48f2b": "2026-11-23T03:10:30.305113+00:00",
-    "76dc4ef358138785": "2026-11-23T03:10:30.305113+00:00",
-    "8944159f24ba8394": "2026-11-23T03:18:31.320186+00:00",
-    "f007a7b905538002": "2026-11-23T03:22:19.892444+00:00",
-    "9c2573b61b493178": "2026-11-23T03:24:25.002283+00:00",
-    "0f945323f808ed1b": "2026-11-23T03:26:21.927215+00:00",
-    "7af1a6c66b8632b9": "2026-11-23T03:26:21.927215+00:00",
-    "8cb8eace3cb3d8d1": "2026-11-23T03:32:22.590285+00:00",
-    "6c3f028f7418e378": "2026-11-23T03:36:19.390745+00:00",
-    "8c4d0428eb118cff": "2026-11-23T03:38:22.021913+00:00",
-    "3fb179661fec9da8": "2026-11-23T03:44:18.756223+00:00",
-    "54fc3f599fccb214": "2026-11-23T03:50:36.798317+00:00",
-    "f2e9dee65ad8f331": "2026-11-23T03:56:20.885489+00:00",
-    "cc007f7e6b3995da": "2026-11-23T04:00:36.481744+00:00",
-    "608eb32445249feb": "2026-11-23T04:00:36.481744+00:00",
     "3efdca4bdc8fce44": "2026-11-23T04:02:29.093489+00:00",
     "f98c810ef619cbe0": "2026-11-23T04:04:30.937016+00:00",
     "9653439da12433b5": "2026-11-23T04:06:23.105873+00:00",
@@ -12159,671 +11906,95 @@
     "8f11e04df3666661": "2026-12-06T19:00:41.472882+00:00",
     "813430763f3dbd3c": "2026-12-06T19:00:41.472882+00:00",
     "c4f0873344694aaa": "2026-12-06T19:00:41.472882+00:00",
-    "ead0e370247757cf": "2026-12-06T19:00:41.472882+00:00"
+    "ead0e370247757cf": "2026-12-06T19:00:41.472882+00:00",
+    "c39edb27f79f3daa": "2026-12-07T04:00:47.854378+00:00",
+    "7b621ed38f8e23db": "2026-12-07T04:00:47.854378+00:00",
+    "790e804c432e9560": "2026-12-07T04:00:47.854378+00:00",
+    "1e68912a93d417e2": "2026-12-07T04:00:47.854378+00:00",
+    "2e0b670967cbd2d8": "2026-12-07T04:00:47.854378+00:00",
+    "eeddbba6a697d0dc": "2026-12-07T04:00:47.854378+00:00",
+    "7fc404edc23852c8": "2026-12-07T04:00:47.854378+00:00",
+    "bdafb80dea239a72": "2026-12-07T04:00:47.854378+00:00",
+    "6dc3c8e11f647ec2": "2026-12-07T04:00:47.854378+00:00",
+    "2d55b1392e91634c": "2026-12-07T04:00:47.854378+00:00",
+    "f572b181af4da02d": "2026-12-07T04:00:47.854378+00:00",
+    "4a3ba35c39218441": "2026-12-07T04:00:47.854378+00:00",
+    "56764e55bd9a41ac": "2026-12-07T04:00:47.854378+00:00",
+    "ce5dd6c9a8f57dd9": "2026-12-07T04:00:47.854378+00:00",
+    "47f061e2da4e42df": "2026-12-07T04:00:47.854378+00:00",
+    "4ab550623d51c573": "2026-12-07T04:00:47.854378+00:00",
+    "89fe0cbef746ab64": "2026-12-07T04:00:47.854378+00:00",
+    "76aecb1b0d0e3c25": "2026-12-07T04:00:47.854378+00:00",
+    "fafcd7876fa1a5a0": "2026-12-07T04:00:47.854378+00:00",
+    "1df294cc51a286b7": "2026-12-07T04:00:47.854378+00:00",
+    "63a48c0f3bd23474": "2026-12-07T04:00:47.854378+00:00",
+    "ad409d6ff0a286a3": "2026-12-07T04:00:47.854378+00:00",
+    "a7fc042607dabd08": "2026-12-07T04:00:47.854378+00:00",
+    "17993ab6222c9e18": "2026-12-07T04:00:47.854378+00:00",
+    "ffe282e2d5c96e23": "2026-12-07T04:00:47.854378+00:00",
+    "231a3e71324d7b7e": "2026-12-07T04:00:47.854378+00:00",
+    "ca1dfa4d10d1aa8a": "2026-12-07T04:00:47.854378+00:00",
+    "1c7fe9f072daeeb5": "2026-12-07T04:00:47.854378+00:00",
+    "98b323c7a5db4f01": "2026-12-07T04:00:47.854378+00:00",
+    "dff10f22bf8d1609": "2026-12-07T04:00:47.854378+00:00",
+    "b646c133ed9c6fa3": "2026-12-07T04:00:47.854378+00:00",
+    "82a7e3b6f7a2df33": "2026-12-07T04:00:47.854378+00:00",
+    "f2c31c91d3a3bbec": "2026-12-07T04:00:47.854378+00:00",
+    "d3b39b0580198581": "2026-12-07T04:00:47.854378+00:00",
+    "64612d524b7f754e": "2026-12-07T04:00:47.854378+00:00",
+    "681b3146bd5c9903": "2026-12-07T04:00:47.854378+00:00",
+    "ab7f3885d40cc883": "2026-12-07T04:00:47.854378+00:00",
+    "e87963df906fc418": "2026-12-07T04:00:47.854378+00:00",
+    "f49175f5186f9f60": "2026-12-07T04:00:47.854378+00:00",
+    "641e8941d0e604ed": "2026-12-07T04:00:47.854378+00:00",
+    "50d8a55c2b9d5986": "2026-12-07T04:00:47.854378+00:00",
+    "0bb26cba06d4cb3c": "2026-12-07T04:00:47.854378+00:00",
+    "a8388995328d85f5": "2026-12-07T04:00:47.854378+00:00",
+    "308f9f3f470b3981": "2026-12-07T04:00:47.854378+00:00",
+    "9fb8d80cc3d2fb36": "2026-12-07T04:00:47.854378+00:00",
+    "4aa573a9535e9a8b": "2026-12-07T04:00:47.854378+00:00",
+    "85c639900a12deab": "2026-12-07T04:00:47.854378+00:00",
+    "c6200021f39279a1": "2026-12-07T04:00:47.854378+00:00",
+    "1c91e467b1eed73c": "2026-12-07T04:00:47.854378+00:00",
+    "fcb4ff45909a7932": "2026-12-07T04:00:47.854378+00:00",
+    "d7cb1ee21da2edb2": "2026-12-07T04:00:47.854378+00:00",
+    "938430b8b3c05172": "2026-12-07T04:00:47.854378+00:00",
+    "423c82f667c90a75": "2026-12-07T04:00:47.854378+00:00",
+    "bfca73366898d1f7": "2026-12-07T04:00:47.854378+00:00",
+    "acf22693e0768a66": "2026-12-07T04:00:47.854378+00:00",
+    "1fe5a1ee1d4aaef2": "2026-12-07T04:00:47.854378+00:00",
+    "e6d620816eeac1b2": "2026-12-07T04:00:47.854378+00:00",
+    "05acec301ea5898f": "2026-12-07T04:00:47.854378+00:00",
+    "8603e425c62f3661": "2026-12-07T04:00:47.854378+00:00",
+    "566ffa60e1a502d8": "2026-12-07T04:00:47.854378+00:00",
+    "f3f7217c8a032617": "2026-12-07T04:00:47.854378+00:00",
+    "10713c3e11dc4d3b": "2026-12-07T04:00:47.854378+00:00",
+    "78b1e45069e3920d": "2026-12-07T04:00:47.854378+00:00",
+    "add6f244ca9bcfff": "2026-12-07T04:00:47.854378+00:00",
+    "bac879244dc84a8c": "2026-12-07T04:00:47.854378+00:00",
+    "eae452338b48d4de": "2026-12-07T04:00:47.854378+00:00",
+    "1a53e03e8ad0d8f6": "2026-12-07T04:00:47.854378+00:00",
+    "2fd506a9427bad2d": "2026-12-07T04:00:47.854378+00:00",
+    "b0350a79eefafdeb": "2026-12-07T04:00:47.854378+00:00",
+    "ada9c56cad5a09a2": "2026-12-07T04:00:47.854378+00:00",
+    "a8642312561aa063": "2026-12-07T04:00:47.854378+00:00",
+    "506897dade422ccd": "2026-12-07T04:00:47.854378+00:00",
+    "62888268fe0e0c34": "2026-12-07T04:00:47.854378+00:00",
+    "2d5f451276cd678e": "2026-12-07T04:00:47.854378+00:00",
+    "ddfe86359aab2051": "2026-12-07T04:00:47.854378+00:00",
+    "d290523364a2f015": "2026-12-07T04:00:47.854378+00:00",
+    "9c0d4cf16535f15d": "2026-12-07T04:00:47.854378+00:00",
+    "00245ac6a6b3c5c3": "2026-12-07T04:00:47.854378+00:00",
+    "2d1dec20350ec0d5": "2026-12-07T04:00:47.854378+00:00",
+    "a63463fa363f1b53": "2026-12-07T04:00:47.854378+00:00",
+    "c71dca0259dd36cb": "2026-12-07T04:00:47.854378+00:00",
+    "6d4970fc202f2364": "2026-12-07T04:00:47.854378+00:00",
+    "fe6f2e493e4cc2d6": "2026-12-07T04:00:47.854378+00:00",
+    "afc623dac5f39861": "2026-12-07T04:00:47.854378+00:00",
+    "92c26ec4304d4f95": "2026-12-07T04:00:47.854378+00:00",
+    "653d8e23fc2c2d6e": "2026-12-07T04:00:47.854378+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-11-22T20:09:20.630776+00:00",
-      "headline_az": "Antalyada keçirilən COP31 iqlim sammiti yekun razılaşma əldə olunmadan başa çatıb",
-      "summary_az": "Türkiyənin Antalyada şəhərində ev sahibliyi etdiyi BMT-nin COP31 iqlim sammitində tərəflər yekun sənəd və yeni iqlim təklifləri paketi üzrə razılığa gələ bilməyiblər. Türkiyənin ekologiya, şəhərsalma və iqlim dəyişikliyi naziri Murat Kurum ölkənin uzlaşma üçün bütün imkanları səfərbər etdiyini bildirib. Sammit iştirakçıları yekun bəyanatın qəbul edilməməsi səbəbindən nəticəsiz başa çatıb.",
-      "topic_key": "cop31-climate-summit-antalya",
-      "sources": [
-        "Google News AZ",
-        "TRT Haber"
-      ]
-    },
-    {
-      "published_at": "2026-11-22T20:09:20.630781+00:00",
-      "headline_az": "Türkiyədə fond bazarı araşdırması çərçivəsində milyardlarla lirə vəsait tənzimlənib",
-      "summary_az": "Türkiyədə fond bazarındakı pozuntularla bağlı aparılan genişmiqyaslı istintaq davam edir. Adalet bakanı Akın Gürlek bildirib ki, könüllü iade və geri kazanım mexanizmi çərçivəsində 85 nəfərdən ümumilikdə 44,58 milyar lirə vəsait tahsil edilib. Eyni zamanda, xaricə qaçırıldığı müəyyən edilən təxminən 13 milyar lirə dəyərində xarici valyuta aktivləri dondurulub.",
-      "topic_key": "turkey-fund-market-investigation",
-      "sources": [
-        "Oxu.az",
-        "TRT Haber"
-      ]
-    },
-    {
-      "published_at": "2026-11-22T20:09:20.630784+00:00",
-      "headline_az": "Livandakı rus gəmisinə hücum və Ukrayna ətrafında gərginlik",
-      "summary_az": "Livanda Rusiya hərbi gəmisinin pilotsuz uçuş aparatları ilə hədəf alınması beynəlxalq mediada geniş rezonans doğurub. Eyni zamanda, ABŞ mediası Rusiyanın Ukrayna üçün NATO tipli təhlükəsizlik zəmanətlərinə razı ola biləcəyini iddia edib. Rusiya qüvvələri isə Ukraynadakı infrastruktur və hərbi obyektlərə zərbələr endirməyə davam edir.",
-      "topic_key": "ukraine-russia-libya-conflict",
-      "sources": [
-        "AzerNews",
-        "Google News AZ"
-      ]
-    },
-    {
-      "published_at": "2026-11-22T20:09:20.630786+00:00",
-      "headline_az": "Hürmüz boğazında neft tankerlərinin mayına çırpılması nəticəsində yanğın baş verib",
-      "summary_az": "İran ordusunun dəniz qüvvələri Hürmüz boğazının şərq hissəsində icazə verilməyən zonaya daxil olan iki neft tankerinin dəniz mayınına çırpıldığını açıqlayıb. Hadisə nəticəsində gəmilərdə yanğın baş verib. Bölgədə gərginliyin artması fonunda baş verən insident enerji təhlükəsizliyi narahatlıqlarını gücləndirib.",
-      "topic_key": "hormuz-strait-tanker-explosion",
-      "sources": [
-        "TRT Haber"
-      ]
-    },
-    {
-      "published_at": "2026-11-22T20:09:20.630788+00:00",
-      "headline_az": "Azərbaycan Prezidenti İlham Əliyev ABŞ-nin dəniz təhlükəsizliyi rəsmisini qəbul edib",
-      "summary_az": "Azərbaycan Respublikasının Prezidenti İlham Əliyev noyabrın 22-də ABŞ-nin dəniz təhlükəsizliyi və daxili təhlükəsizlik sahəsində yüksəkvəzifəli rəsmisini qəbul edib. Görüşdə ikitərəfli əməkdaşlıq məsələləri müzakirə olunub. Səfər çərçivəsində müxtəlif sahələrdə tərəfdaşlığın genişləndirilməsi imkanları nəzərdən keçirilib.",
-      "topic_key": "aliyev-us-official-meeting",
-      "sources": [
-        "AzerNews"
-      ]
-    },
-    {
-      "published_at": "2026-11-22T20:18:55.014465+00:00",
-      "headline_az": "İstanbulun Sarıyer rayonunda aslan həyəcanı yaşanıb",
-      "summary_az": "İstanbulun Sarıyer rayonunda bir vətəndaşın ərazidə aslan gördüyü barədə etdiyi ihbar bölgədə təşviş yaradıb. Təhlükəsizlik kameralarında da qeydə alınan heyvanın tapılması üçün jandarma və digər aidiyyəti qurumlar tərəfindən axtarış və xəbərdarlıq tədbirləri həyata keçirilir.",
-      "topic_key": "istanbul-sariyer-lion-alarm",
-      "sources": [
-        "TRT Haber",
-        "Google News TR"
-      ]
-    },
-    {
-      "published_at": "2026-11-22T20:18:55.014470+00:00",
-      "headline_az": "Danimarka Rusiyanı sui-qəsd planlaşdırmaqda ittiham edib",
-      "summary_az": "Danimarka hakimiyyəti ölkə ərazisində ABŞ-Ukrayna vətəndaşına qarşı sui-qəsd planı hazırladığı səbəbindən Rusiyanı ittiham edib. Hadisə fonunda Danimarka rəsmiləri Avropa İttifaqını ruslar üçün səyahət məhdudiyyətlərini sərtləşdirməyə çağırıb və bir rus diplomatı ölkədən xaric edib.",
-      "topic_key": "denmark-russia-assassination-plot",
-      "sources": [
-        "Google News World"
-      ]
-    },
-    {
-      "published_at": "2026-11-22T20:18:55.014473+00:00",
-      "headline_az": "İordan çayının qərb sahilində yəhudi köçkünlərin hücumları qınağa səbəb olub",
-      "summary_az": "İordan çayının qərb sahilində radikal yəhudi köçkünlərin Fələstin qəsəbələrinə qarşı silsilə hücumları baş qaldırıb. İsrailli müxalifət liderləri və rəsmilər baş verən zorakılıqları və yanğınları 'yəhudi terrorizmi' adlandıraraq sərt şəkildə qınayıblar.",
-      "topic_key": "west-bank-settler-attacks",
-      "sources": [
-        "Google News World"
-      ]
-    },
-    {
-      "published_at": "2026-11-22T20:18:55.014475+00:00",
-      "headline_az": "Liverpul 'Mançester Yunayted'i darmadağın edib",
-      "summary_az": "İngiltərə Premyer Liqasında 'Liverpul' klubu 'Mançester Yunayted'i 4-0 hesabı ilə məğlub edib. Bu nəticə Maurisio Poçetinonun rəhbərlik etdiyi 'Mançester Yunayted' üçün son 100 ildə yeni baş məşqçi ilə qeydə alınan ən ağır nəticələrdən biri olub.",
-      "topic_key": "liverpool-manchester-united-match",
-      "sources": [
-        "Al Jazeera"
-      ]
-    },
-    {
-      "published_at": "2026-11-22T20:18:55.014478+00:00",
-      "headline_az": "Avropada Trampın Ukraynaya təhlükəsizlik zəmanəti verə biləcəyinə ümidlər artır",
-      "summary_az": "Avropalı siyasətçilər Donald Trampın Ukraynaya sülh və təhlükəsizlik zəmanətləri təmin edə biləcəyi ehtimalını müzakirə edirlər. Digər tərəfdən, Rusiya NATO üslublu təhlükəsizlik zəmanəti ideyasına qarşı çıxış edərək mövqeyini qoruyub saxlayır.",
-      "topic_key": "europe-trump-ukraine-security",
-      "sources": [
-        "Google News World"
-      ]
-    },
-    {
-      "published_at": "2026-11-22T20:29:31.568886+00:00",
-      "headline_az": "ABŞ Prezidenti Trampdan İrana xəbərdarlıq: Razılaşma əldə olunmasa, zərbələr bərpa edilə bilər",
-      "summary_az": "ABŞ Prezidenti Donald Trump, İranla razılığa gəlinmə edəcəyi təqdirdə yeni ildən sonra bu ölkəyə qarşı hərbi hücumların yenidən başlaya biləcəyini açıqlayıb. Bir çox beynəlxalq media qurumunun təsdiqlədiyi bu xəbərdarlıq bölgədə gərginliyin yenidən artmasına səbəb ola bilər.",
-      "topic_key": "trump-iran-strike-warning",
-      "sources": [
-        "Google News AZ",
-        "TRT Haber"
-      ]
-    },
-    {
-      "published_at": "2026-11-22T21:10:29.892090+00:00",
-      "headline_az": "Zanzibarda məşhur turizm məkanında güclü yanğın baş verib",
-      "summary_az": "Tanzaniyanın populyar turizm mərkəzi olan Zanzibarın Nungwi bölgəsində şiddətli yanğın qeydə alınıb. Alov azı altı oteli və onlarla mağazanı tamamilə əhatə edərək ciddi maddi zərərə səbəb olub.",
-      "topic_key": "zanzibar-hotel-fire",
-      "sources": [
-        "Al Jazeera"
-      ]
-    },
-    {
-      "published_at": "2026-11-22T21:18:47.544627+00:00",
-      "headline_az": "Finlandiya körfəzində Rusiya gəmisinə dron hücumu baş verib",
-      "summary_az": "Finlandiya körfəzində Kalininqrada doğru hərəkət edən Rusiya yük gəmisi naməlum dronların hücumuna məruz qalıb. Hadisə nəticəsində gəmidə yanğın baş verib və Finlandiya yanğınsöndürmə qrupları alovun söndürülməsi üçün müdaxilə edib.",
-      "topic_key": "finland-gulf-ship-attack",
-      "sources": [
-        "Google News AZ"
-      ]
-    },
-    {
-      "published_at": "2026-11-22T21:23:53.441812+00:00",
-      "headline_az": "COP31 iqlim sammiti uğursuzluqla başa çatıb",
-      "summary_az": "Antalyada keçirilən COP31 iqlim sammiti iştirakçı ölkələrin qalıq yanacaqlarla bağlı yekun razılaşmaya gələ bilməməsi səbəbindən nəticəsiz yekunlaşıb. Danışıqların iflası beynəlxalq ictimaiyyətdə ciddi narazılıq və tənqidlərə səbəb olub.",
-      "topic_key": "cop31-climate-summit-antalya",
-      "sources": [
-        "Google News World"
-      ]
-    },
-    {
-      "published_at": "2026-11-22T21:43:43.186177+00:00",
-      "headline_az": "İsraildə Netanyahunun partiyası ilə müxalifət koalisiya danışıqlarını dayandırıb",
-      "summary_az": "Baş nazir Binyamin Netanyahunun Likud partiyası ilə Qadi Eisenkotun rəhbərlik etdiyi Yashar partiyası arasında koalisiya danışıqları razılıqsız başa çatıb. Tərəflər gələcək hökumətə kimin rəhbərlik edəcəyi və ifrat sağçı nazirin kabinetə daxil olub-olmayacağı məsələsində fikir ayrılığı yaşayırlar.",
-      "topic_key": "israel-coalition-talks-failure",
-      "sources": [
-        "Al Jazeera"
-      ]
-    },
-    {
-      "published_at": "2026-11-22T21:44:31.280690+00:00",
-      "headline_az": "İsraildə yəhudi köçkünlərin hücumları kəskin qınanılıb",
-      "summary_az": "İordan çayının qərb sahilində yəhudi köçkünlərin fələstinli kəndlərinə qarşı törətdiyi yanğın və zorakılıq aktları İsrail daxilində də etirazla qarşılanıb. İsrailin yüksək vəzifəli rəsmisi Qadi Ayzenkot bu hücumları \"yəhudi terrorizmi\" adlandıraraq kəskin şəkildə pisləyib.",
-      "topic_key": "west-bank-settler-attacks",
-      "sources": [
-        "Google News World"
-      ]
-    },
-    {
-      "published_at": "2026-11-22T21:46:37.628684+00:00",
-      "headline_az": "Türkiyə Kabineti pensiya artımı və fond araşdırmasını müzakirə edəcək",
-      "summary_az": "Türkiyə Nazirlər Kabineti sabah keçiriləcək iclasda təqaüdçülərə əlavə dəstək tənzimləmələri, maliyyə fondları ilə bağlı araşdırmalar və ölkə daxilində təhlükəsizlik məsələlərini müzakirə edəcək. Gündəmdə həmçinin dövlət məmurlarının maaş artımı ilə bağlı son vəziyyət yer alacaq.",
-      "topic_key": "turkey-cabinet-meeting-agenda",
-      "sources": [
-        "Google News TR"
-      ]
-    },
-    {
-      "published_at": "2026-11-22T21:48:33.413398+00:00",
-      "headline_az": "Azərbaycanda ərzaq qiymətlərinə ticarət əlavəsi limiti tətbiq edilə bilər",
-      "summary_az": "Azərbaycanda ərzaq məhsullarının pərakəndə satış qiymətlərində süni artımın qarşısını almaq üçün ticarət əlavələrinə limit qoyulması təklif olunur. Müzakirə olunan yanaşmalardan biri bütün məhsullar üçün vahid faiz dərəcəsinin tətbiq edilməsidir.",
-      "topic_key": "azerbaijan-food-price-regulation",
-      "sources": [
-        "Oxu.az"
-      ]
-    },
-    {
-      "published_at": "2026-11-22T21:50:28.473777+00:00",
-      "headline_az": "Ankarada milli parkda iki bozayının öldürülməsi ilə bağlı araşdırma başlanıb",
-      "summary_az": "Ankaranın Soğuksu Milli Parkında iki bozayının silahla vurularaq öldürülməsi ictimaiyyətdə narazılıq yaradıb. Faktla bağlı rəsmi qurumlar tərəfindən dərhal araşdırma və istintaq tədbirlərinə start verilib.",
-      "topic_key": "ankara-national-park-bear-killing",
-      "sources": [
-        "Google News TR"
-      ]
-    },
-    {
-      "published_at": "2026-11-22T21:52:20.994918+00:00",
-      "headline_az": "Türkiyənin bir çox vilayətində güclü leysan və fırtına xəbərdarlığı edilib",
-      "summary_az": "Meteorologiya idarəsi 21 vilayət üçün sarı kodlu xəbərdarlıq yayımlayıb, güclü yağış və sürəti saatda 60 kilometrə çatan rüzgar gözlənilir. Xüsusilə İstanbul və ətraf bölgələrdə sakinlərdən tədbirli olmaları tələb olunub.",
-      "topic_key": "turkey-storm-rain-warning",
-      "sources": [
-        "Google News TR"
-      ]
-    },
-    {
-      "published_at": "2026-11-22T21:54:21.016953+00:00",
-      "headline_az": "Sudanın paytaxtı yaxınlığındakı dron hücumları nəticəsində dinc sakinlər həlak olub",
-      "summary_az": "Sudanın paytaxtı yaxınlığında həyata keçirilən pilotsuz uçuş aparatları hücumları nəticəsində azı dörd nəfər həyatını itirib. Zərbələr zamanı BMT-nin yerli binasına da maddi ziyan dəyib.",
-      "topic_key": "sudan-drone-attack-un-building",
-      "sources": [
-        "Google News World"
-      ]
-    },
-    {
-      "published_at": "2026-11-22T21:56:51.918338+00:00",
-      "headline_az": "BMT ölümcül avtonom silahların tənzimlənməsi ilə bağlı razılığa gələ bilməyib",
-      "summary_az": "BMT-nin süni intellektə əsaslanan qatil robotlar və avtonom silahların tənzimlənməsi üzrə danışıqları nəticəsiz başa çatıb. Lakin tərəflər gələcəkdə müzakirələri davam etdirmək barədə razılığa gəliblər. Beynəlxalq təşkilatlar bu cür silahların nəzarətsiz qalmasının təhlükələri barədə xəbərdarlıq edirlər.",
-      "topic_key": "un-autonomous-weapons-regulation",
-      "sources": [
-        "Google News World"
-      ]
-    },
-    {
-      "published_at": "2026-11-22T21:58:23.764788+00:00",
-      "headline_az": "Vanın üç rayonunda əlverişsiz hava şəraiti səbəbindən tətil elan edilib",
-      "summary_az": "Türkiyənin Van vilayətinin Muradiye, Çaldıran və Saray rayonlarında güclü qar yağışı, buzlanma və sıx duman müşahidə olunub. Əlverişli olmayan hava şəraiti ilə əlaqədar bu bölgələrdə bütün təhsil müəssisələrində dərslərə bir gün müddətinə fasilə verilib.",
-      "topic_key": "van-snow-education-break",
-      "sources": [
-        "NTV Gündem"
-      ]
-    },
-    {
-      "published_at": "2026-11-22T22:00:40.787278+00:00",
-      "headline_az": "Soçidə güclü leysan yağışları daşqınlara və torpaq sürüşməsinə yol açıb",
-      "summary_az": "Rusiyanın Soçi şəhərində güclü leysan yağışları səbəbindən çaylar məcrasından çıxıb, küçələr çaya dönüb. Təbii fəlakət nəticəsində torpaq sürüşməsi qeydə alınıb, evlər və yollar zərər görüb. Fövqəladə xidmətlər ərazidə tədbirlər görür.",
-      "topic_key": "sochi-floods-landslide",
-      "sources": [
-        "Google News AZ"
-      ]
-    },
-    {
-      "published_at": "2026-11-22T22:02:26.615206+00:00",
-      "headline_az": "Azərbaycanda yeni orfoqrafiya lüğətinin hazırlanması davam edir",
-      "summary_az": "Azərbaycanda ana dilinin yazılış qaydalarını tənzimləyən yeni orfoqrafiya lüğətinin nəşrə hazırlanması istiqamətində işlər aparılır. Yeni nəşrdə sözlərin düzgün yazılışı dəqiqləşdiriləcək və bəzi formalarla bağlı dəyişikliklərin edilməsi nəzərdə tutulur.",
-      "topic_key": "azerbaijan-new-orthography-dictionary",
-      "sources": [
-        "Oxu.az"
-      ]
-    },
-    {
-      "published_at": "2026-11-22T22:04:23.528279+00:00",
-      "headline_az": "Muşda ildırım düşməsi nəticəsində məscidin minarəsi dağılıb",
-      "summary_az": "Türkiyənin Muş vilayətinin Korkut rayonunda məscidə ildırım düşməsi nəticəsində güclü dağıntı qeydə alınıb. Hadisə zamanı minarənin uçması nəticəsində əraziyə düşən daş parçasının isabet etdiyi bir nəfər yaralanıb.",
-      "topic_key": "mus-lightning-minaret-collapse",
-      "sources": [
-        "TRT Haber"
-      ]
-    },
-    {
-      "published_at": "2026-11-22T22:06:24.659553+00:00",
-      "headline_az": "Bursa dəniz avtobuslarının bir sıra reysləri pis hava şəraiti səbəbindən təxirə salınıb",
-      "summary_az": "Türkiyədə sərt keçən hava şəraiti nəqliyyatın hərəkətində də çətinliklər yaradıb. Bursa Dəniz Otobüslərinin (BUDO) bazar ertəsi həyata keçirilməsi planlaşdırılan 12 səfəri ləğv edilib.",
-      "topic_key": "budo-ferry-cancellations",
-      "sources": [
-        "CNN Türk"
-      ]
-    },
-    {
-      "published_at": "2026-11-22T22:16:24.831926+00:00",
-      "headline_az": "Türkiyəli iş adamı Boğaziçi körpüsündən tullanaraq intihar edib",
-      "summary_az": "Tanınmış iş insanı Levent Tahmiscioğlu İstanbul boğazının sularına atlayaraq həyatına son qoyub. Hadisədən əvvəl sosial şəbəkələrdə veda məktubu paylaşdığı bildirilir.",
-      "topic_key": "levent-tahmiscioglu-suicide",
-      "sources": [
-        "Google News TR"
-      ]
-    },
-    {
-      "published_at": "2026-11-22T22:20:26.626279+00:00",
-      "headline_az": "Rusiya bölgələrinə dron hücumları nəticəsində ölənlər və yaralananlar var",
-      "summary_az": "Ukrayna Silahlı Qüvvələrinin Rusiyanın Belqorod və Bryansk vilayətlərinə təşkil etdiyi dron hücumları nəticəsində bir nəfər həlak olub, aralarında 13 yaşlı uşağın da olduğu azı dörd nəfər xəsarət alıb. Hücumlar nəticəsində bir neçə bələdiyyə ərazisində infrastruktur zərər görüb.",
-      "topic_key": "russia-regions-drone-attack-casualties",
-      "sources": [
-        "Google News AZ"
-      ]
-    },
-    {
-      "published_at": "2026-11-22T22:22:26.791839+00:00",
-      "headline_az": "Bakıda qarajların qiymətində kəskin bahalaşma qeydə alınıb",
-      "summary_az": "Paytaxtda avtomobil saxlamaq üçün tikilən qarajlar daşınmaz əmlak bazarında rekord həddə bahalaşıb. Bəzi qarajlar artıq təyinatını dəyişərək avtoyuma, təmir sexi və anbar kimi fəaliyyət göstərir.",
-      "topic_key": "baku-garage-price-increase",
-      "sources": [
-        "Oxu.az"
-      ]
-    },
-    {
-      "published_at": "2026-11-22T22:28:26.727794+00:00",
-      "headline_az": "ABŞ Nümayəndələr Palatasında Demokratlar 1992-ci ildən bəri rekord səs çoxluğu qazanıblar",
-      "summary_az": "Şimali Karolinadakı seçki nəticəsindən sonra Demokratlar Partiyası ABŞ Nümayəndələr Palatasında ən azı 258 yerə nəzarəti ələ keçirib. Bu, 1992-ci ildən bəri qazanılan ən böyük səs çoxluğu olaraq qeydə alınıb. Hələlik dörd aralıq seçki yarışının nəticələri hələ açıqlanmayıb.",
-      "topic_key": "democrats-us-house-majority",
-      "sources": [
-        "Al Jazeera"
-      ]
-    },
-    {
-      "published_at": "2026-11-22T22:32:20.842611+00:00",
-      "headline_az": "Kaliforniyada qatarlardan 22 milyon dollarlıq oğurluq edilib",
-      "summary_az": "ABŞ-nin Kaliforniya ştatında 14 nəfər hərəkətdə olan yük qatarlarından ümumilikdə 22 milyon dollardan çox dəyərində mal oğurlamaqda ittiham olunub. Hüquq-mühafizə orqanları tərəfindən həyata keçirilən əməliyyat nəticəsində dəstə üzvləri məsuliyyətə cəlb ediliblər.",
-      "topic_key": "california-train-robbery-22-million",
-      "sources": [
-        "Oxu.az"
-      ]
-    },
-    {
-      "published_at": "2026-11-22T22:58:28.902091+00:00",
-      "headline_az": "Qəzzada 2025-ci ildə ölənlərin sayı əvvəlki illərə nisbətən kəskin artıb",
-      "summary_az": "Qəzza Səhiyyə Nazirliyinin məlumatına görə, bölgədə davam edən İsrail hücumları və yaranan xəstəliklər səbəbindən 2025-ci ildə ölənlərin sayı 2022-ci ildəki göstəricini dörd dəfədən çox üstələyib. Humanitar vəziyyətin getdikcə pisləşməsi beynəlxalq miqyasda narahatlıq doğurmaqdadır.",
-      "topic_key": "gaza-health-ministry-death-toll-2025",
-      "sources": [
-        "TRT Haber"
-      ]
-    },
-    {
-      "published_at": "2026-11-22T23:04:24.506006+00:00",
-      "headline_az": "Zərərli elektron siqaret dadları müəyyən edilib",
-      "summary_az": "Darçın və qaymaq dadlı elektron siqaretlərin immun hüceyrələrə ciddi zərər vurduğu açıqlanıb. Tədqiqatlar göstərir ki, bu cür dadlandırıcılar aterosklerotik lövhələrin yaranması riskini əhəmiyyətli dərəcədə artıra bilər.",
-      "topic_key": "dangerous-e-cigarette-flavors",
-      "sources": [
-        "Oxu.az"
-      ]
-    },
-    {
-      "published_at": "2026-11-22T23:08:28.692843+00:00",
-      "headline_az": "Mustafa Sarıgül haqqında hazırlanan fezləkə ilə bağlı açıqlama verib",
-      "summary_az": "Türkiyəli siyasətçi Mustafa Sarıgül haqqında toxunulmazlığının qaldırılması tələbi ilə hazırlanan fezləkə və milyon avroluq maliyyə iddialarına cavab verib. İddialar arasında 4 mağdurun beyanları da yer alır.",
-      "topic_key": "mustafa-sarigul-fezleke-investigation",
-      "sources": [
-        "Google News TR"
-      ]
-    },
-    {
-      "published_at": "2026-11-22T23:18:32.589211+00:00",
-      "headline_az": "Sakaryada yük maşınının avtomobilin üzərinə aşması nəticəsində 2 nəfər yaralanıb",
-      "summary_az": "Türkiyənin Sakarya vilayətinin Pamukova rayonunda idarəetmədən çıxan yük maşını işıqforlarda dayanan yüngül ticari avtomobilin üzərinə aşıb. Qəza nəticəsində 2 nəfər müxtəlif dərəcəli bədən xəsarətləri alaraq xəstəxanaya yerləşdirilib. Hadisə yerinə polis və təcili tibbi yardım briqdaları cəlb olunub.",
-      "topic_key": "sakarya-truck-accident-pamukova",
-      "sources": [
-        "TRT Haber"
-      ]
-    },
-    {
-      "published_at": "2026-11-22T23:20:29.894579+00:00",
-      "headline_az": "İsraildə koalisiya danışıqları nəticəsiz başa çatıb",
-      "summary_az": "Baş nazir Binyamin Netanyahunun \"Likud\" partiyası ilə müxalifət nümayəndələri arasındakı sonuncu birlik və koalisiya danışıqları heç bir razılaşma əldə olunmadan başa çatıb. Tərəflər arasında fikir ayrılıqları hələ də qalmaqdadır.",
-      "topic_key": "israel-coalition-talks-failure",
-      "sources": [
-        "Google News World"
-      ]
-    },
-    {
-      "published_at": "2026-11-22T23:36:26.141413+00:00",
-      "headline_az": "Pentaqon ABŞ senatorlarının İranla bağlı məlumatlara çıxışını məhdudlaşdırıb",
-      "summary_az": "Pentaqon ABŞ senatorlarına İranla münaqişənin gedişi barədə məlumatlara çıxış imkanı verməkdən imtina edib. Bu qərar Vaşinqtonda siyasi dairələrdə narazılıq doğurub.",
-      "topic_key": "pentagon-senate-iran-access-limit",
-      "sources": [
-        "Oxu.az"
-      ]
-    },
-    {
-      "published_at": "2026-11-22T23:38:20.643279+00:00",
-      "headline_az": "Livanın Bingazi limanı yaxınlığında Rusiya gəmisinə dron hücumu olub",
-      "summary_az": "Ukrayna müharibəsinin Aralıq dənizinə sıçradığı iddia edilir. Livanın Bingazi sahillərində Rusiya donanmasına məxsus gəminin pilotsuz dəniz aparatı ilə vurulduğu rəsmən təsdiqlənib.",
-      "topic_key": "russia-ship-attack-mediterranean",
-      "sources": [
-        "Google News TR"
-      ]
-    },
-    {
-      "published_at": "2026-11-22T23:40:25.494836+00:00",
-      "headline_az": "ABŞ Senatında yeni Demokrat lider uğrunda mübarizə güclənib",
-      "summary_az": "ABŞ Prezidenti Donald Tramp Senatda yeni Demokrat rəhbərliyi uğrunda gedən mübarizə fonunda Çak Şumeri tənqid edib. 2017-ci ildən bəri lider olan Şumer vəzifəsi üçün Kris Van Hollenin çağırışıyla üzləşib.",
-      "topic_key": "trump-schumer-senate-democrat-leadership",
-      "sources": [
-        "Al Jazeera"
-      ]
-    },
-    {
-      "published_at": "2026-11-22T23:48:24.652165+00:00",
-      "headline_az": "Türkiyədə məktəblərdə payız tili başa çatıb, dərslər yenidən başlayıb",
-      "summary_az": "Milli Təhsil Nazirliyinin tabeliyindəki ibtidai və orta təhsil müəssisələrində təhsil alan təxminən 17 milyon şagird və 1,2 milyon müəllim ilk ara tətilindən sonra yenidən sinif otaqlarına qayıdıb. Bununla da ölkə üzrə tədris prosesi qaldığı yerdən davam edir.",
-      "topic_key": "turkey-schools-reopen-after-break",
-      "sources": [
-        "TRT Haber"
-      ]
-    },
-    {
-      "published_at": "2026-11-22T23:50:44.323234+00:00",
-      "headline_az": "İrlandiyada COP31 İqlim Sammiti fosil yanacaqlar üzrə fikir ayrılığı səbəbindən uğursuz başa çatıb",
-      "summary_az": "Türkiyənin Antalyada şəhərində keçirilən COP31 iqlim sammiti iştirakçı ölkələrin fosil yanacaqlardan imtina və maliyyə məsələlərində razılığa gələ bilməməsi səbəbindən yekun razılaşma əldə olunmadan başa çatıb. Nyu-York Tayms və digər aparıcı beynəlxalq media qurumları danışıqların tamamilə çökdüyünü bildiriblər.",
-      "topic_key": "cop31-climate-summit-antalya",
-      "sources": [
-        "Google News World"
-      ]
-    },
-    {
-      "published_at": "2026-11-22T23:52:22.630317+00:00",
-      "headline_az": "İstanbulda güclü fırtına başlayıb, hava temperaturu kəskin enəcək",
-      "summary_az": "İstanbul şəhəri güclü fırtına və leysan yağışların təsirinə məruz qalıb. Sinoptiklərin məlumatına görə, sabah hava temperaturu 12 dərəcə aşağı düşəcək və hündür ərazilərdə yağışın sulu qara çevriləcəyi gözlənilir.",
-      "topic_key": "istanbul-storm-temperature-drop",
-      "sources": [
-        "NTV Gündem"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T00:08:59.894082+00:00",
-      "headline_az": "Muğla sahillərində zəlzələ baş verib",
-      "summary_az": "Ege dənizində, Muğla açılarında 4,2 bal gücündə zəlzələ qeydə alınıb. Təbii fəlakət nəticəsində ilkin məlumata görə heç bir dağıntı və ya tələfat yoxdur.",
-      "topic_key": "mugla-earthquake-4-2",
-      "sources": [
-        "NTV Gündem"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T00:12:20.400210+00:00",
-      "headline_az": "Hürmüz boğazında neft tankerləri yanıb",
-      "summary_az": "Hürmüz boğazında qaydaları pozduğu iddia edilən neft tankerlərinin odda qalandığı və alovlandığı bildirilir. İran İnqilabı Keşikçiləri Korpusu (SEPAH) baş verənlərdə \"düşmənləri\" günahlandıraraq iğtişaş təhlükəsi barədə xəbərdarlıq edib.",
-      "topic_key": "hormuz-strait-tankers-fire-irgc",
-      "sources": [
-        "Al Jazeera"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T00:14:21.098061+00:00",
-      "headline_az": "Türkiyənin Rize vilayətində çay qırmızı rəngə boyanıb",
-      "summary_az": "Türkiyənin Rize şəhərindəki Deyirməndərə çayının qırmızı rəngə dönməsi yerli əhalidə təşviş yaradıb. Yerli səlahiyyətlilər hadisənin səbəblərini araşdırmaq üçün təhqiqat başlatırlar.",
-      "topic_key": "rize-degirmendere-stream-red-mystery",
-      "sources": [
-        "Al Jazeera"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T00:20:32.610321+00:00",
-      "headline_az": "Böyük Britaniya və Avropa İttifaqı Brexit-dən sonra əlaqələri gücləndirmək üçün tarixi razılaşma əldə ediblər",
-      "summary_az": "Böyük Britaniya və Avropa İttifaqı rəsmiləri post-Brexit dövründə münasibətləri yenidən qurmaq və əməkdaşlığı dərinləşdirmək məqsədilə mühüm sazişə imza atıblar. Bu razılaşmanın qarşıdakı onillikdə iqtisadi və siyasi əlaqələrə müsbət təsir göstərəcəyi gözlənilir. Liderlər bu addımın tərəflər arasında qarşılıqlı etimadı bərpa edəcəyini vurğulayırlar.",
-      "topic_key": "uk-eu-landmark-deal-brexit-rollback",
-      "sources": [
-        "Google News World"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T00:34:24.455899+00:00",
-      "headline_az": "Kventin Tarantino üçüncü dəfə ata olub",
-      "summary_az": "63 yaşlı məşhur amerikalı kinorejissor Kventin Tarantino və həyat yoldaşı Daniella Pik üçüncü dəfə valideyn olublar. Cütlüyün bu xəbəri sosial mediada və dünya mediasında geniş əks səda doğurub.",
-      "topic_key": "quentin-tarantino-third-child",
-      "sources": [
-        "Oxu.az"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T00:36:20.029795+00:00",
-      "headline_az": "Cənubi Koreya fond birjasında süni intellekt qorxusu ilə kəskin eniş qeydə alınıb",
-      "summary_az": "Bölgə bazarında narahatlıqların artması fonunda Kospi indeksi açılışda 2.8 faiz ucuzlaşıb. İnvestorlar süni intellekt sektorundakı köpük qorxuları səbəbindən mümkün itkilərə qarşı tədbirlər görürlər.",
-      "topic_key": "south-korea-stock-market-ai-bubble",
-      "sources": [
-        "Al Jazeera"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T00:44:19.360901+00:00",
-      "headline_az": "ÜST Konqo Demokratik Respublikasında şiddətli döyüşlər fonunda sülhə çağırıb",
-      "summary_az": "Ümumdünya Səhiyyə Təşkilatı Konqo Demokratik Respublikasının Ebola xəstəliyindən əziyyət çəkən bölgəsindəki xəstəxana yaxınlığında gedən şiddətli döyüşlərin səhiyyə işçilərini və xəstələri böyük təhlükə altına atdığını bildirib. Təşkilat tərəfləri dərhal döyüşləri dayandırmağa və humanitar yardımların çatdırılmasına şərait yaratmağa çağırıb.",
-      "topic_key": "who-congo-ebola-fighting",
-      "sources": [
-        "Al Jazeera"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T01:00:48.000379+00:00",
-      "headline_az": "İranda enerji böhranı: Prezident işıqları söndürdü, elektrik kəsintiləri elan olundu",
-      "summary_az": "İran prezidenti enerji qənaətinə çağırış edərək ofisinin işıqlarını söndürüb. Ölkədə yanacaq qıtlığı və qış mövsümü ilə əlaqədar gündəlik elektrik kəsintiləri tətbiq olunmağa başlayıb. ABŞ və İsrailin zərbələri nəticəsində enerji şəbəkəsinin ciddi zərər gördüyü bildirilir.",
-      "topic_key": "iran-electricity-shortage-energy-crisis",
-      "sources": [
-        "Google News World"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T01:06:39.098703+00:00",
-      "headline_az": "ABŞ-də kiberhücumların sayı ildən-ilə sürətlə artır",
-      "summary_az": "Son statistikaya əsasən, ABŞ-də hər il təxminən bir milyon kiberinsident qeydə alınır. Mütəxəssislər rəqəmsal təhlükəsizlik tədbirlərinin gücləndirilməsinin vacibliyini vurğulayırlar.",
-      "topic_key": "us-cyber-attacks-increase",
-      "sources": [
-        "Oxu.az"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T01:14:25.330849+00:00",
-      "headline_az": "ABŞ-dən İrana yeni xəbərdarlıq: Danışıqlar nəticə verməsə, yeni zərbələr endirilə bilər",
-      "summary_az": "ABŞ Prezidenti Donald Trump İran donanmasını hədəf alaraq, danışıqlarda irəliləyiş əldə olunmasa Yeni ilə qədər yeni hücumların həyata keçirilə biləcəyini bildirib. O, İranla daimi razılaşma əldə etmək istədiyini, lakin tələblərin yerinə yetirilməyəcəyi təqdirdə sərt addımlar atılacağını vurğulayıb. Bu bəyanat bölgədə gərginliyi yenidən artırıb.",
-      "topic_key": "trump-iran-strike-warning",
-      "sources": [
-        "Google News World"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T01:16:25.721785+00:00",
-      "headline_az": "Kuşnerdən NATO və Rusiya açıqlaması: Gələcəkdə qarşılıqlı təhlükəsizlik təmin edilməlidir",
-      "summary_az": "Rusiya mediasında yer alan məlumatlara görə, gələcəkdə Rusiyanın NATO-dan, NATO-nun isə Rusiyadan heç bir təhlükə hiss etməməsi üçün təminatlar verilməlidir. Bu istiqamətdə qarşıdakı dövrdə müvafiq məsləhətləşmələrin aparılması nəzərdə tutulur. Açıqlama beynəlxalq mediada geniş müzakirələrə səbəb olub.",
-      "topic_key": "kushner-russia-nato-security",
-      "sources": [
-        "Google News AZ"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T01:24:21.135895+00:00",
-      "headline_az": "Finlandiya körfəzində hücuma məruz qalan Rusiya gəmisi yedəyə götürülüb",
-      "summary_az": "Finlandiya hakimiyyətinin məlumatına görə, Baltik dənizində dron zərbəsi aldığı bildirilən Rusiya gəmisinin yedəyə çəkilməsinə başlanılıb. Hadisə fonunda Kaliningrad üzərində həyəcan siqnalları səslənib, bu isə Ukrayna münaqişəsinin NATO ərazisinə sıçraması ilə bağlı narahatlıqları artırıb.",
-      "topic_key": "russia-ship-attack-mediterranean",
-      "sources": [
-        "Google News World"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T01:32:30.142878+00:00",
-      "headline_az": "İraqda Səddam Hüseynə məxsus təyyarə hərraca çıxarılıb",
-      "summary_az": "İraq baş nazirinin dəftərxanası ölkənin keçmiş prezidenti Səddam Hüseynə məxsus olan təyyarənin satışına rəsmi icazə verib. Unikal tarixi statusa malik bu hava gəmisinin satışı ilə bağlı yaxın vaxtlarda hərracın keçirilməsi gözlənilir.",
-      "topic_key": "saddam-hussein-plane-sale",
-      "sources": [
-        "Oxu.az"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T01:50:26.372630+00:00",
-      "headline_az": "İsrail qüvvələri Livanın cənubunda evlərin dağıdılmasını davam etdirir",
-      "summary_az": "İsrail ordusu Livanın cənub bölgələrində yaşayış evlərinin dağıdılması əməliyyatlarını davam etdirir. Regionda gərginlik hələ də yüksək olaraq qalır və humanitar vəziyyət pisləşir.",
-      "topic_key": "israel-lebanon-house-demolitions",
-      "sources": [
-        "Al Jazeera"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T02:08:23.663253+00:00",
-      "headline_az": "Polşa Rusiyanın Ukraynalı reperə sui-qəsd cəhdi etdiyini təsdiqləyib",
-      "summary_az": "Polşa rəsmiləri Rusiyanın ukraynalı repero iki dəfə sui-qəsd törətməyə cəhd etdiyini açıqlayıb. Bu bəyanat Danimarkanın Rusiyanın ölkə ərazisində sui-qəsd planlaşdırdığını açıqlamasından sonra gəlib.",
-      "topic_key": "poland-russia-assassination-plot",
-      "sources": [
-        "Al Jazeera"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T02:10:27.148181+00:00",
-      "headline_az": "Liviya ordusu Benqazidəki hücumlardan sonra tam hazirlik vəziyyətindədir",
-      "summary_az": "Liviya hərbi qüvvələri Benqazi limanındakı hücumlardan sonra vəziyyətin nəzarət altında olduğunu bildirib. Ordudan verilən açıqlamada yarana biləcək təhdidlərə qarşı tam hazirlik vəziyyətində olunduqları vurğulanıb.",
-      "topic_key": "libya-benghazi-military-preparedness",
-      "sources": [
-        "Al Jazeera"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T02:20:39.177705+00:00",
-      "headline_az": "Türkiyədən Qəzzaya humanitar yardım və ərzaq dəstəyi",
-      "summary_az": "Türkiyə rəsmiləri Qəzzadakı humanitar böhranla bağlı açıqlamalar verərək bölgəyə minlərlə insan üçün ərzaq yardımının çatdırıldığını bildiriblər. Hazırda yüz minlərlə ailənin evsiz qaldığı Qəzzada humanitar vəziyyətin kritik həddə çatdığı vurğulanır.",
-      "topic_key": "turkey-gaza-humanitarian-aid",
-      "sources": [
-        "Google News TR"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T02:26:20.856022+00:00",
-      "headline_az": "ABŞ ordusunun Ayovada partlayıcı planı narahatlıq doğurub",
-      "summary_az": "ABŞ ordusu məhkəmənin qadağasına baxmayaraq, Ayova ştatında 4 ton qurğuşun azidini partlatmaq üçün fövqəladə səlahiyyətlərdən istifadə etməyi planlaşdırır. Yerli sakinlər və mütəxəssislər bu addımı ekoloji baxımdan ekstremal dərəcədə təhlükəli hesab edirlər.",
-      "topic_key": "us-army-iowa-lead-detonation",
-      "sources": [
-        "Al Jazeera"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T02:36:25.904600+00:00",
-      "headline_az": "Böyük Britaniyada kənd hökumətin miqrant planına etiraz olaraq ölkədən ayrılmağa səs verdi",
-      "summary_az": "Böyük Britaniyanın Saffolk qraflığındakı Barnem kəndinin sakinləri hökumətin yaxınlıqda miqrantlar üçün mərkəz yaratmaq planlarına etiraz ediblər. Yerli sakinlər buna cavab olaraq Böyük Britaniyanın tərkibindən çıxmaq barədə qərar qəbul ediblər. Qəribə protest addımı ölkə miqyasında diqqət çəkib.",
-      "topic_key": "uk-village-secession-migrant-center",
-      "sources": [
-        "Oxu.az"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T02:40:28.520404+00:00",
-      "headline_az": "ABŞ kəşfiyyat rəhbəri Trampın Putinlə bağlı açıqlamalarını müdafiə edib",
-      "summary_az": "ABŞ-nin Milli Kəşfiyyat rəhbəri Cey Kleyton prezident Donald Trampın Vladimir Putini 'dostu' adlandırmasını sammitin kontekstində 'tamamilə məqsədəuyğun' qiymətləndirib. Bu açıqlama Vaşinqtonda müzakirələrə səbəb olsa da, kəşfiyyat rəhbəri qərarı dəstəkləyib.",
-      "topic_key": "us-intelligence-chief-trump-putin",
-      "sources": [
-        "Al Jazeera"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T02:42:21.201612+00:00",
-      "headline_az": "İndoneziyada fabrik yanğını: Onlarla insan həlak olub",
-      "summary_az": "İndoneziyanın Yava adasındakı fabrikdə baş verən güclü yanğın nəticəsində 24 nəfərin meyiti çıxarılıb. Hakimiyyət orqanları itkin düşən onlarla işçinin axtarışını davam etdirir.",
-      "topic_key": "indonesia-factory-fire-casualties",
-      "sources": [
-        "Al Jazeera"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T03:10:30.927629+00:00",
-      "headline_az": "Ukraynada yaşayış binasına raket zərbəsi: 7 yaşlı uşaq dağıntılar altından sağ çıxarılıb",
-      "summary_az": "Rusiyanın Ukraynaya endirdiyi zərbələr nəticəsində həlak olanların sayı 9 nəfərə çatıb. Xilasedicilər dağıntılar altından 7 yaşlı oğlanı sağ çıxarıblar, itkin düşənlərin axtarışı davam edir.",
-      "topic_key": "ukraine-residential-strike-survivor",
-      "sources": [
-        "BBC World"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T03:12:21.026353+00:00",
-      "headline_az": "Böyük Britaniyada Aİ ilə əldə olunan 'tarixi' razılaşma müzakirə edilir",
-      "summary_az": "Böyük Britaniya rəhbərliyi parlament üzvlərinə Aİ ilə əldə edilən razılaşmanın ölkənin gələcək onilliyini əhəmiyyətli dərəcədə yaxşılaşdıracağını bildirəcək. Yeni sazişin mövcud qeyri-sabit status-kvo ilə dəyişiklik arasında seçim olduğu vurğulanır.",
-      "topic_key": "uk-eu-landmark-deal-brexit-rollback",
-      "sources": [
-        "BBC World"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T03:14:21.852213+00:00",
-      "headline_az": "San-Fransiskoda süni intellekt bumu: Sektor mütəxəssisləri bazarın çökəcəyindən ehtiyat edirlər",
-      "summary_az": "Süni intellekt sənayesinin mərkəzi olan San-Fransiskoda sürətli inkişaf müşahidə olunur. Lakin mütəxəssislər sahənin həddindən artıq qızması səbəbindən yaxın gələcəkdə bazarın çökə biləcəyindən narahatdırlar.",
-      "topic_key": "san-francisco-ai-boom-crash-worry",
-      "sources": [
-        "BBC World"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T03:18:31.898113+00:00",
-      "headline_az": "Türkiyədə Sözcü TV əməliyyatı: 4 şübhəli azadlığa buraxılıb",
-      "summary_az": "Türkiyədə Sözcü Televiziyasının sahibi Burak Akbay ilə bağlı aparılan istintaq çərçivəsində saxlanılan 4 nəfər məhkəmə nəzarəti şərtilə sərbəst buraxılıb. Hadisə media sektorunda geniş rezonans doğurub və müzakirələrə səbəb olub.",
-      "topic_key": "turkey-sozcu-tv-investigation",
-      "sources": [
-        "Google News TR"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T03:24:25.651747+00:00",
-      "headline_az": "Belçikada ümumi tətbiq səbəbindən hava limanları bağlanır",
-      "summary_az": "Belçikada həmkarlar ittifaqlarının təşkil etdiyi qənaət tədbirlərinə qarşı etiraz tətili fonunda Skeyes avtomatlaşdırılmış hava hərəkətinə nəzarət xidmətlərini dayandırıb. Ölkə daxilindəki hava limanlarında uçuşlar təxirə salınıb və gediş-gəlişlər dayanıb.",
-      "topic_key": "belgium-airports-strike-shutdown",
-      "sources": [
-        "Al Jazeera"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T03:26:22.874702+00:00",
-      "headline_az": "Türkiyənin 22 vilayətində güclü leysan və fırtına səbəbindən 'sarı' xəbərdarlıq edilib",
-      "summary_az": "Mərmərə, Şimali Ege və ölkənin şərq bölgələrində gözlənilən güclü yağış və külək səbəbindən Türkiyənin 22 vilayəti üçün sarı kodlu xəbərdarlıq edilib. Meteorologiya orqanları vətəndaşları yarana biləcək mənfi hallara qarşı diqqətli olmağa çağırıb.",
-      "topic_key": "turkey-storm-rain-warning",
-      "sources": [
-        "TRT Haber"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T03:32:23.437365+00:00",
-      "headline_az": "Dünyada qızılca xəstəliyinin yayılması rekord həddə çatıb",
-      "summary_az": "COVID-19 pandemiyası dövründə peyvənd proqramlarında yaranan fasilələr və dezinformasiya halları qızılca infeksiyasının qlobal miqyasda kəskin artmasına səbəb olub. Səhiyyə mütəxəssisləri maliyyə böhranları və peyvənddən imtina tendensiyalarının vəziyyəti daha da gərginləşdirdiyini bildirirlər. Bu tendensiya xüsusilə həssas bölgələrdə uşaq sağlamlığı üçün ciddi təhlükə yaradır.",
-      "topic_key": "global-measles-outbreak-record",
-      "sources": [
-        "Oxu.az"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T03:44:19.188767+00:00",
-      "headline_az": "Ukraynada yaşayış binasına raket zərbəsi: 7 yaşlı uşaq xilas edilib",
-      "summary_az": "Rusiyanın Ukraynanın paytaxtı yaxınlığındakı yaşayış binasına endirdiyi zərbə nəticəsində həlak olanlar var, dağıntılar altında qalanların axtarışı davam edir. Xilasedicilər dağıntılar altından 7 yaşlı uşağı sağ çıxarıblar.",
-      "topic_key": "ukraine-residential-strike-survivor",
-      "sources": [
-        "Google News World"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T03:50:37.959914+00:00",
-      "headline_az": "Türkiyədə hava şəraiti kəskin pisləşir: Temperatur 10 dərəcə aşağı düşəcək",
-      "summary_az": "Türkiyə daxilində hava temperaturunun yarından etibarən 6-10 dərəcə azalacağı gözlənilir. Sinoptiklər güclü leysan yağışları, saatda 80 kilometr sürətə çatacaq fırtına və şərq rayonlarında qar yağacağı barədə xəbərdarlıq ediblər.",
-      "topic_key": "turkey-storm-rain-warning",
-      "sources": [
-        "TRT Haber"
-      ]
-    },
     {
       "published_at": "2026-11-23T04:02:29.458397+00:00",
       "headline_az": "Mauricio Pochettino-nun 'Mançester Yunayted'də kabuslu debütü",
@@ -18579,96 +17750,16 @@
       "sources": [
         "TRT Haber"
       ]
+    },
+    {
+      "published_at": "2026-12-07T04:00:49.918251+00:00",
+      "headline_az": "Pakistanın mədən bölgəsində dəhşətli terror aktı: 20-dən çox girov",
+      "summary_az": "Pakistanın Reko Diq mis və qızıl mədəni yaxınlığında 2 ton partlayıcı ilə yüklənmiş avtomobilin vasitəsilə hücum təşkil olunub. Terrorçular 20-dən çox insanı girov götürüblər, təhlükəsizlik qüvvələri bölgədə əməliyyata başlayıb.",
+      "topic_key": "pakistan-reko-dig-mine-attack",
+      "sources": [
+        "AzerNews"
+      ]
     }
   ],
-  "pending_queue": [
-    {
-      "headline_az": "Kongo Demokratik Respublikasразı: Silahlı münaqişə Ebola epidemiyasını alovlandırır",
-      "summary_az": "Ümumdünya Səhiyyə Təşkilatının rəhbəri bildirib ki, bölgədəki davamlı silahlı qarşıdurmalar və şiddət epidemiyanın mərkəzində Ebola ilə mübarizə tədbirlərini tamamilə pozur. Humanitar böhran xəstəliyin yayılma riskini daha da artırır.",
-      "category": "Dünya",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "congo-ebola-outbreak-conflict",
-      "source_indices": [
-        20
-      ],
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "importance": 8,
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f86/live/d6036060-f171-11f1-99a1-253766e7ad8b.jpg",
-      "queued_at": "2026-12-06T17:00:51.343753+00:00"
-    },
-    {
-      "headline_az": "Yerli hərbi texnologiyada yeni mərhələ: K2 Kamikaze sınaqdan keçdi",
-      "summary_az": "Türkiyənin müdafiə sənayesi uğurlarına bir yenisini də əlavə edib. Baykar tərəfindən hazırlanan K2 Kamikaze İHA ilk canlı atış testini uğurla başa vuraraq bazaya geri qayıdıb.",
-      "category": "Texnologiya",
-      "region": "tr",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "baykar-k2-kamikaze-iha-test",
-      "source_indices": [
-        16
-      ],
-      "sources": [
-        {
-          "name": "CNN Türk",
-          "url": "https://www.cnnturk.com/video/turkiye/k2-kamikaze-iha-ilk-canli-atisi-yapti-3502543"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-06T13:00:48.868357+00:00"
-    },
-    {
-      "headline_az": "Meta-dan sərt addım: 1,5 milyon hesab birdəfəyə bağlandı",
-      "summary_az": "Texnologiya nəhəngi Meta Avustralyada qüvvəyə minən yeni qanunvericilik çərçivəsində 16 yaşından kiçik istifadəçilərə məxsus 1,5 milyondan çox Instagram və Facebook hesabına girişi dayandırdı.",
-      "category": "Texnologiya",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "meta-australia-underage-accounts-ban",
-      "source_indices": [
-        13
-      ],
-      "sources": [
-        {
-          "name": "TRT Haber",
-          "url": "https://www.trthaber.com/haber/dunya/meta-avustralyada-16-yas-alti-kullanicilara-ait-15-milyon-sosyal-medya-hesabini-kapatti-965608.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-06T12:00:41.931970+00:00"
-    },
-    {
-      "headline_az": "Türkiyədə kabinet toplanır: Gündəmdə maaşlar var",
-      "summary_az": "Türkiyə Prezidenti Rəcəb Tayyib Ərdoğanın rəhbərliyi ilə keçiriləcək növbəti Kabinet toplantısında minimum əmək haqqı və pensiya artımları ilə bağlı planlaşdırılan rəqəmlər müzakirə olunacaq.",
-      "category": "Türkiyə",
-      "region": "tr",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "turkey-cabinet-meeting-economy",
-      "source_indices": [
-        15
-      ],
-      "sources": [
-        {
-          "name": "NTV Gündem",
-          "url": "https://www.ntv.com.tr/turkiye/kabine-yarin-toplaniyor-asgari-ucret-ve-emekli-ayliklarina-planlanan-zam-ele-alinacak-1754213"
-        }
-      ],
-      "importance": 8,
-      "image_url": "https://images.ntv.com.tr/images/AA-20261123-43158264-43158255-CUMHURBASKANLIGI_KABINESI_TOPLANDI-588444.jpg",
-      "queued_at": "2026-12-06T12:00:41.931970+00:00"
-    }
-  ]
+  "pending_queue": []
 }
