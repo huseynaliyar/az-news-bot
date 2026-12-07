@@ -1,14 +1,5 @@
 {
   "seen_urls": {
-    "604573fa2a035020": "2026-11-23T13:15:37.700772+00:00",
-    "3fb4b0a16fa71843": "2026-11-23T13:15:37.700772+00:00",
-    "6d08c3a23a669b9e": "2026-11-23T13:15:37.700772+00:00",
-    "24dca8d3a3d4688c": "2026-11-23T13:15:37.700772+00:00",
-    "6d32e5271f27dadb": "2026-11-23T13:15:37.700772+00:00",
-    "9274c4abfcf6b1e3": "2026-11-23T13:15:37.700772+00:00",
-    "2313e10455bb3c19": "2026-11-23T13:15:37.700772+00:00",
-    "5739bef7d9700cde": "2026-11-23T13:15:37.700772+00:00",
-    "fd65ed96d6ea8ffd": "2026-11-23T13:15:37.700772+00:00",
     "ef8508ece4018fab": "2026-11-23T18:16:12.784620+00:00",
     "2320c2f82eb6948c": "2026-11-23T18:16:12.784620+00:00",
     "2c3203c067c4d63e": "2026-11-23T18:16:12.784620+00:00",
@@ -11841,18 +11832,50 @@
     "a6883f35f6e4d490": "2026-12-07T13:02:05.550916+00:00",
     "4331e57472120afe": "2026-12-07T13:02:05.550916+00:00",
     "872f3a6ec312feb8": "2026-12-07T13:02:05.550916+00:00",
-    "6ab11d09c2f4b9d6": "2026-12-07T13:02:05.550916+00:00"
+    "6ab11d09c2f4b9d6": "2026-12-07T13:02:05.550916+00:00",
+    "2e4455f643bb57e6": "2026-12-07T14:01:12.118073+00:00",
+    "ef59654f5881858d": "2026-12-07T14:01:12.118073+00:00",
+    "c0756bc0aadf2609": "2026-12-07T14:01:12.118073+00:00",
+    "82cba439de1a17be": "2026-12-07T14:01:12.118073+00:00",
+    "e562f6e816e5b4c4": "2026-12-07T14:01:12.118073+00:00",
+    "3f4d871e75617d18": "2026-12-07T14:01:12.118073+00:00",
+    "97cfc2a41e1772d9": "2026-12-07T14:01:12.118073+00:00",
+    "ddacdc57a422adab": "2026-12-07T14:01:12.118073+00:00",
+    "f19e6ffc4f687e18": "2026-12-07T14:01:12.118073+00:00",
+    "3d39df29bdad68d0": "2026-12-07T14:01:12.118073+00:00",
+    "3188656db5c9e913": "2026-12-07T14:01:12.118073+00:00",
+    "6d9c5790e18f98f2": "2026-12-07T14:01:12.118073+00:00",
+    "11115af5fd3c263d": "2026-12-07T14:01:12.118073+00:00",
+    "d80b3079a4d4c153": "2026-12-07T14:01:12.118073+00:00",
+    "3cdae58aa313298a": "2026-12-07T14:01:12.118073+00:00",
+    "73db199106aa63bc": "2026-12-07T14:01:12.118073+00:00",
+    "61e07d3eb6ea9e17": "2026-12-07T14:01:12.118073+00:00",
+    "deaedb8b92ab054c": "2026-12-07T14:01:12.118073+00:00",
+    "d3caf8e0d4559344": "2026-12-07T14:01:12.118073+00:00",
+    "bd9fa7b34329c194": "2026-12-07T14:01:12.118073+00:00",
+    "009cb625cbb08396": "2026-12-07T14:01:12.118073+00:00",
+    "14f8c1d406e3fe0e": "2026-12-07T14:01:12.118073+00:00",
+    "e5298aec60af3ea7": "2026-12-07T14:01:12.118073+00:00",
+    "cf12ac5b21991bd8": "2026-12-07T14:01:12.118073+00:00",
+    "6a33303e7fae815d": "2026-12-07T14:01:12.118073+00:00",
+    "7c4f1699f2376b9e": "2026-12-07T14:01:12.118073+00:00",
+    "887a9858ca134a23": "2026-12-07T14:01:12.118073+00:00",
+    "85c4a3f0977218f4": "2026-12-07T14:01:12.118073+00:00",
+    "d9454832f67fac73": "2026-12-07T14:01:12.118073+00:00",
+    "7e5abc2c5568656b": "2026-12-07T14:01:12.118073+00:00",
+    "b6a3b45b62c82c8f": "2026-12-07T14:01:12.118073+00:00",
+    "7755041d78c18f40": "2026-12-07T14:01:12.118073+00:00",
+    "5a6ccfb910e54ec9": "2026-12-07T14:01:12.118073+00:00",
+    "e03af292972207f0": "2026-12-07T14:01:12.118073+00:00",
+    "3413f8fd51b304c2": "2026-12-07T14:01:12.118073+00:00",
+    "08e26ba9c7bbbb6a": "2026-12-07T14:01:12.118073+00:00",
+    "79a1b4a50d8b381c": "2026-12-07T14:01:12.118073+00:00",
+    "cede65db50ee9004": "2026-12-07T14:01:12.118073+00:00",
+    "d88a9686856ad9cf": "2026-12-07T14:01:12.118073+00:00",
+    "b7962cd6f9156107": "2026-12-07T14:01:12.118073+00:00",
+    "eda1341b888f4419": "2026-12-07T14:01:12.118073+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-11-23T13:15:38.814552+00:00",
-      "headline_az": "Nvidia çiplərinin qanunsuz tədarükü: ABŞ-da böyük araşdırma",
-      "summary_az": "ABŞ rəsmiləri \"Megaspeed\" şirkətinin keçmiş rəhbəri Elis Huanqın Çin kəşfiyyatı ilə əlaqəli olduğu və \"Nvidia\" çiplərinin qanunsuz yollarla Çinə ötürülməsində iştirak etdiyi iddiası ilə bağlı genişmiqyaslı araşdırmaya başlayıb. Hadisə texnologiya dünyasında ciddi rezonans doğurub.",
-      "topic_key": "nvidia-chip-smuggling-probe",
-      "sources": [
-        "Oxu.az"
-      ]
-    },
     {
       "published_at": "2026-11-23T14:02:10.284408+00:00",
       "headline_az": "Yaponiyadan diş əti xəstəliklərinə qarşı inqilabi üsul",
@@ -16769,9 +16792,40 @@
       "sources": [
         "AzerNews"
       ]
+    },
+    {
+      "published_at": "2026-12-07T14:01:12.656809+00:00",
+      "headline_az": "İranın neft gəlirləri ABŞ tələblərinə uyğunlaşarsa sıfıra enə bilər",
+      "summary_az": "İran, son 47 ildə ilk dəfə neft satışından əldə etdiyi gəlirləri tamamilə itirə biləcəyini açıqladı. Bu, ABŞ-ın sanksiya şərtlərinə uyğunlaşma ehtimalına bağlıdır.",
+      "topic_key": "iran-oil-revenue-zero",
+      "sources": [
+        "Oxu.az"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Qəzzədə qış şərtləri ağırlaşır, humanitar yardıma ehtiyac artır",
+      "summary_az": "Filistin Dışişləri Bəyanı, Qəzzədə soyuq hava şəraitinin pisləşdiyini və çadırların su altında qalma riskinin artdığını xəbər verdi, təcili yardım çağırışı edildi.",
+      "category": "Dünya",
+      "region": "world",
+      "verified": false,
+      "verification_note": "Tək mənbə / Yoxlanılmalıdır",
+      "is_update": false,
+      "topic_key": "gaza-winter-humanitarian",
+      "source_indices": [
+        16
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/dunya/filistinden-gazzede-kis-sartlarinin-agirlasmasi-uyarisi-ve-konteyner-ev-talebi-965730.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-07T14:01:12.111750+00:00"
+    },
     {
       "headline_az": "Prezident İlham Əliyev: Rəqəmsallaşma və süni intellekt strateji hədəfimizdir",
       "summary_az": "Prezident İlham Əliyev rəqəmsal islahatların və süni intellektin tətbiqinin ölkənin rəqabət qabiliyyəti üçün həlledici olduğunu vurğulayıb. Dövlət başçısı həmçinin Bakıda keçirilən TURKSAI konfransında dövlət maliyyə nəzarəti sahəsində türk dövlətləri arasında əməkdaşlığın vacibliyini qeyd edib.",
@@ -16891,28 +16945,6 @@
       "importance": 8,
       "image_url": "",
       "queued_at": "2026-12-07T07:00:37.025580+00:00"
-    },
-    {
-      "headline_az": "BMT-dən qlobal yardım çağrısı: 148 milyon insan üçün 37 milyard dollar lazımdır",
-      "summary_az": "Birləşmiş Millətlər Təşkilatı və tərəfdaşları 2027-ci ildə həyati vacib yardımlara ehtiyacı olan milyonlarla insana dəstək olmaq üçün nəhəng maliyyə kampaniyasına start verib. Vəsait dünyanın müxtəlif bölgələrindəki böhran bölgələrinə yönəldiləcək.",
-      "category": "Dünya",
-      "region": "tr",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "un-global-aid-appeal-2027",
-      "source_indices": [
-        19
-      ],
-      "sources": [
-        {
-          "name": "TRT Haber",
-          "url": "https://www.trthaber.com/haber/dunya/bm-ve-ortaklari-2027de-148-milyon-kisi-icin-37-milyar-dolarlik-yardim-cagrisi-baslatti-965660.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-07T06:00:47.111176+00:00"
     }
   ]
 }
