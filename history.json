@@ -12012,7 +12012,38 @@
     "0ec4270e34f9ae7c": "2026-12-07T17:01:10.940146+00:00",
     "7f09878360481ad5": "2026-12-07T17:01:10.940146+00:00",
     "ad67ffcb68dd8f01": "2026-12-07T17:01:10.940146+00:00",
-    "f2d03378151dfb7a": "2026-12-07T17:01:10.940146+00:00"
+    "f2d03378151dfb7a": "2026-12-07T17:01:10.940146+00:00",
+    "663702d06a7a6617": "2026-12-07T18:01:27.496884+00:00",
+    "103984a4b68dd138": "2026-12-07T18:01:27.496884+00:00",
+    "a1c24277d7a65e65": "2026-12-07T18:01:27.496884+00:00",
+    "f69f1d935c090397": "2026-12-07T18:01:27.496884+00:00",
+    "958c85c82a0d4190": "2026-12-07T18:01:27.496884+00:00",
+    "2893f1ae123b88bc": "2026-12-07T18:01:27.496884+00:00",
+    "910bc7a6678579c5": "2026-12-07T18:01:27.496884+00:00",
+    "1fc793e75f689088": "2026-12-07T18:01:27.496884+00:00",
+    "23d76f54e385ba5f": "2026-12-07T18:01:27.496884+00:00",
+    "2b488fdde4b95ecf": "2026-12-07T18:01:27.496884+00:00",
+    "dbeae6d2f638196b": "2026-12-07T18:01:27.496884+00:00",
+    "eb25247b9032d7a7": "2026-12-07T18:01:27.496884+00:00",
+    "4254ef3f9fdde03d": "2026-12-07T18:01:27.496884+00:00",
+    "01aef4e2396cba47": "2026-12-07T18:01:27.496884+00:00",
+    "8787f46568c8056e": "2026-12-07T18:01:27.496884+00:00",
+    "b85af7f26aa503bd": "2026-12-07T18:01:27.496884+00:00",
+    "8a0b016218ab46cf": "2026-12-07T18:01:27.496884+00:00",
+    "ba93798e5fc92a56": "2026-12-07T18:01:27.496884+00:00",
+    "5ddd62f26005e698": "2026-12-07T18:01:27.496884+00:00",
+    "52f1221a7bab0932": "2026-12-07T18:01:27.496884+00:00",
+    "2693494a266fc299": "2026-12-07T18:01:27.496884+00:00",
+    "f0fa0fb4f8febf8d": "2026-12-07T18:01:27.496884+00:00",
+    "2fc4cb0a6d94b4c8": "2026-12-07T18:01:27.496884+00:00",
+    "93b4a7b8282d967a": "2026-12-07T18:01:27.496884+00:00",
+    "06ca8061f5d2b4c9": "2026-12-07T18:01:27.496884+00:00",
+    "6c62b1097c244274": "2026-12-07T18:01:27.496884+00:00",
+    "eba335dbd4a806d2": "2026-12-07T18:01:27.496884+00:00",
+    "d03ee6d97532b39a": "2026-12-07T18:01:27.496884+00:00",
+    "712812745e4797ab": "2026-12-07T18:01:27.496884+00:00",
+    "ddf462fe22555fab": "2026-12-07T18:01:27.496884+00:00",
+    "95bc7db9337c0db5": "2026-12-07T18:01:27.496884+00:00"
   },
   "published_stories": [
     {
@@ -16867,31 +16898,18 @@
       "sources": [
         "Oxu.az"
       ]
+    },
+    {
+      "published_at": "2026-12-07T18:01:35.606880+00:00",
+      "headline_az": "Rusiya 291 Azərbaycan vətəndaşını deportasiya etdi",
+      "summary_az": "Rusiya Xantı-Mansiysk Muxtar Dairəsindən 291 Azərbaycan vətəndaşını ölkədən köçürüb, bu addım iki ölkə arasında gərginliyi artırdı.",
+      "topic_key": "rusiya-azerbaycan-deportasiya",
+      "sources": [
+        "Oxu.az"
+      ]
     }
   ],
   "pending_queue": [
-    {
-      "headline_az": "Rusiya 291 Azərbaycan vətəndaşını deportasiya etdi",
-      "summary_az": "Rusiya Xantı-Mansiysk Muxtar Dairəsindən 291 Azərbaycan vətəndaşını ölkədən köçürüb, bu addım iki ölkə arasında gərginliyi artırdı.",
-      "category": "Siyasət",
-      "region": "az",
-      "verified": false,
-      "verification_note": "Tək mənbə / Yoxlanılmalıdır",
-      "is_update": false,
-      "topic_key": "rusiya-azerbaycan-deportasiya",
-      "source_indices": [
-        2
-      ],
-      "sources": [
-        {
-          "name": "Oxu.az",
-          "url": "https://oxu.az/dunya/rusiyadan-300-e-yaxin-azerbaycan-vetendasi-deportasiya-olunub"
-        }
-      ],
-      "importance": 8,
-      "image_url": "https://images.oxu.az/2026/12/07/2dS7OewIGdRrrM8LOg5tDZN5A5JxgT3N7rTIwiFg:640.jpg",
-      "queued_at": "2026-12-07T16:01:06.557197+00:00"
-    },
     {
       "headline_az": "Qəzzədə qış şərtləri ağırlaşır, humanitar yardıma ehtiyac artır",
       "summary_az": "Filistin Dışişləri Bəyanı, Qəzzədə soyuq hava şəraitinin pisləşdiyini və çadırların su altında qalma riskinin artdığını xəbər verdi, təcili yardım çağırışı edildi.",
