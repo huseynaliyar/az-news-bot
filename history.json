@@ -1,50 +1,5 @@
 {
   "seen_urls": {
-    "676fb6abed2d9213": "2026-11-23T07:04:33.706415+00:00",
-    "a39fa8198cbe87ff": "2026-11-23T07:04:33.706415+00:00",
-    "b3ef1a624a2c67c5": "2026-11-23T07:04:33.706415+00:00",
-    "d6a9e865b4b3843a": "2026-11-23T07:06:21.544569+00:00",
-    "ac940137c64fa6f2": "2026-11-23T07:06:21.544569+00:00",
-    "0427cac3a650a175": "2026-11-23T07:10:28.482152+00:00",
-    "a810592893800d28": "2026-11-23T07:10:28.482152+00:00",
-    "3892a538030be8d6": "2026-11-23T07:10:28.482152+00:00",
-    "5c24b2233aa52ef4": "2026-11-23T07:12:19.677462+00:00",
-    "fa676d1500b7c3cc": "2026-11-23T07:15:25.810558+00:00",
-    "b2e01a582de33929": "2026-11-23T07:15:25.810558+00:00",
-    "4ff6c7061a317f9e": "2026-11-23T07:30:39.675428+00:00",
-    "5f3c1ef356ae020d": "2026-11-23T07:30:39.675428+00:00",
-    "01dea512d3c62f68": "2026-11-23T07:30:39.675428+00:00",
-    "6faab51d723ba24f": "2026-11-23T07:30:39.675428+00:00",
-    "8a1a18c6ac398073": "2026-11-23T07:30:39.675428+00:00",
-    "1f9c6539c3b08a73": "2026-11-23T07:30:39.675428+00:00",
-    "c3cb7d8bf5270292": "2026-11-23T07:30:39.675428+00:00",
-    "b08ab16901a8ea0f": "2026-11-23T07:30:39.675428+00:00",
-    "e079c994f62bcaa7": "2026-11-23T07:30:39.675428+00:00",
-    "386ba1998889e1bd": "2026-11-23T07:30:39.675428+00:00",
-    "e07bbb74c1840d8d": "2026-11-23T07:30:39.675428+00:00",
-    "d744a6a84b35644a": "2026-11-23T07:30:39.675428+00:00",
-    "741d5a04b1d4603c": "2026-11-23T07:30:39.675428+00:00",
-    "05cbaa01a069d459": "2026-11-23T07:30:39.675428+00:00",
-    "095b6dda4b36adb4": "2026-11-23T07:30:39.675428+00:00",
-    "1c7f88f41a1c06c2": "2026-11-23T07:30:39.675428+00:00",
-    "95eca8a306511228": "2026-11-23T07:30:39.675428+00:00",
-    "5fe47f7070e32a46": "2026-11-23T07:30:39.675428+00:00",
-    "4df8ac64b324808d": "2026-11-23T07:30:39.675428+00:00",
-    "b86f622eeb8866ac": "2026-11-23T07:46:18.613129+00:00",
-    "e3a9c324a4dbde1c": "2026-11-23T07:46:18.613129+00:00",
-    "9f1a906b30b7a3ab": "2026-11-23T07:46:18.613129+00:00",
-    "07701a3d7923aae4": "2026-11-23T07:46:18.613129+00:00",
-    "2607b04d29c24ea2": "2026-11-23T07:46:18.613129+00:00",
-    "f45e5c3158ab1d6e": "2026-11-23T07:46:18.613129+00:00",
-    "595c4aa436dd574d": "2026-11-23T07:46:18.613129+00:00",
-    "a5484e0036af20b0": "2026-11-23T07:46:18.613129+00:00",
-    "d3a6c8cf12089e4a": "2026-11-23T07:46:18.613129+00:00",
-    "98327a6e5255a8ba": "2026-11-23T07:46:18.613129+00:00",
-    "d1967fef6aa2808f": "2026-11-23T07:46:18.613129+00:00",
-    "59186dc9b1703a30": "2026-11-23T07:46:18.613129+00:00",
-    "57415818e92a559c": "2026-11-23T07:46:18.613129+00:00",
-    "2c0721ee349c62d2": "2026-11-23T07:46:18.613129+00:00",
-    "593c7e5d28ab803a": "2026-11-23T07:46:18.613129+00:00",
     "98fbeccfadf3ff42": "2026-11-23T08:00:40.098213+00:00",
     "17d10173f7e7e4bd": "2026-11-23T08:00:40.098213+00:00",
     "0a59428f9af11a41": "2026-11-23T08:00:40.098213+00:00",
@@ -11953,81 +11908,60 @@
     "4faf0692cc11f16a": "2026-12-07T07:00:37.030449+00:00",
     "8ae51f039c4f3fdf": "2026-12-07T07:00:37.030449+00:00",
     "6563f61941fa8f8f": "2026-12-07T07:00:37.030449+00:00",
-    "a796bba78a9a8e8a": "2026-12-07T07:00:37.030449+00:00"
+    "a796bba78a9a8e8a": "2026-12-07T07:00:37.030449+00:00",
+    "7c041a0c79930ee6": "2026-12-07T08:00:38.481786+00:00",
+    "c04aefe8a9b3bf30": "2026-12-07T08:00:38.481786+00:00",
+    "897567b3dca477a9": "2026-12-07T08:00:38.481786+00:00",
+    "80efdcb6ea0c48ec": "2026-12-07T08:00:38.481786+00:00",
+    "1d515e8be266c473": "2026-12-07T08:00:38.481786+00:00",
+    "18635e7b657436dc": "2026-12-07T08:00:38.481786+00:00",
+    "ea5318db5c7162ce": "2026-12-07T08:00:38.481786+00:00",
+    "82c2752f58d22203": "2026-12-07T08:00:38.481786+00:00",
+    "794bbaa477711e8e": "2026-12-07T08:00:38.481786+00:00",
+    "ac01d7af4c2f9b41": "2026-12-07T08:00:38.481786+00:00",
+    "4ab932a32340fc74": "2026-12-07T08:00:38.481786+00:00",
+    "54a7b57b3d5cc2e8": "2026-12-07T08:00:38.481786+00:00",
+    "b83ec9cd2c1a5f99": "2026-12-07T08:00:38.481786+00:00",
+    "707748c0dc9d5b65": "2026-12-07T08:00:38.481786+00:00",
+    "38d892ff6d6c526a": "2026-12-07T08:00:38.481786+00:00",
+    "93903fa9a17f627b": "2026-12-07T08:00:38.481786+00:00",
+    "f6bb73cc2e8ca3da": "2026-12-07T08:00:38.481786+00:00",
+    "c60a4f3bfa2b9015": "2026-12-07T08:00:38.481786+00:00",
+    "b3703a6e94a86f9a": "2026-12-07T08:00:38.481786+00:00",
+    "f0c5d7abc2dfbebf": "2026-12-07T08:00:38.481786+00:00",
+    "6061fd19c1da7701": "2026-12-07T08:00:38.481786+00:00",
+    "f5dae1f34bb5e1f9": "2026-12-07T08:00:38.481786+00:00",
+    "d5d92b0063c577f5": "2026-12-07T08:00:38.481786+00:00",
+    "d3427c38d3b65cb7": "2026-12-07T08:00:38.481786+00:00",
+    "f159725e9d7db92e": "2026-12-07T08:00:38.481786+00:00",
+    "35970af1394bf919": "2026-12-07T08:00:38.481786+00:00",
+    "a0fd730797689d9c": "2026-12-07T08:00:38.481786+00:00",
+    "73b7a33469621326": "2026-12-07T08:00:38.481786+00:00",
+    "831de9999f3fdefc": "2026-12-07T08:00:38.481786+00:00",
+    "87c952a1006c8858": "2026-12-07T08:00:38.481786+00:00",
+    "a24d4456ba534b98": "2026-12-07T08:00:38.481786+00:00",
+    "a96de82f05bfb92c": "2026-12-07T08:00:38.481786+00:00",
+    "001da50472eb2c3e": "2026-12-07T08:00:38.481786+00:00",
+    "87ed57028b6243eb": "2026-12-07T08:00:38.481786+00:00",
+    "2d14819aa6850827": "2026-12-07T08:00:38.481786+00:00",
+    "4630d87d5d7324ae": "2026-12-07T08:00:38.481786+00:00",
+    "4aa656b156a6fffd": "2026-12-07T08:00:38.481786+00:00",
+    "7714cdd2fae64bdc": "2026-12-07T08:00:38.481786+00:00",
+    "58446c78607c10fa": "2026-12-07T08:00:38.481786+00:00",
+    "ba527b177842cf4d": "2026-12-07T08:00:38.481786+00:00",
+    "92eaad76c9a84e8d": "2026-12-07T08:00:38.481786+00:00",
+    "c9e76e7a4decec2f": "2026-12-07T08:00:38.481786+00:00",
+    "93266e3ad46e3906": "2026-12-07T08:00:38.481786+00:00",
+    "676d8fa90a1c77ce": "2026-12-07T08:00:38.481786+00:00",
+    "72dca88f3320c8f1": "2026-12-07T08:00:38.481786+00:00",
+    "b4d1ddc92def6e3a": "2026-12-07T08:00:38.481786+00:00",
+    "2c374b0fc8b42834": "2026-12-07T08:00:38.481786+00:00",
+    "be16d5e6a8663a21": "2026-12-07T08:00:38.481786+00:00",
+    "9efc034710f60d32": "2026-12-07T08:00:38.481786+00:00",
+    "6d2fbed33bf02ca6": "2026-12-07T08:00:38.481786+00:00",
+    "530ae2181076c2a4": "2026-12-07T08:00:38.481786+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-11-23T07:04:34.148958+00:00",
-      "headline_az": "Türkiyədə kabinet toplanır: Təqaüdçülərin maaş artımı ilə bağlı yeni formullar masa üzərindədir",
-      "summary_az": "Türkiyə Prezident Kabineti bu gün vacib gündəmlə toplanır. Toplantıda əsas müzakirə mövzularından biri təqaüdçülərin maaş artımı, yaş və prim günü ilə bağlı yeni hesablamalar olacaq.",
-      "topic_key": "turkey-cabinet-meeting-agenda",
-      "sources": [
-        "Google News TR"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T07:06:22.527130+00:00",
-      "headline_az": "ABŞ-da aviasiya böhranı aradan qaldırıldı",
-      "summary_az": "\"Delta Air Lines\" şirkətini və minlərlə sərnişini çətin vəziyyətdə qoyan texniki nasazlıq tamamilə aradan qaldırılıb. Reyslər yenidən cədvəl üzrə bərpa olunur.",
-      "topic_key": "delta-airlines-tech-issue-resolved",
-      "sources": [
-        "Oxu.az"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T07:08:19.333697+00:00",
-      "headline_az": "Donald Trampdanköçkün seçicilərə: «Anlamadan tetiğe basdınız»",
-      "summary_az": "ABŞ Prezidenti Donald Tramp Respublikaçıların məğlubiyyəti ilə nəticələnən aralıq seçkilərdən sonra seçiciləri sərt tənqid edib. O, ölkədəki siyasi prosesləri dəyərləndirərək vətəndaşların qərarlarının gözlənilməz nəticələr doğurduğunu bildirib.",
-      "topic_key": "trump-midterm-elections-reaction",
-      "sources": [
-        "NTV Dünya"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T07:10:30.034655+00:00",
-      "headline_az": "Azərbaycan ilə İtaliya arasında ticarət dövriyyəsi 12 milyarda yaxınlaşıb",
-      "summary_az": "İtaliya Azərbaycanın əsas ticarət tərəfdaşı və ixrac bazarı olaraq qalır. İqtisadiyyat nazirinin müavini Anar Əxundov bildirib ki, ölkəmizdə İtaliya kapitallı 124 şirkət fəaliyyət göstərir.",
-      "topic_key": "baku-azerbaijan-italy-business-forum",
-      "sources": [
-        "AzerNews"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T07:12:20.712962+00:00",
-      "headline_az": "Almaniya sərhəddə kamikadze dronlarını sınaqdan keçirdi",
-      "summary_az": "Almaniya Silahlı Qüvvələri Litvada, Belarus sərhədi yaxınlığında keçirilən təlimlərdə ilk dəfə kamikadze PUA-larının taktiki sınaqlarını həyata keçirib. Manevrlər zamanı zirehli texnikalar hədəfə alınıb.",
-      "topic_key": "germany-lithuania-kamikaze-drone-test",
-      "sources": [
-        "Oxu.az"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T07:15:26.231512+00:00",
-      "headline_az": "«Hunger Games» yeni filmi ilə rekord qırdı",
-      "summary_az": "Seriyanın yeni filmi «The Hunger Games: Sunrise on the Reaping» nümayişinin ilk həftəsonunda dünya üzrə 225 milyon dollar gəlir əldə edib. Ekran əsəri hətta böyük gözləntilər yaradan «GTA 6» həyəcanını da kölgədə qoymağı bacarıb.",
-      "topic_key": "hunger-games-box-office-opening",
-      "sources": [
-        "IGN"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T07:30:41.241085+00:00",
-      "headline_az": "Azərbaycan para-taekvondoçuları Dünya Çempionatını medalla tamamladılar",
-      "summary_az": "Cənubi Koreyada keçirilən Dünya Para-Taekvondo Çempionatında Azərbaycan idmançıları bir qızıl və bir bürünc medal qazanıblar. Milli komandamız bu uğurlu nəticə ilə ümumi medal sıralamasında beşinci yeri tutub.",
-      "topic_key": "azerbaijan-para-taekwondo-success",
-      "sources": [
-        "AzerNews"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T07:46:19.355456+00:00",
-      "headline_az": "Mark Markes motosiklet idmanında tarixi rekorda imza atdı",
-      "summary_az": "Əfsanəvi sürücü Mark Markes karyerasında səkkizinci dəfə əsas sinif üzrə dünya çempionu adını qazanaraq italyanlar əfsanəsi Ciacomo Aqostini ilə bərabərləşib.",
-      "topic_key": "motogp-marquez-eighth-title",
-      "sources": [
-        "Al Jazeera"
-      ]
-    },
     {
       "published_at": "2026-11-23T08:00:40.816642+00:00",
       "headline_az": "İndoneziyada şirniyyat fabrikində dəhşətli yanğın: 20-dən çox ölən var",
@@ -17117,9 +17051,40 @@
       "sources": [
         "Oxu.az"
       ]
+    },
+    {
+      "published_at": "2026-12-07T08:00:39.316399+00:00",
+      "headline_az": "Türkiyə yerli çip istehsalına başlayır: Pasport və sim kartlar özümüzünkü olacaq",
+      "summary_az": "Türkiyənin sənaye və texnologiya naziri Mehmet Fatih Kacır kimlik kartları, pasportlar və müdafiə sistemlərində istifadə olunacaq çiplərin artıq yerli imkanlarla istehsal ediləcəyini açıqlayıb. Bu addım ölkənin texnoloji müstəqilliyini gücləndirmək yolunda mühüm mərhələdir.",
+      "topic_key": "turkey-local-chip-production",
+      "sources": [
+        "TRT Haber"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "SpaceX-in yeni hədəfi: 5-6 ilə Marsa enəcəklər",
+      "summary_az": "İlon Maskın rəhbərlik etdiyi SpaceX yaxın 5-6 il ərzində Marsa pilotecsiz \"Starship\" aparatını endirməyi planlaşdırır. Şirkət həmçinin 2028-ci ilə qədər Aya çat olmağı hədəfləyir.",
+      "category": "Texnologiya",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "spacex-starship-mars-target",
+      "source_indices": [
+        12
+      ],
+      "sources": [
+        {
+          "name": "AzerNews",
+          "url": "https://www.azernews.az/region/268794.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "https://www.azernews.az/media/2026/12/07/images_1.jpg",
+      "queued_at": "2026-12-07T08:00:38.476419+00:00"
+    },
     {
       "headline_az": "Cənubi Koreya nəhəngi kiberhücum ucbatından istehsalı dayandırdı",
       "summary_az": "Dünyanın aparıcı batareya istehsalçılarından biri olan \"LG Energy Solution\" şirkəti kompüter sistemlərinə edilən kiberhücum səbəbindən qlobal miqyasda istehsalı dayandırıb. Mütəxəssislər təhlükəsizlik sistemlərini bərpa etmək üçün təcili tədbirlər görürlər.",
