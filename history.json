@@ -1,90 +1,5 @@
 {
   "seen_urls": {
-    "39673b8508aaea2a": "2026-11-23T06:06:26.409206+00:00",
-    "6d84396741bde3d4": "2026-11-23T06:06:26.409206+00:00",
-    "33744c8240c62bb1": "2026-11-23T06:06:26.409206+00:00",
-    "f2b8eb0bf9d1f3e2": "2026-11-23T06:06:26.409206+00:00",
-    "c3ce428d39705292": "2026-11-23T06:06:26.409206+00:00",
-    "922a29c46955da65": "2026-11-23T06:08:20.524256+00:00",
-    "3a1644eaf31b1a44": "2026-11-23T06:10:26.540098+00:00",
-    "ee3a964c67ad0b02": "2026-11-23T06:10:26.540098+00:00",
-    "017d6b39d0c1d069": "2026-11-23T06:10:26.540098+00:00",
-    "960f538c0c7a1775": "2026-11-23T06:10:26.540098+00:00",
-    "9ebf036d05502d84": "2026-11-23T06:12:23.861569+00:00",
-    "2658de370fe86db8": "2026-11-23T06:14:22.808522+00:00",
-    "6404881c1ec12e76": "2026-11-23T06:14:22.808522+00:00",
-    "a910f5a9c9390344": "2026-11-23T06:14:22.808522+00:00",
-    "faddf5176bdb4fc2": "2026-11-23T06:16:28.339488+00:00",
-    "f31befbfb94e8a88": "2026-11-23T06:18:21.652449+00:00",
-    "0c1631ac68fdb58b": "2026-11-23T06:18:21.652449+00:00",
-    "d3dbf39f4a63b6a9": "2026-11-23T06:20:30.223708+00:00",
-    "4c5f15eb48c7a38c": "2026-11-23T06:20:30.223708+00:00",
-    "a9d579a29383acb5": "2026-11-23T06:20:30.223708+00:00",
-    "8dbe300282a175e0": "2026-11-23T06:20:30.223708+00:00",
-    "5030a011a79cff06": "2026-11-23T06:20:30.223708+00:00",
-    "543da1d26ade6b78": "2026-11-23T06:20:30.223708+00:00",
-    "161d420459930787": "2026-11-23T06:20:30.223708+00:00",
-    "ac41edf25840da16": "2026-11-23T06:20:30.223708+00:00",
-    "c1eaab089b117cab": "2026-11-23T06:24:19.336739+00:00",
-    "918f974673cb9348": "2026-11-23T06:24:19.336739+00:00",
-    "ea06e299d2d31b86": "2026-11-23T06:24:19.336739+00:00",
-    "40bfe8dbd37fa151": "2026-11-23T06:26:17.542443+00:00",
-    "eb339baba5f53638": "2026-11-23T06:26:17.542443+00:00",
-    "6b602133ffdf12c4": "2026-11-23T06:26:17.542443+00:00",
-    "c1ad50b0c4d5b39c": "2026-11-23T06:28:24.312187+00:00",
-    "72ee737201c2438b": "2026-11-23T06:28:24.312187+00:00",
-    "dc3f25c07580d364": "2026-11-23T06:28:24.312187+00:00",
-    "7874c6cb9661c090": "2026-11-23T06:30:30.903510+00:00",
-    "6647bb1652d04cfb": "2026-11-23T06:34:20.258872+00:00",
-    "df4028eab837f661": "2026-11-23T06:34:20.258872+00:00",
-    "a136fdb52d0513fd": "2026-11-23T06:36:23.049317+00:00",
-    "3650748ad24aa9ca": "2026-11-23T06:36:23.049317+00:00",
-    "89d54806132c4895": "2026-11-23T06:36:23.049317+00:00",
-    "103492dce6cd105e": "2026-11-23T06:40:27.909640+00:00",
-    "3350081ef781da99": "2026-11-23T06:40:27.909640+00:00",
-    "093ec688a345ed92": "2026-11-23T06:40:27.909640+00:00",
-    "dfd10ea7479272f9": "2026-11-23T06:42:23.839024+00:00",
-    "b91ac4d8ecce79a9": "2026-11-23T06:42:23.839024+00:00",
-    "bd3a62d6ec3a5edf": "2026-11-23T06:44:22.771958+00:00",
-    "d707dd72d7aba524": "2026-11-23T06:48:23.191375+00:00",
-    "3668026728dd9903": "2026-11-23T06:48:23.191375+00:00",
-    "63fd92877e9bf7db": "2026-11-23T06:48:23.191375+00:00",
-    "40bcff525ebe238e": "2026-11-23T06:50:28.168808+00:00",
-    "273304d97c0f1a54": "2026-11-23T06:50:28.168808+00:00",
-    "936f42dee91229e9": "2026-11-23T06:50:28.168808+00:00",
-    "6c2a0e661d59dad2": "2026-11-23T06:50:28.168808+00:00",
-    "52719d936867da00": "2026-11-23T06:52:18.316719+00:00",
-    "1a6823688fc7688f": "2026-11-23T06:52:18.316719+00:00",
-    "3e5e6f148c559ee6": "2026-11-23T06:52:18.316719+00:00",
-    "1fd385ddfd975a35": "2026-11-23T06:54:22.030591+00:00",
-    "53814a3e1c69563b": "2026-11-23T06:54:22.030591+00:00",
-    "450feb7bb513141a": "2026-11-23T06:54:22.030591+00:00",
-    "50eaee9a34139795": "2026-11-23T06:54:22.030591+00:00",
-    "57687c50f57b9652": "2026-11-23T06:54:22.030591+00:00",
-    "883b69d3f986860b": "2026-11-23T06:54:22.030591+00:00",
-    "1170eb2f2b3dad61": "2026-11-23T06:54:22.030591+00:00",
-    "587386f956d0e545": "2026-11-23T06:54:22.030591+00:00",
-    "7d27fffa3906bd9a": "2026-11-23T06:54:22.030591+00:00",
-    "9aa0af96de19b874": "2026-11-23T06:54:22.030591+00:00",
-    "b63385376cd120b1": "2026-11-23T06:54:22.030591+00:00",
-    "5fe33663b5f501c5": "2026-11-23T06:54:22.030591+00:00",
-    "1969c1ff35ca9543": "2026-11-23T06:54:22.030591+00:00",
-    "533fe8f35e8c119d": "2026-11-23T06:54:22.030591+00:00",
-    "6777243247bbb844": "2026-11-23T06:54:22.030591+00:00",
-    "932ee5dd447ca684": "2026-11-23T06:54:22.030591+00:00",
-    "b9176571a378db0f": "2026-11-23T06:54:22.030591+00:00",
-    "5bc1830e92de2638": "2026-11-23T06:54:22.030591+00:00",
-    "4fcc4d59e6994500": "2026-11-23T06:54:22.030591+00:00",
-    "71d7d5290787f6fb": "2026-11-23T06:54:22.030591+00:00",
-    "523c75380a96df14": "2026-11-23T06:54:22.030591+00:00",
-    "d7d7f3c77fe797c0": "2026-11-23T06:54:22.030591+00:00",
-    "77928b37a167c2c7": "2026-11-23T06:54:22.030591+00:00",
-    "ba921b5a9da745d3": "2026-11-23T06:54:22.030591+00:00",
-    "9ad42073085a658f": "2026-11-23T06:54:22.030591+00:00",
-    "d2f0c178269a0db9": "2026-11-23T06:56:31.553807+00:00",
-    "3859e9992b7e784b": "2026-11-23T06:56:31.553807+00:00",
-    "76481b244b177e98": "2026-11-23T06:58:23.386933+00:00",
-    "6d3179fe182e91eb": "2026-11-23T07:00:36.635003+00:00",
     "676fb6abed2d9213": "2026-11-23T07:04:33.706415+00:00",
     "a39fa8198cbe87ff": "2026-11-23T07:04:33.706415+00:00",
     "b3ef1a624a2c67c5": "2026-11-23T07:04:33.706415+00:00",
@@ -11990,279 +11905,57 @@
     "a33669752ca157f0": "2026-12-07T06:00:47.115536+00:00",
     "6885f6a01ef4d491": "2026-12-07T06:00:47.115536+00:00",
     "a9bd9b108c67ebcc": "2026-12-07T06:00:47.115536+00:00",
-    "2c91cd0bb39823e3": "2026-12-07T06:00:47.115536+00:00"
+    "2c91cd0bb39823e3": "2026-12-07T06:00:47.115536+00:00",
+    "4e15435814f3f42d": "2026-12-07T07:00:37.030449+00:00",
+    "bab0d87eed4dbee4": "2026-12-07T07:00:37.030449+00:00",
+    "40fa1154ebcc1317": "2026-12-07T07:00:37.030449+00:00",
+    "7afdcfb426484a01": "2026-12-07T07:00:37.030449+00:00",
+    "c916ba8d18eacf17": "2026-12-07T07:00:37.030449+00:00",
+    "059f8a64caf2ae44": "2026-12-07T07:00:37.030449+00:00",
+    "62cfbf004bf05b3d": "2026-12-07T07:00:37.030449+00:00",
+    "c86a89e798636f38": "2026-12-07T07:00:37.030449+00:00",
+    "ad778f4ed3efdbe7": "2026-12-07T07:00:37.030449+00:00",
+    "00bce88ee1b1b6f6": "2026-12-07T07:00:37.030449+00:00",
+    "bbc936a1989304d7": "2026-12-07T07:00:37.030449+00:00",
+    "5c57d9813edfdfb4": "2026-12-07T07:00:37.030449+00:00",
+    "3ba4f037c2906863": "2026-12-07T07:00:37.030449+00:00",
+    "7d2fb2be18ab1890": "2026-12-07T07:00:37.030449+00:00",
+    "b894df8006571e40": "2026-12-07T07:00:37.030449+00:00",
+    "7c6e23bc8e1c6afc": "2026-12-07T07:00:37.030449+00:00",
+    "5de8e760e89c00a1": "2026-12-07T07:00:37.030449+00:00",
+    "6c01edd39fb024b5": "2026-12-07T07:00:37.030449+00:00",
+    "098ed5c25dcb0064": "2026-12-07T07:00:37.030449+00:00",
+    "f601d0f3e862c21a": "2026-12-07T07:00:37.030449+00:00",
+    "f03b21b4b50ee1e9": "2026-12-07T07:00:37.030449+00:00",
+    "6ae4fab0ee696a27": "2026-12-07T07:00:37.030449+00:00",
+    "91eb9802bea466bd": "2026-12-07T07:00:37.030449+00:00",
+    "42417f5bbc2e9283": "2026-12-07T07:00:37.030449+00:00",
+    "3eb5731e7580410f": "2026-12-07T07:00:37.030449+00:00",
+    "5799c26d8a86b5f2": "2026-12-07T07:00:37.030449+00:00",
+    "5b865a67dc25fe51": "2026-12-07T07:00:37.030449+00:00",
+    "18db1290c7b2ded7": "2026-12-07T07:00:37.030449+00:00",
+    "df8d6d0f8024002c": "2026-12-07T07:00:37.030449+00:00",
+    "5816bc72ef07651a": "2026-12-07T07:00:37.030449+00:00",
+    "923f539b5bed9a8f": "2026-12-07T07:00:37.030449+00:00",
+    "ca9ff22162f62571": "2026-12-07T07:00:37.030449+00:00",
+    "14d191fd0b3957b9": "2026-12-07T07:00:37.030449+00:00",
+    "05e5a2fc0204e55e": "2026-12-07T07:00:37.030449+00:00",
+    "d531ad0ccd311999": "2026-12-07T07:00:37.030449+00:00",
+    "c4d819ce1f8ef184": "2026-12-07T07:00:37.030449+00:00",
+    "6301c8e086264df5": "2026-12-07T07:00:37.030449+00:00",
+    "7daa22378b48cfce": "2026-12-07T07:00:37.030449+00:00",
+    "8ac0506b81e30b78": "2026-12-07T07:00:37.030449+00:00",
+    "a50b04c0d9425aff": "2026-12-07T07:00:37.030449+00:00",
+    "2f409cbc55b2cc1d": "2026-12-07T07:00:37.030449+00:00",
+    "a0a9a4d2aae2346f": "2026-12-07T07:00:37.030449+00:00",
+    "119757933ae166f1": "2026-12-07T07:00:37.030449+00:00",
+    "b1836febc2e4111e": "2026-12-07T07:00:37.030449+00:00",
+    "4faf0692cc11f16a": "2026-12-07T07:00:37.030449+00:00",
+    "8ae51f039c4f3fdf": "2026-12-07T07:00:37.030449+00:00",
+    "6563f61941fa8f8f": "2026-12-07T07:00:37.030449+00:00",
+    "a796bba78a9a8e8a": "2026-12-07T07:00:37.030449+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-11-23T06:00:48.498208+00:00",
-      "headline_az": "Tataristanda PUA təhlükəsi: 8 şəhərdə hava limanlarının fəaliyyəti dayandırılıb",
-      "summary_az": "Rusiyanın Tatarstan Respublikasında PUA hücumu təhlükəsi səbəbindən 8 şəhərdə hava limanlarının işi dayandırılıb. Альmetyevsk yaxınlığındakı neft çənlərinə yenidən PUA hücumlarının olduğu bildirilir.",
-      "topic_key": "tatarstan-uav-attack-airports-closed",
-      "sources": [
-        "Google News AZ"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T06:02:22.055745+00:00",
-      "headline_az": "ABŞ, Çin və Rusiya liderlərinin tarixi görüşü müzakirələrə səbəb olub",
-      "summary_az": "Noyabrın 19-da ABŞ, Çin və Rusiya liderləri qlobal qeyri-müəyyənliklər fonunda ilk dəfə eyni masa arxasında bir araya gəliblər. Ekspertlər bu görüşün geosiyasi tarazlıqlara və regionların, o cümlədən Qafqazın təhlükəsizliyinə təsirlərini müzakirə edirlər.",
-      "topic_key": "us-china-russia-leaders-summit",
-      "sources": [
-        "Oxu.az"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T06:04:19.937405+00:00",
-      "headline_az": "İstanbulda mütəşəkkil cinayətkar dəstəyə qarşı əməliyyat: 51 nəfər saxlanılıb",
-      "summary_az": "Türkiyənin İstanbul şəhərində hüquq-mühafizə orqanlarının keçirdiyi əməliyyat nəticəsində cinayətkar təşkilatla əlaqədə şübhəli bilinən 51 nəfər saxlanılıb. Əməliyyat çərçivəsində axtarışlar və araşdırmalar davam etdirilir.",
-      "topic_key": "istanbul-crime-gang-operation-detentions",
-      "sources": [
-        "TRT Haber"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T06:06:27.300246+00:00",
-      "headline_az": "İstanbulda mütəşəkkil cinayətkar dəstəyə qarşı əməliyyatda 51 nəfər saxlanılıb",
-      "summary_az": "İstanbul polisinin keçirdiyi uğurlu mütəşəkkil cinayətkarlıqla mübarizə əməliyyatı nəticəsində 51 şübhəli şəxs yaxalanıb. Saxlanılanların dindirilməsi və istintaq tədbirləri davam etdirilir.",
-      "topic_key": "istanbul-crime-gang-operation-detentions",
-      "sources": [
-        "CNN Türk"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T06:08:21.540959+00:00",
-      "headline_az": "Bakıda MTK rəhbəri 1 milyonluq dələduzluğa görə həbs edilib",
-      "summary_az": "\"Vesta Construction\" MTK-nın rəhbəri Ceyhun Quliyev eyni mənzili bir neçə şəxsə sataraq vətəndaşlara ümumilikdə 1 milyon manata yaxın ziyan vurmaqda ittiham olunur. Hüquq-mühafizə orqanlarının keçirdiyi əməliyyat nəticəsində o, saxlanılaraq barəsində həbs qətimkan tədbiri seçilib. Faktla bağlı istintaq araşdırmaları davam etdirilir.",
-      "topic_key": "vesta-construction-director-arrested",
-      "sources": [
-        "Oxu.az"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T06:10:27.549058+00:00",
-      "headline_az": "Prezident İlham Əliyev Asif Əsgərovu \"Şöhrət\" ordeni ilə təltif edib",
-      "summary_az": "Azərbaycan Prezidenti İlham Əliyev Asif Yunis oğlu Əsgərovun \"Şöhrət\" ordeni ilə təltif edilməsi haqqında sərəncam imzalayıb. Sənədə əsasən, o, ölkə ictimai həyatındakı səmərəli fəaliyyətinə görə bu yüksək mükafata layiq görülüb.",
-      "topic_key": "ilham-aliyev-asif-asgarov-shohrat-order",
-      "sources": [
-        "Oxu.az"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T06:12:24.371651+00:00",
-      "headline_az": "Jandarma Komandanlığı 9 min uzman erbaş qəbul edəcək",
-      "summary_az": "Türkiyə Jandarma Baş Komandanlığı sıralarını gücləndirmək məqsədilə 9 min uzman erbaş qəbul edəcəyini elan edib. Namizədlər üçün müraciət şərtləri və tələb olunan meyarlar açıqlanıb.",
-      "topic_key": "turkey-jandarma-expert-sergeant-recruitment",
-      "sources": [
-        "CNN Türk"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T06:14:23.986724+00:00",
-      "headline_az": "Ermənistanda yeni Konstitusiya layihəsi ictimaiyyətə təqdim edilib",
-      "summary_az": "Ermənistanın Baş naziri Nikol Paşinyan ölkənin yeni Konstitusiya layihəsini xüsusi yaradılmış saytda dərc edib. Sənəddə müstəqillik bəyannaməsinə istinadların çıxarıldığı və vətəndaşların müzakirəsinə təqdim olunduğu bildirilir.",
-      "topic_key": "armenia-new-constitution-draft",
-      "sources": [
-        "AzerNews"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T06:16:29.364415+00:00",
-      "headline_az": "Donald Tramp: İranın ötən həftə buraxdığı PUA və raketlərin sayı illik göstəricini üstələyib",
-      "summary_az": "ABŞ-ın seçilmiş prezidenti Donald Tramp bəyan edib ki, ötən həftə ərzində İran tərəfindən buraxılan raketlərin və pilotsuz uçuş aparatlarının (PUA) sayı bütövlükdə cari il ərzində qeydə alınan ümumi göstəriciləri geridə qoyub. Bu açıqlama Yaxın Şərqdə gərginliyin artması fonunda beynəlxalq ictimaiyyətin diqqətini cəlb edib.",
-      "topic_key": "trump-iran-uav-missile-spike",
-      "sources": [
-        "Oxu.az"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T06:18:22.129950+00:00",
-      "headline_az": "Rusiya bölgələrində PUA təhlükəsi elan edilib",
-      "summary_az": "Rusiyanın Ukrayna sərhədindən təxminən 2000 kilometr məsafədə yerləşən Çelyabinsk və Sverdlovsk vilayətlərində pilotsuz uçuş aparatları təhlükəsi səbəbindən xəbərdarlıq elan olunub. Hadisə ilə əlaqədar aidiyyəti qurumlar gücləndirilmiş iş rejiminə keçib.",
-      "topic_key": "russia-ural-uav-alert",
-      "sources": [
-        "Google News AZ"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T06:20:31.400148+00:00",
-      "headline_az": "Türkiyədə səhiyyə sahəsinə 38 min yeni kadr cəlb olunacaq",
-      "summary_az": "Türkiyə Səhiyyə Nazirliyi tərəfindən həyata keçiriləcək 38 min nəfərlik yeni personel qəbulu ilə bağlı müraciət tarixləri və şərtləri ictimaiyyətin diqqət mərkəzindədir. Xüsusilə tibb bacısı, ebe və səhiyyə texnikeri kimi vəzifələrdə çalışmaq istəyən minlərlə namizəd proseslə bağlı rəsmi açıqlamaları gözləyir.",
-      "topic_key": "turkey-health-ministry-personnel-recruitment",
-      "sources": [
-        "CNN Türk"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T06:22:53.437636+00:00",
-      "headline_az": "\"Galatasaray\" Çempionlar Liqasındakı \"Aston Villa\" matçına güclü heyətlə hazırlaşır",
-      "summary_az": "UEFA Çempionlar Liqasının 5-ci turunda evdə \"Aston Villa\"nı qəbul edəcək \"Galatasaray\" qarşılaşmanın hazırlıqlarına start verib. Sar-qırmızılılar əvvəlki matçlardakı zədə problemlərini geridə qoyaraq İngiltərə təmsilçisi qarşısına daha ideal heyətlə çıxmağı hədəfləyir.",
-      "topic_key": "galatasaray-aston-villa-champions-league",
-      "sources": [
-        "CNN Türk"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T06:24:19.844330+00:00",
-      "headline_az": "Suriya və Aİ arasında danışıqlar irəliləyir, əsas müzakirə mövzusu miqrasiyadır",
-      "summary_az": "Suriya ilə Avropa İttifaqı arasında ticarət və siyasi əlaqələrin bərpası istiqamətində danışıqlar davam edir. Diplomatlar prosesdə əsas diqqətin qaçqınların geri qaytarılması məsələsinə yönələcəyindən ehtiyat edirlər.",
-      "topic_key": "syria-eu-talks-migration-focus",
-      "sources": [
-        "Al Jazeera"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T06:26:18.025275+00:00",
-      "headline_az": "Alkaras dünya nömrə biri Zverevi məğlub edərək ilk dəfə ATP Finalının qalibi olub",
-      "summary_az": "İspaniyalı tennisçi Karlos Alkaras finalda dünya 1 nömrəsi Aleksandr Zverevi məğlub edərək karyerasında ilk dəfə ATP Finals çempionluğunu qazanıb. Bununla o, bütün dərəcələri və ATP Finalını qazanan dörd kişidən biri kimi adını tennis tarixinə yazdırıb.",
-      "topic_key": "alcaraz-atp-finals-win",
-      "sources": [
-        "Al Jazeera"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T06:28:26.447512+00:00",
-      "headline_az": "Bakıda Azərbaycan-İtaliya Biznes Forumu keçirilir",
-      "summary_az": "Paytaxtda iki ölkədən 250-dən çox şirkətin nümayəndəsinin qatıldığı Azərbaycan-İtaliya Biznes Forumu işə başlayıb. Tədbir çərçivəsində ticarət, sərmayə və iqtisadi əməkdaşlığa dair 9 sənədin imzalanması nəzərdə tutulub.",
-      "topic_key": "baku-azerbaijan-italy-business-forum",
-      "sources": [
-        "AzerNews"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T06:30:32.004211+00:00",
-      "headline_az": "\"AzInTelecom\" və \"Presight\" SİMA-nın beynəlxalq bazara çıxarılması üçün əməkdaşlıq edəcək",
-      "summary_az": "Azərbaycanın \"AzInTelecom\" şirkəti ilə qlobal süni intellekt lideri \"Presight\" arasında Əməkdaşlıq Memorandumu imzalanıb. Razılaşma SİMA rəqəmsal həllinin beynəlxalq bazarlara çıxarılmasını hədəfləyir.",
-      "topic_key": "azintelecom-presight-sima-cooperation",
-      "sources": [
-        "Oxu.az"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T06:32:19.691426+00:00",
-      "headline_az": "Qlobal bazarlar yeni həftəyə qeyri-müəyyənliklə başlayır",
-      "summary_az": "Qlobal maliyyə bazarlarında Asiya bazarlarındakı texnologiya səhmlərinin satış təzyiqi ilə ABŞ-dakı müsbət fyuçers meyilləri arasında tarazlıq axtarılır. İnvestorlar yeni həftədə istiqamətin müəyyənləşməsi üçün vacib iqtisadi göstəriciləri izləyirlər.",
-      "topic_key": "global-markets-new-week",
-      "sources": [
-        "TRT Haber"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T06:34:20.967352+00:00",
-      "headline_az": "\"Beşiktaş\" səfərdə \"Konyaspor\"u məğlub edərək vacib qələbə qazandı",
-      "summary_az": "Trendyol Super Liqasında mübarizə aparan \"Beşiktaş\" səfərdə \"Konyaspor\"u 4-2 hesabı ilə məğlub edib. Qara-ağrılılar bu nəticə ilə mövsümdə İstanbul xaricində ilk üç xalını qazanmış olub.",
-      "topic_key": "besiktas-konyaspor-match-win",
-      "sources": [
-        "CNN Türk"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T06:36:23.393646+00:00",
-      "headline_az": "Liviya limanında vurulan Rusiya hərbi gəmisinin batması uydu görüntülərində əksini tapıb",
-      "summary_az": "Liviyanın Bingazi limanında hədəf alınaraq vurulan Rusiya gəmisinin sulara gömülməsi peyk görüntüləri və hücum anının videoları ilə təsdiqlanıb. Yerli rəsmilər və müstəqil mənbələr hadisəni təsdiqləyirlər.",
-      "topic_key": "russia-ship-attack-mediterranean",
-      "sources": [
-        "Google News TR"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T06:38:20.932106+00:00",
-      "headline_az": "Bakıda azyaşlı uşaq binanın 11-ci mərtəbəsindən yıxılaraq həlak olub",
-      "summary_az": "Paytaxtda baş verən faciəvi hadisə nəticəsində azyaşlı körpə binanın 11-ci mərtəbəsindən yıxılaraq dünyasını dəyişib. Faktla bağlı aidiyyəti qurumlar tərəfindən araşdırma aparılır.",
-      "topic_key": "baku-baby-fall-building",
-      "sources": [
-        "Oxu.az"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T06:40:29.010441+00:00",
-      "headline_az": "İsrail ordusu İrana qarşı ehtimal olunan hücumla bağlı rəsmi xəbərdarlıq yayıb",
-      "summary_az": "İsrail silahlı qüvvələri İrana qarşı mümkün hərbi addımlar və gözlənilən hücumlarla əlaqədar rəsmi xəbərdarlıq edib. Regional gərginliyin artdığı bir dövrdə bu bəyanat beynəlxalq ictimaiyyətin diqqətini çəkib.",
-      "topic_key": "israel-iran-military-warning",
-      "sources": [
-        "Oxu.az"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T06:42:24.264552+00:00",
-      "headline_az": "Kreml Ukrayna ilə bağlı yeni danışıqlar raundunun gözlənildiyini açıqlayıb",
-      "summary_az": "Rusiya prezidentinin mətbuat katibi Dmitri Peskov Ukrayna məsələsi üzrə yeni üçtərəfli danışıqlar raundunun yaxın vaxtlarda baş tutacağını bildirib. Rusiya və Qərb mediasında yayılan məlumatlara görə, tərəflər prosesin detalları və vaxtı üzərində müzakirələri davam etdirirlər.",
-      "topic_key": "peskov-ukraine-negotiations-round",
-      "sources": [
-        "Google News AZ"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T06:44:23.783292+00:00",
-      "headline_az": "Nikol Paşinyan: Yeni konstitusiya qəbul olunduqdan sonra Azərbaycanla sülh sazişi imzalanacaq",
-      "summary_az": "Ermənistanın baş naziri Nikol Paşinyan xalqa müraciətində ölkəsinin yeni konstitusiyasının qəbulundan sonra Azərbaycanla sülh sazişinin imzalanacağını açıqlayıb. O, bununla da regionda dayanıqlı və institusional sülhün təmin ediləcəyini vurğulayıb. Xatırladaq ki, Ermənistanda yeni Konstitusiya layihəsi ictimaiyyətə təqdim edilib.",
-      "topic_key": "armenia-new-constitution-draft",
-      "sources": [
-        "Oxu.az"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T06:48:23.664291+00:00",
-      "headline_az": "Perm diyarında sənaye obyektinə PUA hücumu olub",
-      "summary_az": "Ukrayna Silahlı Qüvvələri Rusiyanın sərhəddən 1500 kilometr məsafədə yerləşən Perm diyarındakı sənaye müəssisəsinə PUA zərbəsi endirib. Hücum səbəbindən Perm hava limanında təyyarələrin qəbulu və buraxılışına müvəqqəti məhdudiyyətlər tətbiq olunub.",
-      "topic_key": "perm-industrial-plant-uav-attack",
-      "sources": [
-        "Google News AZ"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T06:50:29.011738+00:00",
-      "headline_az": "Rusiyanın Kiyev vilayətinə hücumu nəticəsində 15 nəfər həlak olub",
-      "summary_az": "Rusiya qüvvələrinin Ukraynanın paytaxtı Kiyev vilayətinə təşkil etdiyi növbəti hava hücumları ağır itkilərlə nəticələnib. Hücumlar nəticəsində 15 mülki şəxs həyatını itirib, dağıntılar mövcuddur.",
-      "topic_key": "russia-kiev-air-strike-casualties",
-      "sources": [
-        "CNN Türk"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T06:52:19.451274+00:00",
-      "headline_az": "Ələtdə inşa edilən yeni hava limanının açılacağı tarix açıqlanıb",
-      "summary_az": "Ələt Azad İqtisadi Zonasında tikintisi davam etdirilən yeni hava limanının 2027-ci ilin ortalarında istifadəyə verilməsi planlaşdırılır. Bu layihə regionun nəqliyyat və logistika imkanlarını daha da genişləndirəcək.",
-      "topic_key": "alat-new-airport-opening-date",
-      "sources": [
-        "Oxu.az"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T06:54:22.618691+00:00",
-      "headline_az": "Tip 2 diabet Alzheimer riskini 53 faiz artırır",
-      "summary_az": "Alimlərin 40 müxtəlif araşdırmanı əhatə edən geniş təhlili metabolik pozuntularla beyin sağlamlığı arasındakı qorxunc əlaqəni üzə çıxarıb. Məlum olub ki, tip 2 diabetdən əziyyət çəkənlərdə bu neyrodegenerativ xəstəliyin inkişaf riski yarıdan çox yüksəkdir.",
-      "topic_key": "type-2-diabetes-alzheimers-risk",
-      "sources": [
-        "ScienceDaily"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T06:56:32.096908+00:00",
-      "headline_az": "Yəmən husiləri Səudiyyə Ərəbistanının neft zavodunu hədəfə aldı",
-      "summary_az": "Yəməndəki husi qruplaşması Səudiyyə Ərəbistanının Rabiq neft emalı zavoduna qarşı hücum həyata keçirdiyini açıqlayıb. Bu hadisə bölgədə diplomatik səylərin nəticəsiz qaldığı bir dövrdə gərginliyi yenidən pik həddə çatdırıb.",
-      "topic_key": "yemen-houthis-saudi-oil-refinery",
-      "sources": [
-        "CNBC World"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T06:58:23.976559+00:00",
-      "headline_az": "Tataristanda neft obyektlərinə PUA hücumu: Hava limanları bağlanıb",
-      "summary_az": "Tataristanın Almetyevsk yaxınlığındakı neft anbarları və “Drujba” neft kəmərinin stansiyası PUA hədəfi olub. Təhlükə fonunda bölgənin 8 şəhərində hava limanlarının fəaliyyəti müvəqqəti dayandırılıb.",
-      "topic_key": "tatarstan-uav-attack-airports-closed",
-      "sources": [
-        "Google News AZ"
-      ]
-    },
-    {
-      "published_at": "2026-11-23T07:00:37.892555+00:00",
-      "headline_az": "İtaliyanın Azərbaycanla əməkdaşlığında yeni strateji hədəflər",
-      "summary_az": "Bakıda keçirilən Azərbaycan-İtaliya Biznes Forumu çərçivəsində ölkələrimiz arasındakı əməkdaşlığın prioritet istiqamətləri açıqlanıb. İtaliya xüsusilə infrastruktur, nəqliyyat və logistika sahələrində əlaqələri dərinləşdirməkdə maraqlıdır.",
-      "topic_key": "baku-azerbaijan-italy-business-forum",
-      "sources": [
-        "Oxu.az"
-      ]
-    },
     {
       "published_at": "2026-11-23T07:04:34.148958+00:00",
       "headline_az": "Türkiyədə kabinet toplanır: Təqaüdçülərin maaş artımı ilə bağlı yeni formullar masa üzərindədir",
@@ -17415,9 +17108,40 @@
       "sources": [
         "TRT Haber"
       ]
+    },
+    {
+      "published_at": "2026-12-07T07:00:38.439297+00:00",
+      "headline_az": "Nəsli kəsilən heyvanlar geri qayıdır: ABŞ şirkətindən inqilabi addım",
+      "summary_az": "Biotexnologiya sahəsində tanınan \"Colossal Biosciences\" şirkəti yer üzündən silinmiş beş növün yenidən həyata qaytarılacağını elan edib. Bu elmi təşəbbüs qlobal miqyasda böyük maraq və müzakirələrə səbəb olub.",
+      "topic_key": "colossal-biosciences-extinct-animals-revival",
+      "sources": [
+        "Oxu.az"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Cənubi Koreya nəhəngi kiberhücum ucbatından istehsalı dayandırdı",
+      "summary_az": "Dünyanın aparıcı batareya istehsalçılarından biri olan \"LG Energy Solution\" şirkəti kompüter sistemlərinə edilən kiberhücum səbəbindən qlobal miqyasda istehsalı dayandırıb. Mütəxəssislər təhlükəsizlik sistemlərini bərpa etmək üçün təcili tədbirlər görürlər.",
+      "category": "Texnologiya",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "lg-energy-solution-cyberattack-production-halt",
+      "source_indices": [
+        23
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/dunya/guney-koreli-lg-energy-solution-siber-saldiri-nedeniyle-dunya-genelindeki-uretimini-durdurdu-965666.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-07T07:00:37.025580+00:00"
+    },
     {
       "headline_az": "BMT-dən qlobal yardım çağrısı: 148 milyon insan üçün 37 milyard dollar lazımdır",
       "summary_az": "Birləşmiş Millətlər Təşkilatı və tərəfdaşları 2027-ci ildə həyati vacib yardımlara ehtiyacı olan milyonlarla insana dəstək olmaq üçün nəhəng maliyyə kampaniyasına start verib. Vəsait dünyanın müxtəlif bölgələrindəki böhran bölgələrinə yönəldiləcək.",
