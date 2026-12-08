@@ -1,70 +1,5 @@
 {
   "seen_urls": {
-    "11b610bd03af6ca5": "2026-11-24T14:01:54.256723+00:00",
-    "a1200eec2bb3db9a": "2026-11-24T14:01:54.256723+00:00",
-    "df48e0e4f14e24e5": "2026-11-24T14:01:54.256723+00:00",
-    "41be723ec6ed23f6": "2026-11-24T14:01:54.256723+00:00",
-    "07cb4ba5b29066db": "2026-11-24T14:01:54.256723+00:00",
-    "23df4564707f9049": "2026-11-24T14:01:54.256723+00:00",
-    "504e5b75b5832773": "2026-11-24T14:01:54.256723+00:00",
-    "89096add3a3c4a4c": "2026-11-24T14:01:54.256723+00:00",
-    "a966839d1eb4c31f": "2026-11-24T14:01:54.256723+00:00",
-    "2ea0b157c0f20004": "2026-11-24T14:01:54.256723+00:00",
-    "ade6098b9b91e96e": "2026-11-24T14:01:54.256723+00:00",
-    "08ae727c8f882c97": "2026-11-24T14:01:54.256723+00:00",
-    "7c5109ef3385b4d4": "2026-11-24T14:01:54.256723+00:00",
-    "6b3a7bb8d0563192": "2026-11-24T14:01:54.256723+00:00",
-    "1cf7d04fed439742": "2026-11-24T14:01:54.256723+00:00",
-    "76d86c7e861fec5d": "2026-11-24T14:01:54.256723+00:00",
-    "bac8f519903cc5a3": "2026-11-24T14:16:50.659164+00:00",
-    "b7dbcc06c5515eaf": "2026-11-24T14:16:50.659164+00:00",
-    "aed7bb5f82baacff": "2026-11-24T14:16:50.659164+00:00",
-    "09e385c25d79251c": "2026-11-24T14:16:50.659164+00:00",
-    "f576d40e034b6ccc": "2026-11-24T14:16:50.659164+00:00",
-    "692c5e9983c18d97": "2026-11-24T14:16:50.659164+00:00",
-    "703151cc1fdaff0b": "2026-11-24T14:16:50.659164+00:00",
-    "94ba4d0f28630d13": "2026-11-24T14:16:50.659164+00:00",
-    "2f7f75a2e2f6638e": "2026-11-24T14:16:50.659164+00:00",
-    "8686ff13b8972802": "2026-11-24T14:16:50.659164+00:00",
-    "2e044ddfa9a2f549": "2026-11-24T14:16:50.659164+00:00",
-    "ec48dd65f09e145d": "2026-11-24T14:16:50.659164+00:00",
-    "de467baed6b62c3c": "2026-11-24T14:16:50.659164+00:00",
-    "da44f073259705e9": "2026-11-24T14:30:59.882557+00:00",
-    "9ad87242c8971821": "2026-11-24T14:30:59.882557+00:00",
-    "c87e61556de41661": "2026-11-24T14:30:59.882557+00:00",
-    "fc831ea3ee3d251c": "2026-11-24T14:30:59.882557+00:00",
-    "1c1bda6c4b04f176": "2026-11-24T14:30:59.882557+00:00",
-    "47954db5ab6c9b00": "2026-11-24T14:30:59.882557+00:00",
-    "5caaa173cac7494f": "2026-11-24T14:30:59.882557+00:00",
-    "6a0ef59878b20bd0": "2026-11-24T14:30:59.882557+00:00",
-    "fef82845f8b358b5": "2026-11-24T14:30:59.882557+00:00",
-    "a6d7c74e98296555": "2026-11-24T14:30:59.882557+00:00",
-    "8a48e7d1385e23b6": "2026-11-24T14:30:59.882557+00:00",
-    "1acc27145ed90d6c": "2026-11-24T14:30:59.882557+00:00",
-    "916a1496782253c3": "2026-11-24T14:30:59.882557+00:00",
-    "615761b18c8ee3f2": "2026-11-24T14:30:59.882557+00:00",
-    "dbf159270dd875be": "2026-11-24T14:30:59.882557+00:00",
-    "2aa160529b86727b": "2026-11-24T14:45:59.007466+00:00",
-    "f360885b37e87a36": "2026-11-24T14:45:59.007466+00:00",
-    "3fc751cbb5572070": "2026-11-24T14:45:59.007466+00:00",
-    "9fc48223726feb07": "2026-11-24T14:45:59.007466+00:00",
-    "5e23a361fb88f0d8": "2026-11-24T14:45:59.007466+00:00",
-    "9d98c5d8151dcd09": "2026-11-24T14:45:59.007466+00:00",
-    "8d176c6638a50456": "2026-11-24T14:45:59.007466+00:00",
-    "26d758770008922a": "2026-11-24T14:45:59.007466+00:00",
-    "4ecc99b7c41d9490": "2026-11-24T14:45:59.007466+00:00",
-    "c5c519e822ff3801": "2026-11-24T14:45:59.007466+00:00",
-    "9e948e664fffb39c": "2026-11-24T14:45:59.007466+00:00",
-    "2104efe452d8e5a7": "2026-11-24T14:45:59.007466+00:00",
-    "e0b41afc70f67f83": "2026-11-24T14:45:59.007466+00:00",
-    "9a84397a543914e9": "2026-11-24T14:45:59.007466+00:00",
-    "4c6ebf4c7535c17e": "2026-11-24T14:45:59.007466+00:00",
-    "9fd609c54d2ca319": "2026-11-24T14:45:59.007466+00:00",
-    "d3da2d4ff90e83e9": "2026-11-24T14:45:59.007466+00:00",
-    "6f7532bf7e284f7d": "2026-11-24T14:45:59.007466+00:00",
-    "a1d798d8283f35bc": "2026-11-24T14:45:59.007466+00:00",
-    "38d04ca4b1006073": "2026-11-24T14:45:59.007466+00:00",
-    "3ca0825a33233b88": "2026-11-24T14:45:59.007466+00:00",
     "159fcc8b603ce63b": "2026-11-24T15:01:17.515180+00:00",
     "a589e5bb70e8afb8": "2026-11-24T15:01:17.515180+00:00",
     "2cad390467ccc9b8": "2026-11-24T15:01:17.515180+00:00",
@@ -11678,45 +11613,51 @@
     "8d37bdbc0f362f94": "2026-12-08T14:01:02.641167+00:00",
     "f026ebfcad1e3e8a": "2026-12-08T14:01:02.641167+00:00",
     "c6fb87472b4793e1": "2026-12-08T14:01:02.641167+00:00",
-    "e21bda68b4905e0b": "2026-12-08T14:01:02.641167+00:00"
+    "e21bda68b4905e0b": "2026-12-08T14:01:02.641167+00:00",
+    "194c57be4a15eb4d": "2026-12-08T15:01:05.728527+00:00",
+    "a341958d3f0654ea": "2026-12-08T15:01:05.728527+00:00",
+    "4901edd82521d691": "2026-12-08T15:01:05.728527+00:00",
+    "ec886d1f408b2cd0": "2026-12-08T15:01:05.728527+00:00",
+    "38fa41ef9043a460": "2026-12-08T15:01:05.728527+00:00",
+    "96bf64eed96afc69": "2026-12-08T15:01:05.728527+00:00",
+    "885ce341987440c6": "2026-12-08T15:01:05.728527+00:00",
+    "b131bdb426d316c9": "2026-12-08T15:01:05.728527+00:00",
+    "cdf5cfb76b4a5f6e": "2026-12-08T15:01:05.728527+00:00",
+    "4a54514336599912": "2026-12-08T15:01:05.728527+00:00",
+    "91c9e7cd07815258": "2026-12-08T15:01:05.728527+00:00",
+    "206cda48c8e784a4": "2026-12-08T15:01:05.728527+00:00",
+    "20b052a1b444073e": "2026-12-08T15:01:05.728527+00:00",
+    "5949b0ca7638edb3": "2026-12-08T15:01:05.728527+00:00",
+    "81e09a7235859713": "2026-12-08T15:01:05.728527+00:00",
+    "f358f29b76a57485": "2026-12-08T15:01:05.728527+00:00",
+    "6c72490eee1294c2": "2026-12-08T15:01:05.728527+00:00",
+    "93ccb3fb4f282ca0": "2026-12-08T15:01:05.728527+00:00",
+    "0c6c082495b71716": "2026-12-08T15:01:05.728527+00:00",
+    "aa813e3ec8a2f87c": "2026-12-08T15:01:05.728527+00:00",
+    "efe85fb381e1e950": "2026-12-08T15:01:05.728527+00:00",
+    "4e1af6dbaae89031": "2026-12-08T15:01:05.728527+00:00",
+    "205f8c6691acb530": "2026-12-08T15:01:05.728527+00:00",
+    "9409b0deb872f3e2": "2026-12-08T15:01:05.728527+00:00",
+    "7ea4ccedba6c9567": "2026-12-08T15:01:05.728527+00:00",
+    "0e777102d99a32b8": "2026-12-08T15:01:05.728527+00:00",
+    "879c1ec9b6ce49ac": "2026-12-08T15:01:05.728527+00:00",
+    "fef3b76e9ab1dfa8": "2026-12-08T15:01:05.728527+00:00",
+    "5eeece620e37a60b": "2026-12-08T15:01:05.728527+00:00",
+    "d3dc7e7e829ee76c": "2026-12-08T15:01:05.728527+00:00",
+    "c0e16bfc93b4e941": "2026-12-08T15:01:05.728527+00:00",
+    "1ba337b82963bb05": "2026-12-08T15:01:05.728527+00:00",
+    "d6e0d6a7813223b6": "2026-12-08T15:01:05.728527+00:00",
+    "77fb2d8f4a93bc7d": "2026-12-08T15:01:05.728527+00:00",
+    "99a6fa1bdce3aba7": "2026-12-08T15:01:05.728527+00:00",
+    "e3b3b4d62fc4781b": "2026-12-08T15:01:05.728527+00:00",
+    "fe670b057241be1b": "2026-12-08T15:01:05.728527+00:00",
+    "a5a02180a3dca8e0": "2026-12-08T15:01:05.728527+00:00",
+    "eefeb0e888552d97": "2026-12-08T15:01:05.728527+00:00",
+    "faf3009bdcfcdb7f": "2026-12-08T15:01:05.728527+00:00",
+    "1470ddb61972fb4e": "2026-12-08T15:01:05.728527+00:00",
+    "acf56ddc55c24849": "2026-12-08T15:01:05.728527+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-11-24T14:01:55.711122+00:00",
-      "headline_az": "FTB-də rəhbərlik dəyişir: Kristofer Rey vəzifəsindən ayrılır",
-      "summary_az": "ABŞ-nin Federal Təhqiqatlar Bürosunun (FTB) direktoru Kristofer Rey tutduğu vəzifəni tərk edir. Bu istefa ABŞ-nin təhlükəsizlik strukturlarında gözlənilən ciddi kadr dəyişikliklərinin bir hissəsi kimi qiymətləndirilir.",
-      "topic_key": "fbi-director-resignation",
-      "sources": [
-        "Oxu.az"
-      ]
-    },
-    {
-      "published_at": "2026-11-24T14:16:52.487018+00:00",
-      "headline_az": "Azərbaycanın e‑hökumət göstəricisi 38‑ci yerə yüksəldi",
-      "summary_az": "BMT‑nin E‑Government Development Index‑ində Azərbaycan 2026‑cı ildə 74‑cü yerdən 38‑ci yerə qalxdı, ümumi bal 0.8847‑yə yüksəldi və regionda innovasiya mərkəzi olma potensialı artır.",
-      "topic_key": "az-egdi-rise",
-      "sources": [
-        "AzerNews"
-      ]
-    },
-    {
-      "published_at": "2026-11-24T14:31:00.918670+00:00",
-      "headline_az": "İranın Sistan və Bəlucistan bölgəsində partlayış",
-      "summary_az": "İranın Sistan və Bəlucistan əyalətində yerləşən hərbi hissənin yaxınlığında güclü partlayış baş verib. Hadisənin səbəbləri və mümkün tələfat barədə rəsmi araşdırmalar davam edir.",
-      "topic_key": "iran-military-base-explosion",
-      "sources": [
-        "TRT Haber"
-      ]
-    },
-    {
-      "published_at": "2026-11-24T14:45:59.537856+00:00",
-      "headline_az": "Ukrayna 699 BPLA‑nı Rus bölgələrinə göndərdi",
-      "summary_az": "Ukrayna qüvvələri gecə saatlarında Rusiyanın bir neçə regionuna 699 pilotlaşdırılmış uçaq vasitə (BPLA) atdı; Rusiyanın müdafiə qüvvələri isə bir hissəsini məhv etdi.",
-      "topic_key": "ukrayna-699-bpla",
-      "sources": [
-        "Google News AZ"
-      ]
-    },
     {
       "published_at": "2026-11-24T15:01:17.960542+00:00",
       "headline_az": "Yaponiya lideri ABŞ-ın tənqidini rədd edərək Beynəlxalq Cinayət Məhkəməsini müdafiə edir",
@@ -15935,6 +15876,15 @@
       "sources": [
         "AzerNews"
       ]
+    },
+    {
+      "published_at": "2026-12-08T15:01:06.370109+00:00",
+      "headline_az": "BMT-də Fransaya diplomatik zərbə: 172 dövlət Yeni Kaledoniyanı dəstəklədi",
+      "summary_az": "BMT Baş Assambleyasında Sakit okean regionundakı ərazilərin dekolonizasiyası ilə bağlı mühüm qətnamə qəbul edilib. Sənəddə 172 dövlət Yeni Kaledoniyanın müstəqillik və dekolonizasiya prosesini dəstəklədiyini nümayiş etdirib.",
+      "topic_key": "un-new-caledonia-decolonization",
+      "sources": [
+        "Oxu.az"
+      ]
     }
   ],
   "pending_queue": [
@@ -16093,55 +16043,6 @@
       "importance": 8,
       "image_url": "",
       "queued_at": "2026-12-08T09:00:41.306937+00:00"
-    },
-    {
-      "headline_az": "Trampdan Zelenskiyə G20 şərti: 'Savaşı bitirsə, ilk dəvət olunan o olacaq'",
-      "summary_az": "ABŞ lideri Donald Tramp bəyan edib ki, Ukrayna Prezidenti Volodimir Zelenski Rusiya ilə müharibəyə son qoyacağı təqdirdə G20 sammitinə dəvət ediləcək ilk şəxs olacaq. Bu açıqlama beynəlxalq diplomatiyada yeni müzakirələrə səbəb olub.",
-      "category": "Dünya",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "trump-zelensky-g20-condition",
-      "source_indices": [
-        14,
-        20
-      ],
-      "sources": [
-        {
-          "name": "Google News AZ",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBrTi1yZ0dVRjFDZUd3TGhkcFo3dTVjbXA2aUhEdXBfU1NTMEtOajBhNGFJNVhxNm54Ym5acndWNUdfRmtkdVFWX3dYeEx0T25sOG1sWnRldThhWUU5Zkp0bGUzbnNkZmt5aG5YbHVrRDBiRDFWNmRUQk53?oc=5"
-        },
-        {
-          "name": "TRT Haber",
-          "url": "https://www.trthaber.com/haber/dunya/trump-zelenskinin-ukraynadaki-savasi-bitirmesi-halinde-g20ye-davet-edilen-ilk-kisi-olacagini-soyledi-965785.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-08T07:00:46.997593+00:00"
-    },
-    {
-      "headline_az": "ABŞ Xarici İşlər Nazirliyinin qlobal ödəniş sistemi kibercəbhənin hədəfi oldu",
-      "summary_az": "ABŞ Dışişleri Bakanlığının dünya miqyasındakı ödənişləri həyata keçirdiyi əsas sistem siber hücuma məruz qalıb. Təhlükəsizlik açıqlarının aradan qaldırılması üçün sistem müvəqqəti olaraq girişə qapadılıb.",
-      "category": "Texnologiya",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "us-state-department-cyber-attack",
-      "source_indices": [
-        23
-      ],
-      "sources": [
-        {
-          "name": "TRT Haber",
-          "url": "https://www.trthaber.com/haber/dunya/abd-disisleri-bakanliginin-kuresel-odeme-sistemi-siber-saldiri-nedeniyle-erisime-kapatildi-965781.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-08T07:00:46.997593+00:00"
     }
   ]
 }
