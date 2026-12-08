@@ -1,45 +1,5 @@
 {
   "seen_urls": {
-    "7a6ea28275fa46ad": "2026-11-24T17:15:58.396742+00:00",
-    "f24930ead04aae5f": "2026-11-24T17:15:58.396742+00:00",
-    "401968c2a7a52d0a": "2026-11-24T17:15:58.396742+00:00",
-    "5a849c68dd907ba8": "2026-11-24T17:15:58.396742+00:00",
-    "c623675a24c502b9": "2026-11-24T17:15:58.396742+00:00",
-    "93310d11e57ffed3": "2026-11-24T17:15:58.396742+00:00",
-    "98a5d169eca99c7b": "2026-11-24T17:15:58.396742+00:00",
-    "4ce5e30db656cb4c": "2026-11-24T17:15:58.396742+00:00",
-    "8e2fc7cb05bc04a2": "2026-11-24T17:15:58.396742+00:00",
-    "1bacfc6abde8051b": "2026-11-24T17:15:58.396742+00:00",
-    "a4c79bd3b4cee312": "2026-11-24T17:15:58.396742+00:00",
-    "15d2cf04776e03ab": "2026-11-24T17:15:58.396742+00:00",
-    "2234fda9ad8e0b17": "2026-11-24T17:15:58.396742+00:00",
-    "07328e4e8390a842": "2026-11-24T17:15:58.396742+00:00",
-    "6059ab245fed4ebd": "2026-11-24T17:15:58.396742+00:00",
-    "2d55ffc835da152a": "2026-11-24T17:15:58.396742+00:00",
-    "ba3d1fc167bc0025": "2026-11-24T17:32:26.227566+00:00",
-    "6c99f609e08eca03": "2026-11-24T17:32:26.227566+00:00",
-    "56cb6f11b5b5748b": "2026-11-24T17:32:26.227566+00:00",
-    "19809cd43e19cd6f": "2026-11-24T17:32:26.227566+00:00",
-    "2d62f8afae8723d6": "2026-11-24T17:32:26.227566+00:00",
-    "17f3080b4e29421a": "2026-11-24T17:32:26.227566+00:00",
-    "477531e1f9e0f85b": "2026-11-24T17:32:26.227566+00:00",
-    "c92e33287e1101bc": "2026-11-24T17:32:26.227566+00:00",
-    "db581e66bbd07e6d": "2026-11-24T17:32:26.227566+00:00",
-    "09e62d6e11167de4": "2026-11-24T17:32:26.227566+00:00",
-    "569073b855b146e8": "2026-11-24T17:46:39.535145+00:00",
-    "99eccff0ce093633": "2026-11-24T17:46:39.535145+00:00",
-    "95051a04eaba272d": "2026-11-24T17:46:39.535145+00:00",
-    "99d66962aaef69ec": "2026-11-24T17:46:39.535145+00:00",
-    "edd0a59c6c1ca61d": "2026-11-24T17:46:39.535145+00:00",
-    "b8f8e8f4add9048d": "2026-11-24T17:46:39.535145+00:00",
-    "c19d29b16636e257": "2026-11-24T17:46:39.535145+00:00",
-    "d2012e8b2729f189": "2026-11-24T17:46:39.535145+00:00",
-    "2a1422ea57bb08bb": "2026-11-24T17:46:39.535145+00:00",
-    "bb89e0d47eaf29d8": "2026-11-24T17:46:39.535145+00:00",
-    "ac947f33a6e6a5c2": "2026-11-24T17:46:39.535145+00:00",
-    "ff485009892e18d4": "2026-11-24T17:46:39.535145+00:00",
-    "6342dc16132fe018": "2026-11-24T17:46:39.535145+00:00",
-    "d1ddb729900d6a8d": "2026-11-24T17:46:39.535145+00:00",
     "94150e7eed7794e8": "2026-11-24T18:01:00.946799+00:00",
     "d3e58dbd5718b022": "2026-11-24T18:01:00.946799+00:00",
     "8e480a9899f01b3c": "2026-11-24T18:01:00.946799+00:00",
@@ -11617,18 +11577,45 @@
     "2d309876da951494": "2026-12-08T17:01:20.348832+00:00",
     "ecd4c4e782334d61": "2026-12-08T17:01:20.348832+00:00",
     "8bc0530131f7bfc7": "2026-12-08T17:01:20.348832+00:00",
-    "b1e70970b086098d": "2026-12-08T17:01:20.348832+00:00"
+    "b1e70970b086098d": "2026-12-08T17:01:20.348832+00:00",
+    "b7e62f6c0ffcfc14": "2026-12-08T18:00:49.864611+00:00",
+    "a3207da7de65de4e": "2026-12-08T18:00:49.864611+00:00",
+    "17fed39fb0ac2513": "2026-12-08T18:00:49.864611+00:00",
+    "cbfe0b852fd6995a": "2026-12-08T18:00:49.864611+00:00",
+    "1b82db1c7e3efa36": "2026-12-08T18:00:49.864611+00:00",
+    "e3c50c6eb2aee07c": "2026-12-08T18:00:49.864611+00:00",
+    "90edabc7d51222eb": "2026-12-08T18:00:49.864611+00:00",
+    "9890029773a5a433": "2026-12-08T18:00:49.864611+00:00",
+    "12e3676430f3952a": "2026-12-08T18:00:49.864611+00:00",
+    "238394925f62fbff": "2026-12-08T18:00:49.864611+00:00",
+    "824fb52b1523bae9": "2026-12-08T18:00:49.864611+00:00",
+    "2eadeb06cc1e7395": "2026-12-08T18:00:49.864611+00:00",
+    "9a4246cd4647155f": "2026-12-08T18:00:49.864611+00:00",
+    "77381f205061e3c2": "2026-12-08T18:00:49.864611+00:00",
+    "a7e84e6e9078ba3e": "2026-12-08T18:00:49.864611+00:00",
+    "96025094df4c29fa": "2026-12-08T18:00:49.864611+00:00",
+    "ef27c1469e5e44a5": "2026-12-08T18:00:49.864611+00:00",
+    "4dc6e893b67aa45d": "2026-12-08T18:00:49.864611+00:00",
+    "0083f8980522604d": "2026-12-08T18:00:49.864611+00:00",
+    "ddcd64772e5d72ec": "2026-12-08T18:00:49.864611+00:00",
+    "4e25fcdfc07f6bd4": "2026-12-08T18:00:49.864611+00:00",
+    "99e723dbca68eba7": "2026-12-08T18:00:49.864611+00:00",
+    "a108088d9a5d68a9": "2026-12-08T18:00:49.864611+00:00",
+    "35bebc41092bb514": "2026-12-08T18:00:49.864611+00:00",
+    "e613078a766525c7": "2026-12-08T18:00:49.864611+00:00",
+    "2a0f1a58dc388972": "2026-12-08T18:00:49.864611+00:00",
+    "f321a68017a5752c": "2026-12-08T18:00:49.864611+00:00",
+    "49633a5585d4ab48": "2026-12-08T18:00:49.864611+00:00",
+    "96cbda65a061b807": "2026-12-08T18:00:49.864611+00:00",
+    "91b3061e2af2b58f": "2026-12-08T18:00:49.864611+00:00",
+    "9ceb0ac837bc6bb3": "2026-12-08T18:00:49.864611+00:00",
+    "b35d781ff54aff72": "2026-12-08T18:00:49.864611+00:00",
+    "448eab6e5f947d44": "2026-12-08T18:00:49.864611+00:00",
+    "0984068ac1884449": "2026-12-08T18:00:49.864611+00:00",
+    "3edb7346ec34dba7": "2026-12-08T18:00:49.864611+00:00",
+    "5fede462ee75ccc9": "2026-12-08T18:00:49.864611+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-11-24T17:32:27.318075+00:00",
-      "headline_az": "İsrail Qəzzada atəşkəs razılaşmasını minlərlə dəfə pozdu, 1,690 Fələstinli həlak oldu",
-      "summary_az": "Qəzzada baş verən hücumlarda İsrail 6,405 dəfə atəşkəsi pozdu, nəticədə 1,690 fələstinli həyatını itirdi, 6,120 nəfər yaralandı.",
-      "topic_key": "israel-gaza-cessation-violations",
-      "sources": [
-        "TRT Haber"
-      ]
-    },
     {
       "published_at": "2026-11-24T18:01:02.847754+00:00",
       "headline_az": "Səudiyyə Ər-Riyadın maliyyə mərkəzinə yeni hücum – 11 yaralı",
@@ -15811,9 +15798,63 @@
       "sources": [
         "Oxu.az"
       ]
+    },
+    {
+      "published_at": "2026-12-08T18:00:50.777625+00:00",
+      "headline_az": "Türkiyənin F-35 proqramına qayıtması üçün yaşıl işıq",
+      "summary_az": "Türkiyənin Milli Müdafiə naziri Yaşar Güler, ABŞ ilə aparılan danışıqlarda F-35 proqramına yenidən inteqrasiya ilə bağlı müsbət cavab aldıqlarını açıqlayıb. Bu addım Türkiyənin müdafiə sənayesi ehtiyaclarının qarşılanması istiqamətində mühüm irəliləyiş hesab olunur.",
+      "topic_key": "turkey-f35-return",
+      "sources": [
+        "NTV Gündem",
+        "CNN Türk"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Finlandiyadan Ukraynaya 341 milyon avroluq hərbi dəstək",
+      "summary_az": "Finlandiya hökuməti Ukraynaya 341 milyon avro dəyərində 36-cı hərbi yardım paketini göndərəcəyini elan edib. Bu dəstək Ukraynanın müdafiə qabiliyyətini gücləndirməyə yönəlib.",
+      "category": "Dünya",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "finland-ukraine-aid",
+      "source_indices": [
+        8
+      ],
+      "sources": [
+        {
+          "name": "AzerNews",
+          "url": "https://www.azernews.az/region/268895.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "https://www.azernews.az/media/2026/12/08/1796727737.jpg",
+      "queued_at": "2026-12-08T18:00:49.854725+00:00"
+    },
+    {
+      "headline_az": "DSÖ-dən Ebola xəbərdarlığı: Minlərlə can itkisi",
+      "summary_az": "Dünya Səhiyyə Təşkilatı Konqo Demokratik Respublikasında Ebola epidemiyası nəticəsində 6 mindən çox insanın həyatını itirdiyini açıqlayıb. Yoluxma hallarının 13 mini keçdiyi və vəziyyətin kritik olduğu bildirilir.",
+      "category": "Dünya",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "ebola-outbreak-congo",
+      "source_indices": [
+        17
+      ],
+      "sources": [
+        {
+          "name": "CNN Türk",
+          "url": "https://www.cnnturk.com/dunya/onaylanmis-asisi-bulunmuyor-dso-korkutan-veriyi-duyurdu-binlerce-can-kaybi-3504087"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-08T18:00:49.854725+00:00"
+    },
     {
       "headline_az": "Husilərdən Səudiyyə Ərəbistanına hücum",
       "summary_az": "Husilər Səudiyyə Ərəbistanının Hamis Muşayt şəhərindəki qaz obyektinə zərbə endirib. Hücum nəticəsində 4 nəfərin yaralandığı bildirilir.",
