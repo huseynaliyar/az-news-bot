@@ -1,67 +1,5 @@
 {
   "seen_urls": {
-    "18cba1bbd7ae0728": "2026-11-24T10:15:33.764453+00:00",
-    "a7f246e5e641c62a": "2026-11-24T10:15:33.764453+00:00",
-    "db9abfd0f212cf48": "2026-11-24T10:15:33.764453+00:00",
-    "1a84e3a85e56849b": "2026-11-24T10:15:33.764453+00:00",
-    "e7524d5a3cd5949a": "2026-11-24T10:15:33.764453+00:00",
-    "c99d07d1f5c1bd75": "2026-11-24T10:15:33.764453+00:00",
-    "7f9d40bb5eba2613": "2026-11-24T10:15:33.764453+00:00",
-    "eaf4754044c17cf2": "2026-11-24T10:15:33.764453+00:00",
-    "fb573c429a1bf4dd": "2026-11-24T10:15:33.764453+00:00",
-    "d347445dbc722f89": "2026-11-24T10:15:33.764453+00:00",
-    "b79ca8ce63f58d13": "2026-11-24T10:15:33.764453+00:00",
-    "c5ae9a72e2cece57": "2026-11-24T10:15:33.764453+00:00",
-    "c72c6bcb89e9aea2": "2026-11-24T10:15:33.764453+00:00",
-    "b985333ff3a77464": "2026-11-24T10:15:33.764453+00:00",
-    "5fa58efb4d17874a": "2026-11-24T10:15:33.764453+00:00",
-    "fca0728b68118a78": "2026-11-24T10:15:33.764453+00:00",
-    "473bcb2384f0e1eb": "2026-11-24T10:15:33.764453+00:00",
-    "b5aa2f1f228e12a8": "2026-11-24T10:15:33.764453+00:00",
-    "44841a3391a7e941": "2026-11-24T10:15:33.764453+00:00",
-    "7c89c123e44923d7": "2026-11-24T10:15:33.764453+00:00",
-    "bedbc43dbf9d9baf": "2026-11-24T10:31:13.176437+00:00",
-    "8dd0639947b84fb6": "2026-11-24T10:31:13.176437+00:00",
-    "7c6b632074a49b22": "2026-11-24T10:31:13.176437+00:00",
-    "cf86de1bf2fa65f0": "2026-11-24T10:31:13.176437+00:00",
-    "1e4fd9448901554b": "2026-11-24T10:31:13.176437+00:00",
-    "59d3b09e72877b96": "2026-11-24T10:31:13.176437+00:00",
-    "0e4ba9da005346a2": "2026-11-24T10:31:13.176437+00:00",
-    "aa4aa303d1fdad63": "2026-11-24T10:31:13.176437+00:00",
-    "4a14226e1eb5e482": "2026-11-24T10:31:13.176437+00:00",
-    "4cc5bcd1c2d7b343": "2026-11-24T10:45:33.306541+00:00",
-    "f6bafdb328d4568d": "2026-11-24T10:45:33.306541+00:00",
-    "fe15a3773e8f29d3": "2026-11-24T10:45:33.306541+00:00",
-    "fb56e2263bd90723": "2026-11-24T10:45:33.306541+00:00",
-    "063e4d03351d213b": "2026-11-24T10:45:33.306541+00:00",
-    "e654d4222272a5e0": "2026-11-24T10:45:33.306541+00:00",
-    "b0ce8789951087e1": "2026-11-24T10:45:33.306541+00:00",
-    "695402ad1f6be3a3": "2026-11-24T10:45:33.306541+00:00",
-    "a0860dcf2d6ea8c3": "2026-11-24T10:45:33.306541+00:00",
-    "fc3554ada07f7d14": "2026-11-24T10:45:33.306541+00:00",
-    "20ae61813c395030": "2026-11-24T10:45:33.306541+00:00",
-    "c0462f38075ed9ef": "2026-11-24T10:45:33.306541+00:00",
-    "94d1c0a074b7adc1": "2026-11-24T10:45:33.306541+00:00",
-    "7636d4a533a9e9dd": "2026-11-24T11:00:52.634821+00:00",
-    "4cc2ae40650d81c6": "2026-11-24T11:00:52.634821+00:00",
-    "75fe5e60bdaa8db5": "2026-11-24T11:00:52.634821+00:00",
-    "3793b06323f79c1a": "2026-11-24T11:00:52.634821+00:00",
-    "d3cf056cf1956c83": "2026-11-24T11:00:52.634821+00:00",
-    "90926a57378a48d3": "2026-11-24T11:00:52.634821+00:00",
-    "3af308467e1e9308": "2026-11-24T11:00:52.634821+00:00",
-    "35214b47853ebf34": "2026-11-24T11:00:52.634821+00:00",
-    "91d8600cc73dd7e5": "2026-11-24T11:00:52.634821+00:00",
-    "f5e6216d2dde27e8": "2026-11-24T11:00:52.634821+00:00",
-    "8eef7f4f62b27ce3": "2026-11-24T11:00:52.634821+00:00",
-    "b26fa383f46da1ef": "2026-11-24T11:00:52.634821+00:00",
-    "df6d9b89c2709c4f": "2026-11-24T11:00:52.634821+00:00",
-    "11c26f46f848af5f": "2026-11-24T11:00:52.634821+00:00",
-    "9b3fdfc2f4bc7f7d": "2026-11-24T11:00:52.634821+00:00",
-    "d9c269b0b652d91d": "2026-11-24T11:00:52.634821+00:00",
-    "9660808178507954": "2026-11-24T11:00:52.634821+00:00",
-    "f651fcb7ad9ba2b5": "2026-11-24T11:00:52.634821+00:00",
-    "9b773d2a961fac14": "2026-11-24T11:00:52.634821+00:00",
-    "7587b0d02d6a9d28": "2026-11-24T11:00:52.634821+00:00",
     "8bf01a7cdf81c588": "2026-11-24T11:15:27.411076+00:00",
     "62198605bdaf1719": "2026-11-24T11:15:27.411076+00:00",
     "c43001d887e6b3cc": "2026-11-24T11:15:27.411076+00:00",
@@ -11703,36 +11641,51 @@
     "52957a3e73e06c49": "2026-12-08T10:00:56.883899+00:00",
     "d41c2ea43c013d21": "2026-12-08T10:00:56.883899+00:00",
     "9d04f8bdb6c438c7": "2026-12-08T10:00:56.883899+00:00",
-    "e8091f46af7f4604": "2026-12-08T10:00:56.883899+00:00"
+    "e8091f46af7f4604": "2026-12-08T10:00:56.883899+00:00",
+    "e0e3f1e0d777bb8d": "2026-12-08T11:00:52.153474+00:00",
+    "59e684646155befa": "2026-12-08T11:00:52.153474+00:00",
+    "256e1f5c1330a278": "2026-12-08T11:00:52.153474+00:00",
+    "33dc72d8d2a8fdd4": "2026-12-08T11:00:52.153474+00:00",
+    "d71d0696dfbd412d": "2026-12-08T11:00:52.153474+00:00",
+    "f17fce4ab5626dda": "2026-12-08T11:00:52.153474+00:00",
+    "88ae08c4bd603753": "2026-12-08T11:00:52.153474+00:00",
+    "7665905b71ce53ea": "2026-12-08T11:00:52.153474+00:00",
+    "8f7489c3d17004e6": "2026-12-08T11:00:52.153474+00:00",
+    "319d458e8649b155": "2026-12-08T11:00:52.153474+00:00",
+    "821b7a0b178c6861": "2026-12-08T11:00:52.153474+00:00",
+    "73c553d88b6184c3": "2026-12-08T11:00:52.153474+00:00",
+    "5e435c4ae16a149a": "2026-12-08T11:00:52.153474+00:00",
+    "5580ad00244910ef": "2026-12-08T11:00:52.153474+00:00",
+    "79d2e8626eccd091": "2026-12-08T11:00:52.153474+00:00",
+    "e9b1b507a9a29f81": "2026-12-08T11:00:52.153474+00:00",
+    "76781f4ba803613d": "2026-12-08T11:00:52.153474+00:00",
+    "9ecf3e76425e8fd3": "2026-12-08T11:00:52.153474+00:00",
+    "3e8a0a1b41950221": "2026-12-08T11:00:52.153474+00:00",
+    "dc8846d16a165fcd": "2026-12-08T11:00:52.153474+00:00",
+    "8b3292ad26cf06db": "2026-12-08T11:00:52.153474+00:00",
+    "17865d9064f00d57": "2026-12-08T11:00:52.153474+00:00",
+    "f631e22bab95fb4c": "2026-12-08T11:00:52.153474+00:00",
+    "1a8841752dbf0ecc": "2026-12-08T11:00:52.153474+00:00",
+    "714013738b015fca": "2026-12-08T11:00:52.153474+00:00",
+    "dad521163a778f24": "2026-12-08T11:00:52.153474+00:00",
+    "721fcb3ef6eeda0d": "2026-12-08T11:00:52.153474+00:00",
+    "03a23c3aa1fb9f0f": "2026-12-08T11:00:52.153474+00:00",
+    "4d493b11a9999559": "2026-12-08T11:00:52.153474+00:00",
+    "5624b3a1fc3c1c4e": "2026-12-08T11:00:52.153474+00:00",
+    "810a9da45d887f6b": "2026-12-08T11:00:52.153474+00:00",
+    "6df3ca9c12c87d8d": "2026-12-08T11:00:52.153474+00:00",
+    "68d13721b6afea35": "2026-12-08T11:00:52.153474+00:00",
+    "41887ea46160222e": "2026-12-08T11:00:52.153474+00:00",
+    "250ecd34a78380d3": "2026-12-08T11:00:52.153474+00:00",
+    "3f3f47622ca7e3a6": "2026-12-08T11:00:52.153474+00:00",
+    "64a5c7b6eaa15482": "2026-12-08T11:00:52.153474+00:00",
+    "907ea4f90e876299": "2026-12-08T11:00:52.153474+00:00",
+    "80408227308612e0": "2026-12-08T11:00:52.153474+00:00",
+    "e129fcc737353119": "2026-12-08T11:00:52.153474+00:00",
+    "fc5913f7f1cd927b": "2026-12-08T11:00:52.153474+00:00",
+    "6ae6a8d06eb94574": "2026-12-08T11:00:52.153474+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-11-24T10:15:35.309771+00:00",
-      "headline_az": "Türkiyə lideri: Qarabağdakı Azərbaycan bayraqları bizim üçün qürur mənbəyidir",
-      "summary_az": "Türkiyə Prezidenti Rəcəb Tayyib Ərdoğan Şuşa, Füzuli və Laçında dalğalanan Azərbaycan bayraqlarının Ankarada böyük qürur doğurduğunu bildirib. O, Qafqazda sülh və rifahın bərqərar olunması istiqamətində qətiyyətli mövqelərini bir daha təsdiqləyib.",
-      "topic_key": "erdogan-azerbaijani-flags-karabakh",
-      "sources": [
-        "AzerNews"
-      ]
-    },
-    {
-      "published_at": "2026-11-24T10:31:14.279759+00:00",
-      "headline_az": "İlon Mask imperiyasını birləşdirir: 3.5 trilyon dollarlıq meqaholdinq yolda",
-      "summary_az": "Məşhur sahibkar İlon Maskın rəhbərlik etdiyi \"Tesla\" və \"SpaceX\" şirkətləri nəhəng addıma hazırlaşır. İlin sonunadək bu iki qurumun 3.5 trilyon dollar dəyərində vahid meqaholdinqdə birləşməsi üçün müzakirələr aparılır.",
-      "topic_key": "tesla-spacex-megaholdings-merger",
-      "sources": [
-        "Oxu.az"
-      ]
-    },
-    {
-      "published_at": "2026-11-24T10:45:34.039476+00:00",
-      "headline_az": "Qəzzada menenjit səbəbindən salgın həyəcanı elan edildi",
-      "summary_az": "Bölgədə menenjit xəstəliyinə yoluxma hallarının artması və il başından bəri 15 nəfərin bu səbəbdən həyatını itirməsi səhiyyə rəsmilərini hərəkətə keçirib. Vəziyyətin ciddiliyi nəzərə alınaraq Qəzzada rəsmi olaraq salgın həyəcanı verilib.",
-      "topic_key": "gaza-meningitis-outbreak-alert",
-      "sources": [
-        "NTV Dünya"
-      ]
-    },
     {
       "published_at": "2026-11-24T11:00:54.237793+00:00",
       "headline_az": "Nvidia-da gözlənilməz dönüş: Jensen Huang yenidən rəhbərlikdə",
@@ -16061,9 +16014,84 @@
       "sources": [
         "AzerNews"
       ]
+    },
+    {
+      "published_at": "2026-12-08T11:00:52.675792+00:00",
+      "headline_az": "Qırğızıstan parlamenti Azərbaycanla müttəfiqlik sazişini təsdiqlədi",
+      "summary_az": "Qırğızıstan parlamentinin komitəsi 'Azərbaycan və Qırğızıstan arasında müttəfiqlik münasibətləri haqqında Müqavilə'nin ratifikasiyasına dair qanun layihəsini üç oxunuşda təsdiqləyib. Bu addım iki ölkə arasında strateji tərəfdaşlığın daha da dərinləşməsinə xidmət edir.",
+      "topic_key": "kyrgyzstan-azerbaijan-alliance-treaty",
+      "sources": [
+        "Oxu.az"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Türk elm adamlarından inqilabi addım: Ağır yanıklar üçün süni dəri hazırlanır",
+      "summary_az": "Türkiyənin aparıcı universitetlərinin tədqiqatçıları ağır yanıklar və xroniki yaraların müalicəsi üçün insan dərisinin qatmanlı quruluşunu dəqiq təqlid edən süni dəri yaması üzərində çalışırlar. Bu layihə tibb aləmində böyük irəliləyiş kimi qiymətləndirilir.",
+      "category": "Elm",
+      "region": "tr",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "turkish-scientists-artificial-skin",
+      "source_indices": [
+        18
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/saglik/turk-bilim-insanlari-agir-yaniklara-umut-olacak-yapay-deri-yamasi-gelistiriyor-965840.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-08T11:00:52.146699+00:00"
+    },
+    {
+      "headline_az": "Avstraliyada 5 milyondan çox vətəndaşın şəxsi məlumatları oğurlandı",
+      "summary_az": "Avstraliyanın milli poçt şirkəti 'Australia Post' şiddətli kiberatağın hədəfi olub. Hücum nəticəsində 5 milyondan çox insanın məxfi şəxsi məlumatlarının cinayətkarların əlinə keçdiyi bildirilir.",
+      "category": "Dünya",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "australia-post-cyber-attack-data",
+      "source_indices": [
+        17
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/dunya/avustralyada-5-milyondan-fazla-kisinin-verileri-calindi-965841.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-08T11:00:52.146699+00:00"
+    },
+    {
+      "headline_az": "Türkiyənin 'SİPER-1D' raketi hədəfi dəqiq vurdu",
+      "summary_az": "TCG İSTANBUL fırkateyninə inteqrasiya olunmuş ADVENT sistemi və MİDLAS laçeri vasitəsilə həyata keçirilən atış testləri uğurla baş tutub. Yerli istehsal olan 'SİPER-1D' güdümlü mermisi sınaq zamanı təyin olunan hədəfi tam dəqiqliklə məhv edib.",
+      "category": "Texnologiya",
+      "region": "tr",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "siper-1d-guided-missile-test",
+      "source_indices": [
+        23
+      ],
+      "sources": [
+        {
+          "name": "NTV Gündem",
+          "url": "https://www.ntv.com.tr/turkiye/video-siper-1d-gudumlu-mermi-hedefi-vurdu-1754532"
+        }
+      ],
+      "importance": 8,
+      "image_url": "https://images.ntv.com.tr/images/sdfdsfds-453329.png",
+      "queued_at": "2026-12-08T11:00:52.146699+00:00"
+    },
     {
       "headline_az": "Kanseri məğlub edən qadına bacak sümüyündən yeni çənə düzəldildi",
       "summary_az": "Afyonkarahisarda xərçəng səbəbiylə çənə sümüyü çürüyən pasiyentə uğurlu əməliyyat edilib. Həkimlər qadının sağ ayağındakı baldır sümüyündən istifadə edərək yeni çənə formalaşdırıblar.",
