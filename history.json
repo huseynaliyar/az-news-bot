@@ -1,86 +1,5 @@
 {
   "seen_urls": {
-    "f87db2e4855f4ae8": "2026-11-24T06:00:58.025117+00:00",
-    "fbde98a5adcb3e2b": "2026-11-24T06:00:58.025117+00:00",
-    "50fac07d26ad15d8": "2026-11-24T06:00:58.025117+00:00",
-    "1aee92e427a95c53": "2026-11-24T06:00:58.025117+00:00",
-    "07ec418def191c84": "2026-11-24T06:00:58.025117+00:00",
-    "52a42ee72a5e503d": "2026-11-24T06:00:58.025117+00:00",
-    "fe9d3927dc9eb49d": "2026-11-24T06:00:58.025117+00:00",
-    "5d7ed82bc8c9a118": "2026-11-24T06:00:58.025117+00:00",
-    "1cd8087f0a18ce9d": "2026-11-24T06:00:58.025117+00:00",
-    "4acc4486706bb165": "2026-11-24T06:00:58.025117+00:00",
-    "64375c9e918301f7": "2026-11-24T06:15:38.936080+00:00",
-    "299d215163ff321a": "2026-11-24T06:15:38.936080+00:00",
-    "64352cd7d55436eb": "2026-11-24T06:15:38.936080+00:00",
-    "4b11746e89975b24": "2026-11-24T06:15:38.936080+00:00",
-    "d1eba9d46f145ca7": "2026-11-24T06:15:38.936080+00:00",
-    "da0efbd23259a300": "2026-11-24T06:15:38.936080+00:00",
-    "3b234839975715c3": "2026-11-24T06:15:38.936080+00:00",
-    "ade6cf9c24f51cbc": "2026-11-24T06:15:38.936080+00:00",
-    "f20f3a76e570aa7e": "2026-11-24T06:15:38.936080+00:00",
-    "efa478646a92f3d6": "2026-11-24T06:15:38.936080+00:00",
-    "92994daf1b9311e1": "2026-11-24T06:15:38.936080+00:00",
-    "894d9ec4a1ca6b30": "2026-11-24T06:15:38.936080+00:00",
-    "7637d55679cc99c0": "2026-11-24T06:15:38.936080+00:00",
-    "2809969384cceffe": "2026-11-24T06:15:38.936080+00:00",
-    "92d4b7ad2bf94c9b": "2026-11-24T06:30:40.015850+00:00",
-    "fb4474d118d1399b": "2026-11-24T06:30:40.015850+00:00",
-    "bf5f5657cf0ff434": "2026-11-24T06:30:40.015850+00:00",
-    "44c01f9d7c6dd4ed": "2026-11-24T06:30:40.015850+00:00",
-    "feb137c347bdcae7": "2026-11-24T06:30:40.015850+00:00",
-    "cfddd3dedfa861cc": "2026-11-24T06:30:40.015850+00:00",
-    "7c9554e74218f64b": "2026-11-24T06:30:40.015850+00:00",
-    "7598bcbdcc23d7dc": "2026-11-24T06:30:40.015850+00:00",
-    "d06b1ec7a4add032": "2026-11-24T06:30:40.015850+00:00",
-    "ed0176fc37f5d56c": "2026-11-24T06:30:40.015850+00:00",
-    "8fce122bce4e5e49": "2026-11-24T06:30:40.015850+00:00",
-    "3ca8a290e573b6ab": "2026-11-24T06:30:40.015850+00:00",
-    "2af3f44845e3e3fe": "2026-11-24T06:45:37.841807+00:00",
-    "8d921a0ac8c314e9": "2026-11-24T06:45:37.841807+00:00",
-    "cf45e15a6e31861c": "2026-11-24T06:45:37.841807+00:00",
-    "073c7078bd1f579a": "2026-11-24T06:45:37.841807+00:00",
-    "e58db00623fde807": "2026-11-24T06:45:37.841807+00:00",
-    "9bd380a29a74278a": "2026-11-24T06:45:37.841807+00:00",
-    "1e2a77b7b9e0a352": "2026-11-24T06:45:37.841807+00:00",
-    "5f06fdb4089ddd20": "2026-11-24T06:45:37.841807+00:00",
-    "c3a62186e8914460": "2026-11-24T06:45:37.841807+00:00",
-    "11238927a8524931": "2026-11-24T06:45:37.841807+00:00",
-    "309b529775c2a2e5": "2026-11-24T06:45:37.841807+00:00",
-    "16dc2a5ef368ac1d": "2026-11-24T06:45:37.841807+00:00",
-    "e810c484b83bd638": "2026-11-24T06:45:37.841807+00:00",
-    "04d63cfb3d87de02": "2026-11-24T06:45:37.841807+00:00",
-    "72e1411bc6ce2d1d": "2026-11-24T06:45:37.841807+00:00",
-    "3a501aeb3381f118": "2026-11-24T06:45:37.841807+00:00",
-    "21a2ea84f472a5ae": "2026-11-24T06:45:37.841807+00:00",
-    "138888b919ef97aa": "2026-11-24T06:45:37.841807+00:00",
-    "8a740a957c132aa7": "2026-11-24T06:45:37.841807+00:00",
-    "942c84e08485d5f8": "2026-11-24T06:45:37.841807+00:00",
-    "ceb67e0d3d435fe6": "2026-11-24T07:00:44.385468+00:00",
-    "b51a9afa95303d7f": "2026-11-24T07:00:44.385468+00:00",
-    "cd14fda250efbc96": "2026-11-24T07:00:44.385468+00:00",
-    "13bda8d4afc917fb": "2026-11-24T07:00:44.385468+00:00",
-    "7321a84acf81fb23": "2026-11-24T07:00:44.385468+00:00",
-    "38563ea89507bdcd": "2026-11-24T07:00:44.385468+00:00",
-    "56d1cf8506d0d77b": "2026-11-24T07:00:44.385468+00:00",
-    "694cadf7272d9990": "2026-11-24T07:00:44.385468+00:00",
-    "2f168256936913db": "2026-11-24T07:00:44.385468+00:00",
-    "16658e4d75606038": "2026-11-24T07:00:44.385468+00:00",
-    "cd0e09f6135edc54": "2026-11-24T07:00:44.385468+00:00",
-    "0f4eae74f1797ef3": "2026-11-24T07:00:44.385468+00:00",
-    "a3c1c40f98be4a09": "2026-11-24T07:00:44.385468+00:00",
-    "6517632ae390ba77": "2026-11-24T07:00:44.385468+00:00",
-    "68e902c292ff83dd": "2026-11-24T07:00:44.385468+00:00",
-    "fd7bb3a310ecfc48": "2026-11-24T07:00:44.385468+00:00",
-    "e11a33c183662c40": "2026-11-24T07:00:44.385468+00:00",
-    "dc80835024c7a182": "2026-11-24T07:00:44.385468+00:00",
-    "0c6d0bf0f18dd841": "2026-11-24T07:00:44.385468+00:00",
-    "6d77d53d7987be0e": "2026-11-24T07:00:44.385468+00:00",
-    "2bbb0fed4aa1a5c0": "2026-11-24T07:00:44.385468+00:00",
-    "831bf05edf757a22": "2026-11-24T07:00:44.385468+00:00",
-    "dc2f52f7e15e4453": "2026-11-24T07:00:44.385468+00:00",
-    "ef0831699a90d2db": "2026-11-24T07:00:44.385468+00:00",
-    "a938de032c8960a3": "2026-11-24T07:00:44.385468+00:00",
     "e6af1f6a807956a5": "2026-11-24T07:15:37.064511+00:00",
     "da0fd770a1ea9739": "2026-11-24T07:15:37.064511+00:00",
     "e0f11609bfd74c20": "2026-11-24T07:15:37.064511+00:00",
@@ -11791,45 +11710,69 @@
     "5ef67db4220b170c": "2026-12-08T06:00:50.428775+00:00",
     "7b44e52b410d3bf8": "2026-12-08T06:00:50.428775+00:00",
     "3345af9b1c5ba1d1": "2026-12-08T06:00:50.428775+00:00",
-    "8b792e85174ca912": "2026-12-08T06:00:50.428775+00:00"
+    "8b792e85174ca912": "2026-12-08T06:00:50.428775+00:00",
+    "60f2b7030e791b0d": "2026-12-08T07:00:47.006244+00:00",
+    "5bc1219207dbaa16": "2026-12-08T07:00:47.006244+00:00",
+    "1ef99e32a5e714a8": "2026-12-08T07:00:47.006244+00:00",
+    "19e3f8752c268542": "2026-12-08T07:00:47.006244+00:00",
+    "4875e1b6f9738a1b": "2026-12-08T07:00:47.006244+00:00",
+    "918649953b51c87f": "2026-12-08T07:00:47.006244+00:00",
+    "90e783decfdaf2b6": "2026-12-08T07:00:47.006244+00:00",
+    "abfe5af283cffffb": "2026-12-08T07:00:47.006244+00:00",
+    "4b01960f68525aa2": "2026-12-08T07:00:47.006244+00:00",
+    "89d4525fdfc79492": "2026-12-08T07:00:47.006244+00:00",
+    "ff36088296c0b866": "2026-12-08T07:00:47.006244+00:00",
+    "555989fbd134cab3": "2026-12-08T07:00:47.006244+00:00",
+    "a501a78aafc39945": "2026-12-08T07:00:47.006244+00:00",
+    "4307c5f0677efe9f": "2026-12-08T07:00:47.006244+00:00",
+    "dd2086ee9a78c952": "2026-12-08T07:00:47.006244+00:00",
+    "bb3f17645cbb9265": "2026-12-08T07:00:47.006244+00:00",
+    "c35a2687aae7b455": "2026-12-08T07:00:47.006244+00:00",
+    "a74e293a735a8d85": "2026-12-08T07:00:47.006244+00:00",
+    "c8ac7170b7ecf49d": "2026-12-08T07:00:47.006244+00:00",
+    "6128ca6d0f926894": "2026-12-08T07:00:47.006244+00:00",
+    "5fa4cf0fc375bccb": "2026-12-08T07:00:47.006244+00:00",
+    "61a5b4f9de2ea204": "2026-12-08T07:00:47.006244+00:00",
+    "cfe7d4d4cd9fd9f9": "2026-12-08T07:00:47.006244+00:00",
+    "2cb51a5694265d72": "2026-12-08T07:00:47.006244+00:00",
+    "4198fd6fac040c64": "2026-12-08T07:00:47.006244+00:00",
+    "667480d32c7323ef": "2026-12-08T07:00:47.006244+00:00",
+    "e3829c6526f5081f": "2026-12-08T07:00:47.006244+00:00",
+    "0d2851a92a18fb88": "2026-12-08T07:00:47.006244+00:00",
+    "34e669ec36327cdb": "2026-12-08T07:00:47.006244+00:00",
+    "0639e3c08b6def37": "2026-12-08T07:00:47.006244+00:00",
+    "9b2009d57296a5ba": "2026-12-08T07:00:47.006244+00:00",
+    "8c250572907b1889": "2026-12-08T07:00:47.006244+00:00",
+    "39dba8f489c589d8": "2026-12-08T07:00:47.006244+00:00",
+    "28ad520a21011cc9": "2026-12-08T07:00:47.006244+00:00",
+    "c2d55852a901b7fe": "2026-12-08T07:00:47.006244+00:00",
+    "eb4a6e4f8730ce09": "2026-12-08T07:00:47.006244+00:00",
+    "92f7377e65675977": "2026-12-08T07:00:47.006244+00:00",
+    "e4a2114a3daf8dbe": "2026-12-08T07:00:47.006244+00:00",
+    "bb186ecf5570d2a5": "2026-12-08T07:00:47.006244+00:00",
+    "435656c9383ac1cc": "2026-12-08T07:00:47.006244+00:00",
+    "55f616ae3d8a5a87": "2026-12-08T07:00:47.006244+00:00",
+    "36a4a83cae9736e7": "2026-12-08T07:00:47.006244+00:00",
+    "59547df2873a359a": "2026-12-08T07:00:47.006244+00:00",
+    "e744dd5d1e61c8ff": "2026-12-08T07:00:47.006244+00:00",
+    "e8f316c681636bdd": "2026-12-08T07:00:47.006244+00:00",
+    "14a4bb4993b921f2": "2026-12-08T07:00:47.006244+00:00",
+    "5cda1bc3904021a1": "2026-12-08T07:00:47.006244+00:00",
+    "2d3b8508da5aec7b": "2026-12-08T07:00:47.006244+00:00",
+    "cc014b198b2cabad": "2026-12-08T07:00:47.006244+00:00",
+    "1454dfc4228d1b0b": "2026-12-08T07:00:47.006244+00:00",
+    "a02694a2cf602976": "2026-12-08T07:00:47.006244+00:00",
+    "726e676cdf557f71": "2026-12-08T07:00:47.006244+00:00",
+    "4fd8d7821095700a": "2026-12-08T07:00:47.006244+00:00",
+    "8a1caccc1092b1e3": "2026-12-08T07:00:47.006244+00:00",
+    "7201e12ed66affad": "2026-12-08T07:00:47.006244+00:00",
+    "5c10180bf16f8109": "2026-12-08T07:00:47.006244+00:00",
+    "46fef6d4a3e10246": "2026-12-08T07:00:47.006244+00:00",
+    "08ea7a7fc84512ec": "2026-12-08T07:00:47.006244+00:00",
+    "58e64ab03d889aa5": "2026-12-08T07:00:47.006244+00:00",
+    "599ad4ecbc4af0ed": "2026-12-08T07:00:47.006244+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-11-24T06:00:59.445648+00:00",
-      "headline_az": "Tramp federal səviyyədə ölüm hökmünü bərpa etdi",
-      "summary_az": "ABŞ prezidenti Donald Tramp federal məhkəmələr tərəfindən çıxarılan edam qərarlarının icrasını sürətləndirmək üçün yeni göstərişlər verib. Bununla yanaşı, o, federal səviyyədə tətbiq olunan moratoriumu ləğv edərək ölüm hökmünü rəsmən bərpa edib.",
-      "topic_key": "trump-death-penalty-reinstated",
-      "sources": [
-        "Oxu.az"
-      ]
-    },
-    {
-      "published_at": "2026-11-24T06:15:40.776614+00:00",
-      "headline_az": "Pakistan ilk dəfə kosmosa astronavt göndərir",
-      "summary_az": "Pakistan Çinin \"Shenzhou-24\" kosmik missiyasında iştirak edərək tarixdə ilk dəfə kosmosa öz astronavtını göndərməyə hazırlaşır. Bu addım ölkənin kosmik tədqiqatlar proqramında tarixi bir mərhələ hesab olunur.",
-      "topic_key": "pakistan-first-astronaut-china-mission",
-      "sources": [
-        "AzerNews"
-      ]
-    },
-    {
-      "published_at": "2026-11-24T06:30:40.491252+00:00",
-      "headline_az": "Türkiyədə kağız fiş dövrü başa çatır",
-      "summary_az": "Rəsmi Qəzetdə dərc olunan yeni tənzimləmələrə əsasən, ölkədə ödəniş sistemləri və faktura tətbiqlərində dəyişikliklər edilib. Yaxın vaxtlarda kağız əsaslı fişlərin istifadəsi tamamilə dayandırılacaq.",
-      "topic_key": "turkey-paper-receipt-end",
-      "sources": [
-        "Google News TR"
-      ]
-    },
-    {
-      "published_at": "2026-11-24T06:45:38.440508+00:00",
-      "headline_az": "Azərbaycanda nağdsız ödənişlər üçün yeni dövr başlayır",
-      "summary_az": "Azərbaycan Mərkəzi Bankı 2027-2030-cu illəri əhatə edəcək maliyyə sektorunun rəqəmsal transformasiyası üzrə yeni dövlət proqramı hazırlayır. Layihə ölkədə nağdsız ödənişlərin əhatə dairəsini daha da genişləndirməyi hədəfləyir.",
-      "topic_key": "az-digital-finance-program",
-      "sources": [
-        "Oxu.az"
-      ]
-    },
     {
       "published_at": "2026-11-24T07:15:38.260065+00:00",
       "headline_az": "Azərbaycanda Xəzər dənizinin suyu şirinləşdiriləcək: Asiya İnkişaf Bankından nəhəng maliyyələşmə",
@@ -16257,9 +16200,67 @@
         "Oxu.az",
         "AzerNews"
       ]
+    },
+    {
+      "published_at": "2026-12-08T07:00:49.227354+00:00",
+      "headline_az": "Cəbrayıl və Zəngilana Böyük Qayıdış: Daha 218 soydaşımız doğma yurduna qovuşdu",
+      "summary_az": "İşğaldan azad edilmiş ərazilərin bərpası və keçmiş məcburi köçkünlərin qayıdışı prosesi uğurla davam edir. Növbəti köç karvanı Cəbrayıl və Zəngilan rayonlarına yola salınıb, ümumilikdə 218 nəfər doğma ocağına yerləşdirilib.",
+      "topic_key": "azərbaycan-böyük-qayıdış-cəbrayıl-zəngilan",
+      "sources": [
+        "AzerNews"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Trampdan Zelenskiyə G20 şərti: 'Savaşı bitirsə, ilk dəvət olunan o olacaq'",
+      "summary_az": "ABŞ lideri Donald Tramp bəyan edib ki, Ukrayna Prezidenti Volodimir Zelenski Rusiya ilə müharibəyə son qoyacağı təqdirdə G20 sammitinə dəvət ediləcək ilk şəxs olacaq. Bu açıqlama beynəlxalq diplomatiyada yeni müzakirələrə səbəb olub.",
+      "category": "Dünya",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "trump-zelensky-g20-condition",
+      "source_indices": [
+        14,
+        20
+      ],
+      "sources": [
+        {
+          "name": "Google News AZ",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBrTi1yZ0dVRjFDZUd3TGhkcFo3dTVjbXA2aUhEdXBfU1NTMEtOajBhNGFJNVhxNm54Ym5acndWNUdfRmtkdVFWX3dYeEx0T25sOG1sWnRldThhWUU5Zkp0bGUzbnNkZmt5aG5YbHVrRDBiRDFWNmRUQk53?oc=5"
+        },
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/dunya/trump-zelenskinin-ukraynadaki-savasi-bitirmesi-halinde-g20ye-davet-edilen-ilk-kisi-olacagini-soyledi-965785.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-08T07:00:46.997593+00:00"
+    },
+    {
+      "headline_az": "ABŞ Xarici İşlər Nazirliyinin qlobal ödəniş sistemi kibercəbhənin hədəfi oldu",
+      "summary_az": "ABŞ Dışişleri Bakanlığının dünya miqyasındakı ödənişləri həyata keçirdiyi əsas sistem siber hücuma məruz qalıb. Təhlükəsizlik açıqlarının aradan qaldırılması üçün sistem müvəqqəti olaraq girişə qapadılıb.",
+      "category": "Texnologiya",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "us-state-department-cyber-attack",
+      "source_indices": [
+        23
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/dunya/abd-disisleri-bakanliginin-kuresel-odeme-sistemi-siber-saldiri-nedeniyle-erisime-kapatildi-965781.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-08T07:00:46.997593+00:00"
+    },
     {
       "headline_az": "Türkiyənin sabiq ədliyyə naziri Bekir Bozdağ vəfat etdi",
       "summary_az": "Türkiyənin tanınmış siyasi xadimi, sabiq ədliyyə naziri və baş nazirin sabiq müavini Bekir Bozdağ 61 yaşında dünyasını dəyişib. Siyasətçinin ölümü ilə əlaqədar ölkə rəsmiləri və siyasilər başsağlığı mesajları yayıblar.",
