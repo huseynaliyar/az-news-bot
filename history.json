@@ -1,31 +1,5 @@
 {
   "seen_urls": {
-    "ef75ff3d16dcb62c": "2026-11-24T05:15:31.306719+00:00",
-    "e2860ca0d8cc74f5": "2026-11-24T05:15:31.306719+00:00",
-    "3bd5bffdec09fc19": "2026-11-24T05:15:31.306719+00:00",
-    "24c2d8245adbe787": "2026-11-24T05:15:31.306719+00:00",
-    "e021abc45dd67cf1": "2026-11-24T05:15:31.306719+00:00",
-    "998f84c11d485fb8": "2026-11-24T05:15:31.306719+00:00",
-    "3f029229d8aea3da": "2026-11-24T05:15:31.306719+00:00",
-    "5fbea3852dfa25a9": "2026-11-24T05:30:32.783760+00:00",
-    "8ff588c9c6ced45b": "2026-11-24T05:30:32.783760+00:00",
-    "6d28226903d16244": "2026-11-24T05:30:32.783760+00:00",
-    "1223d3845d7753ef": "2026-11-24T05:30:32.783760+00:00",
-    "9a65005873d544dc": "2026-11-24T05:30:32.783760+00:00",
-    "042ac005a4973c76": "2026-11-24T05:30:32.783760+00:00",
-    "de656c72be743746": "2026-11-24T05:30:32.783760+00:00",
-    "6e026b801f769847": "2026-11-24T05:30:32.783760+00:00",
-    "54c132b2e5372e0a": "2026-11-24T05:30:32.783760+00:00",
-    "add1323061b4fc33": "2026-11-24T05:30:32.783760+00:00",
-    "99f724428a828604": "2026-11-24T05:45:33.763907+00:00",
-    "bd2c46bb3754779b": "2026-11-24T05:45:33.763907+00:00",
-    "934b6f3ecda7530b": "2026-11-24T05:45:33.763907+00:00",
-    "5903b36819dd40e2": "2026-11-24T05:45:33.763907+00:00",
-    "08cf29cedbf29879": "2026-11-24T05:45:33.763907+00:00",
-    "8429f815c2082584": "2026-11-24T05:45:33.763907+00:00",
-    "e74919d4007c0bfe": "2026-11-24T05:45:33.763907+00:00",
-    "f20ba2d71e7bc432": "2026-11-24T05:45:33.763907+00:00",
-    "177a40e190861cf5": "2026-11-24T05:45:33.763907+00:00",
     "f87db2e4855f4ae8": "2026-11-24T06:00:58.025117+00:00",
     "fbde98a5adcb3e2b": "2026-11-24T06:00:58.025117+00:00",
     "50fac07d26ad15d8": "2026-11-24T06:00:58.025117+00:00",
@@ -11777,36 +11751,49 @@
     "2b5e34cf4712e38e": "2026-12-08T05:01:05.487500+00:00",
     "635b2ea0fc9f3818": "2026-12-08T05:01:05.487500+00:00",
     "71f12749ef016428": "2026-12-08T05:01:05.487500+00:00",
-    "2ac36a132af4bc74": "2026-12-08T05:01:05.487500+00:00"
+    "2ac36a132af4bc74": "2026-12-08T05:01:05.487500+00:00",
+    "75e226697929f4f5": "2026-12-08T06:00:50.428775+00:00",
+    "e66052e3ad7f8ba9": "2026-12-08T06:00:50.428775+00:00",
+    "faeded6d615133db": "2026-12-08T06:00:50.428775+00:00",
+    "160d6289c790e776": "2026-12-08T06:00:50.428775+00:00",
+    "9f92cb953eb88e06": "2026-12-08T06:00:50.428775+00:00",
+    "3fce26464f2f7b7d": "2026-12-08T06:00:50.428775+00:00",
+    "c4f8976a5003a9f1": "2026-12-08T06:00:50.428775+00:00",
+    "9ff8a9c46166ed3a": "2026-12-08T06:00:50.428775+00:00",
+    "409671d1ee3a331a": "2026-12-08T06:00:50.428775+00:00",
+    "aa3a497e52f587fa": "2026-12-08T06:00:50.428775+00:00",
+    "3c2e7f7f865c7af9": "2026-12-08T06:00:50.428775+00:00",
+    "7897e80bdbfc89d2": "2026-12-08T06:00:50.428775+00:00",
+    "034cff80469af781": "2026-12-08T06:00:50.428775+00:00",
+    "2e6c336219682a5c": "2026-12-08T06:00:50.428775+00:00",
+    "f5ac2632d7920b61": "2026-12-08T06:00:50.428775+00:00",
+    "74c5ecf9bf72bea8": "2026-12-08T06:00:50.428775+00:00",
+    "83dc9e5358ce122b": "2026-12-08T06:00:50.428775+00:00",
+    "91f3524c7277cde4": "2026-12-08T06:00:50.428775+00:00",
+    "87859382fb5fecf8": "2026-12-08T06:00:50.428775+00:00",
+    "cfbc077e26cfbec9": "2026-12-08T06:00:50.428775+00:00",
+    "b723640d65f43c96": "2026-12-08T06:00:50.428775+00:00",
+    "b2d67ea193da0465": "2026-12-08T06:00:50.428775+00:00",
+    "cd4dc69c1eed41cf": "2026-12-08T06:00:50.428775+00:00",
+    "32b5b7f076bf90da": "2026-12-08T06:00:50.428775+00:00",
+    "8f4702b839088240": "2026-12-08T06:00:50.428775+00:00",
+    "49a86ca9aaf769af": "2026-12-08T06:00:50.428775+00:00",
+    "e713abf0ab6453aa": "2026-12-08T06:00:50.428775+00:00",
+    "a991ddf55a9bd7f8": "2026-12-08T06:00:50.428775+00:00",
+    "d46038a83ede61e7": "2026-12-08T06:00:50.428775+00:00",
+    "df2ff08db74f7078": "2026-12-08T06:00:50.428775+00:00",
+    "92559999a49a8818": "2026-12-08T06:00:50.428775+00:00",
+    "0b004f849a0506a3": "2026-12-08T06:00:50.428775+00:00",
+    "b0457bfb56ab810f": "2026-12-08T06:00:50.428775+00:00",
+    "ea3a062aab1067b3": "2026-12-08T06:00:50.428775+00:00",
+    "386789c89f07dd47": "2026-12-08T06:00:50.428775+00:00",
+    "31449ef6e4168adb": "2026-12-08T06:00:50.428775+00:00",
+    "5ef67db4220b170c": "2026-12-08T06:00:50.428775+00:00",
+    "7b44e52b410d3bf8": "2026-12-08T06:00:50.428775+00:00",
+    "3345af9b1c5ba1d1": "2026-12-08T06:00:50.428775+00:00",
+    "8b792e85174ca912": "2026-12-08T06:00:50.428775+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-11-24T05:15:32.484444+00:00",
-      "headline_az": "ABŞ-nin desant gəmiləri Yaxın Şərqə doğru hərəkətə keçdi",
-      "summary_az": "ABŞ ordusuna məxsus üç iri desant gəmisindən ibarət amfibiya-desant qruplaşması Yaxın Şərq bölgəsinə istiqamətlənib. Bu addım regionda artan gərginlik fonunda diqqət çəkir.",
-      "topic_key": "us-amphibious-group-middle-east",
-      "sources": [
-        "Oxu.az"
-      ]
-    },
-    {
-      "published_at": "2026-11-24T05:30:33.145080+00:00",
-      "headline_az": "Cənubi Koreya hava məkanına daxil olan Rusiya təyyarələrinə görə qırıcılar qaldırdı",
-      "summary_az": "Rusiya Hərbi Hava Qüvvələrinə məxsus bir neçə hərbi təyyarə Cənubi Koreyanın KADIZ hava müdafiə identifikasiya zonasına daxil olub. Yaranan gərginlik səbəbindən Cənubi Koreya dərhal qırıcı təyyarələrini havaya qaldırıb.",
-      "topic_key": "south-korea-russia-jets-kadiz",
-      "sources": [
-        "Google News AZ"
-      ]
-    },
-    {
-      "published_at": "2026-11-24T05:45:34.695212+00:00",
-      "headline_az": "Bakıda ilk dəfə quraşdırılacaq avtobus işıqforlarının qaydaları açıqlandı",
-      "summary_az": "Paytaxtda ictimai nəqliyyatın hərəkətini optimallaşdırmaq üçün ilk dəfə tətbiq olunacaq xüsusi avtobus işıqforlarının işləmə qaydaları məlum olub. Yenilik şəhər daxilində avtobusların hərəkət sürətini və təhlükəsizliyini artırmağa xidmət edəcək.",
-      "topic_key": "baku-bus-traffic-lights",
-      "sources": [
-        "Oxu.az"
-      ]
-    },
     {
       "published_at": "2026-11-24T06:00:59.445648+00:00",
       "headline_az": "Tramp federal səviyyədə ölüm hökmünü bərpa etdi",
@@ -16260,9 +16247,52 @@
       "sources": [
         "TRT Haber"
       ]
+    },
+    {
+      "published_at": "2026-12-08T06:00:51.227920+00:00",
+      "headline_az": "Azərbaycan və Çin hərbi sahədə əməkdaşlığı müzakirə edir",
+      "summary_az": "Azərbaycanın Müdafiə nazirinin müavini, Hərbi Hava Qüvvələrinin komandanı Namiq İslamzadənin rəhbərlik etdiyi nümayəndə heyəti Çində keçirilən 16-cı Beynəlxalq Aviasiya və Aerokosmik Sərgisində iştirak edir. Səfər çərçivəsində hərbi və aviasiya sahəsində əməkdaşlıq imkanları müzakirə olunub.",
+      "topic_key": "azerbaijan-china-military-cooperation",
+      "sources": [
+        "Oxu.az",
+        "AzerNews"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Türkiyənin sabiq ədliyyə naziri Bekir Bozdağ vəfat etdi",
+      "summary_az": "Türkiyənin tanınmış siyasi xadimi, sabiq ədliyyə naziri və baş nazirin sabiq müavini Bekir Bozdağ 61 yaşında dünyasını dəyişib. Siyasətçinin ölümü ilə əlaqədar ölkə rəsmiləri və siyasilər başsağlığı mesajları yayıblar.",
+      "category": "Türkiyə",
+      "region": "tr",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "bekir-bozdag-death",
+      "source_indices": [
+        4,
+        20,
+        23,
+        24
+      ],
+      "sources": [
+        {
+          "name": "Oxu.az",
+          "url": "https://oxu.az/dunya/turkiyenin-sabiq-edliyye-naziri-61-yasinda-oldu"
+        },
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/gundem/eski-adalet-bakani-bekir-bozdag-hayatini-kaybetti-965772.html"
+        },
+        {
+          "name": "NTV Gündem",
+          "url": "https://www.ntv.com.tr/turkiye/siyasilerden-bekir-bozdag-icin-taziye-mesajlari-vakur-durusu-her-daim-saygiyla-anilacak-1754434"
+        }
+      ],
+      "importance": 8,
+      "image_url": "https://images.oxu.az/2026/12/08/0NWlhBzFdRKfcK10Vma31EtrQacAeQiykWucKZQE:640.jpg",
+      "queued_at": "2026-12-08T06:00:50.423078+00:00"
+    },
     {
       "headline_az": "Kovid-19-un yeni \"Perijove\" variantı 24 ölkəyə yayıldı",
       "summary_az": "Koronavirusun çoxsaylı mutasiyalara məruz qalan və \"Perijove\" adlandırılan yeni ştammı artıq ən azı 24 ölkədə qeydə alınıb. Xüsusilə ABŞ və Kanadada sürətlə yayılan bu variant ÜST tərəfindən ciddi şəkildə nəzarətdə saxlanılır.",
