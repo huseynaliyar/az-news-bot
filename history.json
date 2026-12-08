@@ -1,34 +1,5 @@
 {
   "seen_urls": {
-    "94150e7eed7794e8": "2026-11-24T18:01:00.946799+00:00",
-    "d3e58dbd5718b022": "2026-11-24T18:01:00.946799+00:00",
-    "8e480a9899f01b3c": "2026-11-24T18:01:00.946799+00:00",
-    "7cc00b0c61c6c435": "2026-11-24T18:01:00.946799+00:00",
-    "4c2a700075de0dfd": "2026-11-24T18:01:00.946799+00:00",
-    "e2bb89e4146e93b6": "2026-11-24T18:01:00.946799+00:00",
-    "f957be82e200b580": "2026-11-24T18:01:00.946799+00:00",
-    "a77a44f3631df568": "2026-11-24T18:01:00.946799+00:00",
-    "792bb9e1c59b0ea8": "2026-11-24T18:01:00.946799+00:00",
-    "7a2b994770dcdc2c": "2026-11-24T18:01:00.946799+00:00",
-    "6c87be0899a1bdff": "2026-11-24T18:16:14.438931+00:00",
-    "9170b42818bd465e": "2026-11-24T18:16:14.438931+00:00",
-    "0862c2d831c55eac": "2026-11-24T18:16:14.438931+00:00",
-    "54f716d6cb506ed3": "2026-11-24T18:16:14.438931+00:00",
-    "d51237197d17d44d": "2026-11-24T18:16:14.438931+00:00",
-    "377d4b0b771d1fde": "2026-11-24T18:16:14.438931+00:00",
-    "d10363606b9c024d": "2026-11-24T18:16:14.438931+00:00",
-    "7964af3f4a4f81d3": "2026-11-24T18:16:14.438931+00:00",
-    "281866ad39561dca": "2026-11-24T18:16:14.438931+00:00",
-    "a4969524763c3c3d": "2026-11-24T18:16:14.438931+00:00",
-    "4113acb1424b41bb": "2026-11-24T18:16:14.438931+00:00",
-    "ee49075fab924212": "2026-11-24T18:16:14.438931+00:00",
-    "5597e76f09000770": "2026-11-24T18:16:14.438931+00:00",
-    "0f1438f5ded7ebb7": "2026-11-24T18:31:07.436417+00:00",
-    "a595730fa7b41b35": "2026-11-24T18:31:07.436417+00:00",
-    "c563fb11981665d5": "2026-11-24T18:31:07.436417+00:00",
-    "fe41d6ec4a6e2826": "2026-11-24T18:31:07.436417+00:00",
-    "f1bc0978ee110191": "2026-11-24T18:31:07.436417+00:00",
-    "4f2ea91330e7f615": "2026-11-24T18:31:07.436417+00:00",
     "c1daed0d52f90db7": "2026-11-24T19:14:21.674662+00:00",
     "76d240e833223ca0": "2026-11-24T19:14:21.674662+00:00",
     "18b544d68592aea0": "2026-11-24T19:14:21.674662+00:00",
@@ -11613,28 +11584,52 @@
     "448eab6e5f947d44": "2026-12-08T18:00:49.864611+00:00",
     "0984068ac1884449": "2026-12-08T18:00:49.864611+00:00",
     "3edb7346ec34dba7": "2026-12-08T18:00:49.864611+00:00",
-    "5fede462ee75ccc9": "2026-12-08T18:00:49.864611+00:00"
+    "5fede462ee75ccc9": "2026-12-08T18:00:49.864611+00:00",
+    "a58f348d410630e3": "2026-12-08T19:00:46.838623+00:00",
+    "90afb64f29033256": "2026-12-08T19:00:46.838623+00:00",
+    "465b0a8ecb66726f": "2026-12-08T19:00:46.838623+00:00",
+    "43256fb0db8c1171": "2026-12-08T19:00:46.838623+00:00",
+    "95ca250a8b290ae7": "2026-12-08T19:00:46.838623+00:00",
+    "fc3161a618a0c014": "2026-12-08T19:00:46.838623+00:00",
+    "2326c9e1c54a9342": "2026-12-08T19:00:46.838623+00:00",
+    "499ffc99dd0cf008": "2026-12-08T19:00:46.838623+00:00",
+    "a26f76bdc28eb2cc": "2026-12-08T19:00:46.838623+00:00",
+    "0a0016479e15315c": "2026-12-08T19:00:46.838623+00:00",
+    "47168958782cd987": "2026-12-08T19:00:46.838623+00:00",
+    "bb9938e90b06c54a": "2026-12-08T19:00:46.838623+00:00",
+    "89e127d6127bf2a5": "2026-12-08T19:00:46.838623+00:00",
+    "7d580899f53e1eed": "2026-12-08T19:00:46.838623+00:00",
+    "5e8f28b2f16bdbcc": "2026-12-08T19:00:46.838623+00:00",
+    "7232cc64d580635d": "2026-12-08T19:00:46.838623+00:00",
+    "213534223f9c89e4": "2026-12-08T19:00:46.838623+00:00",
+    "fea5d60708f50b39": "2026-12-08T19:00:46.838623+00:00",
+    "109e384a5a738fc8": "2026-12-08T19:00:46.838623+00:00",
+    "76a61c399e92ab4b": "2026-12-08T19:00:46.838623+00:00",
+    "020bcaead7a5ad9e": "2026-12-08T19:00:46.838623+00:00",
+    "eaeaca850c694f92": "2026-12-08T19:00:46.838623+00:00",
+    "5e262ab86d961de5": "2026-12-08T19:00:46.838623+00:00",
+    "abfd26941912626d": "2026-12-08T19:00:46.838623+00:00",
+    "ab67836e246030e2": "2026-12-08T19:00:46.838623+00:00",
+    "f1b1a368102adfb7": "2026-12-08T19:00:46.838623+00:00",
+    "0a6332cf55a98186": "2026-12-08T19:00:46.838623+00:00",
+    "db53aff7bfd0f0fc": "2026-12-08T19:00:46.838623+00:00",
+    "7c13a5d79f160010": "2026-12-08T19:00:46.838623+00:00",
+    "b7994a6e33f7a1d0": "2026-12-08T19:00:46.838623+00:00",
+    "920b7f42356a0321": "2026-12-08T19:00:46.838623+00:00",
+    "0b3757f8bfe718fa": "2026-12-08T19:00:46.838623+00:00",
+    "b53b59c523b29b57": "2026-12-08T19:00:46.838623+00:00",
+    "7b4ba74783456a63": "2026-12-08T19:00:46.838623+00:00",
+    "05b6a702ea8ff59e": "2026-12-08T19:00:46.838623+00:00",
+    "a090833ba1651ad8": "2026-12-08T19:00:46.838623+00:00",
+    "a02a9fd85b6fc1b7": "2026-12-08T19:00:46.838623+00:00",
+    "1292cf7d6d485efd": "2026-12-08T19:00:46.838623+00:00",
+    "137429ed03b5f0eb": "2026-12-08T19:00:46.838623+00:00",
+    "8c9d72780b375d1d": "2026-12-08T19:00:46.838623+00:00",
+    "e9d5d3cde6d0ab42": "2026-12-08T19:00:46.838623+00:00",
+    "ff5ae9d4bb4aa3c4": "2026-12-08T19:00:46.838623+00:00",
+    "f2a42c90fbe79db7": "2026-12-08T19:00:46.838623+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-11-24T18:01:02.847754+00:00",
-      "headline_az": "Səudiyyə Ər-Riyadın maliyyə mərkəzinə yeni hücum – 11 yaralı",
-      "summary_az": "Saudiyyə Ər-Riyadın maliyyə məntəqəsində baş verən partlayışda 11 nəfər yaralandı. Bu, son bir həftədə ikinci hücum olaraq qeyd olunur.",
-      "topic_key": "saudi-riyadh-attack",
-      "sources": [
-        "Oxu.az",
-        "Google News AZ"
-      ]
-    },
-    {
-      "published_at": "2026-11-24T18:16:33.892628+00:00",
-      "headline_az": "ABŞ‑in Trump rəhbərliyi İranlı yüksək səviyyəli şəxslərə suikast planını müzakirə edir",
-      "summary_az": "NBC‑nin məlumatına görə, Trump administrasiyasının bəzi rəsmiləri İran‑da üst səviyyəli şəxslərə qarşı suikast planını dəyərləndirir. Bu iddialar hələ təsdiqlənməyib.",
-      "topic_key": "us-iran-suikast",
-      "sources": [
-        "TRT Haber"
-      ]
-    },
     {
       "published_at": "2026-11-24T19:14:58.735960+00:00",
       "headline_az": "AI şirkətləri təhlükəli, hələ buraxılmamış modellər barədə işçilərdən xəbərdar edir",
@@ -15808,9 +15803,62 @@
         "NTV Gündem",
         "CNN Türk"
       ]
+    },
+    {
+      "published_at": "2026-12-08T19:00:47.986415+00:00",
+      "headline_az": "Türkiyədə genişmiqyaslı bahis əməliyyatı: 56 şübhəli tutuldu",
+      "summary_az": "Mersin mərkəzli 25 vilayətdə həyata keçirilən qanunsuz bahis əməliyyatı zamanı aralarında Süper Liqa oyunçularının da olduğu 19 futbolçu və 5 hakim nəzarətə götürülüb. Ümumilikdə 56 şübhəlinin saxlanıldığı əməliyyat idman ictimaiyyətində geniş əks səda doğurub.",
+      "topic_key": "turkey-illegal-betting-operation",
+      "sources": [
+        "CNN Türk"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Hürmüz boğazında gərginlik: İki tanker mayına çırpıldı",
+      "summary_az": "İran Devrim Muhafızları Ordusu Hürmüz Boğazının şərqində icazəsiz hərəkət edən iki neft tankerinin dəniz mayınlarına çırpıldığını açıqlayıb. Hadisə nəticəsində gəmilərdə partlayış və güclü yanğın baş verib.",
+      "category": "Dünya",
+      "region": "tr",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "hormuz-strait-tanker-explosion",
+      "source_indices": [
+        13
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-hurmuz-bogazinin-dogusunda-mayina-carpan-2-petrol-tankerinde-patlama-meydana-geldi-965878.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-08T19:00:46.831908+00:00"
+    },
+    {
+      "headline_az": "ABŞ ordusundan yeni addım: Döyüş meydanında süni intellekt sınaqdan keçirildi",
+      "summary_az": "Amerika ordusu Orta Şərqdə pilotsuz uçuş aparatlarına qarşı süni intellekt dəstəkli yeni hədəfləmə sistemini uğurla test edib. Real vaxt rejimində potensial təhdidləri müəyyən edən bu texnologiya müdafiə qabiliyyətini əhəmiyyətli dərəcədə gücləndirir.",
+      "category": "Texnologiya",
+      "region": "tr",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "us-army-ai-targeting-system",
+      "source_indices": [
+        20
+      ],
+      "sources": [
+        {
+          "name": "CNN Türk",
+          "url": "https://www.cnnturk.com/dunya/savas-meydaninda-yapay-zeka-donemi-abd-yeni-sistemini-test-etti-3504095"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-08T19:00:46.831908+00:00"
+    },
     {
       "headline_az": "Finlandiyadan Ukraynaya 341 milyon avroluq hərbi dəstək",
       "summary_az": "Finlandiya hökuməti Ukraynaya 341 milyon avro dəyərində 36-cı hərbi yardım paketini göndərəcəyini elan edib. Bu dəstək Ukraynanın müdafiə qabiliyyətini gücləndirməyə yönəlib.",
