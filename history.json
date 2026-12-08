@@ -1,62 +1,5 @@
 {
   "seen_urls": {
-    "8bf01a7cdf81c588": "2026-11-24T11:15:27.411076+00:00",
-    "62198605bdaf1719": "2026-11-24T11:15:27.411076+00:00",
-    "c43001d887e6b3cc": "2026-11-24T11:15:27.411076+00:00",
-    "a93b75f29ef2f2c3": "2026-11-24T11:15:27.411076+00:00",
-    "ff3e7275b167a713": "2026-11-24T11:15:27.411076+00:00",
-    "70405f763c9dc4af": "2026-11-24T11:15:27.411076+00:00",
-    "dca47d09afa537bf": "2026-11-24T11:15:27.411076+00:00",
-    "f94f37b79d01ec0d": "2026-11-24T11:15:27.411076+00:00",
-    "cd3d2909335598f1": "2026-11-24T11:15:27.411076+00:00",
-    "227fcc56f1274e9e": "2026-11-24T11:15:27.411076+00:00",
-    "4e30df6def09936b": "2026-11-24T11:15:27.411076+00:00",
-    "806fbf97aa68cdc3": "2026-11-24T11:15:27.411076+00:00",
-    "48bc04b9783f46f9": "2026-11-24T11:15:27.411076+00:00",
-    "44f3d4e2383b81b8": "2026-11-24T11:15:27.411076+00:00",
-    "01c44e477db1726e": "2026-11-24T11:15:27.411076+00:00",
-    "b90aea0752bf72f4": "2026-11-24T11:15:27.411076+00:00",
-    "5a1d480c87758deb": "2026-11-24T11:30:55.989249+00:00",
-    "56f6b1f8f579bdb9": "2026-11-24T11:30:55.989249+00:00",
-    "9fb741722e16b4be": "2026-11-24T11:30:55.989249+00:00",
-    "eaf3fad5fb7bf030": "2026-11-24T11:30:55.989249+00:00",
-    "0985edd03287db66": "2026-11-24T11:30:55.989249+00:00",
-    "9818e789a155a9b7": "2026-11-24T11:30:55.989249+00:00",
-    "7bc5b910676e4886": "2026-11-24T11:30:55.989249+00:00",
-    "61b80de2385dff11": "2026-11-24T11:30:55.989249+00:00",
-    "0e46d8ec9971c814": "2026-11-24T11:30:55.989249+00:00",
-    "0645993f86cf81cc": "2026-11-24T11:30:55.989249+00:00",
-    "9ab5a26a6b8ba7fb": "2026-11-24T11:30:55.989249+00:00",
-    "d83e678a69dc6f57": "2026-11-24T11:30:55.989249+00:00",
-    "23695dd036375dae": "2026-11-24T11:30:55.989249+00:00",
-    "290705286ca4f3e1": "2026-11-24T11:30:55.989249+00:00",
-    "8e1aab14a1edce27": "2026-11-24T11:30:55.989249+00:00",
-    "762d3a7d13459def": "2026-11-24T11:30:55.989249+00:00",
-    "a113b4268e2b4ad6": "2026-11-24T11:30:55.989249+00:00",
-    "2ab27de38513da21": "2026-11-24T11:45:37.775908+00:00",
-    "98c5dee27876b11f": "2026-11-24T11:45:37.775908+00:00",
-    "6c7adc58300829d8": "2026-11-24T11:45:37.775908+00:00",
-    "f2d177c1d7e35673": "2026-11-24T11:45:37.775908+00:00",
-    "59fd6a58f7997557": "2026-11-24T11:45:37.775908+00:00",
-    "83c0dc6ece5769e8": "2026-11-24T11:45:37.775908+00:00",
-    "1e4f1e68455a1960": "2026-11-24T11:45:37.775908+00:00",
-    "ae82fdee8b77d260": "2026-11-24T11:45:37.775908+00:00",
-    "107bbea8370ea3f5": "2026-11-24T11:45:37.775908+00:00",
-    "2a5656c2928bcec7": "2026-11-24T11:45:37.775908+00:00",
-    "661f9f6366e8b6a2": "2026-11-24T11:45:37.775908+00:00",
-    "24c45484f4690af2": "2026-11-24T12:00:46.263580+00:00",
-    "146addac3e770e01": "2026-11-24T12:00:46.263580+00:00",
-    "15c40c85392a6ec1": "2026-11-24T12:00:46.263580+00:00",
-    "74e80171263759bb": "2026-11-24T12:00:46.263580+00:00",
-    "c14ebdacce32e394": "2026-11-24T12:00:46.263580+00:00",
-    "0d0354bea1fb122d": "2026-11-24T12:00:46.263580+00:00",
-    "67471f75d179b865": "2026-11-24T12:00:46.263580+00:00",
-    "a629a60418b17b64": "2026-11-24T12:00:46.263580+00:00",
-    "5d70f74f57dc285e": "2026-11-24T12:00:46.263580+00:00",
-    "aa728008ba53d632": "2026-11-24T12:00:46.263580+00:00",
-    "afcd0b5e2a1f2511": "2026-11-24T12:00:46.263580+00:00",
-    "1af25dbe31819f04": "2026-11-24T12:00:46.263580+00:00",
-    "9b11c676af2579b4": "2026-11-24T12:00:46.263580+00:00",
     "6a5826aed3132d95": "2026-11-24T12:16:06.440824+00:00",
     "943d46b8abccc517": "2026-11-24T12:16:06.440824+00:00",
     "08f9f388991ff2fc": "2026-11-24T12:16:06.440824+00:00",
@@ -11683,55 +11626,61 @@
     "80408227308612e0": "2026-12-08T11:00:52.153474+00:00",
     "e129fcc737353119": "2026-12-08T11:00:52.153474+00:00",
     "fc5913f7f1cd927b": "2026-12-08T11:00:52.153474+00:00",
-    "6ae6a8d06eb94574": "2026-12-08T11:00:52.153474+00:00"
+    "6ae6a8d06eb94574": "2026-12-08T11:00:52.153474+00:00",
+    "5d539f04a5e5ed64": "2026-12-08T12:01:00.579497+00:00",
+    "c6ac5d9308416be7": "2026-12-08T12:01:00.579497+00:00",
+    "1f7de5a7f21d9718": "2026-12-08T12:01:00.579497+00:00",
+    "444bc39d9d69c3c2": "2026-12-08T12:01:00.579497+00:00",
+    "a6f40911d892bb54": "2026-12-08T12:01:00.579497+00:00",
+    "bf3658734a426e61": "2026-12-08T12:01:00.579497+00:00",
+    "35388c59cfbab5ce": "2026-12-08T12:01:00.579497+00:00",
+    "899c9bcf0d980921": "2026-12-08T12:01:00.579497+00:00",
+    "a69939aabeef0911": "2026-12-08T12:01:00.579497+00:00",
+    "7811a34725f48d4c": "2026-12-08T12:01:00.579497+00:00",
+    "4a85ff81696d9970": "2026-12-08T12:01:00.579497+00:00",
+    "60856bb87a842d74": "2026-12-08T12:01:00.579497+00:00",
+    "70a66351f4365ccc": "2026-12-08T12:01:00.579497+00:00",
+    "f0cd77204420046d": "2026-12-08T12:01:00.579497+00:00",
+    "3410009be1401a13": "2026-12-08T12:01:00.579497+00:00",
+    "711fcd1020ab03e9": "2026-12-08T12:01:00.579497+00:00",
+    "c1b718f913c010d5": "2026-12-08T12:01:00.579497+00:00",
+    "73d7ff9756b936f2": "2026-12-08T12:01:00.579497+00:00",
+    "cf0da77b1fdacb28": "2026-12-08T12:01:00.579497+00:00",
+    "ce839de372850b51": "2026-12-08T12:01:00.579497+00:00",
+    "d702b7833bd369dc": "2026-12-08T12:01:00.579497+00:00",
+    "3f50fb7cbdedf1c5": "2026-12-08T12:01:00.579497+00:00",
+    "2e367b1ea54d6010": "2026-12-08T12:01:00.579497+00:00",
+    "9c04f7d58185375d": "2026-12-08T12:01:00.579497+00:00",
+    "52e910f3c1b854eb": "2026-12-08T12:01:00.579497+00:00",
+    "fcf2201b377710a8": "2026-12-08T12:01:00.579497+00:00",
+    "45713cad685dee6a": "2026-12-08T12:01:00.579497+00:00",
+    "ceec83e9ff1476d9": "2026-12-08T12:01:00.579497+00:00",
+    "c287c86931506ed9": "2026-12-08T12:01:00.579497+00:00",
+    "a327c91c66b36dce": "2026-12-08T12:01:00.579497+00:00",
+    "bef3ff72c5c41192": "2026-12-08T12:01:00.579497+00:00",
+    "7e0ea14b09026818": "2026-12-08T12:01:00.579497+00:00",
+    "f9f69ea2d1be5bba": "2026-12-08T12:01:00.579497+00:00",
+    "3477264b13023533": "2026-12-08T12:01:00.579497+00:00",
+    "4f1ac4a5b25d6992": "2026-12-08T12:01:00.579497+00:00",
+    "e041586c56d9c8f8": "2026-12-08T12:01:00.579497+00:00",
+    "1cb11080534d52bf": "2026-12-08T12:01:00.579497+00:00",
+    "a205ed8d8ef66ed6": "2026-12-08T12:01:00.579497+00:00",
+    "5964122d88ad3d60": "2026-12-08T12:01:00.579497+00:00",
+    "b15fe134b5feeb79": "2026-12-08T12:01:00.579497+00:00",
+    "3de2deee2062851f": "2026-12-08T12:01:00.579497+00:00",
+    "865f45009aa7b2f1": "2026-12-08T12:01:00.579497+00:00",
+    "1a865fb24c1165bb": "2026-12-08T12:01:00.579497+00:00",
+    "e324f17c1aa1f14a": "2026-12-08T12:01:00.579497+00:00",
+    "00276f282321ed22": "2026-12-08T12:01:00.579497+00:00",
+    "ef168ece46572d16": "2026-12-08T12:01:00.579497+00:00",
+    "40f0d3acc7055f64": "2026-12-08T12:01:00.579497+00:00",
+    "4b95e035488d0ef4": "2026-12-08T12:01:00.579497+00:00",
+    "501dfd26fefac0df": "2026-12-08T12:01:00.579497+00:00",
+    "e84d7ab23838314e": "2026-12-08T12:01:00.579497+00:00",
+    "c49b8fbd81b7e6da": "2026-12-08T12:01:00.579497+00:00",
+    "58eb617c4dd59a0b": "2026-12-08T12:01:00.579497+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-11-24T11:00:54.237793+00:00",
-      "headline_az": "Nvidia-da gözlənilməz dönüş: Jensen Huang yenidən rəhbərlikdə",
-      "summary_az": "Texnologiya dünyasında böyük səs-küy yaradan hadisə baş verib: casusluq iddiaları ilə vəzifəsindən ayrılan Nvidia CEO-su Jensen Huang qısa müddət sonra yenidən şirkətə qayıdıb. Bu xəbər şirkət səhmlərində 1 trilyon dollara yaxın dəyər artımı ilə nəticələnib.",
-      "topic_key": "nvidia-ceo-return",
-      "sources": [
-        "CNN Türk",
-        "Al Jazeera"
-      ]
-    },
-    {
-      "published_at": "2026-11-24T11:15:28.174761+00:00",
-      "headline_az": "Evucos teleskopu kainatın ilk dövrlərinə aid qədim qvazar kəşf etdi",
-      "summary_az": "Avropa Kosmik Agentliyinin 'Euclid' kosmik teleskopu Böyük Partlayışdan təxminən 630 milyon il sonra mövcud olmuş nəhəng qara dəlik və indiyə qədər aşkar edilən ən uzaq qvazarı kəşf edib. Bu kəşf kainatın erkən tarixi ilə bağlı yeni sirrlərin üstünü açır.",
-      "topic_key": "euclid-telescope-ancient-quasar",
-      "sources": [
-        "TRT Haber"
-      ]
-    },
-    {
-      "published_at": "2026-11-24T11:30:56.820551+00:00",
-      "headline_az": "IBM-in kvant kompüteri klassiklərin bacarmadığı məsələni 15 dəqiqəyə həll etdi",
-      "summary_az": "",
-      "topic_key": "ibm-quantum-computer-milestone",
-      "sources": [
-        "ScienceDaily"
-      ]
-    },
-    {
-      "published_at": "2026-11-24T11:45:38.422739+00:00",
-      "headline_az": "İraq hökumətindən sərt addım: Kürd bölgəsindəki neft yataqları nəzarətə götürülür",
-      "summary_az": "İraqın baş naziri Əli əl-Zeyidi ölkənin şimalındakı kürd bölgəsində yerləşən neft yataqlarının və sərhəd-keçid məntəqələrinin mərkəzi hökumətə verilməsi barədə əmr imzalayıb. Qərar qaçaqmalçılıq iddiaları üzrə aparılan araşdırmalardan sonra verilib.",
-      "topic_key": "iraq-kurdish-oilfields-takeover",
-      "sources": [
-        "Al Jazeera"
-      ]
-    },
-    {
-      "published_at": "2026-11-24T12:00:47.034610+00:00",
-      "headline_az": "Avropa İttifaqından hibrit avtomobillərə sərt məhdudiyyət: Türkiyəyə kota qoyuldu",
-      "summary_az": "Aİ daxili bazarı qorumaq məqsədilə Türkiyənin də daxil olduğu 9 ölkədən hibrit avtomobil idxalına keçici kota tətbiq edib. Dekabrın 1-dən qüvvəyə minəcək qərara əsasən, ölkə üçün 126 min 320 avtomobillik limit müəyyənləşdirilib.",
-      "topic_key": "eu-hybrid-car-import-quota",
-      "sources": [
-        "CNN Türk"
-      ]
-    },
     {
       "published_at": "2026-11-24T12:16:07.586822+00:00",
       "headline_az": "Antik Roma gəmisində şok kəşf: Sukeçirməzliyin sirri üzə çıxdı",
@@ -16023,9 +15972,40 @@
       "sources": [
         "Oxu.az"
       ]
+    },
+    {
+      "published_at": "2026-12-08T12:01:01.230835+00:00",
+      "headline_az": "Sahibkarlara böyük güzəşt: Yoxlamalar uzadılır",
+      "summary_az": "Azərbaycanda sahibkarlıq sahəsində aparılan yoxlamaların dayandırılması ilə bağlı mühüm qərar qəbul olunub. Ölkədə biznes mühitinin dəstəklənməsi məqsədilə bu müddət 2028-ci il yanvarın 1-nə qədər uzadılıb.",
+      "topic_key": "azerbaijan-business-inspection-extension",
+      "sources": [
+        "Oxu.az"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Günəş səthində təhlükəli zonalar yarandı: Yer kürəsi təhdid altındadır",
+      "summary_az": "Alimlər Günəş səthində birbaşa planetimizlə eyni istiqamətdə yerləşən iki yeni təhlükəli ləkə qrupu qeydə alıblar. Geoeffektiv zonalarda baş verə biləcək potensial güclü günəş partlayışları Yer kürəsinə təsir göstərə bilər.",
+      "category": "Elm",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "sun-dangerous-spot-groups-earth",
+      "source_indices": [
+        8
+      ],
+      "sources": [
+        {
+          "name": "Oxu.az",
+          "url": "https://oxu.az/dunya/gunes-yer-kuresini-tehdid-edir-iki-tehlukeli-zona-peyda-olub"
+        }
+      ],
+      "importance": 8,
+      "image_url": "https://images.oxu.az/2026/12/08/Ql8uLQPUpe1bvvb0DjIMjzscLzobl7pslZ5ceJlw:640.jpg",
+      "queued_at": "2026-12-08T12:01:00.573342+00:00"
+    },
     {
       "headline_az": "Türk elm adamlarından inqilabi addım: Ağır yanıklar üçün süni dəri hazırlanır",
       "summary_az": "Türkiyənin aparıcı universitetlərinin tədqiqatçıları ağır yanıklar və xroniki yaraların müalicəsi üçün insan dərisinin qatmanlı quruluşunu dəqiq təqlid edən süni dəri yaması üzərində çalışırlar. Bu layihə tibb aləmində böyük irəliləyiş kimi qiymətləndirilir.",
