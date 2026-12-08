@@ -1,65 +1,5 @@
 {
   "seen_urls": {
-    "6a5826aed3132d95": "2026-11-24T12:16:06.440824+00:00",
-    "943d46b8abccc517": "2026-11-24T12:16:06.440824+00:00",
-    "08f9f388991ff2fc": "2026-11-24T12:16:06.440824+00:00",
-    "b8ac5712870b243b": "2026-11-24T12:16:06.440824+00:00",
-    "ec13dd7e33db2897": "2026-11-24T12:16:06.440824+00:00",
-    "857911a13fb1b4e3": "2026-11-24T12:16:06.440824+00:00",
-    "dd79de803d0f7b78": "2026-11-24T12:16:06.440824+00:00",
-    "442f45299d8f3ef5": "2026-11-24T12:16:06.440824+00:00",
-    "c5a63ab813cd836a": "2026-11-24T12:16:06.440824+00:00",
-    "1d0e3400ffceba62": "2026-11-24T12:16:06.440824+00:00",
-    "95409503e917c1fb": "2026-11-24T12:16:06.440824+00:00",
-    "d900b1fb21c6d3f7": "2026-11-24T12:31:21.403306+00:00",
-    "e449d8d8e090ed1f": "2026-11-24T12:31:21.403306+00:00",
-    "8dd3bd3bf3e115c9": "2026-11-24T12:31:21.403306+00:00",
-    "bffdf31bf2141088": "2026-11-24T12:31:21.403306+00:00",
-    "b152f737dee443b9": "2026-11-24T12:31:21.403306+00:00",
-    "f1e659f56c98a8ef": "2026-11-24T12:31:21.403306+00:00",
-    "fa18d50e212caeb1": "2026-11-24T12:31:21.403306+00:00",
-    "b22d74b5ed76b226": "2026-11-24T12:31:21.403306+00:00",
-    "1ed4846e4adf88c2": "2026-11-24T12:31:21.403306+00:00",
-    "9b0e9e055598a9be": "2026-11-24T12:31:21.403306+00:00",
-    "7b8579c3bc6d5e1f": "2026-11-24T12:31:21.403306+00:00",
-    "b4ed8ee080a99fab": "2026-11-24T12:31:21.403306+00:00",
-    "1bc6b33d2f846f0f": "2026-11-24T12:31:21.403306+00:00",
-    "75da7473a1f7b010": "2026-11-24T12:31:21.403306+00:00",
-    "64cf8ce7afecc76d": "2026-11-24T12:31:21.403306+00:00",
-    "6a2574d432656c43": "2026-11-24T12:31:21.403306+00:00",
-    "7502b10ae9b3081a": "2026-11-24T12:31:21.403306+00:00",
-    "d3a5fdd61ea977ac": "2026-11-24T12:31:21.403306+00:00",
-    "40e45404289d98f7": "2026-11-24T12:31:21.403306+00:00",
-    "66421820ffad3e04": "2026-11-24T12:31:21.403306+00:00",
-    "e5da59068f98a776": "2026-11-24T12:46:54.935779+00:00",
-    "a6d630c411e9715e": "2026-11-24T12:46:54.935779+00:00",
-    "97a3215b559d865f": "2026-11-24T12:46:54.935779+00:00",
-    "f83c1d0fab0c06d0": "2026-11-24T12:46:54.935779+00:00",
-    "a8f24311470edf8e": "2026-11-24T12:46:54.935779+00:00",
-    "e357903966c27449": "2026-11-24T12:46:54.935779+00:00",
-    "496890a02ca304fb": "2026-11-24T12:46:54.935779+00:00",
-    "185a601293c80903": "2026-11-24T12:46:54.935779+00:00",
-    "ad432271629c559f": "2026-11-24T12:46:54.935779+00:00",
-    "90b39176fbabc2c8": "2026-11-24T12:46:54.935779+00:00",
-    "2ed390a0dc546de6": "2026-11-24T12:46:54.935779+00:00",
-    "842f70ef1e391359": "2026-11-24T12:46:54.935779+00:00",
-    "aad0dad6ca7cc3b4": "2026-11-24T13:02:31.617842+00:00",
-    "a541e5ef08d7fd11": "2026-11-24T13:02:31.617842+00:00",
-    "1ebfa0c6221fe4b5": "2026-11-24T13:02:31.617842+00:00",
-    "3dcddcb921e83574": "2026-11-24T13:02:31.617842+00:00",
-    "f7ad57a61aa827f2": "2026-11-24T13:02:31.617842+00:00",
-    "3ec6768a98329d68": "2026-11-24T13:02:31.617842+00:00",
-    "a70ff53bb14bd78a": "2026-11-24T13:02:31.617842+00:00",
-    "7ab5946d2b747023": "2026-11-24T13:02:31.617842+00:00",
-    "8b9b131f966d2dd2": "2026-11-24T13:02:31.617842+00:00",
-    "2f511985c056d987": "2026-11-24T13:02:31.617842+00:00",
-    "e8a823548b9b67b0": "2026-11-24T13:02:31.617842+00:00",
-    "04d463bcde637a48": "2026-11-24T13:02:31.617842+00:00",
-    "c4827518c7df7f9d": "2026-11-24T13:02:31.617842+00:00",
-    "cf2fe0810f243f7b": "2026-11-24T13:02:31.617842+00:00",
-    "6f41fb63d8fe1462": "2026-11-24T13:02:31.617842+00:00",
-    "df1ea1016a90edbb": "2026-11-24T13:02:31.617842+00:00",
-    "f68a84923bd1972c": "2026-11-24T13:02:31.617842+00:00",
     "a626ca8a3c2f0779": "2026-11-24T13:15:52.250369+00:00",
     "f74aa8fe04d19581": "2026-11-24T13:15:52.250369+00:00",
     "16c93ed173e2b4fd": "2026-11-24T13:15:52.250369+00:00",
@@ -11678,45 +11618,62 @@
     "501dfd26fefac0df": "2026-12-08T12:01:00.579497+00:00",
     "e84d7ab23838314e": "2026-12-08T12:01:00.579497+00:00",
     "c49b8fbd81b7e6da": "2026-12-08T12:01:00.579497+00:00",
-    "58eb617c4dd59a0b": "2026-12-08T12:01:00.579497+00:00"
+    "58eb617c4dd59a0b": "2026-12-08T12:01:00.579497+00:00",
+    "ca904763ce2c08a9": "2026-12-08T13:02:45.035863+00:00",
+    "8c1b4ba505ea395e": "2026-12-08T13:02:45.035863+00:00",
+    "169feb66298517c4": "2026-12-08T13:02:45.035863+00:00",
+    "c3eb9bb99e536b12": "2026-12-08T13:02:45.035863+00:00",
+    "c6b6839328820884": "2026-12-08T13:02:45.035863+00:00",
+    "e996270742528ca7": "2026-12-08T13:02:45.035863+00:00",
+    "0ee0670620e1eb57": "2026-12-08T13:02:45.035863+00:00",
+    "639aaae13ff38234": "2026-12-08T13:02:45.035863+00:00",
+    "4c9891f401c511c8": "2026-12-08T13:02:45.035863+00:00",
+    "aa40d8f355a8711d": "2026-12-08T13:02:45.035863+00:00",
+    "e683a4252532de44": "2026-12-08T13:02:45.035863+00:00",
+    "66e8e83d5d820556": "2026-12-08T13:02:45.035863+00:00",
+    "5bdbcb15683c957c": "2026-12-08T13:02:45.035863+00:00",
+    "5c7625ed48931022": "2026-12-08T13:02:45.035863+00:00",
+    "53e423212a841f9e": "2026-12-08T13:02:45.035863+00:00",
+    "48116687e73f6d7a": "2026-12-08T13:02:45.035863+00:00",
+    "ef3b4581708459b3": "2026-12-08T13:02:45.035863+00:00",
+    "ce70bf4ccd9ac555": "2026-12-08T13:02:45.035863+00:00",
+    "89e76cc6a50325a2": "2026-12-08T13:02:45.035863+00:00",
+    "69eb4fa615ddd90d": "2026-12-08T13:02:45.035863+00:00",
+    "5b2650d6225c4833": "2026-12-08T13:02:45.035863+00:00",
+    "096ca6c5337a6ecb": "2026-12-08T13:02:45.035863+00:00",
+    "a9e657d8fc261914": "2026-12-08T13:02:45.035863+00:00",
+    "71ce6de58ceb0713": "2026-12-08T13:02:45.035863+00:00",
+    "68f4acc7da07cbb9": "2026-12-08T13:02:45.035863+00:00",
+    "ba145114e346ec02": "2026-12-08T13:02:45.035863+00:00",
+    "a899577f15846aa0": "2026-12-08T13:02:45.035863+00:00",
+    "d64d5c255d8af3e7": "2026-12-08T13:02:45.035863+00:00",
+    "f39264ebd240e1e2": "2026-12-08T13:02:45.035863+00:00",
+    "f0885e6fed909c1d": "2026-12-08T13:02:45.035863+00:00",
+    "df3bd935e5181fa9": "2026-12-08T13:02:45.035863+00:00",
+    "865af8bedb849aef": "2026-12-08T13:02:45.035863+00:00",
+    "40aae11b91fdbc9b": "2026-12-08T13:02:45.035863+00:00",
+    "ca5dc9dc28cba96b": "2026-12-08T13:02:45.035863+00:00",
+    "583c87275490e01a": "2026-12-08T13:02:45.035863+00:00",
+    "d7905efa044a7cb3": "2026-12-08T13:02:45.035863+00:00",
+    "08cea889a2e73922": "2026-12-08T13:02:45.035863+00:00",
+    "241bc3546b6d4397": "2026-12-08T13:02:45.035863+00:00",
+    "17a1a02c6c627afa": "2026-12-08T13:02:45.035863+00:00",
+    "33387e51902b6f01": "2026-12-08T13:02:45.035863+00:00",
+    "a2a6d5c7b9bd6dab": "2026-12-08T13:02:45.035863+00:00",
+    "c5781ad411533bd8": "2026-12-08T13:02:45.035863+00:00",
+    "fe1cd716638152ea": "2026-12-08T13:02:45.035863+00:00",
+    "2907080c88a41a25": "2026-12-08T13:02:45.035863+00:00",
+    "6bd34c51d19fb9a7": "2026-12-08T13:02:45.035863+00:00",
+    "8feac341d06431e0": "2026-12-08T13:02:45.035863+00:00",
+    "b42acdc6afca5f30": "2026-12-08T13:02:45.035863+00:00",
+    "03e0bf8b48abbb84": "2026-12-08T13:02:45.035863+00:00",
+    "99c88a3b687a5876": "2026-12-08T13:02:45.035863+00:00",
+    "9aac7a6df335a4df": "2026-12-08T13:02:45.035863+00:00",
+    "8e4721b6eb35fead": "2026-12-08T13:02:45.035863+00:00",
+    "405d505e2b0d91e2": "2026-12-08T13:02:45.035863+00:00",
+    "0e91d7ebc8f04e94": "2026-12-08T13:02:45.035863+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-11-24T12:16:07.586822+00:00",
-      "headline_az": "Antik Roma gəmisində şok kəşf: Sukeçirməzliyin sirri üzə çıxdı",
-      "summary_az": "2200 illik Roma gəmisinin qalıqları üzərində aparılan araşdırmalar qədim dənizçilərin istifadə etdiyi mürəkkəb sukeçirməzlik texnikalarını üzə çıxarıb. Şam qətranı və bal mumu ilə örtülmüş gəmidən tapılan tozcuqlar alimlərə qədim dövrü yenidən qurmağa kömək edir.",
-      "topic_key": "roman-shipwreck-waterproofing-discovery",
-      "sources": [
-        "ScienceDaily"
-      ]
-    },
-    {
-      "published_at": "2026-11-24T12:31:22.072982+00:00",
-      "headline_az": "Alimlər depressiyanın tamamilə yeni növünü aşkar etdilər",
-      "summary_az": "Tədqiqatçılar ağır və təkrarlanan depressiyadan əziyyət çəkən hər dörd nəfərdən birində müşahidə olunan \"sirkadiyane depressiya\" adlı yeni alt tip kəşf ediblər. Bu növ adi antidepressantların təsir etmədiyi daxili bədən saatı pozğunluqları ilə əlaqədardır.",
-      "topic_key": "new-circadian-depression-subtype",
-      "sources": [
-        "ScienceDaily"
-      ]
-    },
-    {
-      "published_at": "2026-11-24T12:46:55.611283+00:00",
-      "headline_az": "İranın valyutası rekord aşağı səviyyəyə düşdü",
-      "summary_az": "ABŞ-ın sanksiyalarının təsiri ilə İranın riyalı, sərbəst bazarda tarixinin ən aşağı məzənnəsinə sürüşdü, bu da ölkənin iqtisadiyyatına ciddi təzyiq yaradır.",
-      "topic_key": "iran-currency-record-low",
-      "sources": [
-        "CNN Türk"
-      ]
-    },
-    {
-      "published_at": "2026-11-24T13:02:32.037035+00:00",
-      "headline_az": "İsrail hava hücumu ilə Qəzzada Hamasın daxili təhlükəsizlik rəhbəri öldürüldü",
-      "summary_az": "İsrail qüvvələri Qəzzanın qərb hissəsində iki ay vəzifədə olan Naeem Abu Naheli hədəfə alaraq onu öldürdü, bu da bölgədəki gərginliyi daha da artırdı.",
-      "topic_key": "israil-hamasi-oldu",
-      "sources": [
-        "BBC World"
-      ]
-    },
     {
       "published_at": "2026-11-24T13:15:53.141330+00:00",
       "headline_az": "BMT: Myanma'ya geri dönüş təhlükəsiz deyil",
@@ -15981,9 +15938,64 @@
       "sources": [
         "Oxu.az"
       ]
+    },
+    {
+      "published_at": "2026-12-08T13:02:45.683462+00:00",
+      "headline_az": "Almaniyada tarixi dönüş: Aşırı sağçı partiya hakimiyyətə gəldi",
+      "summary_az": "Almaniyanın Saksonya-Anhalt əyalətində keçirilən parlament seçkilərində aşırı sağçı AfD partiyasının namizədi Ulrich Siegmund əyalət baş naziri seçilib. Bu, İkinci Dünya Müharibəsindən bəri Almaniyada aşırı sağın əldə etdiyi ən böyük siyasi qələbə kimi qiymətləndirilir.",
+      "topic_key": "germany-far-right-victory",
+      "sources": [
+        "NTV Dünya"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "ADPU-da kütləvi zəhərlənmə: Tədris onlayn davam edəcək",
+      "summary_az": "Azərbaycan Dövlət Pedaqoji Universitetində (ADPU) naməlum səbəbdən yaranan kəskin qoxu və zəhərlənmə şikayəti ilə müraciət edənlərin sayı 28-ə çatıb. Universitet rəhbərliyi təhlükəsizlik məqsədilə yaxın günlərdə tədrisin onlayn formada keçiriləcəyini açıqlayıb.",
+      "category": "Azərbaycan",
+      "region": "az",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "adpu-mass-poisoning",
+      "source_indices": [
+        0,
+        4,
+        6
+      ],
+      "sources": [
+        {
+          "name": "Oxu.az",
+          "url": "https://oxu.az/cemiyyet/adpu-daki-keskin-qoxunun-sebebi-nedir"
+        }
+      ],
+      "importance": 8,
+      "image_url": "https://images.oxu.az/2026/12/08/HqzyCjKqbw31x69TZUEYmhlKIOGpkfdaKWf3L5FS:640.webp",
+      "queued_at": "2026-12-08T13:02:45.028808+00:00"
+    },
+    {
+      "headline_az": "Husilərdən Səudiyyə Ərəbistanına hücum",
+      "summary_az": "Husilər Səudiyyə Ərəbistanının Hamis Muşayt şəhərindəki qaz obyektinə zərbə endirib. Hücum nəticəsində 4 nəfərin yaralandığı bildirilir.",
+      "category": "Dünya",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "houthi-saudi-attack",
+      "source_indices": [
+        19
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/dunya/husiler-suudi-arabistanda-gaz-tesisine-saldiri-duzenledi-965852.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-08T13:02:45.028808+00:00"
+    },
     {
       "headline_az": "Günəş səthində təhlükəli zonalar yarandı: Yer kürəsi təhdid altındadır",
       "summary_az": "Alimlər Günəş səthində birbaşa planetimizlə eyni istiqamətdə yerləşən iki yeni təhlükəli ləkə qrupu qeydə alıblar. Geoeffektiv zonalarda baş verə biləcək potensial güclü günəş partlayışları Yer kürəsinə təsir göstərə bilər.",
@@ -16175,28 +16187,6 @@
       "importance": 8,
       "image_url": "https://images.oxu.az/2026/12/08/0NWlhBzFdRKfcK10Vma31EtrQacAeQiykWucKZQE:640.jpg",
       "queued_at": "2026-12-08T06:00:50.423078+00:00"
-    },
-    {
-      "headline_az": "Kovid-19-un yeni \"Perijove\" variantı 24 ölkəyə yayıldı",
-      "summary_az": "Koronavirusun çoxsaylı mutasiyalara məruz qalan və \"Perijove\" adlandırılan yeni ştammı artıq ən azı 24 ölkədə qeydə alınıb. Xüsusilə ABŞ və Kanadada sürətlə yayılan bu variant ÜST tərəfindən ciddi şəkildə nəzarətdə saxlanılır.",
-      "category": "Elm",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "covid-perijove-variant",
-      "source_indices": [
-        20
-      ],
-      "sources": [
-        {
-          "name": "TRT Haber",
-          "url": "https://www.trthaber.com/haber/dunya/covid-19un-yeni-varyanti-perijove-24-ulkeye-yayildi-965768.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-08T05:01:05.483826+00:00"
     }
   ]
 }
