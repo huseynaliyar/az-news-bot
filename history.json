@@ -1,52 +1,5 @@
 {
   "seen_urls": {
-    "198ed2f463c7a5f7": "2026-11-25T10:15:44.210688+00:00",
-    "31312f0fe5ea346c": "2026-11-25T10:15:44.210688+00:00",
-    "69b5c57decd77fac": "2026-11-25T10:15:44.210688+00:00",
-    "8f8967543a65031d": "2026-11-25T10:15:44.210688+00:00",
-    "1c02b19654eb988a": "2026-11-25T10:15:44.210688+00:00",
-    "74ad172be34b56e7": "2026-11-25T10:15:44.210688+00:00",
-    "22a476d565033d33": "2026-11-25T10:15:44.210688+00:00",
-    "3cd34032451bf48b": "2026-11-25T10:15:44.210688+00:00",
-    "b3be144db5e20196": "2026-11-25T10:15:44.210688+00:00",
-    "4f53f230dfd97ab3": "2026-11-25T10:15:44.210688+00:00",
-    "806c3fce2a0c259f": "2026-11-25T10:15:44.210688+00:00",
-    "b3b9adfe3f2e0750": "2026-11-25T10:15:44.210688+00:00",
-    "ae6f2bcbfe13ee6d": "2026-11-25T10:31:33.546769+00:00",
-    "0055e88c9e58894a": "2026-11-25T10:31:33.546769+00:00",
-    "acd647a6ac4c9795": "2026-11-25T10:31:33.546769+00:00",
-    "494c9ada24e87b72": "2026-11-25T10:31:33.546769+00:00",
-    "e6f45c804dc279e4": "2026-11-25T10:31:33.546769+00:00",
-    "fffda61a8c4cdc9e": "2026-11-25T10:31:33.546769+00:00",
-    "4aae62ad92ec63b9": "2026-11-25T10:31:33.546769+00:00",
-    "6654e2809b3111a4": "2026-11-25T10:31:33.546769+00:00",
-    "6b0bb210184af336": "2026-11-25T10:31:33.546769+00:00",
-    "f84e7e670efc5ba2": "2026-11-25T10:31:33.546769+00:00",
-    "e34f3fbb8730cc2f": "2026-11-25T10:31:33.546769+00:00",
-    "b1a0952bef7f8f00": "2026-11-25T10:31:33.546769+00:00",
-    "ff3e2fc4b6ab08e0": "2026-11-25T10:31:33.546769+00:00",
-    "3a93d8ef2ad2ed96": "2026-11-25T10:31:33.546769+00:00",
-    "48c7ab808b78ed93": "2026-11-25T10:31:33.546769+00:00",
-    "2dd79dbf1ef09bde": "2026-11-25T10:31:33.546769+00:00",
-    "5233d8767794fec9": "2026-11-25T10:31:33.546769+00:00",
-    "0ba070336cc36bb7": "2026-11-25T10:31:33.546769+00:00",
-    "24d7c7466d8dbf58": "2026-11-25T10:31:33.546769+00:00",
-    "9634f577a06477a4": "2026-11-25T10:45:26.664433+00:00",
-    "d4fdc79e2b836fbb": "2026-11-25T10:45:26.664433+00:00",
-    "1d0bcc1544c33a4f": "2026-11-25T10:45:26.664433+00:00",
-    "8f829863a6c2ceda": "2026-11-25T10:45:26.664433+00:00",
-    "992b9fe07c1d79ad": "2026-11-25T10:45:26.664433+00:00",
-    "fe4a9e8de0f4c6dc": "2026-11-25T10:45:26.664433+00:00",
-    "c4aa737886d65f31": "2026-11-25T10:45:26.664433+00:00",
-    "050ed20d1e1c46b4": "2026-11-25T10:45:26.664433+00:00",
-    "09c11ff11dea96f1": "2026-11-25T10:45:26.664433+00:00",
-    "209b69b840618609": "2026-11-25T10:45:26.664433+00:00",
-    "be54e905a796b4ce": "2026-11-25T10:45:26.664433+00:00",
-    "86e9e9979fdc6f74": "2026-11-25T10:45:26.664433+00:00",
-    "f6d101d9cd8d13b7": "2026-11-25T10:45:26.664433+00:00",
-    "6728eb208267b68f": "2026-11-25T10:45:26.664433+00:00",
-    "4e75430f910f98ae": "2026-11-25T10:45:26.664433+00:00",
-    "1d760ee643f063fa": "2026-11-25T10:45:26.664433+00:00",
     "e6d0c09f7b9b4ad4": "2026-11-25T11:02:28.472244+00:00",
     "6899a0a2371177f9": "2026-11-25T11:02:28.472244+00:00",
     "dd2c4795a85aaee1": "2026-11-25T11:02:28.472244+00:00",
@@ -11516,27 +11469,65 @@
     "19d3df199f489402": "2026-12-09T10:00:55.969227+00:00",
     "7c46197c88c04fae": "2026-12-09T10:00:55.969227+00:00",
     "a51007d443a7fded": "2026-12-09T10:00:55.969227+00:00",
-    "7365bfccc26e6a85": "2026-12-09T10:00:55.969227+00:00"
+    "7365bfccc26e6a85": "2026-12-09T10:00:55.969227+00:00",
+    "e01748d2a4e4b6cf": "2026-12-09T11:00:55.142312+00:00",
+    "06920539815c0c4b": "2026-12-09T11:00:55.142312+00:00",
+    "df0d85eb66525048": "2026-12-09T11:00:55.142312+00:00",
+    "c1e5d245d7925b70": "2026-12-09T11:00:55.142312+00:00",
+    "09a04634c686f6dd": "2026-12-09T11:00:55.142312+00:00",
+    "6b63664be8d45673": "2026-12-09T11:00:55.142312+00:00",
+    "f50c3190382d1167": "2026-12-09T11:00:55.142312+00:00",
+    "b0868ccb1b481a49": "2026-12-09T11:00:55.142312+00:00",
+    "e1b74f5a3d04c4b6": "2026-12-09T11:00:55.142312+00:00",
+    "650932a920b2746e": "2026-12-09T11:00:55.142312+00:00",
+    "2c165abdb0e70469": "2026-12-09T11:00:55.142312+00:00",
+    "b55513c6ca1e4866": "2026-12-09T11:00:55.142312+00:00",
+    "ab1f3a4521eac322": "2026-12-09T11:00:55.142312+00:00",
+    "ebc921099cda522f": "2026-12-09T11:00:55.142312+00:00",
+    "4763a781a439164b": "2026-12-09T11:00:55.142312+00:00",
+    "bd6d916da05d95cc": "2026-12-09T11:00:55.142312+00:00",
+    "d4d004690ce677d8": "2026-12-09T11:00:55.142312+00:00",
+    "44a85171b88f479d": "2026-12-09T11:00:55.142312+00:00",
+    "1071772c2f3bffad": "2026-12-09T11:00:55.142312+00:00",
+    "2ecd4d24c48ee038": "2026-12-09T11:00:55.142312+00:00",
+    "cf83518a4e8fb6ed": "2026-12-09T11:00:55.142312+00:00",
+    "25e9145e609cec97": "2026-12-09T11:00:55.142312+00:00",
+    "6b38c85575d3e05b": "2026-12-09T11:00:55.142312+00:00",
+    "cd060bfdb58bed85": "2026-12-09T11:00:55.142312+00:00",
+    "98d275edc738ff35": "2026-12-09T11:00:55.142312+00:00",
+    "6e27ee54be2be9de": "2026-12-09T11:00:55.142312+00:00",
+    "cab57807c8379393": "2026-12-09T11:00:55.142312+00:00",
+    "e3308cc014413066": "2026-12-09T11:00:55.142312+00:00",
+    "490f37fc01f24e99": "2026-12-09T11:00:55.142312+00:00",
+    "67d302aa507959ac": "2026-12-09T11:00:55.142312+00:00",
+    "1f60ca92f3765ee5": "2026-12-09T11:00:55.142312+00:00",
+    "4ef7078860209375": "2026-12-09T11:00:55.142312+00:00",
+    "bfcb70f51dbca643": "2026-12-09T11:00:55.142312+00:00",
+    "9f1e3abb4a345bc5": "2026-12-09T11:00:55.142312+00:00",
+    "ecca5922064086eb": "2026-12-09T11:00:55.142312+00:00",
+    "444c0b8cc47c7c4c": "2026-12-09T11:00:55.142312+00:00",
+    "f5c2f20fa95ee4e9": "2026-12-09T11:00:55.142312+00:00",
+    "a4a460b370d0fa3f": "2026-12-09T11:00:55.142312+00:00",
+    "b9d116fc27dd072c": "2026-12-09T11:00:55.142312+00:00",
+    "396d3402e737d08a": "2026-12-09T11:00:55.142312+00:00",
+    "7d68e93211ac5f68": "2026-12-09T11:00:55.142312+00:00",
+    "171889cf01c371e8": "2026-12-09T11:00:55.142312+00:00",
+    "ad37bb66045cbbd8": "2026-12-09T11:00:55.142312+00:00",
+    "df6ebe13072f3d78": "2026-12-09T11:00:55.142312+00:00",
+    "a7706ed18a8699bd": "2026-12-09T11:00:55.142312+00:00",
+    "b96ca6f2143955c8": "2026-12-09T11:00:55.142312+00:00",
+    "b19e6735abcdbfbf": "2026-12-09T11:00:55.142312+00:00",
+    "6a76affbe48c0ba3": "2026-12-09T11:00:55.142312+00:00",
+    "43e8a22851daef16": "2026-12-09T11:00:55.142312+00:00",
+    "1ba43b44124955f5": "2026-12-09T11:00:55.142312+00:00",
+    "f85de6987df89715": "2026-12-09T11:00:55.142312+00:00",
+    "694bef03a5b27303": "2026-12-09T11:00:55.142312+00:00",
+    "a62bf160b3cd2232": "2026-12-09T11:00:55.142312+00:00",
+    "b03cf00e9ba779e4": "2026-12-09T11:00:55.142312+00:00",
+    "de9f7599ff3cb7b4": "2026-12-09T11:00:55.142312+00:00",
+    "1deec8718008b332": "2026-12-09T11:00:55.142312+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-11-25T10:31:33.962117+00:00",
-      "headline_az": "Prezidentdən ixracatçılar üçün yeni fərman",
-      "summary_az": "Prezident İlham Əliyev ixracda hesablaşmaların tənzimlənməsi ilə bağlı yeni qaydaları təsdiqləyib. Bu addım ölkənin ixrac potensialını artırmaq və xarici ticarət əməliyyatlarını daha şəffaf mexanizmlərlə idarə etməyi hədəfləyir.",
-      "topic_key": "azerbaijan-export-regulation-decree",
-      "sources": [
-        "Oxu.az"
-      ]
-    },
-    {
-      "published_at": "2026-11-25T10:45:27.949700+00:00",
-      "headline_az": "Kriptovalyuta bazarında şok: İnvestorlar milyardlarla dolları geri çəkirlər",
-      "summary_az": "ABŞ-də birjalarda ticarət olunan Bitcoin ETF-ləri tarixinin ən kütləvi kapital axını ilə üzləşib. Noyabr ayında investorlar bu fondlardan nəhəng məbləğdə — təxminən 4,94 milyard dollar vəsait çıxarıblar.",
-      "topic_key": "bitcoin-etf-outflows-november",
-      "sources": [
-        "AzerNews"
-      ]
-    },
     {
       "published_at": "2026-11-25T11:02:28.849011+00:00",
       "headline_az": "Netanyahu‑İran münaqişəsi: Yeni müharibə riski artıb?",
@@ -15586,9 +15577,62 @@
       "sources": [
         "Oxu.az"
       ]
+    },
+    {
+      "published_at": "2026-12-09T11:00:58.799767+00:00",
+      "headline_az": "İstintaq sənədləri üzə çıxdı: ABŞ arxivlərində Azərbaycana qarşı dezinformasiya izi",
+      "summary_az": "Elon Mask və Hökumət Səmərəliliyi Departamentinin ABŞ agentliklərinin arxivlərini açmasından sonra ictimailəşən daxili USAID sənədləri arasında Azərbaycana qarşı dezinformasiya kampaniyasını əks etdirən memorandum diqqət çəkib. 2022-ci ilə aid sənəd rəsmi Bakıya qarşı aparılan qarayaxma kampaniyasının pərdəarxası məqamlarını üzə çıxarır.",
+      "topic_key": "usaid-disinformation-files-azerbaijan",
+      "sources": [
+        "AzerNews"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Türkiyə, Azərbaycan və Gürcüstan daxili işlər nazirləri İstanbulda bir araya gəlir",
+      "summary_az": "Türkiyə, Azərbaycan və Gürcüstanın daxili işlər nazirləri sərhədkeçən cinayətlərlə mübarizə və təhlükəsizlik sahəsində əməkdaşlığı müzakirə etmək üçün İstanbulda görüşəcəklər. Müzakirələr zamanı regional təhlükəsizlik məsələləri də diqqət mərkəzində olacaq.",
+      "category": "Siyasət",
+      "region": "tr",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "turkey-azerbaijan-georgia-interior-ministers",
+      "source_indices": [
+        16
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/gundem/turkiye-azerbaycan-ve-gurcistan-icisleri-bakanlari-bir-araya-gelecek-965969.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-09T11:00:55.135306+00:00"
+    },
+    {
+      "headline_az": "AB məhkəməsindən Meta-ya sərt zərbə: Hədəfli reklam qadağası qüvvədə qaldı",
+      "summary_az": "Avropa İttifaqı Ümumi Məhkəməsi Meta şirkətinin Facebook və Instagram-da istifadəçilərin şəxsi məlumatlarının hədəfli reklam məqsədilə işlənməsinə qoyulan qadağalara qarşı qaldırdığı idப்பanı rədd edib. Qərar texnologiya nəhənglərinin məlumat siyasətinə ciddi təsir göstərəcək.",
+      "category": "Texnologiya",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "eu-court-meta-targeted-ads-ban",
+      "source_indices": [
+        24
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/dunya/ab-mahkemesi-metanin-hedefli-reklam-yasagina-itirazini-reddetti-965961.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-09T11:00:55.135306+00:00"
+    },
     {
       "headline_az": "ABŞ-ın müdafiə büdcəsindən İsraillə bağlı mübahisəli maddə çıxarıldı",
       "summary_az": "ABŞ Təmsilçilər Palatası 2027-ci il üçün Milli Müdafiə Səlahiyyəti Qanunu (NDAA) layihəsinin son variantından İsraillə hərbi əməkdaşlıq və kəşfiyyat mübadiləsini dərinləşdirməyi nəzərdə tutan bəndi ləğv edib. Bu qərar Vaşinqton və Təl-Əviv münasibətlərində diqqət çəkən son dəyişiklik kimi qiymətləndirilir.",
