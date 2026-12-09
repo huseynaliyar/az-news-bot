@@ -1,63 +1,5 @@
 {
   "seen_urls": {
-    "1dfeeccf542d2259": "2026-11-25T13:16:17.677265+00:00",
-    "ccc037b43ef5a574": "2026-11-25T13:16:17.677265+00:00",
-    "77b9805af657db28": "2026-11-25T13:16:17.677265+00:00",
-    "622e2f81d5af77c7": "2026-11-25T13:16:17.677265+00:00",
-    "b3996b5175ce4879": "2026-11-25T13:16:17.677265+00:00",
-    "b39f45cf32365485": "2026-11-25T13:16:17.677265+00:00",
-    "c6e7ae209dbc9c07": "2026-11-25T13:16:17.677265+00:00",
-    "814c4f56c3b49d4d": "2026-11-25T13:16:17.677265+00:00",
-    "3711639ae1a2db4e": "2026-11-25T13:16:17.677265+00:00",
-    "d72f1eff4e80e6c6": "2026-11-25T13:16:17.677265+00:00",
-    "82aa5c9b7f859398": "2026-11-25T13:16:17.677265+00:00",
-    "442a6812d7481d0e": "2026-11-25T13:16:17.677265+00:00",
-    "7f9d9ba33a9978f9": "2026-11-25T13:16:17.677265+00:00",
-    "9c35c0dff6e7f3c0": "2026-11-25T13:16:17.677265+00:00",
-    "26b9048269718efe": "2026-11-25T13:16:17.677265+00:00",
-    "1b41b978a3c6dd28": "2026-11-25T13:16:17.677265+00:00",
-    "c7f389948a2e6d93": "2026-11-25T13:16:17.677265+00:00",
-    "416e4d970d68598f": "2026-11-25T13:16:17.677265+00:00",
-    "35bb33e186f71499": "2026-11-25T13:16:17.677265+00:00",
-    "c9e1e29e56ef6ee9": "2026-11-25T13:16:17.677265+00:00",
-    "e13cabd9d8894940": "2026-11-25T13:16:17.677265+00:00",
-    "6907848fa616695d": "2026-11-25T13:16:17.677265+00:00",
-    "4aa11a46323c6957": "2026-11-25T13:16:17.677265+00:00",
-    "99e5c21ecb0a1f9a": "2026-11-25T13:16:17.677265+00:00",
-    "399ebf8f0fe91c05": "2026-11-25T13:16:17.677265+00:00",
-    "53dc70c863b64bcd": "2026-11-25T13:31:10.956909+00:00",
-    "4e1c26abd7697e5b": "2026-11-25T13:31:10.956909+00:00",
-    "9a6a27ba4b17b8bf": "2026-11-25T13:31:10.956909+00:00",
-    "1bec9d1dfc5fb323": "2026-11-25T13:31:10.956909+00:00",
-    "cf3a9f723014cd11": "2026-11-25T13:31:10.956909+00:00",
-    "018f76d77b17cd2f": "2026-11-25T13:31:10.956909+00:00",
-    "6c6ecd52191e173e": "2026-11-25T13:31:10.956909+00:00",
-    "c75f0cda1c66926e": "2026-11-25T13:31:10.956909+00:00",
-    "038a71c98a298c9d": "2026-11-25T13:31:10.956909+00:00",
-    "a3dd17678da2060a": "2026-11-25T13:31:10.956909+00:00",
-    "c6803c6760f84ef0": "2026-11-25T13:31:10.956909+00:00",
-    "3f3e557ae915d07e": "2026-11-25T13:31:10.956909+00:00",
-    "288e3fe72417cbcc": "2026-11-25T13:31:10.956909+00:00",
-    "7ccb252b1baa8feb": "2026-11-25T13:31:10.956909+00:00",
-    "93052b5f65b287ff": "2026-11-25T13:31:10.956909+00:00",
-    "5c8bd30947bbabe7": "2026-11-25T13:45:38.580890+00:00",
-    "0058687b6bcde15d": "2026-11-25T13:45:38.580890+00:00",
-    "af881de979a9dd29": "2026-11-25T13:45:38.580890+00:00",
-    "7c5a2db96b12fe0f": "2026-11-25T13:45:38.580890+00:00",
-    "46d657e1a6ea65b2": "2026-11-25T13:45:38.580890+00:00",
-    "2294193802e3afe3": "2026-11-25T13:45:38.580890+00:00",
-    "c2642a7f2f4b9930": "2026-11-25T13:45:38.580890+00:00",
-    "0b1140f068d4e5dd": "2026-11-25T13:45:38.580890+00:00",
-    "f21b72e648637d7b": "2026-11-25T13:45:38.580890+00:00",
-    "ba6db915894c3236": "2026-11-25T13:45:38.580890+00:00",
-    "436282f825d15b86": "2026-11-25T13:45:38.580890+00:00",
-    "28492233068aeef0": "2026-11-25T13:45:38.580890+00:00",
-    "7c4b6533f91048ab": "2026-11-25T13:45:38.580890+00:00",
-    "f38bfc0a86ea59b7": "2026-11-25T13:45:38.580890+00:00",
-    "712107c2f9b16939": "2026-11-25T13:45:38.580890+00:00",
-    "971febc124c425de": "2026-11-25T13:45:38.580890+00:00",
-    "e3ffff364ace2522": "2026-11-25T13:45:38.580890+00:00",
-    "ccf242c65e5aaa42": "2026-11-25T13:45:38.580890+00:00",
     "ef8bcb8101344213": "2026-11-25T14:02:20.335339+00:00",
     "9640ed703cc8ea86": "2026-11-25T14:02:20.335339+00:00",
     "4742d597647821b0": "2026-11-25T14:02:20.335339+00:00",
@@ -11488,36 +11430,69 @@
     "11f5f814288d150f": "2026-12-09T13:00:50.738422+00:00",
     "d72c6bfc66a5e0a2": "2026-12-09T13:00:50.738422+00:00",
     "8206db92fd6f6365": "2026-12-09T13:00:50.738422+00:00",
-    "6caac5140356a0a1": "2026-12-09T13:00:50.738422+00:00"
+    "6caac5140356a0a1": "2026-12-09T13:00:50.738422+00:00",
+    "f26b0bd2e40dea9f": "2026-12-09T14:01:25.168167+00:00",
+    "f4c5e4cb182cf5fc": "2026-12-09T14:01:25.168167+00:00",
+    "6e064e2154da35a9": "2026-12-09T14:01:25.168167+00:00",
+    "5e414c4e64e09c3a": "2026-12-09T14:01:25.168167+00:00",
+    "9f32b1bc346608d0": "2026-12-09T14:01:25.168167+00:00",
+    "63601144df7e6a2a": "2026-12-09T14:01:25.168167+00:00",
+    "5263d6a93d0ac626": "2026-12-09T14:01:25.168167+00:00",
+    "3805330ddf288533": "2026-12-09T14:01:25.168167+00:00",
+    "280e8afcd3555cbe": "2026-12-09T14:01:25.168167+00:00",
+    "fb61799d5aef86cc": "2026-12-09T14:01:25.168167+00:00",
+    "b8de7b24a1c8bb70": "2026-12-09T14:01:25.168167+00:00",
+    "d3488941731f376d": "2026-12-09T14:01:25.168167+00:00",
+    "2503a23051786e42": "2026-12-09T14:01:25.168167+00:00",
+    "2826683af26f6b99": "2026-12-09T14:01:25.168167+00:00",
+    "b49c62e99f09faf1": "2026-12-09T14:01:25.168167+00:00",
+    "8e87c30e5a4151bc": "2026-12-09T14:01:25.168167+00:00",
+    "67c9d34c6f3871aa": "2026-12-09T14:01:25.168167+00:00",
+    "ee1d9c1aa9925630": "2026-12-09T14:01:25.168167+00:00",
+    "ce6819a7967c8be0": "2026-12-09T14:01:25.168167+00:00",
+    "e2543111e59f40e0": "2026-12-09T14:01:25.168167+00:00",
+    "1bd7b1f33644ce67": "2026-12-09T14:01:25.168167+00:00",
+    "9280e15d1ca76945": "2026-12-09T14:01:25.168167+00:00",
+    "b7ca0a8ae0006c5a": "2026-12-09T14:01:25.168167+00:00",
+    "a36e14860d868860": "2026-12-09T14:01:25.168167+00:00",
+    "fbecef6bcfd6e050": "2026-12-09T14:01:25.168167+00:00",
+    "2328c041a7fe4ceb": "2026-12-09T14:01:25.168167+00:00",
+    "e49f0f5734bed97f": "2026-12-09T14:01:25.168167+00:00",
+    "9a91e8fc5e6349e6": "2026-12-09T14:01:25.168167+00:00",
+    "50cad9de4cd4c005": "2026-12-09T14:01:25.168167+00:00",
+    "3e9ed83c86dd6547": "2026-12-09T14:01:25.168167+00:00",
+    "b6bd4145f94408a5": "2026-12-09T14:01:25.168167+00:00",
+    "444ca43bcab105de": "2026-12-09T14:01:25.168167+00:00",
+    "3e3471adf20e51fd": "2026-12-09T14:01:25.168167+00:00",
+    "e6e3995463a7cd6f": "2026-12-09T14:01:25.168167+00:00",
+    "2d7e0177b48bccd6": "2026-12-09T14:01:25.168167+00:00",
+    "70255a7f01790e70": "2026-12-09T14:01:25.168167+00:00",
+    "69c16140299ef439": "2026-12-09T14:01:25.168167+00:00",
+    "8bbfb4704a78efaf": "2026-12-09T14:01:25.168167+00:00",
+    "46308d8185f8c836": "2026-12-09T14:01:25.168167+00:00",
+    "1733de2ca39ad045": "2026-12-09T14:01:25.168167+00:00",
+    "60c82f3c4387bc09": "2026-12-09T14:01:25.168167+00:00",
+    "e01ee499201da0f0": "2026-12-09T14:01:25.168167+00:00",
+    "953674d34a60d1ec": "2026-12-09T14:01:25.168167+00:00",
+    "ab5e861e53e4c5ad": "2026-12-09T14:01:25.168167+00:00",
+    "711899b4a8b0294e": "2026-12-09T14:01:25.168167+00:00",
+    "d63d539349fc8b07": "2026-12-09T14:01:25.168167+00:00",
+    "4d27aa6fffcb9f69": "2026-12-09T14:01:25.168167+00:00",
+    "e786f030fc7ee143": "2026-12-09T14:01:25.168167+00:00",
+    "4318f92c0c5dc0bb": "2026-12-09T14:01:25.168167+00:00",
+    "b2137078aedfe6e5": "2026-12-09T14:01:25.168167+00:00",
+    "a37d4e7d05f71380": "2026-12-09T14:01:25.168167+00:00",
+    "7648dbb932994d93": "2026-12-09T14:01:25.168167+00:00",
+    "6d5609911faa36eb": "2026-12-09T14:01:25.168167+00:00",
+    "f73695a055d3515f": "2026-12-09T14:01:25.168167+00:00",
+    "4e41f762a754c459": "2026-12-09T14:01:25.168167+00:00",
+    "54f50de4e9616761": "2026-12-09T14:01:25.168167+00:00",
+    "8d13176758190204": "2026-12-09T14:01:25.168167+00:00",
+    "e3852cf6f4b85137": "2026-12-09T14:01:25.168167+00:00",
+    "b809b64fc91fde79": "2026-12-09T14:01:25.168167+00:00",
+    "f0c445778488197f": "2026-12-09T14:01:25.168167+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-11-25T13:16:18.217208+00:00",
-      "headline_az": "ABŞ-dan yeni ticarət müharibəsi siqnalı: 14 ölkəyə əlavə gömrük rüsumları",
-      "summary_az": "ABŞ hökuməti Çin və Avropa İttifaqı da daxil olmaqla 14 ticarət tərəfdaşına qarşı yeni gömrük rüsumları tətbiq etməyi təklif edib. Vaşinqton bu addımı ticarət təcrübələrinin ədalətsiz olması ilə əsaslandırır.",
-      "topic_key": "us-new-trade-tariffs",
-      "sources": [
-        "CNBC World"
-      ]
-    },
-    {
-      "published_at": "2026-11-25T13:31:12.398084+00:00",
-      "headline_az": "Ukrayna müharibəsində yeni mərhələ: Fon der Lyayendən sülh şərtləri",
-      "summary_az": "Avropa Komissiyasının rəhbəri Ursula fon der Lyayen Rusiya ilə danışıqlar üçün qış barışığı və Qara dənizdə gəmiçilik təhlükəsizliyi kimi yeni ilkin şərtləri irəli sürüb. Bu addım münaqişənin gedişatına təsir edə biləcək mühüm diplomatik təşəbbüs kimi qiymətləndirilir.",
-      "topic_key": "ukraine-peace-talks-conditions",
-      "sources": [
-        "Oxu.az"
-      ]
-    },
-    {
-      "published_at": "2026-11-25T13:45:39.166878+00:00",
-      "headline_az": "ABŞ-da inflyasiya gözləntiləri aşıb: Faiz artımı qaçılmazdır",
-      "summary_az": "ABŞ-da oktyabr ayı üçün inflyasiya göstəricisi 3,8%-ə yüksələrək proqnozları üstələyib. Bu rəqəmlər Federal Ehtiyat Sisteminin (FED) növbəti iclasda faiz dərəcələrini artıracağı ehtimalını gücləndirir.",
-      "topic_key": "us-inflation-fed",
-      "sources": [
-        "CNBC World"
-      ]
-    },
     {
       "published_at": "2026-11-25T14:02:21.131392+00:00",
       "headline_az": "Prezident Ərdoğan Xəlifə Hafteri qəbul edib",
@@ -15484,9 +15459,41 @@
       "sources": [
         "AzerNews"
       ]
+    },
+    {
+      "published_at": "2026-12-09T14:01:26.151349+00:00",
+      "headline_az": "Prezident Ərdoğanın Suriyaya səfəri gündəmdə",
+      "summary_az": "AK Partiya sözçüsü Ömər Çelik prezident Rəcəb Tayyib Ərdoğanın Suriyaya səfər etmək arzusunda olduğunu və hazırda səfər təqvimi üzərində işlərin aparıldığını açıqlayıb. Bu addım regiondakı siyasi proseslərin yeni mərhələsi kimi qiymətləndirilir.",
+      "topic_key": "erdogan-syria-visit",
+      "sources": [
+        "TRT Haber",
+        "NTV Gündem"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Şimali Koreyadan növbəti raket sınağı",
+      "summary_az": "Şimali Koreya Yapon dənizi istiqamətində ballistik raket buraxıb. Raketin təxminən 800 kilometr məsafə qət etdiyi bildirilir, bu hadisə regionda gərginliyi yenidən artırıb.",
+      "category": "Dünya",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "north-korea-missile-launch",
+      "source_indices": [
+        13
+      ],
+      "sources": [
+        {
+          "name": "AzerNews",
+          "url": "https://www.azernews.az/region/268934.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "https://www.azernews.az/media/2026/12/09/images_5.jpg",
+      "queued_at": "2026-12-09T14:01:25.163980+00:00"
+    },
     {
       "headline_az": "Qırmızı bültenlə axtarılan beynəlxalq cinayətkar İstanbulda yaxalandı",
       "summary_az": "Türkiyə Daxili İşlər Nazirliyinin həyata keçirdiyi əməliyyat nəticəsində Cezayir tərəfindən qırmızı bültenlə beynəlxalq səviyyədə axtarılan İsmail Harek İstanbulda ələ keçirilib. O, mütəşəkkil cinayətkar qruplarla əlaqədə şübhəli bilinir.",
@@ -15601,28 +15608,6 @@
       "importance": 8,
       "image_url": "https://www.azernews.az/media/2026/12/09/airstrike_-_hava_zerbesi_2_-israel.webp",
       "queued_at": "2026-12-09T08:00:46.449493+00:00"
-    },
-    {
-      "headline_az": "Süni intellekt NASA məlumatlarında yeni göckismi aşkarladı",
-      "summary_az": "Anthropic şirkətinin süni intellekt modeli NASA-nın arxiv məlumatlarını təhlil edərək Güneş Sistemində yeni cüce gezegen namizədi kəşf edib. Bu texnoloji irəliləyiş kosmosun öyrənilməsində süni intellektin rolunu bir daha sübut edir.",
-      "category": "Elm",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "ai-nasa-new-celestial-body",
-      "source_indices": [
-        22
-      ],
-      "sources": [
-        {
-          "name": "NTV Dünya",
-          "url": "https://www.ntv.com.tr/dunya/nasa-verilerini-tarayan-yapay-zeka-gunes-sisteminde-yeni-bir-gok-cismi-tespit-etti-1754613"
-        }
-      ],
-      "importance": 8,
-      "image_url": "https://images.ntv.com.tr/images/2026-11-18T220920Z_1507179065_RC2MQOAZNVGH_RTRMADP_3_ANTHROPIC-IPO-522521.JPG",
-      "queued_at": "2026-12-09T06:00:51.205554+00:00"
     }
   ]
 }
