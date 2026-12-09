@@ -1,94 +1,5 @@
 {
   "seen_urls": {
-    "cbfde5503ed4ea00": "2026-11-25T12:01:23.379447+00:00",
-    "4e3f5cd660584667": "2026-11-25T12:01:23.379447+00:00",
-    "9d4e9e1edf10a345": "2026-11-25T12:01:23.379447+00:00",
-    "a9dd80d17c9a8493": "2026-11-25T12:01:23.379447+00:00",
-    "9cc1c6130c174ea0": "2026-11-25T12:01:23.379447+00:00",
-    "6629d3b540576627": "2026-11-25T12:01:23.379447+00:00",
-    "49a99761b35f6c02": "2026-11-25T12:01:23.379447+00:00",
-    "0321446c54d7ad2e": "2026-11-25T12:01:23.379447+00:00",
-    "07006ef5529538ff": "2026-11-25T12:01:23.379447+00:00",
-    "59a583f17b02644b": "2026-11-25T12:01:23.379447+00:00",
-    "2e4696408c48024e": "2026-11-25T12:01:23.379447+00:00",
-    "d98c84b629c57f32": "2026-11-25T12:01:23.379447+00:00",
-    "bb16bbdea8c2a73a": "2026-11-25T12:01:23.379447+00:00",
-    "f46a0c9ead03e5e1": "2026-11-25T12:01:23.379447+00:00",
-    "3e26fb8c3e4cd308": "2026-11-25T12:15:53.553359+00:00",
-    "f0e03821024ca8d8": "2026-11-25T12:15:53.553359+00:00",
-    "ce10aa0be5df9899": "2026-11-25T12:15:53.553359+00:00",
-    "2a70c524bb206d2f": "2026-11-25T12:15:53.553359+00:00",
-    "05ea7e242d7f38d9": "2026-11-25T12:15:53.553359+00:00",
-    "8e4c58a51bf75dc4": "2026-11-25T12:15:53.553359+00:00",
-    "988f2f64a9339f77": "2026-11-25T12:15:53.553359+00:00",
-    "f6bfd8505d17dc4e": "2026-11-25T12:15:53.553359+00:00",
-    "2d35e08d8b11a34a": "2026-11-25T12:15:53.553359+00:00",
-    "b129890ca9ee6c84": "2026-11-25T12:15:53.553359+00:00",
-    "4cbdde31090b4007": "2026-11-25T12:15:53.553359+00:00",
-    "1ddeb3e6f0ee4d94": "2026-11-25T12:15:53.553359+00:00",
-    "5107c3340d5201e8": "2026-11-25T12:15:53.553359+00:00",
-    "104f94e07563a701": "2026-11-25T12:15:53.553359+00:00",
-    "dad182ded2fc42c9": "2026-11-25T12:15:53.553359+00:00",
-    "93bf9a28fc9507d2": "2026-11-25T12:15:53.553359+00:00",
-    "c75480b87b131c06": "2026-11-25T12:15:53.553359+00:00",
-    "04ae99e77ba9abc9": "2026-11-25T12:15:53.553359+00:00",
-    "f77d70798e5b2fc6": "2026-11-25T12:30:45.356005+00:00",
-    "dd206943857503be": "2026-11-25T12:30:45.356005+00:00",
-    "261ad7d28c24e5f0": "2026-11-25T12:30:45.356005+00:00",
-    "2f919600214f298c": "2026-11-25T12:30:45.356005+00:00",
-    "3ba910119d7033a3": "2026-11-25T12:30:45.356005+00:00",
-    "acfd0acb8999c63b": "2026-11-25T12:30:45.356005+00:00",
-    "71af6b29e36ac43f": "2026-11-25T12:30:45.356005+00:00",
-    "3d2620526fba116c": "2026-11-25T12:30:45.356005+00:00",
-    "e6a14482f910bbe7": "2026-11-25T12:30:45.356005+00:00",
-    "ee3f9e89b9ae26cf": "2026-11-25T12:30:45.356005+00:00",
-    "8e3a438e342884ee": "2026-11-25T12:30:45.356005+00:00",
-    "3b7e49db1231f417": "2026-11-25T12:30:45.356005+00:00",
-    "09b20a9782b954a2": "2026-11-25T12:30:45.356005+00:00",
-    "8338ba89e76768bf": "2026-11-25T12:30:45.356005+00:00",
-    "e79ae58062f2183e": "2026-11-25T12:30:45.356005+00:00",
-    "0f57968244924ad3": "2026-11-25T12:46:22.143574+00:00",
-    "a9cb8ae9c7c4c132": "2026-11-25T12:46:22.143574+00:00",
-    "a1da976adcc08c1e": "2026-11-25T12:46:22.143574+00:00",
-    "f6f1e2fdd9672aab": "2026-11-25T12:46:22.143574+00:00",
-    "bab15c63515e7cf0": "2026-11-25T12:46:22.143574+00:00",
-    "58afccbfd63eb14b": "2026-11-25T12:46:22.143574+00:00",
-    "b49834a9dcb8b14f": "2026-11-25T12:46:22.143574+00:00",
-    "bf21cc83cddbcd1a": "2026-11-25T12:46:22.143574+00:00",
-    "ee4eca9602b5afbb": "2026-11-25T12:46:22.143574+00:00",
-    "eaceaadf27dab2d8": "2026-11-25T12:46:22.143574+00:00",
-    "1bd4c9481cfb41cc": "2026-11-25T12:46:22.143574+00:00",
-    "ae670505b903dab7": "2026-11-25T12:46:22.143574+00:00",
-    "ff2c276306dd62e0": "2026-11-25T12:46:22.143574+00:00",
-    "45236835f8f6d501": "2026-11-25T12:46:22.143574+00:00",
-    "ca025b2c5586b2fc": "2026-11-25T12:46:22.143574+00:00",
-    "92e388aa2a522ed2": "2026-11-25T12:46:22.143574+00:00",
-    "d0fdb52bd13a22e3": "2026-11-25T12:46:22.143574+00:00",
-    "cc744f3f396acb39": "2026-11-25T12:46:22.143574+00:00",
-    "67e6007ab024c7be": "2026-11-25T12:46:22.143574+00:00",
-    "f35bd9ecd2734e8a": "2026-11-25T12:46:22.143574+00:00",
-    "e6f254fc00fb3afe": "2026-11-25T12:46:22.143574+00:00",
-    "f18ce1da0195d763": "2026-11-25T13:00:43.390047+00:00",
-    "1ef551d1c9c24969": "2026-11-25T13:00:43.390047+00:00",
-    "46c62c5b79963be3": "2026-11-25T13:00:43.390047+00:00",
-    "e59402b305627107": "2026-11-25T13:00:43.390047+00:00",
-    "28109c0b48882622": "2026-11-25T13:00:43.390047+00:00",
-    "dac7c8cea5eddd65": "2026-11-25T13:00:43.390047+00:00",
-    "33793fa46be4f2bc": "2026-11-25T13:00:43.390047+00:00",
-    "2fe33d71a69f6c40": "2026-11-25T13:00:43.390047+00:00",
-    "b83aa61a9e5d73eb": "2026-11-25T13:00:43.390047+00:00",
-    "a4659f967d3e1d6e": "2026-11-25T13:00:43.390047+00:00",
-    "7a3d7a63aed72b34": "2026-11-25T13:00:43.390047+00:00",
-    "ee5dc09578cb12e1": "2026-11-25T13:00:43.390047+00:00",
-    "b5b50f72d02d9eb0": "2026-11-25T13:00:43.390047+00:00",
-    "bfa5cec7900c8197": "2026-11-25T13:00:43.390047+00:00",
-    "889ed83023807d75": "2026-11-25T13:00:43.390047+00:00",
-    "d579447506659472": "2026-11-25T13:00:43.390047+00:00",
-    "f05f35497dcfd446": "2026-11-25T13:00:43.390047+00:00",
-    "ec57c99a6a096767": "2026-11-25T13:00:43.390047+00:00",
-    "d7f8df890f989b59": "2026-11-25T13:00:43.390047+00:00",
-    "79a298acf9520c42": "2026-11-25T13:00:43.390047+00:00",
-    "59a2bf5577162d8b": "2026-11-25T13:00:43.390047+00:00",
     "1dfeeccf542d2259": "2026-11-25T13:16:17.677265+00:00",
     "ccc037b43ef5a574": "2026-11-25T13:16:17.677265+00:00",
     "77b9805af657db28": "2026-11-25T13:16:17.677265+00:00",
@@ -11510,56 +11421,76 @@
     "676322096ddf7f2e": "2026-12-09T12:00:52.198563+00:00",
     "807c16a5063dd338": "2026-12-09T12:00:52.198563+00:00",
     "34e8fe770ddf1438": "2026-12-09T12:00:52.198563+00:00",
-    "6a2a255a3aad2ec7": "2026-12-09T12:00:52.198563+00:00"
+    "6a2a255a3aad2ec7": "2026-12-09T12:00:52.198563+00:00",
+    "d404e13fe3e48663": "2026-12-09T13:00:50.738422+00:00",
+    "19627557b14aca22": "2026-12-09T13:00:50.738422+00:00",
+    "089017d6e960cc6b": "2026-12-09T13:00:50.738422+00:00",
+    "142a2b615c9a449f": "2026-12-09T13:00:50.738422+00:00",
+    "801126c2e25ac882": "2026-12-09T13:00:50.738422+00:00",
+    "443d35ca42a7c2fe": "2026-12-09T13:00:50.738422+00:00",
+    "df8bccb49243d2ea": "2026-12-09T13:00:50.738422+00:00",
+    "4e55f04cfa28f1b9": "2026-12-09T13:00:50.738422+00:00",
+    "b275fb03db9412ff": "2026-12-09T13:00:50.738422+00:00",
+    "768decfd9eebb8ef": "2026-12-09T13:00:50.738422+00:00",
+    "948d81a4f506fc62": "2026-12-09T13:00:50.738422+00:00",
+    "889ad606f39f29fc": "2026-12-09T13:00:50.738422+00:00",
+    "fdcff39d6d926df3": "2026-12-09T13:00:50.738422+00:00",
+    "0d02a42fc8245023": "2026-12-09T13:00:50.738422+00:00",
+    "e6a120438a0a5624": "2026-12-09T13:00:50.738422+00:00",
+    "b28306c9085a4fd6": "2026-12-09T13:00:50.738422+00:00",
+    "ff33d1c4c39f0785": "2026-12-09T13:00:50.738422+00:00",
+    "9a26e4f5577a5b48": "2026-12-09T13:00:50.738422+00:00",
+    "c5edfcf49f7b8a6c": "2026-12-09T13:00:50.738422+00:00",
+    "c4ec34383f001c61": "2026-12-09T13:00:50.738422+00:00",
+    "8b52d1131eff6313": "2026-12-09T13:00:50.738422+00:00",
+    "050b823333b15f5b": "2026-12-09T13:00:50.738422+00:00",
+    "739a8a1dd27f5110": "2026-12-09T13:00:50.738422+00:00",
+    "43e32172f5edeeb9": "2026-12-09T13:00:50.738422+00:00",
+    "5d0a44c2831265c2": "2026-12-09T13:00:50.738422+00:00",
+    "c909ef04bc5e1c4d": "2026-12-09T13:00:50.738422+00:00",
+    "802ada0a616fe22b": "2026-12-09T13:00:50.738422+00:00",
+    "42d8211569180e90": "2026-12-09T13:00:50.738422+00:00",
+    "b9d168ecb4d0245a": "2026-12-09T13:00:50.738422+00:00",
+    "d07096e285f3d847": "2026-12-09T13:00:50.738422+00:00",
+    "93b57a1560785d43": "2026-12-09T13:00:50.738422+00:00",
+    "421473e0040de2fb": "2026-12-09T13:00:50.738422+00:00",
+    "3ff728d6dcba2b1a": "2026-12-09T13:00:50.738422+00:00",
+    "7be1cfd0d4269e18": "2026-12-09T13:00:50.738422+00:00",
+    "663a134a504634c3": "2026-12-09T13:00:50.738422+00:00",
+    "8d304a269008d21f": "2026-12-09T13:00:50.738422+00:00",
+    "b3ea8d2fc8ebbb59": "2026-12-09T13:00:50.738422+00:00",
+    "2da0dd9f9a2458dc": "2026-12-09T13:00:50.738422+00:00",
+    "edab659ebcf24eb4": "2026-12-09T13:00:50.738422+00:00",
+    "9d8dc3e65e37f680": "2026-12-09T13:00:50.738422+00:00",
+    "04ea4fd90e7a9435": "2026-12-09T13:00:50.738422+00:00",
+    "3b55291ef95b969f": "2026-12-09T13:00:50.738422+00:00",
+    "e981eb364f938d09": "2026-12-09T13:00:50.738422+00:00",
+    "4f4ed8d4bfee0bde": "2026-12-09T13:00:50.738422+00:00",
+    "8c4cad13d381a7c6": "2026-12-09T13:00:50.738422+00:00",
+    "9552b370f9ffef18": "2026-12-09T13:00:50.738422+00:00",
+    "17bccc727c524209": "2026-12-09T13:00:50.738422+00:00",
+    "77681b9c608e3dc4": "2026-12-09T13:00:50.738422+00:00",
+    "817c5f59b1e20c52": "2026-12-09T13:00:50.738422+00:00",
+    "9cdc5f2c31815a9b": "2026-12-09T13:00:50.738422+00:00",
+    "6d1ae8d1fac50231": "2026-12-09T13:00:50.738422+00:00",
+    "c37a537cefe739b0": "2026-12-09T13:00:50.738422+00:00",
+    "32c7fe0534bc75d9": "2026-12-09T13:00:50.738422+00:00",
+    "0c578e4cd3595123": "2026-12-09T13:00:50.738422+00:00",
+    "47e563f5f3759e57": "2026-12-09T13:00:50.738422+00:00",
+    "6cf8257dbcdf93ea": "2026-12-09T13:00:50.738422+00:00",
+    "ba7328edf3c9f1f6": "2026-12-09T13:00:50.738422+00:00",
+    "bd42e3b2530517f1": "2026-12-09T13:00:50.738422+00:00",
+    "57b1ffaee0ea7f6f": "2026-12-09T13:00:50.738422+00:00",
+    "172d3902ded9d079": "2026-12-09T13:00:50.738422+00:00",
+    "65fde9003ec20f9a": "2026-12-09T13:00:50.738422+00:00",
+    "2cdd6a9bb82e9773": "2026-12-09T13:00:50.738422+00:00",
+    "75a486714a24ac9c": "2026-12-09T13:00:50.738422+00:00",
+    "11f5f814288d150f": "2026-12-09T13:00:50.738422+00:00",
+    "d72c6bfc66a5e0a2": "2026-12-09T13:00:50.738422+00:00",
+    "8206db92fd6f6365": "2026-12-09T13:00:50.738422+00:00",
+    "6caac5140356a0a1": "2026-12-09T13:00:50.738422+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-11-25T12:01:23.892807+00:00",
-      "headline_az": "Microsoft-da 'Qırmızı Kod': Outlook çöküşü nəhəngi hərəkətə keçirdi",
-      "summary_az": "Bu ay baş verən və milyonlarla istifadəçini təsir edən genişmiqyaslı Outlook və Exchange Online kəsintisi Microsoft-u daxili 'Qırmızı Kod' elan etməyə məcbur edib. Şirkət sistemin etibarlılığını bərpa etmək üçün fövqəladə tədbirlər görür.",
-      "topic_key": "microsoft-outlook-outage",
-      "sources": [
-        "The Verge"
-      ]
-    },
-    {
-      "published_at": "2026-11-25T12:15:55.165968+00:00",
-      "headline_az": "ABŞ-də siyasi zəlzələ: Demokratlar Konqresdə çoxluğu ələ keçirdi",
-      "summary_az": "ABŞ-də keçirilən ara seçkilərin nəticələrinə görə, Demokratlar Partiyası həm Senatda, həm də Nümayəndələr Palatasında çoxluğu təmin edib. Bu, son otuz ildə partiyanın əldə etdiyi ən yüksək təmsilçilik göstəricisi kimi qeydə alınıb.",
-      "topic_key": "us-congress-election-results",
-      "sources": [
-        "CNN Türk"
-      ]
-    },
-    {
-      "published_at": "2026-11-25T12:30:46.566134+00:00",
-      "headline_az": "Katalan lider Puigdemont sürgündən qayıdır",
-      "summary_az": "İspaniya Yüksek Məhkəməsinin af qərarını təsdiqləməsindən sonra, sürgündə olan katalan lider Karles Puçdemon dekabrın 12-də Barselonaya geri dönəcəyini açıqlayıb. Bu addım regionda siyasi gərginliyin yeni mərhələsinə işarə edir.",
-      "topic_key": "catalan-leader-return",
-      "sources": [
-        "NTV Dünya"
-      ]
-    },
-    {
-      "published_at": "2026-11-25T12:46:24.225198+00:00",
-      "headline_az": "Azərbaycanın isti çubuq ixracatı 83,2% artdı",
-      "summary_az": "AzerNews məlumatına görə, yanvar‑sentyabr 2026‑cı illərdə isti çubuq ixracatı 14,64 milyon dollar gəlir gətirib, keçən ilə nisbətən 83,2% artıb.",
-      "topic_key": "azerbaijan-steel-bar-exports",
-      "sources": [
-        "AzerNews"
-      ]
-    },
-    {
-      "published_at": "2026-11-25T13:00:46.176054+00:00",
-      "headline_az": "Türkiyədə '25 Noyabr' mesajı: Şiddətə sıfır tolerans",
-      "summary_az": "Türkiyə Prezidenti Rəcəb Tayyib Ərdoğan və Ailə və Sosial Xidmətlər naziri Mahinur Özdemir Göktaş, '25 Noyabr - Qadına Yönəlik Şiddətlə Beynəlxalq Mübarizə Günü' çərçivəsində şiddətin heç bir bəhanəsi olmadığını vurğulayıblar. Rəsmi şəxslər qadınlara qarşı zorakılığa qarşı mübarizədə 'sıfır tolerans' prinsipinin əsas götürüldüyünü bəyan ediblər.",
-      "topic_key": "turkey-violence-against-women-day",
-      "sources": [
-        "TRT Haber",
-        "NTV Gündem",
-        "CNN Türk"
-      ]
-    },
     {
       "published_at": "2026-11-25T13:16:18.217208+00:00",
       "headline_az": "ABŞ-dan yeni ticarət müharibəsi siqnalı: 14 ölkəyə əlavə gömrük rüsumları",
@@ -15544,9 +15475,45 @@
       "sources": [
         "AzerNews"
       ]
+    },
+    {
+      "published_at": "2026-12-09T13:00:51.546055+00:00",
+      "headline_az": "ABŞ-dan Nvidia texnologiyası ilə bağlı sərt addım: Çinli iş adamı ittiham olundu",
+      "summary_az": "ABŞ Ədliyyə Departamenti Nvidia texnologiyaları ilə təchiz olunmuş kompüter serverlərini qeyri-qanuni yolla Çinə ötürməyi təşkil edən çinli iş adamı Şuvēi Şaoya qarşı rəsmi ittiham irəli sürüb. Bu addım yüksək texnologiyaların ixracına nəzarətin gücləndirildiyini göstərir.",
+      "topic_key": "us-charges-chinese-businessman-nvidia",
+      "sources": [
+        "AzerNews"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Qırmızı bültenlə axtarılan beynəlxalq cinayətkar İstanbulda yaxalandı",
+      "summary_az": "Türkiyə Daxili İşlər Nazirliyinin həyata keçirdiyi əməliyyat nəticəsində Cezayir tərəfindən qırmızı bültenlə beynəlxalq səviyyədə axtarılan İsmail Harek İstanbulda ələ keçirilib. O, mütəşəkkil cinayətkar qruplarla əlaqədə şübhəli bilinir.",
+      "category": "Türkiyə",
+      "region": "tr",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "interpol-fugitive-caught-istanbul",
+      "source_indices": [
+        19,
+        24
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/gundem/kirmizi-bultenle-uluslararasi-seviyede-aranan-sahis-istanbulda-yakalandi-965980.html"
+        },
+        {
+          "name": "NTV Gündem",
+          "url": "https://www.ntv.com.tr/turkiye/cezayir-kirmizi-bultenle-ariyordu-istanbulda-yakalandi-1754710"
+        }
+      ],
+      "importance": 8,
+      "image_url": "https://images.ntv.com.tr/images/Ekrangörüntüsü2026-12-09151732-247197.png",
+      "queued_at": "2026-12-09T13:00:50.734927+00:00"
+    },
     {
       "headline_az": "Türkiyə, Azərbaycan və Gürcüstan daxili işlər nazirləri İstanbulda bir araya gəlir",
       "summary_az": "Türkiyə, Azərbaycan və Gürcüstanın daxili işlər nazirləri sərhədkeçən cinayətlərlə mübarizə və təhlükəsizlik sahəsində əməkdaşlığı müzakirə etmək üçün İstanbulda görüşəcəklər. Müzakirələr zamanı regional təhlükəsizlik məsələləri də diqqət mərkəzində olacaq.",
@@ -15656,50 +15623,6 @@
       "importance": 8,
       "image_url": "https://images.ntv.com.tr/images/2026-11-18T220920Z_1507179065_RC2MQOAZNVGH_RTRMADP_3_ANTHROPIC-IPO-522521.JPG",
       "queued_at": "2026-12-09T06:00:51.205554+00:00"
-    },
-    {
-      "headline_az": "NASA Güneş sisteminin sərhədində sirli təbəqə aşkarladı",
-      "summary_az": "NASA-nın IMAP kosmik sondası Günəş sistemi ilə uzaq kosmosun kəsişdiyi qaranlıq və qəribə ara bölgədə tamamilə yeni bir struktur kəşf edib. Bu kəşf alimlərə ulduzlararası mühitin dinamikasını anlamaqda kömək edəcək.",
-      "category": "Elm",
-      "region": "tr",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "nasa-imap-discovery",
-      "source_indices": [
-        6
-      ],
-      "sources": [
-        {
-          "name": "TRT Haber",
-          "url": "https://www.trthaber.com/haber/turkiye/nasa-sondasi-gunes-sisteminin-sinirinda-gizemli-bir-yapi-tespit-etti-965917.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-09T05:00:48.978252+00:00"
-    },
-    {
-      "headline_az": "Quşların uçuş tərzindən ilhamlanan inqilabi layihə: Sərnişin təyyarələri karvanla uçacaq",
-      "summary_az": "Mühəndislər miqrasiya edən quşların 'V' formasındakı uçuş üsulundan ilhamlanaraq gələcəyin aviasiyası üzərində işləyirlər. Yaxın on ildə uzun məsafəli uçuşlarda təyyarələrin bir-birini izləyərək yanacaq qənaəti etməsi planlaşdırılır.",
-      "category": "Texnologiya",
-      "region": "tr",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "v-shape-airplane-flights",
-      "source_indices": [
-        11
-      ],
-      "sources": [
-        {
-          "name": "TRT Haber",
-          "url": "https://www.trthaber.com/haber/dunya/yolcu-ucaklari-10-yil-icinde-filo-duzeninde-ucabilir-965912.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-09T05:00:48.978252+00:00"
     }
   ]
 }
