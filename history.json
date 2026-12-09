@@ -1,30 +1,5 @@
 {
   "seen_urls": {
-    "aabad878bd0623c6": "2026-11-25T18:15:27.525255+00:00",
-    "b99638e394d6fc39": "2026-11-25T18:15:27.525255+00:00",
-    "fd3eea6ab732b725": "2026-11-25T18:15:27.525255+00:00",
-    "4f570faddc68b16c": "2026-11-25T18:15:27.525255+00:00",
-    "53ad261081663269": "2026-11-25T18:30:52.001662+00:00",
-    "4bfa8f1aae474bae": "2026-11-25T18:30:52.001662+00:00",
-    "acfd99860e7e6992": "2026-11-25T18:30:52.001662+00:00",
-    "24acd91b330f6e42": "2026-11-25T18:30:52.001662+00:00",
-    "d8518ea7c22fb15a": "2026-11-25T18:30:52.001662+00:00",
-    "1d592843fd798440": "2026-11-25T18:30:52.001662+00:00",
-    "d85c33e0a371a282": "2026-11-25T18:30:52.001662+00:00",
-    "1717b9e2a8a927f7": "2026-11-25T18:30:52.001662+00:00",
-    "615017248500e542": "2026-11-25T18:30:52.001662+00:00",
-    "932cf7b8e8378a8a": "2026-11-25T18:30:52.001662+00:00",
-    "0e2b0a73dd86c538": "2026-11-25T18:30:52.001662+00:00",
-    "399d854de7000bd8": "2026-11-25T18:30:52.001662+00:00",
-    "66a59f8b1cb718e6": "2026-11-25T18:30:52.001662+00:00",
-    "858d4f4c204e4532": "2026-11-25T18:45:32.758238+00:00",
-    "c2ddd4a0133af802": "2026-11-25T18:45:32.758238+00:00",
-    "71cb43a61753952b": "2026-11-25T18:45:32.758238+00:00",
-    "3d6363cd5e166c0f": "2026-11-25T18:45:32.758238+00:00",
-    "420852c66e30099d": "2026-11-25T18:45:32.758238+00:00",
-    "2074711358b5d625": "2026-11-25T18:45:32.758238+00:00",
-    "d36761376bfe4ccb": "2026-11-25T18:45:32.758238+00:00",
-    "2b495c46f8002a83": "2026-11-25T18:45:32.758238+00:00",
     "72c88b33fb678e4f": "2026-11-25T19:01:12.377927+00:00",
     "e3e6cd468904f54c": "2026-11-25T19:01:12.377927+00:00",
     "6552f1a2a36fb398": "2026-11-25T19:01:12.377927+00:00",
@@ -11450,7 +11425,61 @@
     "8d67ed881bb959a2": "2026-12-09T18:00:57.024516+00:00",
     "a4afc2c4dfef9fb3": "2026-12-09T18:00:57.024516+00:00",
     "51ed96a1e9922b78": "2026-12-09T18:00:57.024516+00:00",
-    "a876a6bb960d6f70": "2026-12-09T18:00:57.024516+00:00"
+    "a876a6bb960d6f70": "2026-12-09T18:00:57.024516+00:00",
+    "81b4ecb1e623bc3d": "2026-12-09T19:01:05.454179+00:00",
+    "5f50fb6d93f99a7b": "2026-12-09T19:01:05.454179+00:00",
+    "1017e6f0607dfd40": "2026-12-09T19:01:05.454179+00:00",
+    "8867ee1d99fda189": "2026-12-09T19:01:05.454179+00:00",
+    "5c507fba02868db0": "2026-12-09T19:01:05.454179+00:00",
+    "d8dd702499d74c67": "2026-12-09T19:01:05.454179+00:00",
+    "1fd4adb33c6eae7b": "2026-12-09T19:01:05.454179+00:00",
+    "c3e6fb9228174d05": "2026-12-09T19:01:05.454179+00:00",
+    "f4d2bd1c2055d8a3": "2026-12-09T19:01:05.454179+00:00",
+    "16f3b7572ec570f7": "2026-12-09T19:01:05.454179+00:00",
+    "0a1928181793c607": "2026-12-09T19:01:05.454179+00:00",
+    "17189f3956411761": "2026-12-09T19:01:05.454179+00:00",
+    "ed19013cef9a2bce": "2026-12-09T19:01:05.454179+00:00",
+    "4d81ee07cf803564": "2026-12-09T19:01:05.454179+00:00",
+    "7376a187627bdb55": "2026-12-09T19:01:05.454179+00:00",
+    "bcf72ea533e00d43": "2026-12-09T19:01:05.454179+00:00",
+    "bc1a22e9f8db135b": "2026-12-09T19:01:05.454179+00:00",
+    "494be8005540e92f": "2026-12-09T19:01:05.454179+00:00",
+    "f81426e50ee93388": "2026-12-09T19:01:05.454179+00:00",
+    "b375e1cead7cb527": "2026-12-09T19:01:05.454179+00:00",
+    "103df4740d2b8d87": "2026-12-09T19:01:05.454179+00:00",
+    "2a27d5e9d5dcefcb": "2026-12-09T19:01:05.454179+00:00",
+    "8820c78fc78631d4": "2026-12-09T19:01:05.454179+00:00",
+    "88e44df6ce227d24": "2026-12-09T19:01:05.454179+00:00",
+    "0e0ea77c7d0751de": "2026-12-09T19:01:05.454179+00:00",
+    "b1e3fe24fc008abf": "2026-12-09T19:01:05.454179+00:00",
+    "2316b25dbdf78f91": "2026-12-09T19:01:05.454179+00:00",
+    "da56387cafc4a9a3": "2026-12-09T19:01:05.454179+00:00",
+    "666f4a8c35fa9c09": "2026-12-09T19:01:05.454179+00:00",
+    "0272902d1409f99e": "2026-12-09T19:01:05.454179+00:00",
+    "078417cce629cefb": "2026-12-09T19:01:05.454179+00:00",
+    "afece7cde32365a5": "2026-12-09T19:01:05.454179+00:00",
+    "40c643e1a2b66d33": "2026-12-09T19:01:05.454179+00:00",
+    "8d0c96fcf1028585": "2026-12-09T19:01:05.454179+00:00",
+    "64f36844cf5786c7": "2026-12-09T19:01:05.454179+00:00",
+    "e9a4e56a79e62e45": "2026-12-09T19:01:05.454179+00:00",
+    "499a98b191144a71": "2026-12-09T19:01:05.454179+00:00",
+    "60dd05287ab448ef": "2026-12-09T19:01:05.454179+00:00",
+    "335cca32f26aca00": "2026-12-09T19:01:05.454179+00:00",
+    "30f88ba2883c0dd4": "2026-12-09T19:01:05.454179+00:00",
+    "caab6ef16f0a10d6": "2026-12-09T19:01:05.454179+00:00",
+    "d20655e32f2d49c9": "2026-12-09T19:01:05.454179+00:00",
+    "cf0c2f41e72d9afb": "2026-12-09T19:01:05.454179+00:00",
+    "afc284f3574b64fa": "2026-12-09T19:01:05.454179+00:00",
+    "a1f3f8ba370912de": "2026-12-09T19:01:05.454179+00:00",
+    "0c4f60e8a6166def": "2026-12-09T19:01:05.454179+00:00",
+    "491c6f112b1b0b9f": "2026-12-09T19:01:05.454179+00:00",
+    "2ffb64ac52f78690": "2026-12-09T19:01:05.454179+00:00",
+    "85ce13b8ca00c43e": "2026-12-09T19:01:05.454179+00:00",
+    "d77db6ab8f28c53a": "2026-12-09T19:01:05.454179+00:00",
+    "f1d65bd4c8657885": "2026-12-09T19:01:05.454179+00:00",
+    "76d7249fced8ff23": "2026-12-09T19:01:05.454179+00:00",
+    "b5c3b0f9c52ce9a1": "2026-12-09T19:01:05.454179+00:00",
+    "f97ad51301e0a717": "2026-12-09T19:01:05.454179+00:00"
   },
   "published_stories": [
     {
@@ -15366,9 +15395,41 @@
       "sources": [
         "Google News TR"
       ]
+    },
+    {
+      "published_at": "2026-12-09T19:01:06.014661+00:00",
+      "headline_az": "Ukraynanın Taqanroq zərbəsi: 8 ölü, onlarla yaralı",
+      "summary_az": "Ukrayna Silahlı Qüvvələrinin Rusiyanın Taqanroq şəhərinə endirdiyi raket zərbəsi nəticəsində 8 nəfər həlak olub, 80-ə yaxın insan yaralanıb. Bölgədə gərginlik davam edir.",
+      "topic_key": "ukraine-taganrog-attack",
+      "sources": [
+        "Oxu.az",
+        "Google News AZ"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Meta-dan İrandan idarə olunan şəbəkəyə qarşı əməliyyat",
+      "summary_az": "Meta şirkəti Azərbaycan auditoriyasını hədəf alan və İrandan idarə olunan qeyri-mötəbər şəbəkəni ifşa edib. Şirkət sözügedən hesabların fəaliyyətini dayandırdığını açıqlayıb.",
+      "category": "Texnologiya",
+      "region": "az",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "meta-iran-network-az",
+      "source_indices": [
+        4
+      ],
+      "sources": [
+        {
+          "name": "Oxu.az",
+          "url": "https://oxu.az/siyaset/meta-irandan-idare-olunan-sebekeni-ifsa-etdi-azerbaycan-auditoriyasi-hedef-alinib"
+        }
+      ],
+      "importance": 8,
+      "image_url": "https://images.oxu.az/2026/12/09/DaZvA9xqnaIZl2HwR6pzMtWYhzwV2aDrtE9K6lIU:640.webp",
+      "queued_at": "2026-12-09T19:01:05.448981+00:00"
+    },
     {
       "headline_az": "Şimali Koreyadan növbəti raket sınağı",
       "summary_az": "Şimali Koreya Yapon dənizi istiqamətində ballistik raket buraxıb. Raketin təxminən 800 kilometr məsafə qət etdiyi bildirilir, bu hadisə regionda gərginliyi yenidən artırıb.",
@@ -15417,50 +15478,6 @@
       "importance": 8,
       "image_url": "https://images.ntv.com.tr/images/Ekrangörüntüsü2026-12-09151732-247197.png",
       "queued_at": "2026-12-09T13:00:50.734927+00:00"
-    },
-    {
-      "headline_az": "Türkiyə, Azərbaycan və Gürcüstan daxili işlər nazirləri İstanbulda bir araya gəlir",
-      "summary_az": "Türkiyə, Azərbaycan və Gürcüstanın daxili işlər nazirləri sərhədkeçən cinayətlərlə mübarizə və təhlükəsizlik sahəsində əməkdaşlığı müzakirə etmək üçün İstanbulda görüşəcəklər. Müzakirələr zamanı regional təhlükəsizlik məsələləri də diqqət mərkəzində olacaq.",
-      "category": "Siyasət",
-      "region": "tr",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "turkey-azerbaijan-georgia-interior-ministers",
-      "source_indices": [
-        16
-      ],
-      "sources": [
-        {
-          "name": "TRT Haber",
-          "url": "https://www.trthaber.com/haber/gundem/turkiye-azerbaycan-ve-gurcistan-icisleri-bakanlari-bir-araya-gelecek-965969.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-09T11:00:55.135306+00:00"
-    },
-    {
-      "headline_az": "AB məhkəməsindən Meta-ya sərt zərbə: Hədəfli reklam qadağası qüvvədə qaldı",
-      "summary_az": "Avropa İttifaqı Ümumi Məhkəməsi Meta şirkətinin Facebook və Instagram-da istifadəçilərin şəxsi məlumatlarının hədəfli reklam məqsədilə işlənməsinə qoyulan qadağalara qarşı qaldırdığı idப்பanı rədd edib. Qərar texnologiya nəhənglərinin məlumat siyasətinə ciddi təsir göstərəcək.",
-      "category": "Texnologiya",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "eu-court-meta-targeted-ads-ban",
-      "source_indices": [
-        24
-      ],
-      "sources": [
-        {
-          "name": "TRT Haber",
-          "url": "https://www.trthaber.com/haber/dunya/ab-mahkemesi-metanin-hedefli-reklam-yasagina-itirazini-reddetti-965961.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-09T11:00:55.135306+00:00"
     }
   ]
 }
