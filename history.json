@@ -1,36 +1,5 @@
 {
   "seen_urls": {
-    "04556e6f18bcbbb0": "2026-11-25T05:15:33.247484+00:00",
-    "dc14965d75437cc3": "2026-11-25T05:15:33.247484+00:00",
-    "7dff73a78c777cb6": "2026-11-25T05:15:33.247484+00:00",
-    "34b7b2bf7c022302": "2026-11-25T05:15:33.247484+00:00",
-    "5f5998efded14147": "2026-11-25T05:15:33.247484+00:00",
-    "a765a823cace67c1": "2026-11-25T05:15:33.247484+00:00",
-    "7aeaf0c5f6d80ac1": "2026-11-25T05:15:33.247484+00:00",
-    "e30e4065a6e11796": "2026-11-25T05:30:35.175784+00:00",
-    "e388b89d4a6608f6": "2026-11-25T05:30:35.175784+00:00",
-    "9d364b823380c054": "2026-11-25T05:30:35.175784+00:00",
-    "d2a0d4dc931de3b9": "2026-11-25T05:30:35.175784+00:00",
-    "c8f81519e711d688": "2026-11-25T05:30:35.175784+00:00",
-    "caeb5925e38022cf": "2026-11-25T05:30:35.175784+00:00",
-    "9e7c5c44b109d296": "2026-11-25T05:30:35.175784+00:00",
-    "70db7248431e3d9a": "2026-11-25T05:30:35.175784+00:00",
-    "8f9fb233bffe9afd": "2026-11-25T05:30:35.175784+00:00",
-    "a018244d4e9d9ae9": "2026-11-25T05:30:35.175784+00:00",
-    "84ddab65057c9a33": "2026-11-25T05:45:52.239899+00:00",
-    "893570b837f83cb0": "2026-11-25T05:45:52.239899+00:00",
-    "0cfb3bec87a91018": "2026-11-25T05:45:52.239899+00:00",
-    "20c3705a52fed00b": "2026-11-25T05:45:52.239899+00:00",
-    "966e03f2d4067d00": "2026-11-25T05:45:52.239899+00:00",
-    "1b7cb40c06a648e5": "2026-11-25T05:45:52.239899+00:00",
-    "e0b2212cdc385527": "2026-11-25T05:45:52.239899+00:00",
-    "f77273435c52b5fd": "2026-11-25T06:00:41.711861+00:00",
-    "343341fe950b1faa": "2026-11-25T06:00:41.711861+00:00",
-    "67fb071e3a380e25": "2026-11-25T06:00:41.711861+00:00",
-    "3738df3de037dba6": "2026-11-25T06:00:41.711861+00:00",
-    "3eeec369a2b5cd71": "2026-11-25T06:00:41.711861+00:00",
-    "9ce5c5d3c45f79d1": "2026-11-25T06:00:41.711861+00:00",
-    "90656d5a9f37d978": "2026-11-25T06:00:41.711861+00:00",
     "14551f722132886c": "2026-11-25T06:15:43.757139+00:00",
     "358de658eb750b4b": "2026-11-25T06:15:43.757139+00:00",
     "c54bbda99684d42f": "2026-11-25T06:15:43.757139+00:00",
@@ -11563,27 +11532,47 @@
     "64de3adae31dbddd": "2026-12-09T05:00:48.982448+00:00",
     "86108dc0508ab8de": "2026-12-09T05:00:48.982448+00:00",
     "b24332d2a0f97a44": "2026-12-09T05:00:48.982448+00:00",
-    "c471d8ebb72ddfcc": "2026-12-09T05:00:48.982448+00:00"
+    "c471d8ebb72ddfcc": "2026-12-09T05:00:48.982448+00:00",
+    "10c2d871b4387e5d": "2026-12-09T06:00:51.209261+00:00",
+    "769ca15ca7d88bcb": "2026-12-09T06:00:51.209261+00:00",
+    "ce60a11c48a85021": "2026-12-09T06:00:51.209261+00:00",
+    "ac6cd6232aba3737": "2026-12-09T06:00:51.209261+00:00",
+    "9965675d8e09baa6": "2026-12-09T06:00:51.209261+00:00",
+    "b33359ca2c67fc91": "2026-12-09T06:00:51.209261+00:00",
+    "cc512061df0f0261": "2026-12-09T06:00:51.209261+00:00",
+    "249c74712eb35798": "2026-12-09T06:00:51.209261+00:00",
+    "a2b7301c9755ec68": "2026-12-09T06:00:51.209261+00:00",
+    "64bdb028134a982d": "2026-12-09T06:00:51.209261+00:00",
+    "cf97f40f08e3e582": "2026-12-09T06:00:51.209261+00:00",
+    "97ec6e7c3bf8b4ce": "2026-12-09T06:00:51.209261+00:00",
+    "84bc43a0ff85d873": "2026-12-09T06:00:51.209261+00:00",
+    "e0e06e4796ff1daa": "2026-12-09T06:00:51.209261+00:00",
+    "ee96d31947fbc894": "2026-12-09T06:00:51.209261+00:00",
+    "e11ab401301010f7": "2026-12-09T06:00:51.209261+00:00",
+    "59a2efc20ab369cf": "2026-12-09T06:00:51.209261+00:00",
+    "e272abc6ab1bcf26": "2026-12-09T06:00:51.209261+00:00",
+    "fe0abd7a74561bce": "2026-12-09T06:00:51.209261+00:00",
+    "edcc5c361ae1164e": "2026-12-09T06:00:51.209261+00:00",
+    "bb46127d28379640": "2026-12-09T06:00:51.209261+00:00",
+    "4e62facd7adafc9c": "2026-12-09T06:00:51.209261+00:00",
+    "fe8bdc14a7e76eff": "2026-12-09T06:00:51.209261+00:00",
+    "8d16ea00cef259ff": "2026-12-09T06:00:51.209261+00:00",
+    "036b6d86dda66034": "2026-12-09T06:00:51.209261+00:00",
+    "b46e332b77f53c5e": "2026-12-09T06:00:51.209261+00:00",
+    "2c37c43eae0c6f75": "2026-12-09T06:00:51.209261+00:00",
+    "5f372fb85fda658f": "2026-12-09T06:00:51.209261+00:00",
+    "ba31bad624af3fd0": "2026-12-09T06:00:51.209261+00:00",
+    "71365b26adc03018": "2026-12-09T06:00:51.209261+00:00",
+    "23c8cf69e18be017": "2026-12-09T06:00:51.209261+00:00",
+    "0d7a2c3a922f747e": "2026-12-09T06:00:51.209261+00:00",
+    "75ed3b2409c95888": "2026-12-09T06:00:51.209261+00:00",
+    "44f869e5d83648f7": "2026-12-09T06:00:51.209261+00:00",
+    "93525d66a3389943": "2026-12-09T06:00:51.209261+00:00",
+    "51fe70ee46c83b49": "2026-12-09T06:00:51.209261+00:00",
+    "38da9c978a45022b": "2026-12-09T06:00:51.209261+00:00",
+    "d84505a1a5c0cac3": "2026-12-09T06:00:51.209261+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-11-25T05:15:33.767986+00:00",
-      "headline_az": "Böyük Britaniyadan şirkətlərə şok xəbərdarlıq: Rusiya təxribatları ola bilər",
-      "summary_az": "Britaniya Müdafiə Nazirliyi və xüsusi xidmət orqanları ölkə daxilindəki şirkətləri potensial Rusiya təxribat təhlükəsi ilə bağlı xəbərdar ediblər. Nadir hallarda edilən bu cür açıq xəbərdarlıq rəsmi Londonun təhlükəni olduqca ciddi qəbul etdiyini göstərir.",
-      "topic_key": "uk-warns-russian-sabotage",
-      "sources": [
-        "Al Jazeera"
-      ]
-    },
-    {
-      "published_at": "2026-11-25T05:45:53.282515+00:00",
-      "headline_az": "Trampın İrana qarşı hərbi planları üçün maliyyə təsdiqləndi",
-      "summary_az": "ABŞ Prezidenti Donald Tramp Vaşinqtonun Tehrana qarşı hərbi kampaniyasının 2027-ci ilin yanvar ayınadək maliyyələşdirilməsinin təmin olunduğunu açıqlayıb. Bu addım regionda gərginliyin yeni mərhələyə keçə biləcəyi ilə bağlı narahatlıqları artırır.",
-      "topic_key": "trump-iran-military-funding",
-      "sources": [
-        "Oxu.az"
-      ]
-    },
     {
       "published_at": "2026-11-25T06:30:34.043777+00:00",
       "headline_az": "ABŞ məhkəməsindən Huawei ilə bağlı şok qərar: Ticari sirr oğurluğu sübuta yetirildi",
@@ -15685,9 +15674,41 @@
         "NTV Gündem",
         "CNN Türk"
       ]
+    },
+    {
+      "published_at": "2026-12-09T06:00:51.822792+00:00",
+      "headline_az": "Ər-Riyadda göydələnə raket zərbəsi endirildi: 13 yaralı var",
+      "summary_az": "Səudiyyə Ərəbistanının paytaxtı Ər-Riyad şəhərindəki məşhur göydələnlərdən birinə hədəfli zərbə endirilib. Hücum nəticəsində 6-sı əcnəbi olmaqla ümumilikdə 13 nəfər xəsarət alıb, bölgədə gərginlik hökm sürür.",
+      "topic_key": "riyadh-skyscraper-attack",
+      "sources": [
+        "Oxu.az",
+        "Google News AZ"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Süni intellekt NASA məlumatlarında yeni göckismi aşkarladı",
+      "summary_az": "Anthropic şirkətinin süni intellekt modeli NASA-nın arxiv məlumatlarını təhlil edərək Güneş Sistemində yeni cüce gezegen namizədi kəşf edib. Bu texnoloji irəliləyiş kosmosun öyrənilməsində süni intellektin rolunu bir daha sübut edir.",
+      "category": "Elm",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "ai-nasa-new-celestial-body",
+      "source_indices": [
+        22
+      ],
+      "sources": [
+        {
+          "name": "NTV Dünya",
+          "url": "https://www.ntv.com.tr/dunya/nasa-verilerini-tarayan-yapay-zeka-gunes-sisteminde-yeni-bir-gok-cismi-tespit-etti-1754613"
+        }
+      ],
+      "importance": 8,
+      "image_url": "https://images.ntv.com.tr/images/2026-11-18T220920Z_1507179065_RC2MQOAZNVGH_RTRMADP_3_ANTHROPIC-IPO-522521.JPG",
+      "queued_at": "2026-12-09T06:00:51.205554+00:00"
+    },
     {
       "headline_az": "NASA Güneş sisteminin sərhədində sirli təbəqə aşkarladı",
       "summary_az": "NASA-nın IMAP kosmik sondası Günəş sistemi ilə uzaq kosmosun kəsişdiyi qaranlıq və qəribə ara bölgədə tamamilə yeni bir struktur kəşf edib. Bu kəşf alimlərə ulduzlararası mühitin dinamikasını anlamaqda kömək edəcək.",
