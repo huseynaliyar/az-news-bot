@@ -1,73 +1,5 @@
 {
   "seen_urls": {
-    "ef8bcb8101344213": "2026-11-25T14:02:20.335339+00:00",
-    "9640ed703cc8ea86": "2026-11-25T14:02:20.335339+00:00",
-    "4742d597647821b0": "2026-11-25T14:02:20.335339+00:00",
-    "601c01afe1ed0c61": "2026-11-25T14:02:20.335339+00:00",
-    "f5817e1fc5e2074a": "2026-11-25T14:02:20.335339+00:00",
-    "0f12b434d4f1fea9": "2026-11-25T14:02:20.335339+00:00",
-    "bcb24d46f40b0816": "2026-11-25T14:02:20.335339+00:00",
-    "7de5b3a19ed9c9b6": "2026-11-25T14:02:20.335339+00:00",
-    "c60c24b052bcb744": "2026-11-25T14:02:20.335339+00:00",
-    "d7336c78253d9448": "2026-11-25T14:02:20.335339+00:00",
-    "18144fd36f55ba42": "2026-11-25T14:02:20.335339+00:00",
-    "b4dd4f4f2bfff4f0": "2026-11-25T14:02:20.335339+00:00",
-    "fc3699d37bd70878": "2026-11-25T14:02:20.335339+00:00",
-    "ad2bdb2135ad5aea": "2026-11-25T14:02:20.335339+00:00",
-    "7ba072c71add5136": "2026-11-25T14:02:20.335339+00:00",
-    "7199e85b929667c2": "2026-11-25T14:02:20.335339+00:00",
-    "d43fe773116f1d23": "2026-11-25T14:15:39.352600+00:00",
-    "4073b3a7524f382e": "2026-11-25T14:15:39.352600+00:00",
-    "93783611481aafd1": "2026-11-25T14:15:39.352600+00:00",
-    "9e08156dd4c0fb71": "2026-11-25T14:15:39.352600+00:00",
-    "78c68f95faf0c991": "2026-11-25T14:15:39.352600+00:00",
-    "96d31e27232e842b": "2026-11-25T14:15:39.352600+00:00",
-    "4b55466e52f2855d": "2026-11-25T14:15:39.352600+00:00",
-    "e75c280f6cc13be0": "2026-11-25T14:15:39.352600+00:00",
-    "357296b119f35e3f": "2026-11-25T14:15:39.352600+00:00",
-    "a321513c42e10892": "2026-11-25T14:15:39.352600+00:00",
-    "91514c36a8ab68c2": "2026-11-25T14:15:39.352600+00:00",
-    "e80da58902a28176": "2026-11-25T14:15:39.352600+00:00",
-    "d0278ed414a2ef9e": "2026-11-25T14:15:39.352600+00:00",
-    "e4883c415a6f48c3": "2026-11-25T14:15:39.352600+00:00",
-    "3057c1692fc87eb1": "2026-11-25T14:15:39.352600+00:00",
-    "b831dbeefa036a18": "2026-11-25T14:15:39.352600+00:00",
-    "c8809d5a9ae497de": "2026-11-25T14:15:39.352600+00:00",
-    "f11059efe9ac16ea": "2026-11-25T14:30:46.572560+00:00",
-    "552a418ff6ed7e52": "2026-11-25T14:30:46.572560+00:00",
-    "b16808b7718a90e5": "2026-11-25T14:30:46.572560+00:00",
-    "c84c471a7390a073": "2026-11-25T14:30:46.572560+00:00",
-    "c06a83ebf5b9d963": "2026-11-25T14:30:46.572560+00:00",
-    "bc7c95fb766501e3": "2026-11-25T14:30:46.572560+00:00",
-    "6893bbc25c9e751f": "2026-11-25T14:30:46.572560+00:00",
-    "01f3afcb68c0378d": "2026-11-25T14:30:46.572560+00:00",
-    "1947ae5a4594635f": "2026-11-25T14:30:46.572560+00:00",
-    "aea26769556a17a8": "2026-11-25T14:30:46.572560+00:00",
-    "2b1c637a711c4e09": "2026-11-25T14:30:46.572560+00:00",
-    "e67c7dc8bf88fb72": "2026-11-25T14:30:46.572560+00:00",
-    "f5472a5f5cbc2106": "2026-11-25T14:30:46.572560+00:00",
-    "e55d1030c5f55b5b": "2026-11-25T14:30:46.572560+00:00",
-    "c8635aee65e883f0": "2026-11-25T14:30:46.572560+00:00",
-    "8bdc0c17e1b62d70": "2026-11-25T14:30:46.572560+00:00",
-    "9fd3a8b4b02c3382": "2026-11-25T14:30:46.572560+00:00",
-    "244a0b7904382952": "2026-11-25T14:30:46.572560+00:00",
-    "2ab70d7805c6020b": "2026-11-25T14:30:46.572560+00:00",
-    "a75798bf731140be": "2026-11-25T14:30:46.572560+00:00",
-    "8309588c20e1138e": "2026-11-25T14:30:46.572560+00:00",
-    "7b2d15d809eb88d6": "2026-11-25T14:45:44.289681+00:00",
-    "9d9d41c072490fd4": "2026-11-25T14:45:44.289681+00:00",
-    "2c97608afba23136": "2026-11-25T14:45:44.289681+00:00",
-    "58138f1961036794": "2026-11-25T14:45:44.289681+00:00",
-    "174ff6a88eff9249": "2026-11-25T14:45:44.289681+00:00",
-    "ef53ec3eee2e0ca4": "2026-11-25T14:45:44.289681+00:00",
-    "6256e60a9b72a782": "2026-11-25T14:45:44.289681+00:00",
-    "2bfca88b54e9d12a": "2026-11-25T14:45:44.289681+00:00",
-    "04cdb210869cde0d": "2026-11-25T14:45:44.289681+00:00",
-    "ac9cd3c3d7697290": "2026-11-25T14:45:44.289681+00:00",
-    "c88839da0292cf79": "2026-11-25T14:45:44.289681+00:00",
-    "43c80331afabf477": "2026-11-25T14:45:44.289681+00:00",
-    "e3d246ba5a361069": "2026-11-25T14:45:44.289681+00:00",
-    "6778f100f03254e2": "2026-11-25T14:45:44.289681+00:00",
     "a042dc0983ecc332": "2026-11-25T15:01:48.776711+00:00",
     "41ee9c124ac9170a": "2026-11-25T15:01:48.776711+00:00",
     "6c11bdf0cd173ea2": "2026-11-25T15:01:48.776711+00:00",
@@ -11490,45 +11422,57 @@
     "8d13176758190204": "2026-12-09T14:01:25.168167+00:00",
     "e3852cf6f4b85137": "2026-12-09T14:01:25.168167+00:00",
     "b809b64fc91fde79": "2026-12-09T14:01:25.168167+00:00",
-    "f0c445778488197f": "2026-12-09T14:01:25.168167+00:00"
+    "f0c445778488197f": "2026-12-09T14:01:25.168167+00:00",
+    "d2467c711c2d8326": "2026-12-09T15:00:53.597819+00:00",
+    "ef4015ae0d122b3b": "2026-12-09T15:00:53.597819+00:00",
+    "2cb463a9bb396581": "2026-12-09T15:00:53.597819+00:00",
+    "be1d581cb3304b76": "2026-12-09T15:00:53.597819+00:00",
+    "49d79b8aec0697ef": "2026-12-09T15:00:53.597819+00:00",
+    "fdb714991217a7c0": "2026-12-09T15:00:53.597819+00:00",
+    "bdf579301afc7026": "2026-12-09T15:00:53.597819+00:00",
+    "402a57ccf5fa2626": "2026-12-09T15:00:53.597819+00:00",
+    "57345962d9cb1e72": "2026-12-09T15:00:53.597819+00:00",
+    "8378d8cef0d91262": "2026-12-09T15:00:53.597819+00:00",
+    "ef1ed32b074ed488": "2026-12-09T15:00:53.597819+00:00",
+    "f895f78cdee2d1c5": "2026-12-09T15:00:53.597819+00:00",
+    "9a505cc4169eacbd": "2026-12-09T15:00:53.597819+00:00",
+    "f6a706b32c564dd5": "2026-12-09T15:00:53.597819+00:00",
+    "b457be47bbfa8d1a": "2026-12-09T15:00:53.597819+00:00",
+    "26b3ff0593dc1174": "2026-12-09T15:00:53.597819+00:00",
+    "6dd6243198c01ad5": "2026-12-09T15:00:53.597819+00:00",
+    "bff7730521bb55cb": "2026-12-09T15:00:53.597819+00:00",
+    "13d8c8eb3091e94a": "2026-12-09T15:00:53.597819+00:00",
+    "87795cece96fbeea": "2026-12-09T15:00:53.597819+00:00",
+    "800e6b6650a6fbe9": "2026-12-09T15:00:53.597819+00:00",
+    "dfdfaea1cb9c31fa": "2026-12-09T15:00:53.597819+00:00",
+    "780bea745beeaeca": "2026-12-09T15:00:53.597819+00:00",
+    "a5533dfa84d899f7": "2026-12-09T15:00:53.597819+00:00",
+    "1a38f26e1acfce31": "2026-12-09T15:00:53.597819+00:00",
+    "97d6c8c2cd9969d8": "2026-12-09T15:00:53.597819+00:00",
+    "1a4185e8f0b52010": "2026-12-09T15:00:53.597819+00:00",
+    "e8853f15207eb1be": "2026-12-09T15:00:53.597819+00:00",
+    "ea79995812c30b9c": "2026-12-09T15:00:53.597819+00:00",
+    "13772e5dd55e36d9": "2026-12-09T15:00:53.597819+00:00",
+    "2261d402d85bf864": "2026-12-09T15:00:53.597819+00:00",
+    "f9e09f50a23d32d3": "2026-12-09T15:00:53.597819+00:00",
+    "f2fad465331ff208": "2026-12-09T15:00:53.597819+00:00",
+    "a8e50a597abc7a4a": "2026-12-09T15:00:53.597819+00:00",
+    "37fcaaf961edffaa": "2026-12-09T15:00:53.597819+00:00",
+    "d7c8a1fc8a57e436": "2026-12-09T15:00:53.597819+00:00",
+    "7be6aaade28808d9": "2026-12-09T15:00:53.597819+00:00",
+    "4ed8e1a5957877ba": "2026-12-09T15:00:53.597819+00:00",
+    "1844813c08663c18": "2026-12-09T15:00:53.597819+00:00",
+    "bd8317166ba1c98b": "2026-12-09T15:00:53.597819+00:00",
+    "af21e54e1a65437e": "2026-12-09T15:00:53.597819+00:00",
+    "bebdd84b1ca09ade": "2026-12-09T15:00:53.597819+00:00",
+    "4016d3819469a581": "2026-12-09T15:00:53.597819+00:00",
+    "0b75f7e27d6c3b96": "2026-12-09T15:00:53.597819+00:00",
+    "759f7d14a7f730d4": "2026-12-09T15:00:53.597819+00:00",
+    "2c2bb1467be73117": "2026-12-09T15:00:53.597819+00:00",
+    "0da107127a033e44": "2026-12-09T15:00:53.597819+00:00",
+    "0bb8618dc29a382d": "2026-12-09T15:00:53.597819+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-11-25T14:02:21.131392+00:00",
-      "headline_az": "Prezident Ərdoğan Xəlifə Hafteri qəbul edib",
-      "summary_az": "Türkiyə Prezidenti Rəcəb Tayyib Ərdoğan paytaxt Ankarada Liviya Milli Ordusunun komandanı Xəlifə Hafter və nümayəndə heyəti ilə görüşüb. Görüşün detalları barədə rəsmi məlumat verilməsə də, regional təhlükəsizlik məsələlərinin müzakirə edildiyi bildirilir.",
-      "topic_key": "erdogan-hafter-meeting",
-      "sources": [
-        "TRT Haber"
-      ]
-    },
-    {
-      "published_at": "2026-11-25T14:15:40.661438+00:00",
-      "headline_az": "İTU və Vodafone-dan kibertəhlükəsizlik sahəsində strateji addım",
-      "summary_az": "İstanbul Texniki Universiteti və Vodafone Business-in birgə əməkdaşlığı ilə yeni Kibertəhlükəsizlik Akademiyası təsis olunub. Layihə Türkiyədə bu sahədə peşəkar kadr potensialının artırılmasına və mütəxəssis hazırlığına mühüm töhfə verəcək.",
-      "topic_key": "itu-vodafone-cyber-security-academy",
-      "sources": [
-        "CNN Türk"
-      ]
-    },
-    {
-      "published_at": "2026-11-25T14:30:47.266657+00:00",
-      "headline_az": "Çində siyasi zəlzələ: Siyasi Büro üzvü istintaq altına alındı",
-      "summary_az": "Çinin yüksək səviyyəli rəsmilərindən biri, Siyasi Büronun üzvü və Şanxay Partiya Katibi Çen Sining haqqında rəsmi istintaq başladılıb. Bu gözlənilməz addım ölkə rəhbərliyində yeni kadr dəyişiklikləri və siyasi gərginlik kimi qiymətləndirilir.",
-      "topic_key": "china-politburo-investigation-chen-jining",
-      "sources": [
-        "Google News World"
-      ]
-    },
-    {
-      "published_at": "2026-11-25T14:45:45.679064+00:00",
-      "headline_az": "Xalq artisti Elmira Şabanova vəfat etdi",
-      "summary_az": "Azərbaycan mədəniyyətinə ağır itki üz verib. Tanınmış teatr və kino aktrisası, Xalq artisti Elmira Şabanova dünyasını dəyişib.",
-      "topic_key": "elmira-shabanova-passing",
-      "sources": [
-        "Oxu.az"
-      ]
-    },
     {
       "published_at": "2026-11-25T15:01:49.548638+00:00",
       "headline_az": "Ukraynada rus hərbi təyyarələri hava limanına hücum etdi",
@@ -15469,9 +15413,71 @@
         "TRT Haber",
         "NTV Gündem"
       ]
+    },
+    {
+      "published_at": "2026-12-09T15:00:54.104967+00:00",
+      "headline_az": "Ermənistanda iki referendum gözlənilir: Aİ və ya Avrasiya İttifaqı?",
+      "summary_az": "Ermənistan hökuməti 2027-ci ildə ölkənin gələcək xarici siyasət vektorunu müəyyən edəcək iki mühüm referendum keçirməyi planlaşdırır. Səsvermə nəticəsində Ermənistanın Avropa İttifaqı və ya Avrasiya İqtisadi İttifaqı ilə inteqrasiya yolu seçiləcək.",
+      "topic_key": "armenia-referendum-2027",
+      "sources": [
+        "Google News AZ"
+      ]
+    },
+    {
+      "published_at": "2026-12-09T15:00:54.898598+00:00",
+      "headline_az": "Hürmüz boğazında gərginlik: Neft tankeri partladı",
+      "summary_az": "İran Ordusu Hürmüz boğazının şərqində bir neft tankerinin dəniz minasına çırpılaraq alovlandığını açıqlayıb. Hadisə bölgədəki dəniz təhlükəsizliyi ilə bağlı narahatlıqları artırıb.",
+      "topic_key": "hormuz-tanker-explosion",
+      "sources": [
+        "TRT Haber"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Azərbaycanlı müəllim dünyanın ən yaxşı 50 pedaqoqu sırasında",
+      "summary_az": "Astara şəhər 1 nömrəli tam orta məktəbin ingilis dili müəllimi Babək Rzazadə 1 milyon dollarlıq \"Global Teacher Prize 2027\" mükafatının finalçıları arasına düşüb. O, bu nüfuzlu siyahıya daxil olan ilk azərbaycanlı müəllimlərdən biridir.",
+      "category": "Azərbaycan",
+      "region": "az",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "azerbaijani-teacher-global-prize",
+      "source_indices": [
+        0
+      ],
+      "sources": [
+        {
+          "name": "Oxu.az",
+          "url": "https://oxu.az/cemiyyet/azerbaycanli-muellim-dunyanin-en-yaxsi-50-pedaqoqu-sirasinda-yer-alib"
+        }
+      ],
+      "importance": 8,
+      "image_url": "https://images.oxu.az/2026/12/09/58eDqUEVEk2QIeAbgbGzxs8qt4Pyk9GLcBC6wfwt:640.webp",
+      "queued_at": "2026-12-09T15:00:53.586365+00:00"
+    },
+    {
+      "headline_az": "Baykar-ın yeni pilotsuz uçuş aparatı: K2 GÖZÜKARA",
+      "summary_az": "Baykar şirkətinin hazırladığı K2 GÖZÜKARA PUA-sı çətin şəraitlərdə və hazırlıqsız yollardan otonom qalxış edərək hədəfləri yüksək dəqiqliklə məhv edib. Yeni texnologiya hərbi əməliyyat meydanında çevikliyi ilə diqqət çəkir.",
+      "category": "Texnologiya",
+      "region": "tr",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "baykar-k2-gozukara",
+      "source_indices": [
+        17
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/savunma/k2-gozukara-250-metrede-teker-kesip-hedefleri-tam-isabetle-vurdu-965989.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-09T15:00:53.586365+00:00"
+    },
     {
       "headline_az": "Şimali Koreyadan növbəti raket sınağı",
       "summary_az": "Şimali Koreya Yapon dənizi istiqamətində ballistik raket buraxıb. Raketin təxminən 800 kilometr məsafə qət etdiyi bildirilir, bu hadisə regionda gərginliyi yenidən artırıb.",
