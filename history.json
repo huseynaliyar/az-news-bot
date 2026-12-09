@@ -1,46 +1,5 @@
 {
   "seen_urls": {
-    "a042dc0983ecc332": "2026-11-25T15:01:48.776711+00:00",
-    "41ee9c124ac9170a": "2026-11-25T15:01:48.776711+00:00",
-    "6c11bdf0cd173ea2": "2026-11-25T15:01:48.776711+00:00",
-    "d9d5cd963931e525": "2026-11-25T15:01:48.776711+00:00",
-    "739f6f12b083b1f2": "2026-11-25T15:01:48.776711+00:00",
-    "5d6d58571fb0b25a": "2026-11-25T15:01:48.776711+00:00",
-    "0c4f60e8a6166def": "2026-11-25T15:01:48.776711+00:00",
-    "775208aee1929f1a": "2026-11-25T15:15:30.969482+00:00",
-    "de1e9eb0f41f1277": "2026-11-25T15:15:30.969482+00:00",
-    "d05ad21456564a02": "2026-11-25T15:15:30.969482+00:00",
-    "2721f9ae3a48a883": "2026-11-25T15:15:30.969482+00:00",
-    "bebc3a2fb3066dbd": "2026-11-25T15:15:30.969482+00:00",
-    "005ff475b08dd82b": "2026-11-25T15:15:30.969482+00:00",
-    "c142a4c8b94fad6d": "2026-11-25T15:15:30.969482+00:00",
-    "b73cc80ec7deb99c": "2026-11-25T15:15:30.969482+00:00",
-    "e1808c773b8a955a": "2026-11-25T15:15:30.969482+00:00",
-    "d1b7db29c9a5af37": "2026-11-25T15:15:30.969482+00:00",
-    "a0123631561eca5d": "2026-11-25T15:31:01.837332+00:00",
-    "ce344512041cbb1b": "2026-11-25T15:31:01.837332+00:00",
-    "515a2887c8be35e3": "2026-11-25T15:31:01.837332+00:00",
-    "b6ebdd76516931ec": "2026-11-25T15:31:01.837332+00:00",
-    "ea3f72531bf36d92": "2026-11-25T15:31:01.837332+00:00",
-    "7bc7ddb5c6cc9a23": "2026-11-25T15:31:01.837332+00:00",
-    "a5ab0d33d97dc5d9": "2026-11-25T15:31:01.837332+00:00",
-    "0f12c5951e154d68": "2026-11-25T15:31:01.837332+00:00",
-    "40ef490b782c2fcb": "2026-11-25T15:31:01.837332+00:00",
-    "921b63e3cd68e728": "2026-11-25T15:31:01.837332+00:00",
-    "d581cd6b55d44f14": "2026-11-25T15:31:01.837332+00:00",
-    "899ec698267f1edb": "2026-11-25T15:46:00.780855+00:00",
-    "37c78a662ff46746": "2026-11-25T15:46:00.780855+00:00",
-    "322fa32f5935f443": "2026-11-25T15:46:00.780855+00:00",
-    "4b2718ec0b10ca51": "2026-11-25T15:46:00.780855+00:00",
-    "eb71da70939e8ddf": "2026-11-25T15:46:00.780855+00:00",
-    "a09287b6bebadf2c": "2026-11-25T15:46:00.780855+00:00",
-    "b52828349307a5fa": "2026-11-25T15:46:00.780855+00:00",
-    "904225194ba67abc": "2026-11-25T15:46:00.780855+00:00",
-    "753f3acd7d0a8338": "2026-11-25T15:46:00.780855+00:00",
-    "127abd261d9846fa": "2026-11-25T15:46:00.780855+00:00",
-    "a27d9177c53567fe": "2026-11-25T15:46:00.780855+00:00",
-    "45ebf9edf28d2708": "2026-11-25T15:46:00.780855+00:00",
-    "4011c688157b159c": "2026-11-25T15:46:00.780855+00:00",
     "a24b428fd689beb6": "2026-11-25T16:15:57.057425+00:00",
     "4a2059ab8580e7a7": "2026-11-25T16:15:57.057425+00:00",
     "27fa54af0c815cdf": "2026-11-25T16:15:57.057425+00:00",
@@ -11470,45 +11429,50 @@
     "759f7d14a7f730d4": "2026-12-09T15:00:53.597819+00:00",
     "2c2bb1467be73117": "2026-12-09T15:00:53.597819+00:00",
     "0da107127a033e44": "2026-12-09T15:00:53.597819+00:00",
-    "0bb8618dc29a382d": "2026-12-09T15:00:53.597819+00:00"
+    "0bb8618dc29a382d": "2026-12-09T15:00:53.597819+00:00",
+    "a00b92b714c696d2": "2026-12-09T16:00:59.565169+00:00",
+    "73be63fe02cccdda": "2026-12-09T16:00:59.565169+00:00",
+    "c604a1859d402ad7": "2026-12-09T16:00:59.565169+00:00",
+    "c0f0a454073cc204": "2026-12-09T16:00:59.565169+00:00",
+    "82b94ad1d6cf32ca": "2026-12-09T16:00:59.565169+00:00",
+    "3e1d1879ed16ea79": "2026-12-09T16:00:59.565169+00:00",
+    "1bde4ade65f02ca4": "2026-12-09T16:00:59.565169+00:00",
+    "afea0b92be3133da": "2026-12-09T16:00:59.565169+00:00",
+    "80b1b71388fca867": "2026-12-09T16:00:59.565169+00:00",
+    "5905ff6434b7ba25": "2026-12-09T16:00:59.565169+00:00",
+    "8d91712d7e9f1c6b": "2026-12-09T16:00:59.565169+00:00",
+    "75e3ed74b6c4db88": "2026-12-09T16:00:59.565169+00:00",
+    "fbfa5adc4474f79f": "2026-12-09T16:00:59.565169+00:00",
+    "39c1959cc4e16b83": "2026-12-09T16:00:59.565169+00:00",
+    "cda226e5a5b9ea0d": "2026-12-09T16:00:59.565169+00:00",
+    "60931079aa470826": "2026-12-09T16:00:59.565169+00:00",
+    "0d0e90b12a07b012": "2026-12-09T16:00:59.565169+00:00",
+    "dde7f8c52c2b50d7": "2026-12-09T16:00:59.565169+00:00",
+    "88f33c3be8d93004": "2026-12-09T16:00:59.565169+00:00",
+    "54439c881194992f": "2026-12-09T16:00:59.565169+00:00",
+    "1ea430a504b02bb3": "2026-12-09T16:00:59.565169+00:00",
+    "d8d5bb10535542fe": "2026-12-09T16:00:59.565169+00:00",
+    "d4d86edacb360db2": "2026-12-09T16:00:59.565169+00:00",
+    "65896e5cac3a46d5": "2026-12-09T16:00:59.565169+00:00",
+    "cc853348132ef0f1": "2026-12-09T16:00:59.565169+00:00",
+    "956a130c3bbfbe3b": "2026-12-09T16:00:59.565169+00:00",
+    "e83dea14541ccacd": "2026-12-09T16:00:59.565169+00:00",
+    "e161c5c2565b6088": "2026-12-09T16:00:59.565169+00:00",
+    "42c418bb568d7155": "2026-12-09T16:00:59.565169+00:00",
+    "77e74c3341c6b1eb": "2026-12-09T16:00:59.565169+00:00",
+    "fd92c5cbc19cd985": "2026-12-09T16:00:59.565169+00:00",
+    "27effc56dbe5387d": "2026-12-09T16:00:59.565169+00:00",
+    "69015f34ab990681": "2026-12-09T16:00:59.565169+00:00",
+    "372a2816380c3423": "2026-12-09T16:00:59.565169+00:00",
+    "4c12f39bd0c321eb": "2026-12-09T16:00:59.565169+00:00",
+    "cd028b2e39869387": "2026-12-09T16:00:59.565169+00:00",
+    "d7372f0aa68a146c": "2026-12-09T16:00:59.565169+00:00",
+    "dbc68b0d03fd1534": "2026-12-09T16:00:59.565169+00:00",
+    "6d848ba73092a7ab": "2026-12-09T16:00:59.565169+00:00",
+    "016dc3e92efd01b9": "2026-12-09T16:00:59.565169+00:00",
+    "6dc73a7cd1d06c87": "2026-12-09T16:00:59.565169+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-11-25T15:01:49.548638+00:00",
-      "headline_az": "Ukraynada rus hərbi təyyarələri hava limanına hücum etdi",
-      "summary_az": "BBC-nin məlumatına görə, Ukraynada yerləşən Savasleyka hava limanına beş rus hərbi təyyarəsi vuruldu. Bu hücum rusun hipersonik raket və sürüşən bombaları atmaq üçün istifadə etdiyi bazaya yönəlib.",
-      "topic_key": "rus-jet-hucum-ukrayna",
-      "sources": [
-        "BBC World"
-      ]
-    },
-    {
-      "published_at": "2026-11-25T15:15:31.468965+00:00",
-      "headline_az": "Todoist istifadəçilərinə kibertəhlükə xəbərdarlığı: Məlumatlar oğurlanıb",
-      "summary_az": "Populyar tapşırıq idarəetmə tətbiqi Todoist istehsal sistemlərinə icazəsiz müdaxilə edildiyini təsdiqləyib. Hücum nəticəsində müştərilərin 6 faizinin e-poçt ünvanları, şifrə heşləri və qeydiyyat tarixləri ələ keçirilib.",
-      "topic_key": "todoist-data-breach-security",
-      "sources": [
-        "TechCrunch"
-      ]
-    },
-    {
-      "published_at": "2026-11-25T15:31:03.315585+00:00",
-      "headline_az": "Azərbaycanda pensiyalar artır: 1 milyondan çox vətəndaşı əhatə edəcək",
-      "summary_az": "2027-ci ildə Azərbaycanda 1,1 milyon insanın pensiyasında artım gözlənilir. Rəsmi məlumatlara görə, bu addım sosial rifahın yaxşılaşdırılması istiqamətində atılan növbəti mühüm addımdır.",
-      "topic_key": "azerbaijan-pension-increase-2027",
-      "sources": [
-        "Oxu.az"
-      ]
-    },
-    {
-      "published_at": "2026-11-25T15:46:02.310768+00:00",
-      "headline_az": "BioNTech qurucularından yeni nəhəng layihə: 'Arife'",
-      "summary_az": "Uğur Şahin və Özlem Türeci cütlüyü 'Arife' adlı yeni şirkət qurur. Onlar bu yeni təşəbbüs üçün 1 milyard dollar investisiya toplamaq məqsədilə danışıqlara başlayıblar.",
-      "topic_key": "biontech-founders-new-company-arife",
-      "sources": [
-        "NTV Dünya"
-      ]
-    },
     {
       "published_at": "2026-11-25T16:31:45.011887+00:00",
       "headline_az": "Dünya 2°C qlobal istilik həddini keçdi",
@@ -15431,31 +15395,18 @@
       "sources": [
         "TRT Haber"
       ]
+    },
+    {
+      "published_at": "2026-12-09T16:01:00.045627+00:00",
+      "headline_az": "Azərbaycanlı müəllim dünyanın ən yaxşı 50 pedaqoqu sırasında",
+      "summary_az": "Astara şəhər 1 nömrəli tam orta məktəbin ingilis dili müəllimi Babək Rzazadə 1 milyon dollarlıq \"Global Teacher Prize 2027\" mükafatının finalçıları arasına düşüb. O, bu nüfuzlu siyahıya daxil olan ilk azərbaycanlı müəllimlərdən biridir.",
+      "topic_key": "azerbaijani-teacher-global-prize",
+      "sources": [
+        "Oxu.az"
+      ]
     }
   ],
   "pending_queue": [
-    {
-      "headline_az": "Azərbaycanlı müəllim dünyanın ən yaxşı 50 pedaqoqu sırasında",
-      "summary_az": "Astara şəhər 1 nömrəli tam orta məktəbin ingilis dili müəllimi Babək Rzazadə 1 milyon dollarlıq \"Global Teacher Prize 2027\" mükafatının finalçıları arasına düşüb. O, bu nüfuzlu siyahıya daxil olan ilk azərbaycanlı müəllimlərdən biridir.",
-      "category": "Azərbaycan",
-      "region": "az",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "azerbaijani-teacher-global-prize",
-      "source_indices": [
-        0
-      ],
-      "sources": [
-        {
-          "name": "Oxu.az",
-          "url": "https://oxu.az/cemiyyet/azerbaycanli-muellim-dunyanin-en-yaxsi-50-pedaqoqu-sirasinda-yer-alib"
-        }
-      ],
-      "importance": 8,
-      "image_url": "https://images.oxu.az/2026/12/09/58eDqUEVEk2QIeAbgbGzxs8qt4Pyk9GLcBC6wfwt:640.webp",
-      "queued_at": "2026-12-09T15:00:53.586365+00:00"
-    },
     {
       "headline_az": "Baykar-ın yeni pilotsuz uçuş aparatı: K2 GÖZÜKARA",
       "summary_az": "Baykar şirkətinin hazırladığı K2 GÖZÜKARA PUA-sı çətin şəraitlərdə və hazırlıqsız yollardan otonom qalxış edərək hədəfləri yüksək dəqiqliklə məhv edib. Yeni texnologiya hərbi əməliyyat meydanında çevikliyi ilə diqqət çəkir.",
@@ -15592,28 +15543,6 @@
       "importance": 8,
       "image_url": "",
       "queued_at": "2026-12-09T09:00:39.085997+00:00"
-    },
-    {
-      "headline_az": "Əfqanıstan qüvvələri Pakistandakı kəşfiyyat mərkəzini hədəfə aldı",
-      "summary_az": "Əfqanıstan silahlı qüvvələri Pakistanın Bəlucistan əyalətinin Nuşki rayonunda yerləşən kəşfiyyat agentliyinə (ISI) məxsus obyektə hava zərbələri endirib. Regionda gərginliyi artıran bu hadisə sərhəd bölgəsində təhlükəsizlik vəziyyətini daha da kəskinləşdirib.",
-      "category": "Dünya",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "afghanistan-airstrikes-pakistan",
-      "source_indices": [
-        10
-      ],
-      "sources": [
-        {
-          "name": "AzerNews",
-          "url": "https://www.azernews.az/region/268921.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "https://www.azernews.az/media/2026/12/09/airstrike_-_hava_zerbesi_2_-israel.webp",
-      "queued_at": "2026-12-09T08:00:46.449493+00:00"
     }
   ]
 }
