@@ -1,88 +1,5 @@
 {
   "seen_urls": {
-    "cd42571ea1b2f712": "2026-11-26T11:00:56.225986+00:00",
-    "bd933b42c5c2e7a1": "2026-11-26T11:00:56.225986+00:00",
-    "c78d8ef30d9c3ef8": "2026-11-26T11:00:56.225986+00:00",
-    "cf8c3cf41827feeb": "2026-11-26T11:00:56.225986+00:00",
-    "0db2b47719438061": "2026-11-26T11:00:56.225986+00:00",
-    "e7534d71ee49e4d9": "2026-11-26T11:00:56.225986+00:00",
-    "af273a316137958b": "2026-11-26T11:00:56.225986+00:00",
-    "b964cf059aac51e0": "2026-11-26T11:00:56.225986+00:00",
-    "bf43804ff38f15ff": "2026-11-26T11:00:56.225986+00:00",
-    "722dedfef448a549": "2026-11-26T11:00:56.225986+00:00",
-    "6de88bc1e4be7ba4": "2026-11-26T11:00:56.225986+00:00",
-    "66aed17f7e79b774": "2026-11-26T11:00:56.225986+00:00",
-    "c6bde1403de88e4e": "2026-11-26T11:00:56.225986+00:00",
-    "30a90e3db994c3d7": "2026-11-26T11:00:56.225986+00:00",
-    "c966bbec85f0f738": "2026-11-26T11:00:56.225986+00:00",
-    "dd248cfa5dd6f290": "2026-11-26T11:00:56.225986+00:00",
-    "c71666b77965bf81": "2026-11-26T11:15:36.778486+00:00",
-    "1b279f7a95a7d4e4": "2026-11-26T11:15:36.778486+00:00",
-    "0e19ee0368f1524e": "2026-11-26T11:15:36.778486+00:00",
-    "b85b515f52df884e": "2026-11-26T11:15:36.778486+00:00",
-    "e61f07000f5b310c": "2026-11-26T11:15:36.778486+00:00",
-    "a9d65527d53d3e4f": "2026-11-26T11:15:36.778486+00:00",
-    "4a9fd14e07259955": "2026-11-26T11:15:36.778486+00:00",
-    "e386c44a3662da87": "2026-11-26T11:15:36.778486+00:00",
-    "8738842810b14740": "2026-11-26T11:15:36.778486+00:00",
-    "5ba6815ba1db7283": "2026-11-26T11:15:36.778486+00:00",
-    "a7802211fad2bb60": "2026-11-26T11:15:36.778486+00:00",
-    "4dff23392d8bab5c": "2026-11-26T11:15:36.778486+00:00",
-    "421dac813ca44297": "2026-11-26T11:15:36.778486+00:00",
-    "5a3995c6dce16293": "2026-11-26T11:15:36.778486+00:00",
-    "e9bb8cd94cac57c5": "2026-11-26T11:15:36.778486+00:00",
-    "1d0546b4e2da5a1d": "2026-11-26T11:30:58.137492+00:00",
-    "2e11d9acbb84a57a": "2026-11-26T11:30:58.137492+00:00",
-    "9c972190355c400d": "2026-11-26T11:30:58.137492+00:00",
-    "cd99ea3b777f899e": "2026-11-26T11:30:58.137492+00:00",
-    "82d271e77cccdd9e": "2026-11-26T11:30:58.137492+00:00",
-    "c5c34710f3cfcd18": "2026-11-26T11:30:58.137492+00:00",
-    "5573a68df9fe8538": "2026-11-26T11:30:58.137492+00:00",
-    "e9271be2ac3bea5b": "2026-11-26T11:30:58.137492+00:00",
-    "b3322c3f44bbdb11": "2026-11-26T11:30:58.137492+00:00",
-    "e4c5c96c043e0d41": "2026-11-26T11:30:58.137492+00:00",
-    "77942b6bc3f56747": "2026-11-26T11:30:58.137492+00:00",
-    "d89db6eae14e7628": "2026-11-26T11:30:58.137492+00:00",
-    "18dbb90a271e92f9": "2026-11-26T11:45:36.540423+00:00",
-    "19975baf183e85fa": "2026-11-26T11:45:36.540423+00:00",
-    "3c45c0965f9c8516": "2026-11-26T11:45:36.540423+00:00",
-    "bb33f2aa7abaa33f": "2026-11-26T11:45:36.540423+00:00",
-    "966b956101bd3387": "2026-11-26T11:45:36.540423+00:00",
-    "2cb82f585e2ee7db": "2026-11-26T11:45:36.540423+00:00",
-    "aae2a16eb0a16751": "2026-11-26T11:45:36.540423+00:00",
-    "5e5a3314713fd397": "2026-11-26T11:45:36.540423+00:00",
-    "063bb798bba464ab": "2026-11-26T11:45:36.540423+00:00",
-    "b79fc3f17432370b": "2026-11-26T11:45:36.540423+00:00",
-    "5d385dccc9089bfd": "2026-11-26T11:45:36.540423+00:00",
-    "a08d98d7c74509af": "2026-11-26T11:45:36.540423+00:00",
-    "a0d3f5b76d7f4fc7": "2026-11-26T11:45:36.540423+00:00",
-    "76e2235bcef8de1b": "2026-11-26T11:45:36.540423+00:00",
-    "f4ca65a8b80ab69c": "2026-11-26T11:45:36.540423+00:00",
-    "3774591d4c1a4162": "2026-11-26T11:45:36.540423+00:00",
-    "32bf3d88280dfe55": "2026-11-26T11:45:36.540423+00:00",
-    "1a3cda27f5916386": "2026-11-26T11:45:36.540423+00:00",
-    "30c1d7d0e5f15967": "2026-11-26T11:45:36.540423+00:00",
-    "38ca9838de96ca28": "2026-11-26T11:45:36.540423+00:00",
-    "de5e9c3b2060c2ce": "2026-11-26T12:00:50.922242+00:00",
-    "e1d050e163879544": "2026-11-26T12:00:50.922242+00:00",
-    "8ac74d86ae4882c9": "2026-11-26T12:00:50.922242+00:00",
-    "94dd8e8c7e66cc14": "2026-11-26T12:00:50.922242+00:00",
-    "1001d67f25ff7e5a": "2026-11-26T12:00:50.922242+00:00",
-    "69d78d256d552dcb": "2026-11-26T12:00:50.922242+00:00",
-    "562ab45bdfc29e4c": "2026-11-26T12:00:50.922242+00:00",
-    "0e3d98532107fb5b": "2026-11-26T12:00:50.922242+00:00",
-    "e81d6bd3540ba9db": "2026-11-26T12:00:50.922242+00:00",
-    "f66d95286822c901": "2026-11-26T12:00:50.922242+00:00",
-    "7299aed673808c43": "2026-11-26T12:00:50.922242+00:00",
-    "48a8b28cddeada03": "2026-11-26T12:00:50.922242+00:00",
-    "0509acd3205b5be1": "2026-11-26T12:00:50.922242+00:00",
-    "fab8bf7240868f2e": "2026-11-26T12:00:50.922242+00:00",
-    "4de1f46595d08695": "2026-11-26T12:00:50.922242+00:00",
-    "211fe8930edc6a53": "2026-11-26T12:00:50.922242+00:00",
-    "9e32e6e60d876a9c": "2026-11-26T12:00:50.922242+00:00",
-    "85b64342f71d194b": "2026-11-26T12:00:50.922242+00:00",
-    "b83a2d6b1751b066": "2026-11-26T12:00:50.922242+00:00",
-    "05cadaa4a6a3f7fe": "2026-11-26T12:00:50.922242+00:00",
     "0f70f1a8acf74c13": "2026-11-26T12:15:36.636411+00:00",
     "416e94f7340d77e0": "2026-11-26T12:15:36.636411+00:00",
     "7d940058d57d7d02": "2026-11-26T12:15:36.636411+00:00",
@@ -11389,54 +11306,62 @@
     "1b14b4ac5ba0f536": "2026-12-10T11:00:53.427909+00:00",
     "7b3d6e5e754e6c65": "2026-12-10T11:00:53.427909+00:00",
     "6044e446733c8e0d": "2026-12-10T11:00:53.427909+00:00",
-    "a2a0b5cd810cbf9b": "2026-12-10T11:00:53.427909+00:00"
+    "a2a0b5cd810cbf9b": "2026-12-10T11:00:53.427909+00:00",
+    "aee183ad6de2b36a": "2026-12-10T12:00:53.345036+00:00",
+    "6f8db350b4359829": "2026-12-10T12:00:53.345036+00:00",
+    "1086ca44046de66a": "2026-12-10T12:00:53.345036+00:00",
+    "9e9331afae6e3c63": "2026-12-10T12:00:53.345036+00:00",
+    "7dbd79a0fed6b940": "2026-12-10T12:00:53.345036+00:00",
+    "94450c605ba3a1a5": "2026-12-10T12:00:53.345036+00:00",
+    "3999c06e330f724f": "2026-12-10T12:00:53.345036+00:00",
+    "5fab2351150c6e10": "2026-12-10T12:00:53.345036+00:00",
+    "6bcaf771677e4c1a": "2026-12-10T12:00:53.345036+00:00",
+    "d527a18016b90d34": "2026-12-10T12:00:53.345036+00:00",
+    "b24f7b439fd24abe": "2026-12-10T12:00:53.345036+00:00",
+    "0820da5b82a9b757": "2026-12-10T12:00:53.345036+00:00",
+    "066eb03afc484e08": "2026-12-10T12:00:53.345036+00:00",
+    "6565a009dc807320": "2026-12-10T12:00:53.345036+00:00",
+    "8d8516a4c38297ce": "2026-12-10T12:00:53.345036+00:00",
+    "0ae4a8d2e19aaef8": "2026-12-10T12:00:53.345036+00:00",
+    "fa84ad680682010b": "2026-12-10T12:00:53.345036+00:00",
+    "2afda945b6a59b86": "2026-12-10T12:00:53.345036+00:00",
+    "d8c482529c234052": "2026-12-10T12:00:53.345036+00:00",
+    "d850c32f183bc13a": "2026-12-10T12:00:53.345036+00:00",
+    "f1fdf37d11dad0a3": "2026-12-10T12:00:53.345036+00:00",
+    "5f984ef86e276473": "2026-12-10T12:00:53.345036+00:00",
+    "e7e985a361d1b397": "2026-12-10T12:00:53.345036+00:00",
+    "5321baffec3edd52": "2026-12-10T12:00:53.345036+00:00",
+    "332a01776d2c178c": "2026-12-10T12:00:53.345036+00:00",
+    "6233cbb79ac6ea34": "2026-12-10T12:00:53.345036+00:00",
+    "4c95853ce8877db5": "2026-12-10T12:00:53.345036+00:00",
+    "4af0020ec5d85dc2": "2026-12-10T12:00:53.345036+00:00",
+    "0310486fbe9456db": "2026-12-10T12:00:53.345036+00:00",
+    "fb7c9daf0234ebf7": "2026-12-10T12:00:53.345036+00:00",
+    "217db29c4596ab01": "2026-12-10T12:00:53.345036+00:00",
+    "4faf415746af8318": "2026-12-10T12:00:53.345036+00:00",
+    "619cb00b8d6434b7": "2026-12-10T12:00:53.345036+00:00",
+    "76c30b73162e917d": "2026-12-10T12:00:53.345036+00:00",
+    "8f90ae7a8933ac17": "2026-12-10T12:00:53.345036+00:00",
+    "6001eaa332f21903": "2026-12-10T12:00:53.345036+00:00",
+    "950d520383ad4a86": "2026-12-10T12:00:53.345036+00:00",
+    "b995c36a500aae25": "2026-12-10T12:00:53.345036+00:00",
+    "018934fe10bb2003": "2026-12-10T12:00:53.345036+00:00",
+    "e4579d18771bc31a": "2026-12-10T12:00:53.345036+00:00",
+    "943706d8d23cc0fc": "2026-12-10T12:00:53.345036+00:00",
+    "14b7715b6ea730d9": "2026-12-10T12:00:53.345036+00:00",
+    "6faae286879387dd": "2026-12-10T12:00:53.345036+00:00",
+    "37917bb1d3292ede": "2026-12-10T12:00:53.345036+00:00",
+    "d66763c037918a54": "2026-12-10T12:00:53.345036+00:00",
+    "b93d95a2fd1be26f": "2026-12-10T12:00:53.345036+00:00",
+    "d400d4d62f3df294": "2026-12-10T12:00:53.345036+00:00",
+    "11f54b5ddf202cd6": "2026-12-10T12:00:53.345036+00:00",
+    "edf3da441a1d4681": "2026-12-10T12:00:53.345036+00:00",
+    "29c61cba657a0616": "2026-12-10T12:00:53.345036+00:00",
+    "15f56ba77fa04ba3": "2026-12-10T12:00:53.345036+00:00",
+    "d71d0b82c6b499d3": "2026-12-10T12:00:53.345036+00:00",
+    "311915729e61eb24": "2026-12-10T12:00:53.345036+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-11-26T11:00:57.432437+00:00",
-      "headline_az": "Avropa İttifaqı 2 trilyon avroluq büdcə müzakirələrinə başlayır",
-      "summary_az": "Aİ liderləri 2028-2034-cü illəri əhatə edəcək yeni büdcə layihəsini və Ukraynaya nəzərdə tutulan əlavə maliyyə dəstəyini müzakirə etmək üçün Brüsseldə bir araya gəliblər. İki günlük zirvə toplantısında bir çox strateji məsələlərin həlli gözlənilir.",
-      "topic_key": "eu-2-trillion-budget-summit",
-      "sources": [
-        "NTV Dünya"
-      ]
-    },
-    {
-      "published_at": "2026-11-26T11:15:39.526107+00:00",
-      "headline_az": "Nvidia Asiya ölkələrinə çip tədarükünü dayandırdı",
-      "summary_az": "Vaşinqtonun Çinin qabaqcıl texnologiyalara çıxışını məhdudlaşdırmaq üçün sərtləşdirdiyi ixrac nəzarəti fonunda Nvidia istehsal tərəfdaşlarına Cənub-Şərqi Asiyanın dörd ölkəsinə çip sistemləri göndərməyi qadağan edib. Bu addım qlobal yarımkeçirici bazarında yeni gərginlik yarada bilər.",
-      "topic_key": "nvidia-chip-shipments-suspended",
-      "sources": [
-        "AzerNews"
-      ]
-    },
-    {
-      "published_at": "2026-11-26T11:30:58.888451+00:00",
-      "headline_az": "Türkiyənin müdafiə sənayesində yeni uğur: 'Tolun L' hədəfi məhv etdi",
-      "summary_az": "Bayraktar Akıncı PUA-sı Aselsan tərəfindən hazırlanan 250 funtluq lazer güdümlü 'Tolun L' sursatını ilk dəfə uğurla sınaqdan keçirib. Sursat 50 kilometr məsafədən hədəfi tam isabetlə vuraraq yüksək dəqiqliyini nümayiş etdirib.",
-      "topic_key": "tolun-l-missile-test",
-      "sources": [
-        "CNN Türk"
-      ]
-    },
-    {
-      "published_at": "2026-11-26T11:45:39.000069+00:00",
-      "headline_az": "SOCAR və Schneider Electric enerji infrastrukturunu MODERNLƏŞDİRƏCƏK",
-      "summary_az": "Azərbaycanın dövlət neft şirkəti SOCAR ilə Fransanın texnologiya nəhəngi Schneider Electric enerji infrastrukturunun modernləşdirilməsi və sənaye avtomatlaşdırılması sahəsində əməkdaşlığı genişləndirmək üçün Anlaşma Memorandumu imzalayıblar. Bu tərəfdaşlıq ölkəmizin energetika sektorunda rəqəmsal həllərin tətbiqini sürətləndirəcək.",
-      "topic_key": "socar-schneider-electric-energy",
-      "sources": [
-        "AzerNews"
-      ]
-    },
-    {
-      "published_at": "2026-11-26T12:00:51.576326+00:00",
-      "headline_az": "Diş xəstəliklərində inanılmaz kəşf: Sadə qatqılar antibiotikləri əvəz edə bilər",
-      "summary_az": "Alimlərin son araşdırması göstərib ki, omeqa-3 və aşağı dozalı aspirinin kombinasiyası ağır diş əti xəstəliklərinin müalicəsində ənənəvi antibiotiklər qədər effektiv nəticə verir. Ən maraqlısı odur ki, bu təbii qatqıların müsbət təsiri müalicə bitdikdən sonra da uzun müddət davam edir.",
-      "topic_key": "omega3-aspirin-gum-disease",
-      "sources": [
-        "ScienceDaily"
-      ]
-    },
     {
       "published_at": "2026-11-26T12:15:37.379138+00:00",
       "headline_az": "Milyonlar üçün ümid işığı: QİÇS-ə qarşı effektiv peyvənd Afrikada",
@@ -15134,31 +15059,18 @@
       "sources": [
         "Oxu.az"
       ]
+    },
+    {
+      "published_at": "2026-12-10T12:00:53.899334+00:00",
+      "headline_az": "Azərbaycanda kriptovalyuta bazarı qanunvericilik müstəvisinə keçir",
+      "summary_az": "Ölkədə rəqəmsal aktivlərin tənzimlənməsini nəzərdə tutan yeni \"Kriptoaktivlər bazarı haqqında\" qanun layihəsi hazırlanıb. Sənəd bu sahədə şəffaflığın artırılması və investorların hüquqlarının qorunması məqsədi daşıyır.",
+      "topic_key": "azerbaijan-crypto-market-bill",
+      "sources": [
+        "Oxu.az"
+      ]
     }
   ],
   "pending_queue": [
-    {
-      "headline_az": "Azərbaycanda kriptovalyuta bazarı qanunvericilik müstəvisinə keçir",
-      "summary_az": "Ölkədə rəqəmsal aktivlərin tənzimlənməsini nəzərdə tutan yeni \"Kriptoaktivlər bazarı haqqında\" qanun layihəsi hazırlanıb. Sənəd bu sahədə şəffaflığın artırılması və investorların hüquqlarının qorunması məqsədi daşıyır.",
-      "category": "İqtisadiyyat",
-      "region": "az",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "azerbaijan-crypto-market-bill",
-      "source_indices": [
-        0
-      ],
-      "sources": [
-        {
-          "name": "Oxu.az",
-          "url": "https://oxu.az/iqtisadiyyat/azerbaycanda-kripto-alib-satanlarla-bagli-yeni-qanun-layihesi-hazirlanib"
-        }
-      ],
-      "importance": 8,
-      "image_url": "https://images.oxu.az/2026/12/10/L2x7vJdYd7uM1VdvveMyfq29H2cSyywb5LEeytm4:640.png",
-      "queued_at": "2026-12-10T07:00:40.395991+00:00"
-    },
     {
       "headline_az": "Azərbaycanın qeyri-neft ixracı 20 faizdən çox artıb",
       "summary_az": "Cari ilin yanvar-noyabr ayları ərzində Azərbaycanın qeyri-neft məhsullarının ixracı ötən ilin müvafiq dövrü ilə müqayisədə 20.5% artım nümayiş etdirib. Bu göstərici ölkə iqtisadiyyatının şaxələnməsi istiqamətində atılan addımların uğurlu nəticəsidir.",
