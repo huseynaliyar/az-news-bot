@@ -1,87 +1,5 @@
 {
   "seen_urls": {
-    "1f17421e720cc549": "2026-11-27T12:00:44.803031+00:00",
-    "da45ad955507f4d4": "2026-11-27T12:00:44.803031+00:00",
-    "0fb122987decaad5": "2026-11-27T12:00:44.803031+00:00",
-    "fcf54570b6cd12ff": "2026-11-27T12:00:44.803031+00:00",
-    "171d0c2a05225c0b": "2026-11-27T12:00:44.803031+00:00",
-    "3e8573b648d8dda2": "2026-11-27T12:00:44.803031+00:00",
-    "4a9f66ba8989755d": "2026-11-27T12:00:44.803031+00:00",
-    "62c3ac213c612edc": "2026-11-27T12:00:44.803031+00:00",
-    "a0b8658180681063": "2026-11-27T12:00:44.803031+00:00",
-    "bf5e702743c6cb84": "2026-11-27T12:00:44.803031+00:00",
-    "4e6de66dfa8e718b": "2026-11-27T12:00:44.803031+00:00",
-    "2c7a86dcf0ab8397": "2026-11-27T12:00:44.803031+00:00",
-    "340af565625916d0": "2026-11-27T12:00:44.803031+00:00",
-    "97e2ccd15a081975": "2026-11-27T12:00:44.803031+00:00",
-    "84faca33aec25050": "2026-11-27T12:00:44.803031+00:00",
-    "fd287754954b63cf": "2026-11-27T12:00:44.803031+00:00",
-    "2175d516fa3cc517": "2026-11-27T12:00:44.803031+00:00",
-    "18d28e670ac887c3": "2026-11-27T12:00:44.803031+00:00",
-    "a70cb8026e81a4c9": "2026-11-27T12:00:44.803031+00:00",
-    "6a0fb45a9fb523b6": "2026-11-27T12:00:44.803031+00:00",
-    "3f4f01a764368612": "2026-11-27T12:00:44.803031+00:00",
-    "18db8afee89f8637": "2026-11-27T12:00:44.803031+00:00",
-    "8e36d67d03a9712c": "2026-11-27T12:00:44.803031+00:00",
-    "f4b5cae620bf92c8": "2026-11-27T12:00:44.803031+00:00",
-    "61f4fbc864dd986b": "2026-11-27T12:00:44.803031+00:00",
-    "7ed3d0e5cea63ff5": "2026-11-27T12:00:44.803031+00:00",
-    "649f77ee61da7ac3": "2026-11-27T12:15:41.085952+00:00",
-    "f87d883b9bc11a5d": "2026-11-27T12:15:41.085952+00:00",
-    "c8ae62b6066a897d": "2026-11-27T12:15:41.085952+00:00",
-    "a45f8be928b0a51e": "2026-11-27T12:15:41.085952+00:00",
-    "64fb2f218358bf6d": "2026-11-27T12:15:41.085952+00:00",
-    "dea93b8cccec4dc2": "2026-11-27T12:15:41.085952+00:00",
-    "75357ddff2a0ffd1": "2026-11-27T12:15:41.085952+00:00",
-    "12199812565bd837": "2026-11-27T12:15:41.085952+00:00",
-    "1544a299ece8a172": "2026-11-27T12:15:41.085952+00:00",
-    "1eb47804fe8befa8": "2026-11-27T12:15:41.085952+00:00",
-    "02aa68eb00178741": "2026-11-27T12:15:41.085952+00:00",
-    "fe5e89c14307807c": "2026-11-27T12:15:41.085952+00:00",
-    "b0db6f8c169eeea5": "2026-11-27T12:15:41.085952+00:00",
-    "82e0e51f58f2135b": "2026-11-27T12:15:41.085952+00:00",
-    "9e2cbe850d7eb86a": "2026-11-27T12:15:41.085952+00:00",
-    "3c88c257175a7256": "2026-11-27T12:15:41.085952+00:00",
-    "b297ce148f6cf65c": "2026-11-27T12:15:41.085952+00:00",
-    "30b6c243aeed22d3": "2026-11-27T12:15:41.085952+00:00",
-    "0aa89f620072dc04": "2026-11-27T12:30:36.081515+00:00",
-    "c5d57549fe5078ab": "2026-11-27T12:30:36.081515+00:00",
-    "5a9a98cab85d86e4": "2026-11-27T12:30:36.081515+00:00",
-    "1339a74aefd60508": "2026-11-27T12:30:36.081515+00:00",
-    "eb26ea198db31248": "2026-11-27T12:30:36.081515+00:00",
-    "46854f4838f3b5a0": "2026-11-27T12:30:36.081515+00:00",
-    "057f1f4cc500854a": "2026-11-27T12:30:36.081515+00:00",
-    "619737baef19cc33": "2026-11-27T12:30:36.081515+00:00",
-    "f3136c437b79c2be": "2026-11-27T12:30:36.081515+00:00",
-    "8bb3880b78ea696c": "2026-11-27T12:30:36.081515+00:00",
-    "28c5a5ee0aa07e66": "2026-11-27T12:30:36.081515+00:00",
-    "e7a735bf41f20538": "2026-11-27T12:45:31.326407+00:00",
-    "c7bafc5f97305588": "2026-11-27T12:45:31.326407+00:00",
-    "7e422686ce791078": "2026-11-27T12:45:31.326407+00:00",
-    "fd10367f5fbf2e25": "2026-11-27T12:45:31.326407+00:00",
-    "6c16e0604f4fd650": "2026-11-27T12:45:31.326407+00:00",
-    "936e29961933abec": "2026-11-27T12:45:31.326407+00:00",
-    "ee2b359a6cf4892f": "2026-11-27T12:45:31.326407+00:00",
-    "d8c77ab0266f8914": "2026-11-27T12:45:31.326407+00:00",
-    "9ab9f1f9274413ed": "2026-11-27T12:45:31.326407+00:00",
-    "a80f49e4644d2e1f": "2026-11-27T12:45:31.326407+00:00",
-    "392ed6b387b4837f": "2026-11-27T13:00:42.175187+00:00",
-    "c9924d5e7272c949": "2026-11-27T13:00:42.175187+00:00",
-    "6e26d170ef6c62da": "2026-11-27T13:00:42.175187+00:00",
-    "2a7cc0baae96ded6": "2026-11-27T13:00:42.175187+00:00",
-    "1edb3f9846963417": "2026-11-27T13:00:42.175187+00:00",
-    "5b9d63c0daba8eaf": "2026-11-27T13:00:42.175187+00:00",
-    "f19d4f4fd0583827": "2026-11-27T13:00:42.175187+00:00",
-    "6bb43bb8e715c8f8": "2026-11-27T13:00:42.175187+00:00",
-    "b215d1518afe5f88": "2026-11-27T13:00:42.175187+00:00",
-    "a2b5aa0a99369a35": "2026-11-27T13:00:42.175187+00:00",
-    "98f69e7353ab756a": "2026-11-27T13:00:42.175187+00:00",
-    "a58dc4a6dec3c8bc": "2026-11-27T13:00:42.175187+00:00",
-    "e8e4afdcc26b3586": "2026-11-27T13:00:42.175187+00:00",
-    "c39a77e5386c35a4": "2026-11-27T13:00:42.175187+00:00",
-    "f757c8129ad8de55": "2026-11-27T13:00:42.175187+00:00",
-    "6bee08bdf4091128": "2026-11-27T13:00:42.175187+00:00",
-    "3ea649f1412eff00": "2026-11-27T13:00:42.175187+00:00",
     "84016abaf3adab1b": "2026-11-27T13:15:32.196136+00:00",
     "08dd9bf95352ff3f": "2026-11-27T13:15:32.196136+00:00",
     "d66ae81e6feb20c4": "2026-11-27T13:15:32.196136+00:00",
@@ -11345,54 +11263,64 @@
     "03013f773b7f54ae": "2026-12-11T12:00:42.785075+00:00",
     "f524c5531f141fb9": "2026-12-11T12:00:42.785075+00:00",
     "7c5ee63392deb754": "2026-12-11T12:00:42.785075+00:00",
-    "b99ef5301fa46b36": "2026-12-11T12:00:42.785075+00:00"
+    "b99ef5301fa46b36": "2026-12-11T12:00:42.785075+00:00",
+    "f9c76fee13e84ac1": "2026-12-11T13:01:21.552220+00:00",
+    "afe4bb8b48414770": "2026-12-11T13:01:21.552220+00:00",
+    "1b6bed5fc9bcb9ab": "2026-12-11T13:01:21.552220+00:00",
+    "e76a2c347ce224b8": "2026-12-11T13:01:21.552220+00:00",
+    "116c18593c5f50dc": "2026-12-11T13:01:21.552220+00:00",
+    "11c7325653e145d6": "2026-12-11T13:01:21.552220+00:00",
+    "5c2639cd03bea5c4": "2026-12-11T13:01:21.552220+00:00",
+    "3fb865e12a048915": "2026-12-11T13:01:21.552220+00:00",
+    "53120c6d87bf07fb": "2026-12-11T13:01:21.552220+00:00",
+    "17dc5d336d28977e": "2026-12-11T13:01:21.552220+00:00",
+    "9f95fc83da0f7fce": "2026-12-11T13:01:21.552220+00:00",
+    "fb63fbedf1b3ac4a": "2026-12-11T13:01:21.552220+00:00",
+    "c6ddc6ff28b9a4df": "2026-12-11T13:01:21.552220+00:00",
+    "cc7da1de08b6a943": "2026-12-11T13:01:21.552220+00:00",
+    "13b86fd4214583ff": "2026-12-11T13:01:21.552220+00:00",
+    "b70bc192697dc69a": "2026-12-11T13:01:21.552220+00:00",
+    "16a28fa61502377b": "2026-12-11T13:01:21.552220+00:00",
+    "1d38b374c637329d": "2026-12-11T13:01:21.552220+00:00",
+    "842aea196466f3c2": "2026-12-11T13:01:21.552220+00:00",
+    "fb5d1e6c9a64f709": "2026-12-11T13:01:21.552220+00:00",
+    "9d476fd76e6003a1": "2026-12-11T13:01:21.552220+00:00",
+    "80582c83b93faf00": "2026-12-11T13:01:21.552220+00:00",
+    "0433e43276e472a1": "2026-12-11T13:01:21.552220+00:00",
+    "6fc853749a07098f": "2026-12-11T13:01:21.552220+00:00",
+    "8ad4c301459f8bcf": "2026-12-11T13:01:21.552220+00:00",
+    "ec9f77b2dcd23b7b": "2026-12-11T13:01:21.552220+00:00",
+    "2ea1a4aef742a688": "2026-12-11T13:01:21.552220+00:00",
+    "4c70fdf14dde0e42": "2026-12-11T13:01:21.552220+00:00",
+    "b8017e2110bf6651": "2026-12-11T13:01:21.552220+00:00",
+    "7356ab023529ac20": "2026-12-11T13:01:21.552220+00:00",
+    "7e0a6ea76e92194c": "2026-12-11T13:01:21.552220+00:00",
+    "cee2ae69288aefa2": "2026-12-11T13:01:21.552220+00:00",
+    "6d773eeb25315086": "2026-12-11T13:01:21.552220+00:00",
+    "cf91238daa7aba80": "2026-12-11T13:01:21.552220+00:00",
+    "aa747fc2e27043b2": "2026-12-11T13:01:21.552220+00:00",
+    "ad5b5c9bdba4a9fd": "2026-12-11T13:01:21.552220+00:00",
+    "b07232777090f098": "2026-12-11T13:01:21.552220+00:00",
+    "72478cf7fc76db50": "2026-12-11T13:01:21.552220+00:00",
+    "801e61d3358db9db": "2026-12-11T13:01:21.552220+00:00",
+    "4cbea65798a59885": "2026-12-11T13:01:21.552220+00:00",
+    "d9788359f7894cda": "2026-12-11T13:01:21.552220+00:00",
+    "805b4fe2d04965b2": "2026-12-11T13:01:21.552220+00:00",
+    "2d9039d796139d05": "2026-12-11T13:01:21.552220+00:00",
+    "43e82337ba83369e": "2026-12-11T13:01:21.552220+00:00",
+    "0f81e8005728347e": "2026-12-11T13:01:21.552220+00:00",
+    "8a62b8a328dae189": "2026-12-11T13:01:21.552220+00:00",
+    "449cce9ee15bc632": "2026-12-11T13:01:21.552220+00:00",
+    "b150003d332f7951": "2026-12-11T13:01:21.552220+00:00",
+    "6a56f766ef28d043": "2026-12-11T13:01:21.552220+00:00",
+    "afe76e65272a854f": "2026-12-11T13:01:21.552220+00:00",
+    "c10f9288c1e1a9e0": "2026-12-11T13:01:21.552220+00:00",
+    "7bdc0b76d4cf7ca9": "2026-12-11T13:01:21.552220+00:00",
+    "569120ab10d48a7c": "2026-12-11T13:01:21.552220+00:00",
+    "743d6d4bb9ec0986": "2026-12-11T13:01:21.552220+00:00",
+    "eb979dcb6613df42": "2026-12-11T13:01:21.552220+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-11-27T12:00:45.962395+00:00",
-      "headline_az": "Avropa Rusiya qazından imtina edərkən ABŞ-dən asılılıq təhlükəsi ilə üz-üzədir",
-      "summary_az": "Avropa Birliyinin Rusiya qazından tamamilə imtina etməyə hazırlaşdığı bir dövrdə ABŞ-nin mayeləşdirilmiş təbii qaz (LNG) tədarükündeki payının 2027-ci ildə 75 faizə çata biləcəyi proqnozlaşdırılır. Bu isə Birliyin yenidən tək bir təchizatçıdan asılı vəziyyətə düşməsi riskini artırır.",
-      "topic_key": "eu-russian-gas-us-lng-dependency",
-      "sources": [
-        "TRT Haber"
-      ]
-    },
-    {
-      "published_at": "2026-11-27T12:15:42.012903+00:00",
-      "headline_az": "İrandan Küveyt açıqlaması: \"Biz vurmamışıq, birgə araşdırmağa hazırıq\"",
-      "summary_az": "Kuveyt və İtaliyanın iki mühəndisin ölümü ilə nəticələnən PUA hücumunda İttiham etdiyi Tehran rəhbərliyi ittihamları rədd edib. İran hücumun mənbəyini müəyyən etmək üçün Küveytlə ortaq araşdırma aparmağa hazır olduğunu açıqlayıb.",
-      "topic_key": "kuwait-drone-attack-italy",
-      "sources": [
-        "CNN Türk"
-      ]
-    },
-    {
-      "published_at": "2026-11-27T12:30:37.450892+00:00",
-      "headline_az": "ABŞ Hərbi Hava Qüvvələrinin bulud platformasının hakerlər tərəfindən sındırıldığı iddia edilir",
-      "summary_az": "Hərbi əməliyyatların və məlumatların idarə olunmasında istifadə edilən ABŞ Hərbi Hava Qüvvələrinin əsas 'Cloud One' bulud platformasının kiberhücuma məruz qaldığı bildirilir. Hadisə ilə bağlı rəsmi qurumlar tərəfindən araşdırmalara başlanılıb.",
-      "topic_key": "us-air-force-cloud-platform-hack",
-      "sources": [
-        "AzerNews"
-      ]
-    },
-    {
-      "published_at": "2026-11-27T12:45:32.135632+00:00",
-      "headline_az": "12 illik fasilədən sonra İraq-Türkiyə neft boru xətti yenidən açılır",
-      "summary_az": "İraq uzun müddətdir fəaliyyət göstərməyən tarixi neft boru xəttini yenidən işə salmaq üçün işlərə başlayıb. Layihə çərçivəsində xəttin ilkin mərhələdə gündəlik 300 min, daha sonra isə 500 min varil neft daşıma gücünə çatdırılması hədəflənir.",
-      "topic_key": "iraq-turkey-oil-pipeline-reopen",
-      "sources": [
-        "TRT Haber"
-      ]
-    },
-    {
-      "published_at": "2026-11-27T13:00:43.204973+00:00",
-      "headline_az": "COP31-də mühüm razılaşma: İqlim dəyişikliyi ilə mübarizədə 46 qəbul edildi",
-      "summary_az": "Antalyada baş tutan BMT-nin İqlim Dəyişikliyi Konfransında ölkələr iqlim maliyyəsi və karbon siyasəti daxil olmaqla 46 mühüm qərarda uzlaşma əldə ediblər. Türkiyənin ev sahibliyi ilə keçirilən sammit qlobal ekoloji çağırışlara qarşı addımların sürətləndirilməsini hədəfləyir.",
-      "topic_key": "cop31-climate-agreement-antalya",
-      "sources": [
-        "TRT Haber"
-      ]
-    },
     {
       "published_at": "2026-11-27T13:15:33.250998+00:00",
       "headline_az": "Çində 300 milyard dollarlıq nəhəng altın ehtiyatı tapıldı",
@@ -14882,6 +14810,15 @@
       "sources": [
         "AzerNews"
       ]
+    },
+    {
+      "published_at": "2026-12-11T13:01:22.644964+00:00",
+      "headline_az": "Avropa İttifaqında siqaret vergisi iki dəfə artırılır",
+      "summary_az": "Aİ ölkələri siqaretə tətbiq olunan xüsusi istehlak vergisinin ikiqat artırılması barədə razılığa gəlib. Yeni qərar həmçinin elektron siqaretlər kimi yeni nəsil tütün məhsullarının da vergiləndirilməsini əhatə edir.",
+      "topic_key": "eu-tobacco-tax-hike",
+      "sources": [
+        "TRT Haber"
+      ]
     }
   ],
   "pending_queue": [
@@ -14906,72 +14843,6 @@
       "importance": 8,
       "image_url": "https://www.azernews.az/media/2026/12/11/ispy-960x640.jpg",
       "queued_at": "2026-12-11T10:00:42.753774+00:00"
-    },
-    {
-      "headline_az": "Mars tamamilə ölü planet olmaya bilər: Qar eriməsi izləri tapıldı",
-      "summary_az": "Son iqlim modelləşdirmələri göstərir ki, Qırmızı planetdə hələ 500 min il əvvəl də az miqdarda kar eriməsi baş verib. Alimlər bu cür izolyasiya olunmuş mühitlərin mikrobial həyat ehtiva edə biləcəyini istisna etmirlər.",
-      "category": "Elm",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "mars-recent-water-ice",
-      "source_indices": [
-        12
-      ],
-      "sources": [
-        {
-          "name": "TRT Haber",
-          "url": "https://www.trthaber.com/haber/dunya/mars-tamamen-olu-bir-gezegen-olmayabilir-966171.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-11T05:00:49.579213+00:00"
-    },
-    {
-      "headline_az": "Antropik: Süni intellektin 'katastrofik' riskləri artıb",
-      "summary_az": "Claude süni intellekt modelinin yaradıcısı olan 'Anthropic' şirkəti texnologiyanın nəzarətdən çıxması və avtomatlaşdırılmış inkişaf riski ilə bağlı narahatlıqların avqust ayı ilə müqayisədə ciddi şəkildə artığını açıqlayıb.",
-      "category": "Texnologiya",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "anthropic-catastrophic-ai-risks",
-      "source_indices": [
-        24
-      ],
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment?traffic_source=rss"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-11T05:00:49.579213+00:00"
-    },
-    {
-      "headline_az": "İngiltərə tarixçəsində ilk dəfə bir ölkənin bütün vətəndaşlarına giriş qadağası qoydu",
-      "summary_az": "Böyük Britaniya hökuməti Eritre vatandaşlarına yönəlmiş ziyarətçi vizələrini tamamilə askıya alıb. Bununla da ölkə tarixində ilk dəfə olaraq bütöv bir dövlətin bütün vətəndaşlarının ölkəyə girişinin qarşısı alınıb.",
-      "category": "Dünya",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "uk-eritrean-visa-ban",
-      "source_indices": [
-        22
-      ],
-      "sources": [
-        {
-          "name": "TRT Haber",
-          "url": "https://www.trthaber.com/haber/dunya/ingiltere-ilk-kez-bir-ulkenin-tum-vatandaslarina-ziyaret-yasagi-getirdi-966167.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-11T04:00:49.916595+00:00"
     }
   ]
 }
