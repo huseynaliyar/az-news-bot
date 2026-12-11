@@ -1,35 +1,5 @@
 {
   "seen_urls": {
-    "7b94b089cc840f98": "2026-11-27T14:15:28.615085+00:00",
-    "193b713c9e7c13d2": "2026-11-27T14:15:28.615085+00:00",
-    "01f9bf2bb5430ce2": "2026-11-27T14:15:28.615085+00:00",
-    "c1752f50affbbb5d": "2026-11-27T14:15:28.615085+00:00",
-    "cdcb0a2fd99e1da2": "2026-11-27T14:15:28.615085+00:00",
-    "f88079145055caae": "2026-11-27T14:15:28.615085+00:00",
-    "e524d10483e18ec5": "2026-11-27T14:15:28.615085+00:00",
-    "d3219bfae89c79fb": "2026-11-27T14:15:28.615085+00:00",
-    "719ae3ec86ba1626": "2026-11-27T14:15:28.615085+00:00",
-    "73afb9e49690b992": "2026-11-27T14:15:28.615085+00:00",
-    "88d9503caf0700fe": "2026-11-27T14:15:28.615085+00:00",
-    "0352b0cbf8cc18c3": "2026-11-27T14:15:28.615085+00:00",
-    "51b7a8559f66daa3": "2026-11-27T14:30:37.609625+00:00",
-    "7314ba500ec1ad21": "2026-11-27T14:30:37.609625+00:00",
-    "938cf31bfdc9d3e2": "2026-11-27T14:30:37.609625+00:00",
-    "c983d629ad3230ae": "2026-11-27T14:30:37.609625+00:00",
-    "6123a3dbfb11b9fa": "2026-11-27T14:30:37.609625+00:00",
-    "9ca572dd04f874f0": "2026-11-27T14:30:37.609625+00:00",
-    "2c03641cec8ec3a1": "2026-11-27T14:46:06.776495+00:00",
-    "daf620f41b791eeb": "2026-11-27T14:46:06.776495+00:00",
-    "c75a90e741b0ed3c": "2026-11-27T14:46:06.776495+00:00",
-    "8eee2b039b2530db": "2026-11-27T14:46:06.776495+00:00",
-    "d7b767663fefd855": "2026-11-27T14:46:06.776495+00:00",
-    "8a5ca1951db4df8b": "2026-11-27T14:46:06.776495+00:00",
-    "9601b7edef0ad609": "2026-11-27T15:01:10.186838+00:00",
-    "f58f8f34c2d84646": "2026-11-27T15:01:10.186838+00:00",
-    "d2ea651a5b00af4a": "2026-11-27T15:01:10.186838+00:00",
-    "b6da53bc99665fe2": "2026-11-27T15:01:10.186838+00:00",
-    "3eb472bcde47612c": "2026-11-27T15:01:10.186838+00:00",
-    "41bbb9a545736773": "2026-11-27T15:01:10.186838+00:00",
     "a8cfb2d59045beb2": "2026-11-27T15:15:32.301662+00:00",
     "f06f89ce7f449ee2": "2026-11-27T15:15:32.301662+00:00",
     "2c4963a97f9b3391": "2026-11-27T15:15:32.301662+00:00",
@@ -11320,37 +11290,59 @@
     "10ad59d9239c6162": "2026-12-11T14:00:59.829022+00:00",
     "0731f1c95a5addea": "2026-12-11T14:00:59.829022+00:00",
     "8b36a005a6b11cdb": "2026-12-11T14:00:59.829022+00:00",
-    "0d00d4d816497a52": "2026-12-11T14:00:59.829022+00:00"
+    "0d00d4d816497a52": "2026-12-11T14:00:59.829022+00:00",
+    "49e7a23e3bd998d7": "2026-12-11T15:01:10.818516+00:00",
+    "482a4a9c366970f1": "2026-12-11T15:01:10.818516+00:00",
+    "08cba384d5a8d417": "2026-12-11T15:01:10.818516+00:00",
+    "b7295d279720233c": "2026-12-11T15:01:10.818516+00:00",
+    "c5d5c50f65756c02": "2026-12-11T15:01:10.818516+00:00",
+    "b7ff30fcf1114a7d": "2026-12-11T15:01:10.818516+00:00",
+    "fea878ed6d259336": "2026-12-11T15:01:10.818516+00:00",
+    "a0defcc50cd8bf83": "2026-12-11T15:01:10.818516+00:00",
+    "dcd8c4e37e4639ca": "2026-12-11T15:01:10.818516+00:00",
+    "66b00294a82a4179": "2026-12-11T15:01:10.818516+00:00",
+    "0aab2a1be4dcaef9": "2026-12-11T15:01:10.818516+00:00",
+    "e11a7f59e3f1821a": "2026-12-11T15:01:10.818516+00:00",
+    "c9c47a00565ddadc": "2026-12-11T15:01:10.818516+00:00",
+    "6aed8d8848b7c993": "2026-12-11T15:01:10.818516+00:00",
+    "b95ae37c56d03493": "2026-12-11T15:01:10.818516+00:00",
+    "720ad80ae9005d84": "2026-12-11T15:01:10.818516+00:00",
+    "f574d8fe5cfbfc60": "2026-12-11T15:01:10.818516+00:00",
+    "d9cfaee55c72c032": "2026-12-11T15:01:10.818516+00:00",
+    "0c31880ce468a374": "2026-12-11T15:01:10.818516+00:00",
+    "6034320481cde64e": "2026-12-11T15:01:10.818516+00:00",
+    "4bf00467b0f395ed": "2026-12-11T15:01:10.818516+00:00",
+    "70d4d954b305fd16": "2026-12-11T15:01:10.818516+00:00",
+    "99bd79cc2a33c6a4": "2026-12-11T15:01:10.818516+00:00",
+    "7c11a7ea5eb51aa2": "2026-12-11T15:01:10.818516+00:00",
+    "112309233a85cdbd": "2026-12-11T15:01:10.818516+00:00",
+    "cddba2cd4766bbb9": "2026-12-11T15:01:10.818516+00:00",
+    "f232402fa3270256": "2026-12-11T15:01:10.818516+00:00",
+    "9f0b27a5e61700fe": "2026-12-11T15:01:10.818516+00:00",
+    "7b3f895e35efad52": "2026-12-11T15:01:10.818516+00:00",
+    "434b419bdeb9c9e2": "2026-12-11T15:01:10.818516+00:00",
+    "ad4f35636ea8a2ef": "2026-12-11T15:01:10.818516+00:00",
+    "9df066bf25b4854e": "2026-12-11T15:01:10.818516+00:00",
+    "b238d9e9a05d6aab": "2026-12-11T15:01:10.818516+00:00",
+    "e26ff0d41a5ec710": "2026-12-11T15:01:10.818516+00:00",
+    "978c0f7fb70d0f3b": "2026-12-11T15:01:10.818516+00:00",
+    "2ef14228743a88d9": "2026-12-11T15:01:10.818516+00:00",
+    "02182cb5954b7f06": "2026-12-11T15:01:10.818516+00:00",
+    "f25380d347ae5ef9": "2026-12-11T15:01:10.818516+00:00",
+    "1ad0f357b9c65e3c": "2026-12-11T15:01:10.818516+00:00",
+    "345c12aa1934b942": "2026-12-11T15:01:10.818516+00:00",
+    "a67f7876b3074846": "2026-12-11T15:01:10.818516+00:00",
+    "2192d886286342d2": "2026-12-11T15:01:10.818516+00:00",
+    "b3cba180a81f7dd0": "2026-12-11T15:01:10.818516+00:00",
+    "03e06e0b7597e044": "2026-12-11T15:01:10.818516+00:00",
+    "7efc3fa94c619a90": "2026-12-11T15:01:10.818516+00:00",
+    "12cfc2143b2e15e1": "2026-12-11T15:01:10.818516+00:00",
+    "5cbae39146b9da62": "2026-12-11T15:01:10.818516+00:00",
+    "66d50811218064a3": "2026-12-11T15:01:10.818516+00:00",
+    "7c1221f77f4bf0dc": "2026-12-11T15:01:10.818516+00:00",
+    "cce71ca507c4bd09": "2026-12-11T15:01:10.818516+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-11-27T14:15:30.468813+00:00",
-      "headline_az": "Hürmüz boğazında gərginlik: Tanker mayına çırpılaraq partladı",
-      "summary_az": "İran Devrim Muhafızları Ordusu Hürmüz boğazının şərq hissəsində bir neft tankerinin dəniz mayınına çırpılaraq partladığını bəyan edib. Hadisə bölgədə dəniz təhlükəsizliyi ilə bağlı narahatlıqları daha da artırıb.",
-      "topic_key": "hormuz-strait-oil-tanker-mine-blast",
-      "sources": [
-        "TRT Haber"
-      ]
-    },
-    {
-      "published_at": "2026-11-27T14:30:38.514157+00:00",
-      "headline_az": "İranın gizli yeraltı obyektləri peyk görüntülərində: Tikinti sürətlənib",
-      "summary_az": "Amerikalı tədqiqatçıların təhlil etdiyi son peyk görüntüləri İranın nüvə obyektləri yaxınlığında yeni və sirli yeraltı kompleksin tikintisini sürətləndirdiyini göstərir. Beynəlxalq ictimaiyyət bu obyektin hansı məqsədlə inşa edildiyini diqqətlə izləyir.",
-      "topic_key": "iran-secret-underground-facility-satellite",
-      "sources": [
-        "CNN Türk"
-      ]
-    },
-    {
-      "published_at": "2026-11-27T14:46:08.266729+00:00",
-      "headline_az": "Gənc mütəxəssislər üçün çip dizaynı və otonom sürüş proqramına qeydiyyat başlayır",
-      "summary_az": "Sənaye və Texnologiya Nazirliyi tərəfindən həyata keçirilən Milli Texnologiya Uzmanlıq Proqramlarına müraciət üçün son tarix 20 dekabrdır. Gənclər gələcəyin ən tələb olunan sahələri olan çip dizaynı və süni intellektli otonom texnologiyalar üzrə xüsusi təlimlər alacaqlar.",
-      "topic_key": "turkey-tech-expert-program-chips",
-      "sources": [
-        "TRT Haber",
-        "CNN Türk"
-      ]
-    },
     {
       "published_at": "2026-11-27T19:30:37.458406+00:00",
       "headline_az": "OpenAI-dan Apple-a qarşı şok əks-iddia: Məxfi sirlər oğurlanıb",
@@ -14794,9 +14786,40 @@
       "sources": [
         "AzerNews"
       ]
+    },
+    {
+      "published_at": "2026-12-11T15:01:11.813166+00:00",
+      "headline_az": "Kiyevdə partlayış: Aralarında generalın da olduğu 4 nəfər həlak olub",
+      "summary_az": "Ukraynanın paytaxtı Kiyevin mərkəzində avtomobilin partladılması nəticəsində 4 nəfər dünyasını dəyişib. Həlak olanlar arasında bir tuğgeneralın da olduğu bildirilir.",
+      "topic_key": "kiev-car-explosion",
+      "sources": [
+        "CNN Türk"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Çin Türkiyədən quş əti idxalına qoyulan qadağanı ləğv etdi",
+      "summary_az": "Çin bazarı Türkiyənin ağ ət sektoru üçün yenidən açılır. Bu qərar ixracatçılar üçün böyük imkanlar yaradır və sektorun gəlirlərinin artmasına səbəb olacaq.",
+      "category": "İqtisadiyyat",
+      "region": "tr",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "turkey-china-poultry-export",
+      "source_indices": [
+        19
+      ],
+      "sources": [
+        {
+          "name": "CNN Türk",
+          "url": "https://www.cnnturk.com/ekonomi/cin-turkiyeden-kanatli-eti-ithalatindaki-kisitlamalari-kaldirdi-3505743"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-11T15:01:10.813892+00:00"
+    },
     {
       "headline_az": "Kanada ilk xarici kəşfiyyat agentliyini yaradır",
       "summary_az": "Kanada hökuməti ABŞ-ın Mərkəzi Kəşfiyyat İdarəsi (CIA) və Britaniyanın MI6 agentliyi modelinə əsaslanan ilk xarici kəşfiyyat qurumunu təsis etməyə hazırlaşır. Bu addım ölkənin qlobal təhlükəsizlik və kəşfiyyat imkanlarını əhəmiyyətli dərəcədə gücləndirəcək.",
