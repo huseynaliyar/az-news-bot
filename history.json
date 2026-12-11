@@ -1,58 +1,5 @@
 {
   "seen_urls": {
-    "d6cfbd1cd80801f2": "2026-11-27T08:15:28.332424+00:00",
-    "0eaef66711cdbe62": "2026-11-27T08:15:28.332424+00:00",
-    "7d8dbd0ecb9cbfca": "2026-11-27T08:15:28.332424+00:00",
-    "0ba08c71a87eaaab": "2026-11-27T08:15:28.332424+00:00",
-    "b7be276ef6defee3": "2026-11-27T08:15:28.332424+00:00",
-    "5e77e5ded8010e64": "2026-11-27T08:15:28.332424+00:00",
-    "f1287ca02907f903": "2026-11-27T08:15:28.332424+00:00",
-    "5a95383ef59cf711": "2026-11-27T08:15:28.332424+00:00",
-    "6d731d1a4a878fca": "2026-11-27T08:15:28.332424+00:00",
-    "42341e92fe2fe49b": "2026-11-27T08:15:28.332424+00:00",
-    "b6f252dc4808d970": "2026-11-27T08:15:28.332424+00:00",
-    "4e81703f2ed40687": "2026-11-27T08:15:28.332424+00:00",
-    "63ca0d3491a39393": "2026-11-27T08:15:28.332424+00:00",
-    "c58f0038cc1841f9": "2026-11-27T08:15:28.332424+00:00",
-    "66cdc1c42b72860a": "2026-11-27T08:15:28.332424+00:00",
-    "bd1e3d50a2def149": "2026-11-27T08:15:28.332424+00:00",
-    "eab372db5d4609cd": "2026-11-27T08:15:28.332424+00:00",
-    "1b16fd8d124d965d": "2026-11-27T08:30:37.488780+00:00",
-    "5dc02450d6646c21": "2026-11-27T08:30:37.488780+00:00",
-    "beb9da012e054429": "2026-11-27T08:30:37.488780+00:00",
-    "9da608d1950bea6f": "2026-11-27T08:30:37.488780+00:00",
-    "ea74c49108dfe3a7": "2026-11-27T08:30:37.488780+00:00",
-    "32ff3433f77d3c61": "2026-11-27T08:30:37.488780+00:00",
-    "c3ace91252c97873": "2026-11-27T08:30:37.488780+00:00",
-    "c6e0f54e85996516": "2026-11-27T08:30:37.488780+00:00",
-    "a273f7e81f86a544": "2026-11-27T08:30:37.488780+00:00",
-    "f92f929cf2bd5214": "2026-11-27T08:30:37.488780+00:00",
-    "807cc04cc919f48d": "2026-11-27T08:30:37.488780+00:00",
-    "2b8c85f169d07498": "2026-11-27T08:30:37.488780+00:00",
-    "c2a9b4ea549064c2": "2026-11-27T08:30:37.488780+00:00",
-    "85c474e5a30f908b": "2026-11-27T08:45:35.912821+00:00",
-    "c6dede3a643da716": "2026-11-27T08:45:35.912821+00:00",
-    "4570953db42b6b8f": "2026-11-27T08:45:35.912821+00:00",
-    "e239254699191d2c": "2026-11-27T08:45:35.912821+00:00",
-    "43b61790b07b974a": "2026-11-27T08:45:35.912821+00:00",
-    "c24af967a0f8c61a": "2026-11-27T08:45:35.912821+00:00",
-    "dd1fefd4df569ba0": "2026-11-27T08:45:35.912821+00:00",
-    "586f1e6d7afc2efb": "2026-11-27T08:45:35.912821+00:00",
-    "4c55089ec171de9f": "2026-11-27T08:45:35.912821+00:00",
-    "e403834bce0a9ccc": "2026-11-27T08:45:35.912821+00:00",
-    "ede31c2b4b0aa8ba": "2026-11-27T08:45:35.912821+00:00",
-    "f1aadbc440ed266b": "2026-11-27T08:45:35.912821+00:00",
-    "4c5c78adb7a95cee": "2026-11-27T08:45:35.912821+00:00",
-    "58a11178adff2bbd": "2026-11-27T08:45:35.912821+00:00",
-    "42d467ae865a9abf": "2026-11-27T08:45:35.912821+00:00",
-    "1c0565d52f665d4b": "2026-11-27T08:45:35.912821+00:00",
-    "a105004fc7e2f6b9": "2026-11-27T08:45:35.912821+00:00",
-    "378150ef31c7751e": "2026-11-27T08:45:35.912821+00:00",
-    "cae3241e27b7c57d": "2026-11-27T08:45:35.912821+00:00",
-    "407652f83ee3af5a": "2026-11-27T08:45:35.912821+00:00",
-    "f15ed0d5224f6cc3": "2026-11-27T08:45:35.912821+00:00",
-    "8cb426757ee8874a": "2026-11-27T08:45:35.912821+00:00",
-    "add8cfd2f54c9536": "2026-11-27T08:45:35.912821+00:00",
     "b64d143054f33709": "2026-11-27T09:00:53.074146+00:00",
     "3083ed37a935330f": "2026-11-27T09:00:53.074146+00:00",
     "40418bc9f74c20a8": "2026-11-27T09:00:53.074146+00:00",
@@ -11367,37 +11314,60 @@
     "5def5e0dc1f565ee": "2026-12-11T08:00:47.532019+00:00",
     "c2a01b1a2104a9ba": "2026-12-11T08:00:47.532019+00:00",
     "f2fe3f5e68f9af74": "2026-12-11T08:00:47.532019+00:00",
-    "a10140de218b6c96": "2026-12-11T08:00:47.532019+00:00"
+    "a10140de218b6c96": "2026-12-11T08:00:47.532019+00:00",
+    "d1bba3949dd77c34": "2026-12-11T09:00:39.331785+00:00",
+    "79a2534aa533240e": "2026-12-11T09:00:39.331785+00:00",
+    "ce22ca959529d304": "2026-12-11T09:00:39.331785+00:00",
+    "dd83278f7240d103": "2026-12-11T09:00:39.331785+00:00",
+    "e69c686eb9cd4124": "2026-12-11T09:00:39.331785+00:00",
+    "b672c3024837c5d0": "2026-12-11T09:00:39.331785+00:00",
+    "cbfc5d30111bc347": "2026-12-11T09:00:39.331785+00:00",
+    "f505af97d377c316": "2026-12-11T09:00:39.331785+00:00",
+    "da8cd05c1cb5b924": "2026-12-11T09:00:39.331785+00:00",
+    "0f4f7ea2d6036caf": "2026-12-11T09:00:39.331785+00:00",
+    "448a022616256d55": "2026-12-11T09:00:39.331785+00:00",
+    "8da215a3d2b16c8d": "2026-12-11T09:00:39.331785+00:00",
+    "264a1f98548c3792": "2026-12-11T09:00:39.331785+00:00",
+    "4862752f41299d6c": "2026-12-11T09:00:39.331785+00:00",
+    "70a4126f4ae33db8": "2026-12-11T09:00:39.331785+00:00",
+    "493901605a8fbb14": "2026-12-11T09:00:39.331785+00:00",
+    "30a2629cfe1b2f40": "2026-12-11T09:00:39.331785+00:00",
+    "d4c112ebabfc72c4": "2026-12-11T09:00:39.331785+00:00",
+    "a860cebd179092de": "2026-12-11T09:00:39.331785+00:00",
+    "3160878cf39edae4": "2026-12-11T09:00:39.331785+00:00",
+    "f416985f3f7c5f66": "2026-12-11T09:00:39.331785+00:00",
+    "b0b45cea4d0b8fc9": "2026-12-11T09:00:39.331785+00:00",
+    "4d013fc0d1e186e8": "2026-12-11T09:00:39.331785+00:00",
+    "7554999af3b05237": "2026-12-11T09:00:39.331785+00:00",
+    "38b3bb3ce648be0b": "2026-12-11T09:00:39.331785+00:00",
+    "6ff1f6d39812f86f": "2026-12-11T09:00:39.331785+00:00",
+    "c1b1ec19cd312b9c": "2026-12-11T09:00:39.331785+00:00",
+    "4549b1d5e821b7a0": "2026-12-11T09:00:39.331785+00:00",
+    "1773bc21a2b38a2c": "2026-12-11T09:00:39.331785+00:00",
+    "e7f09d6c22775f79": "2026-12-11T09:00:39.331785+00:00",
+    "9efcd72781b59ee0": "2026-12-11T09:00:39.331785+00:00",
+    "459a0e1ded5151f3": "2026-12-11T09:00:39.331785+00:00",
+    "2283a9d5469fdf63": "2026-12-11T09:00:39.331785+00:00",
+    "0d54c1a329d757d9": "2026-12-11T09:00:39.331785+00:00",
+    "e446378829379c55": "2026-12-11T09:00:39.331785+00:00",
+    "adeb8fe7e2bd303f": "2026-12-11T09:00:39.331785+00:00",
+    "f1eb85d44f492395": "2026-12-11T09:00:39.331785+00:00",
+    "70c23ff0399bc469": "2026-12-11T09:00:39.331785+00:00",
+    "ac78683fc3d809b4": "2026-12-11T09:00:39.331785+00:00",
+    "fb46f3fc2d5f3218": "2026-12-11T09:00:39.331785+00:00",
+    "0cf77a7b10372db5": "2026-12-11T09:00:39.331785+00:00",
+    "8989bffd96773388": "2026-12-11T09:00:39.331785+00:00",
+    "6e946252e7bd4b4d": "2026-12-11T09:00:39.331785+00:00",
+    "5e8fda045e31b33b": "2026-12-11T09:00:39.331785+00:00",
+    "d3d21f52e75cfd06": "2026-12-11T09:00:39.331785+00:00",
+    "7ba19fb948c9e625": "2026-12-11T09:00:39.331785+00:00",
+    "fe19b360ae7680c3": "2026-12-11T09:00:39.331785+00:00",
+    "730b53ed5864b191": "2026-12-11T09:00:39.331785+00:00",
+    "46eacd492d663b71": "2026-12-11T09:00:39.331785+00:00",
+    "d3ab796ba2d25bb6": "2026-12-11T09:00:39.331785+00:00",
+    "9af04bfe9c57306d": "2026-12-11T09:00:39.331785+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-11-27T08:15:29.403883+00:00",
-      "headline_az": "Türkiyədə 73 bölgədə genişmiqyaslı əməliyyat: 1000-dən çox şübhəli saxlanıldı",
-      "summary_az": "Türkiyə Daxili İşlər Nazirliyinin son iki həftədə 73 ili əhatə edən əməliyyatları nəticəsində təxminən 2,8 ton narkotik vasitə və 2 milyona yaxın həb ələ keçirilib. Narkotik tacirlərinə qarşı keçirilən reydlərdə 1000-dən çox şəxs tutularaq məsuliyyətə cəlb olunub.",
-      "topic_key": "turkey-drugs-operation-73-provinces",
-      "sources": [
-        "TRT Haber",
-        "NTV Gündem"
-      ]
-    },
-    {
-      "published_at": "2026-11-27T08:30:38.535633+00:00",
-      "headline_az": "Azərbaycan kənd təsərrüfatında süni intellekt və smart suvarma dövrünə keçir",
-      "summary_az": "Kənd təsərrüfatında məhsuldarlığı artırmaq və resurslardan səmərəli istifadə etmək məqsədilə rəqəmsal innovasiyaların tətbiqi sürətləndirilir. Nazirlik bu sahədə süni intellekt və ağıllı suvarma sistemlərinin miqyasını genişləndirməyi planlaşdırır.",
-      "topic_key": "azerbaijan-smart-agriculture-ai",
-      "sources": [
-        "AzerNews"
-      ]
-    },
-    {
-      "published_at": "2026-11-27T08:45:37.035650+00:00",
-      "headline_az": "Həyətyanı torpaqlara çıxarış almaq xeyli asanlaşır",
-      "summary_az": "Parlamentin qərarına əsasən, Azərbaycanda həyətyanı torpaq sahələrinə mülkiyyət hüququ artıq plan-ölçü sənədi əsasında da veriləcək. Bu yenilik vətəndaşların sənədləşmə prosesini xeyli sürətləndirəcək.",
-      "topic_key": "azerbaijan-land-deed-simplification",
-      "sources": [
-        "Oxu.az"
-      ]
-    },
     {
       "published_at": "2026-11-27T09:00:53.845560+00:00",
       "headline_az": "Qəzzada uşaqlar arasında qida çatışmazlığı böyüyür",
@@ -15004,31 +14974,18 @@
       "sources": [
         "Oxu.az"
       ]
+    },
+    {
+      "published_at": "2026-12-11T09:00:40.915440+00:00",
+      "headline_az": "ABŞ Konqresi İrana qarşı hərbi əməliyyatların dayandırılmasını tələb etdi",
+      "summary_az": "ABŞ Konqresinin Nümayəndələr Palatası Prezident Donald Trampın Administrasiyasından İrana qarşı hərbi əməliyyatları dayandırmağı tələb edən xüsusi qətnaməni təsdiqləyib. Qərar Vaşinqtonla Tehran arasında gərginliyin miqyasını azalda biləcək vacib addım kimi qiymətləndirilir.",
+      "topic_key": "us-congress-iran-war-resolution",
+      "sources": [
+        "Oxu.az"
+      ]
     }
   ],
   "pending_queue": [
-    {
-      "headline_az": "ABŞ Konqresi İrana qarşı hərbi əməliyyatların dayandırılmasını tələb etdi",
-      "summary_az": "ABŞ Konqresinin Nümayəndələr Palatası Prezident Donald Trampın Administrasiyasından İrana qarşı hərbi əməliyyatları dayandırmağı tələb edən xüsusi qətnaməni təsdiqləyib. Qərar Vaşinqtonla Tehran arasında gərginliyin miqyasını azalda biləcək vacib addım kimi qiymətləndirilir.",
-      "category": "Siyasət",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "us-congress-iran-war-resolution",
-      "source_indices": [
-        7
-      ],
-      "sources": [
-        {
-          "name": "Oxu.az",
-          "url": "https://oxu.az/dunya/abs-konqresi-iranla-muharibeni-dayandirmagi-teleb-eden-qetnameni-tesdiqledi"
-        }
-      ],
-      "importance": 8,
-      "image_url": "https://images.oxu.az/2026/12/11/TGnFDRex6kMYkXku8uKH9RnUJR6B7pDdMX0W981G:640.jpg",
-      "queued_at": "2026-12-11T07:00:41.043164+00:00"
-    },
     {
       "headline_az": "Mars tamamilə ölü planet olmaya bilər: Qar eriməsi izləri tapıldı",
       "summary_az": "Son iqlim modelləşdirmələri göstərir ki, Qırmızı planetdə hələ 500 min il əvvəl də az miqdarda kar eriməsi baş verib. Alimlər bu cür izolyasiya olunmuş mühitlərin mikrobial həyat ehtiva edə biləcəyini istisna etmirlər.",
