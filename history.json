@@ -1,32 +1,5 @@
 {
   "seen_urls": {
-    "81bdbf64799377d9": "2026-11-28T15:15:32.727541+00:00",
-    "601568a1c82349f7": "2026-11-28T15:15:32.727541+00:00",
-    "1ed95635f72b0227": "2026-11-28T15:15:32.727541+00:00",
-    "d21b1cf6659b7a49": "2026-11-28T15:15:32.727541+00:00",
-    "0e02b30924b5871a": "2026-11-28T15:15:32.727541+00:00",
-    "469411d75b6164c9": "2026-11-28T15:15:32.727541+00:00",
-    "72ba102ed08aa572": "2026-11-28T15:15:32.727541+00:00",
-    "874e31dc7b4e1af1": "2026-11-28T15:30:35.175755+00:00",
-    "38d2ff1bd0d76a9d": "2026-11-28T15:30:35.175755+00:00",
-    "d0766780cc5d1551": "2026-11-28T15:30:35.175755+00:00",
-    "8540d3fe7e0b358a": "2026-11-28T15:30:35.175755+00:00",
-    "9a3bcb26cb40094f": "2026-11-28T15:30:35.175755+00:00",
-    "2f39b913f6b1fe49": "2026-11-28T15:45:30.569111+00:00",
-    "e7b23f117e54d32e": "2026-11-28T15:45:30.569111+00:00",
-    "48fe4fd51ab8e1d8": "2026-11-28T15:45:30.569111+00:00",
-    "8f40a197ad2b2f2c": "2026-11-28T15:45:30.569111+00:00",
-    "9043958d03c7254f": "2026-11-28T15:45:30.569111+00:00",
-    "5f206a89d088dec5": "2026-11-28T15:45:30.569111+00:00",
-    "b104f55807f21a2a": "2026-11-28T15:45:30.569111+00:00",
-    "bdbbda4751e8345f": "2026-11-28T16:00:39.646740+00:00",
-    "8b7a1e6fa7328a0f": "2026-11-28T16:00:39.646740+00:00",
-    "708bd96391cc2aee": "2026-11-28T16:00:39.646740+00:00",
-    "e5e81b7aa15e5426": "2026-11-28T16:00:39.646740+00:00",
-    "dd2f37a700cc1b99": "2026-11-28T16:00:39.646740+00:00",
-    "cca4fbcb30ae3990": "2026-11-28T16:00:39.646740+00:00",
-    "42507e7be1504420": "2026-11-28T16:00:39.646740+00:00",
-    "916e5d993b5d709a": "2026-11-28T16:00:39.646740+00:00",
     "d9ee885b77730328": "2026-11-28T16:15:28.372556+00:00",
     "da45fcd615e2e7c4": "2026-11-28T16:15:28.372556+00:00",
     "72bb77121e8d6a16": "2026-11-28T16:15:28.372556+00:00",
@@ -11331,18 +11304,46 @@
     "1d143a574c753ba4": "2026-12-12T15:00:44.982327+00:00",
     "b7adef8e40f2945d": "2026-12-12T15:00:44.982327+00:00",
     "31a378f177b16606": "2026-12-12T15:00:44.982327+00:00",
-    "3e0171e376e6db09": "2026-12-12T15:00:44.982327+00:00"
+    "3e0171e376e6db09": "2026-12-12T15:00:44.982327+00:00",
+    "a90e51b19ae92c2b": "2026-12-12T16:00:52.795174+00:00",
+    "7d866b911e66bbb5": "2026-12-12T16:00:52.795174+00:00",
+    "4fa71d4fe97a7870": "2026-12-12T16:00:52.795174+00:00",
+    "8ecb08a417209476": "2026-12-12T16:00:52.795174+00:00",
+    "0a36d3e5c86ee8d5": "2026-12-12T16:00:52.795174+00:00",
+    "bbbed5b75f411e35": "2026-12-12T16:00:52.795174+00:00",
+    "7cf9494bb382f062": "2026-12-12T16:00:52.795174+00:00",
+    "5f7364d690e6b797": "2026-12-12T16:00:52.795174+00:00",
+    "02a058f044bfb9fc": "2026-12-12T16:00:52.795174+00:00",
+    "402b203820b82a48": "2026-12-12T16:00:52.795174+00:00",
+    "04d3638529fe4934": "2026-12-12T16:00:52.795174+00:00",
+    "da21cc912d65b15a": "2026-12-12T16:00:52.795174+00:00",
+    "f22aefe763b37aaa": "2026-12-12T16:00:52.795174+00:00",
+    "615406d958a80134": "2026-12-12T16:00:52.795174+00:00",
+    "5d205f85e0db2e1f": "2026-12-12T16:00:52.795174+00:00",
+    "c36b75d860da7658": "2026-12-12T16:00:52.795174+00:00",
+    "a61756fca7b58965": "2026-12-12T16:00:52.795174+00:00",
+    "78a4fb36d610c4f4": "2026-12-12T16:00:52.795174+00:00",
+    "c52483ea29fc558a": "2026-12-12T16:00:52.795174+00:00",
+    "db6fbe8bfb32bdb2": "2026-12-12T16:00:52.795174+00:00",
+    "c62822718043186b": "2026-12-12T16:00:52.795174+00:00",
+    "131b8fc386742daf": "2026-12-12T16:00:52.795174+00:00",
+    "13183831ce119e99": "2026-12-12T16:00:52.795174+00:00",
+    "370e63f88b0c4dd9": "2026-12-12T16:00:52.795174+00:00",
+    "8a01ba56714459d6": "2026-12-12T16:00:52.795174+00:00",
+    "5bc2cb773e34d04b": "2026-12-12T16:00:52.795174+00:00",
+    "b1f93e2e02e0cf00": "2026-12-12T16:00:52.795174+00:00",
+    "c4b73bcc92416cef": "2026-12-12T16:00:52.795174+00:00",
+    "44030773679dee29": "2026-12-12T16:00:52.795174+00:00",
+    "66fb99665528c811": "2026-12-12T16:00:52.795174+00:00",
+    "6569ee8a9acd904f": "2026-12-12T16:00:52.795174+00:00",
+    "5b9d5369e4dccf0d": "2026-12-12T16:00:52.795174+00:00",
+    "c6b462500679a515": "2026-12-12T16:00:52.795174+00:00",
+    "b3368552e6ac8c46": "2026-12-12T16:00:52.795174+00:00",
+    "f71461a7bebb33d8": "2026-12-12T16:00:52.795174+00:00",
+    "2685da416629cbe3": "2026-12-12T16:00:52.795174+00:00",
+    "6eeefd6a00e47fa5": "2026-12-12T16:00:52.795174+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-11-28T15:15:33.650951+00:00",
-      "headline_az": "GTA 6-nın cinayət profili əsl RPG sinif sistemi olacaq",
-      "summary_az": "Oyun dünyasının səbirsizliklə gözlədiyi GTA 6-da törədilən cinayətlər sadəcə cəza sistemi deyil, oyun tərzini formalaşdıran yeni nəsil RPG sinif mexanikası kimi işləyəcək. Bu yenilik oyunçulara tamamilə fərqli təcrübə bəxş edəcək.",
-      "topic_key": "gta-6-criminal-profile-rpg",
-      "sources": [
-        "IGN"
-      ]
-    },
     {
       "published_at": "2026-11-28T16:31:06.721961+00:00",
       "headline_az": "Myanmarda toy mərasiminə hava zərbəsi: 21 nəfər həlak olub",
@@ -14723,30 +14724,50 @@
       "sources": [
         "TRT Haber"
       ]
+    },
+    {
+      "published_at": "2026-12-12T16:00:58.109687+00:00",
+      "headline_az": "Prezident İlham Əliyev G20 Sammitində iştirak etmək üçün ABŞ-yə səfər edib",
+      "summary_az": "Azərbaycan Prezidenti İlham Əliyev ABŞ lideri Donald Trampın dəvəti ilə G20 Liderlər Sammitində qatılmaq üçün Mayami şəhərinə gəlib. Bu mühüm səfər ölkəmizin qlobal iqtisadi müzakirələrdəki rolunu və beynəlxalq tərəfdaşlıq əlaqələrini daha da gücləndirir.",
+      "topic_key": "azerbaijan-president-miami-g20",
+      "sources": [
+        "Oxu.az",
+        "AzerNews"
+      ]
+    },
+    {
+      "published_at": "2026-12-12T16:01:00.905748+00:00",
+      "headline_az": "Ağ Evdən gözlənilən açıqlama: Tramp və Ərdoğan bazar ertəsi görüşəcək",
+      "summary_az": "ABŞ-nin Ağ Ev administrasiyası prezident Donald Tramp ilə Türkiyə Prezidenti Rəcəb Tayyib Ərdoğanın bazar ertəsi təkbətək görüş keçirəcəyini rəsmən təsdiqləyib. Liderlərin müzakirə edəcəyi əsas mövzular hələlik açıqlanmır.",
+      "topic_key": "trump-erdogan-meeting-announcement",
+      "sources": [
+        "NTV Gündem",
+        "CNN Türk"
+      ]
     }
   ],
   "pending_queue": [
     {
-      "headline_az": "Mersində böyük mərc oyunu əməliyyatı: 43 nəfər həbs edildi",
-      "summary_az": "Türkiyənin 25 vilayətini əhatə edən qanunsuz mərc oyunları və çirkli pulların yuyulması istintaqı çərçivəsində 56 şübhəli saxlanılıb. Onların arasında 3 hakim və 13 futbolçunun da olduğu 43 nəfər barəsində həbs qətimkan tədbiri seçilib.",
-      "category": "İqtisadiyyat",
-      "region": "tr",
+      "headline_az": "İngiltərə Atom Enerjisi Kurumuna kiberhücum: Nüvə tədqiqatları risk altındadır",
+      "summary_az": "Britaniyanın qabaqcıl nüvə füzyon tədqiqatlarına ev sahibliyi edən Atom Enerjisi Qurumu kiberhücuma məruz qalıb. Təhlükəsizlik tədbiri olaraq bəzi rəqəmsal sistemlərə girişlər müvəqqəti dayandırılıb.",
+      "category": "Texnologiya",
+      "region": "world",
       "verified": true,
       "verification_note": "Təsdiqlənmiş",
       "is_update": false,
-      "topic_key": "mersin-illegal-betting-arrests",
+      "topic_key": "ukaea-cyber-attack-nuclear",
       "source_indices": [
-        12
+        22
       ],
       "sources": [
         {
-          "name": "TRT Haber",
-          "url": "https://www.trthaber.com/haber/gundem/mersindeki-yasa-disi-bahis-sorusturmasinda-43-supheli-tutuklandi-966312.html"
+          "name": "NTV Dünya",
+          "url": "https://www.ntv.com.tr/dunya/ingiltere-atom-enerjisi-kurumuna-siber-saldiri-nukleer-fuzyon-arastirmalari-yapiliyor-1755214"
         }
       ],
       "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-12T08:00:51.214665+00:00"
+      "image_url": "https://images.ntv.com.tr/images/hacker3-207923.jpg",
+      "queued_at": "2026-12-12T16:00:52.789343+00:00"
     }
   ]
 }
