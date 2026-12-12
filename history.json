@@ -1,36 +1,5 @@
 {
   "seen_urls": {
-    "17e6bb617a3bc6fc": "2026-11-28T11:15:34.864720+00:00",
-    "d08c7a45bb6ee603": "2026-11-28T11:15:34.864720+00:00",
-    "220e7142721d0f68": "2026-11-28T11:15:34.864720+00:00",
-    "12d9fe3434536bab": "2026-11-28T11:15:34.864720+00:00",
-    "edf5cfc3dd0c6926": "2026-11-28T11:15:34.864720+00:00",
-    "6cb15bf2d6dc0a3a": "2026-11-28T11:15:34.864720+00:00",
-    "94fb917fcef90a7c": "2026-11-28T11:15:34.864720+00:00",
-    "49142e538c7e4910": "2026-11-28T11:15:34.864720+00:00",
-    "ad21f69ba78310eb": "2026-11-28T11:15:34.864720+00:00",
-    "59290750f93802aa": "2026-11-28T11:30:38.721455+00:00",
-    "926423cbe57fe1fb": "2026-11-28T11:30:38.721455+00:00",
-    "19c1cfe9fd7b0a03": "2026-11-28T11:30:38.721455+00:00",
-    "804b04cffc3d8fae": "2026-11-28T11:30:38.721455+00:00",
-    "7203ee8f0b731275": "2026-11-28T11:30:38.721455+00:00",
-    "f6ca52de07274350": "2026-11-28T11:30:38.721455+00:00",
-    "87db8f29a115c4a5": "2026-11-28T11:45:31.955400+00:00",
-    "17c23ee6bf872161": "2026-11-28T11:45:31.955400+00:00",
-    "97b038e7b99726fd": "2026-11-28T11:45:31.955400+00:00",
-    "4924d02af1088d47": "2026-11-28T11:45:31.955400+00:00",
-    "59944149d7578d55": "2026-11-28T11:45:31.955400+00:00",
-    "0114c561d2e05e5c": "2026-11-28T11:45:31.955400+00:00",
-    "1b8212217a917853": "2026-11-28T11:45:31.955400+00:00",
-    "9d48943422e19ca5": "2026-11-28T11:45:31.955400+00:00",
-    "bedc8df80e14f066": "2026-11-28T11:45:31.955400+00:00",
-    "8048df6b56aceebc": "2026-11-28T11:45:31.955400+00:00",
-    "157bfc9e7e999bba": "2026-11-28T11:45:31.955400+00:00",
-    "e2def10883b5e1f8": "2026-11-28T11:45:31.955400+00:00",
-    "ac6bfe38e6751a9a": "2026-11-28T11:45:31.955400+00:00",
-    "5a3d336445a3a70a": "2026-11-28T11:45:31.955400+00:00",
-    "8d9f877067e9a2b1": "2026-11-28T11:45:31.955400+00:00",
-    "e8b726235cd904d6": "2026-11-28T11:45:31.955400+00:00",
     "265767a3227fa2e9": "2026-11-28T12:01:01.358306+00:00",
     "de67b447bd5c59c4": "2026-11-28T12:01:01.358306+00:00",
     "24b82d9ef9b4f975": "2026-11-28T12:01:01.358306+00:00",
@@ -11328,36 +11297,50 @@
     "79aea0c138871c95": "2026-12-12T11:00:59.946424+00:00",
     "8fe478491860e969": "2026-12-12T11:00:59.946424+00:00",
     "4d04d036a7e18ba6": "2026-12-12T11:00:59.946424+00:00",
-    "49d3d35e24821c39": "2026-12-12T11:00:59.946424+00:00"
+    "49d3d35e24821c39": "2026-12-12T11:00:59.946424+00:00",
+    "634af0b64a8c378f": "2026-12-12T12:00:40.889769+00:00",
+    "d5d8c614499846b1": "2026-12-12T12:00:40.889769+00:00",
+    "088f637ca4f70ae8": "2026-12-12T12:00:40.889769+00:00",
+    "b421c8424ee88a5e": "2026-12-12T12:00:40.889769+00:00",
+    "ed24d2921044374e": "2026-12-12T12:00:40.889769+00:00",
+    "a917e505657c0e35": "2026-12-12T12:00:40.889769+00:00",
+    "0a4235202c136f70": "2026-12-12T12:00:40.889769+00:00",
+    "3b5502b4c8d56f8c": "2026-12-12T12:00:40.889769+00:00",
+    "afaff1ec853f528b": "2026-12-12T12:00:40.889769+00:00",
+    "526c8cea757024ef": "2026-12-12T12:00:40.889769+00:00",
+    "6b45e760a147b2fe": "2026-12-12T12:00:40.889769+00:00",
+    "86d58df62a8982b2": "2026-12-12T12:00:40.889769+00:00",
+    "277cbfa9d1818af4": "2026-12-12T12:00:40.889769+00:00",
+    "d196e5b0436ccb15": "2026-12-12T12:00:40.889769+00:00",
+    "155151e835997e46": "2026-12-12T12:00:40.889769+00:00",
+    "17556422be1ddc07": "2026-12-12T12:00:40.889769+00:00",
+    "048a63fc007d41a6": "2026-12-12T12:00:40.889769+00:00",
+    "d22a032a7e45cb9d": "2026-12-12T12:00:40.889769+00:00",
+    "e85f7362e805debc": "2026-12-12T12:00:40.889769+00:00",
+    "04c13dbeafaa897e": "2026-12-12T12:00:40.889769+00:00",
+    "3287d7efb7bf8d64": "2026-12-12T12:00:40.889769+00:00",
+    "8f9279fde27b158d": "2026-12-12T12:00:40.889769+00:00",
+    "8b593d61e3df49f4": "2026-12-12T12:00:40.889769+00:00",
+    "c254b294af74ddd4": "2026-12-12T12:00:40.889769+00:00",
+    "deaf39e82abe9d43": "2026-12-12T12:00:40.889769+00:00",
+    "12bc97d99e42fc60": "2026-12-12T12:00:40.889769+00:00",
+    "3470106b9bb6a582": "2026-12-12T12:00:40.889769+00:00",
+    "662e4922600038f0": "2026-12-12T12:00:40.889769+00:00",
+    "d96dc8ec77adbc64": "2026-12-12T12:00:40.889769+00:00",
+    "db0ab6a675816ff5": "2026-12-12T12:00:40.889769+00:00",
+    "261fb16f3846bdec": "2026-12-12T12:00:40.889769+00:00",
+    "166c3a4b37111a7f": "2026-12-12T12:00:40.889769+00:00",
+    "2c8ce3bdddb1a304": "2026-12-12T12:00:40.889769+00:00",
+    "9f166390fe1ac1e3": "2026-12-12T12:00:40.889769+00:00",
+    "896a178419f20f3c": "2026-12-12T12:00:40.889769+00:00",
+    "324c403773b102aa": "2026-12-12T12:00:40.889769+00:00",
+    "7e0cfaaa37bbcd4a": "2026-12-12T12:00:40.889769+00:00",
+    "56b48f19b996e353": "2026-12-12T12:00:40.889769+00:00",
+    "487e842c337fe1ee": "2026-12-12T12:00:40.889769+00:00",
+    "9fe9b51c482a6098": "2026-12-12T12:00:40.889769+00:00",
+    "a9c456a3b56e835a": "2026-12-12T12:00:40.889769+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-11-28T11:15:36.170884+00:00",
-      "headline_az": "Çıxarışsız mülklərin sənədləşdirilməsində yeni mərhələ",
-      "summary_az": "Həyətyanı torpaq sahəsi üçün yalnız plan-ölçü sənədi olan vətəndaşların mülkiyyət hüququnun rəsmiləşdirilməsi ilə bağlı qanun layihəsi Milli Məclisdə birinci oxunuşdan keçib. Bu dəyişiklik minlərlə vətəndaşın illərdir həllini gözlədiyi mülk sənədi problemini aradan qaldırmağa imkan verəcək.",
-      "topic_key": "azerbaijan-property-document-law",
-      "sources": [
-        "Oxu.az"
-      ]
-    },
-    {
-      "published_at": "2026-11-28T11:30:39.576378+00:00",
-      "headline_az": "Atlantik okeanında miqrant faciəsi: 14 nəfər həyatını itirdi",
-      "summary_az": "İspaniyanın Kanarya Adaları yaxınlığında sürüklənən miqrant qayığında 14 nəfərin cəsədi tapılıb. Xilasedicilər təxminən 90 nəfəri sağ olaraq xilas edə biliblər.",
-      "topic_key": "atlantic-migrant-boat-tragedy",
-      "sources": [
-        "CNN Türk"
-      ]
-    },
-    {
-      "published_at": "2026-11-28T11:45:33.213018+00:00",
-      "headline_az": "Süni intellekt yatırımları ABŞ-nin xarici ticarət kəsrini rekord həddə çatdırdı",
-      "summary_az": "ABŞ-nin mal ticarəti kəsri süni intellekt infrastrukturasına yönələn nəhəng yatırımların idxalı artırması fonunda oktyabr ayında 10,7 faiz artaraq 149,5 milyard dollara yüksəlib. Bu rəqəm rəqəmsal texnologiya bumunun qlobal iqtisadiyyata təsirlərini bir daha göz önünə sərir.",
-      "topic_key": "us-ai-investments-trade-deficit",
-      "sources": [
-        "NTV Dünya"
-      ]
-    },
     {
       "published_at": "2026-11-28T12:01:01.791958+00:00",
       "headline_az": "Keniya qurtuluş sektasının lideri 123 nəfərin ölümündə təqsirli bilinərək məhkum edildi",
@@ -14747,31 +14730,18 @@
       "sources": [
         "AzerNews"
       ]
+    },
+    {
+      "published_at": "2026-12-12T12:00:42.141804+00:00",
+      "headline_az": "Gabar nefti Türkiyə iqtisadiyyatına milyardlar qazandırdı",
+      "summary_az": "Energetika və təbii sərvətlər naziri Alparslan Bayraktarın açıqlamasına görə, Gabar yatağında həyata keçirilən neft istehsalı ölkə iqtisadiyyatına 6,3 milyard dollar dəyərində töhfə verib. İstehsal həcminin artırılması istiqamətində işlər davam edir.",
+      "topic_key": "gabar-oil-economic-contribution",
+      "sources": [
+        "TRT Haber"
+      ]
     }
   ],
   "pending_queue": [
-    {
-      "headline_az": "Gabar nefti Türkiyə iqtisadiyyatına milyardlar qazandırdı",
-      "summary_az": "Energetika və təbii sərvətlər naziri Alparslan Bayraktarın açıqlamasına görə, Gabar yatağında həyata keçirilən neft istehsalı ölkə iqtisadiyyatına 6,3 milyard dollar dəyərində töhfə verib. İstehsal həcminin artırılması istiqamətində işlər davam edir.",
-      "category": "İqtisadiyyat",
-      "region": "tr",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "gabar-oil-economic-contribution",
-      "source_indices": [
-        18
-      ],
-      "sources": [
-        {
-          "name": "TRT Haber",
-          "url": "https://www.trthaber.com/haber/ekonomi/bakan-bayraktar-gabardan-ekonomiye-63-milyar-dolarlik-katki-saglandi-966325.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-12T10:00:49.333008+00:00"
-    },
     {
       "headline_az": "ASELSAN-ın yeni silahı hədəfi məhv etdi",
       "summary_az": "Türkiyənin müdafiə sənayesi nəhəngi ASELSAN-ın hazırladığı \"TOLUN F\" güdümlü sursatı sınaqdan uğurla keçib. F-16 təyyarəsindən atılan sursat, arxada qalan hədəfi yüksək dəqiqliklə vuraraq yeni imkanlarını nümayiş etdirib.",
