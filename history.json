@@ -1,43 +1,5 @@
 {
   "seen_urls": {
-    "75976a4ede8e63a1": "2026-11-28T18:00:57.997624+00:00",
-    "040f491cec96ff5a": "2026-11-28T18:00:57.997624+00:00",
-    "efc65e03a40b0a45": "2026-11-28T18:00:57.997624+00:00",
-    "18107cabd22ac862": "2026-11-28T18:00:57.997624+00:00",
-    "30a4f49107828d4e": "2026-11-28T18:00:57.997624+00:00",
-    "8dcab83a5d715774": "2026-11-28T18:00:57.997624+00:00",
-    "7c875fdd7738d5e8": "2026-11-28T18:00:57.997624+00:00",
-    "94d4f7e795a813d3": "2026-11-28T18:00:57.997624+00:00",
-    "7b38604643fd0893": "2026-11-28T18:00:57.997624+00:00",
-    "3643e48aac9c06b7": "2026-11-28T18:15:30.492204+00:00",
-    "8bbad5bacdacd20d": "2026-11-28T18:15:30.492204+00:00",
-    "10438c7029e77090": "2026-11-28T18:15:30.492204+00:00",
-    "53648909acd462ed": "2026-11-28T18:15:30.492204+00:00",
-    "f8b9ba127054c760": "2026-11-28T18:15:30.492204+00:00",
-    "8a5d2f16ceb6df7c": "2026-11-28T18:15:30.492204+00:00",
-    "d44c05106f5e771e": "2026-11-28T18:15:30.492204+00:00",
-    "e3cb4380bbce8beb": "2026-11-28T18:15:30.492204+00:00",
-    "d3c4e58ea9eea1b0": "2026-11-28T18:15:30.492204+00:00",
-    "9a31950c5f630310": "2026-11-28T18:30:56.629154+00:00",
-    "a17902a1e0f052c9": "2026-11-28T18:30:56.629154+00:00",
-    "1c91660bbcc5f1b0": "2026-11-28T18:30:56.629154+00:00",
-    "8c6c206da28d3e8e": "2026-11-28T18:30:56.629154+00:00",
-    "c6644893ef2781f5": "2026-11-28T18:30:56.629154+00:00",
-    "ed9757ac59fcaf21": "2026-11-28T18:45:28.265565+00:00",
-    "24108c0808bc20a3": "2026-11-28T18:45:28.265565+00:00",
-    "5638b1e6506e00cc": "2026-11-28T18:45:28.265565+00:00",
-    "daeef289720c9201": "2026-11-28T18:45:28.265565+00:00",
-    "179f51c4cb1f96c8": "2026-11-28T18:45:28.265565+00:00",
-    "5cb5da1db79d6ed5": "2026-11-28T18:45:28.265565+00:00",
-    "275785846d0a6500": "2026-11-28T18:45:28.265565+00:00",
-    "63b2af494091e3c9": "2026-11-28T18:45:28.265565+00:00",
-    "3ad6d3fe5121f7fd": "2026-11-28T18:45:28.265565+00:00",
-    "7da2bef5ce71c0c2": "2026-11-28T18:45:28.265565+00:00",
-    "bb82737ab79b1208": "2026-11-28T18:45:28.265565+00:00",
-    "eb6cbf9e2171d45e": "2026-11-28T19:00:37.797890+00:00",
-    "aadd12ac0c443df0": "2026-11-28T19:00:37.797890+00:00",
-    "14d31991fd33358e": "2026-11-28T19:00:37.797890+00:00",
-    "bac1777f48c1ef94": "2026-11-28T19:00:37.797890+00:00",
     "b51f79a25025f12a": "2026-11-28T19:15:31.462454+00:00",
     "231e83f9e9de1a44": "2026-11-28T19:15:31.462454+00:00",
     "a5780af23495f832": "2026-11-28T19:15:31.462454+00:00",
@@ -11358,27 +11320,47 @@
     "145f5dd3b2f3ae57": "2026-12-12T18:00:44.392948+00:00",
     "7fd62c39afadbcc3": "2026-12-12T18:00:44.392948+00:00",
     "bf3eed50d9a0c7ac": "2026-12-12T18:00:44.392948+00:00",
-    "0bfdbb8ccf72feac": "2026-12-12T18:00:44.392948+00:00"
+    "0bfdbb8ccf72feac": "2026-12-12T18:00:44.392948+00:00",
+    "a21433e74e0c4932": "2026-12-12T19:00:37.713129+00:00",
+    "c150e5f0bdf9962e": "2026-12-12T19:00:37.713129+00:00",
+    "aec469817474dbf6": "2026-12-12T19:00:37.713129+00:00",
+    "600da8f5c4494a20": "2026-12-12T19:00:37.713129+00:00",
+    "f1560311f0f45f75": "2026-12-12T19:00:37.713129+00:00",
+    "8e1ce6810a2cd763": "2026-12-12T19:00:37.713129+00:00",
+    "7879eb2f2bde8a8f": "2026-12-12T19:00:37.713129+00:00",
+    "2ef8dbf9b67351e7": "2026-12-12T19:00:37.713129+00:00",
+    "0fa638c37598e1a7": "2026-12-12T19:00:37.713129+00:00",
+    "967503b6e966b62b": "2026-12-12T19:00:37.713129+00:00",
+    "d340d72a8cd1bce1": "2026-12-12T19:00:37.713129+00:00",
+    "a2a0ed4d319a3164": "2026-12-12T19:00:37.713129+00:00",
+    "93ec96372e8b272d": "2026-12-12T19:00:37.713129+00:00",
+    "9f00ac9c2b2b772f": "2026-12-12T19:00:37.713129+00:00",
+    "9d4f08ba708c54db": "2026-12-12T19:00:37.713129+00:00",
+    "cba3ce1b1e717186": "2026-12-12T19:00:37.713129+00:00",
+    "f570d7b40721fd5e": "2026-12-12T19:00:37.713129+00:00",
+    "68a9642bd642cbf7": "2026-12-12T19:00:37.713129+00:00",
+    "8093c9a18e5cb6e7": "2026-12-12T19:00:37.713129+00:00",
+    "c0e299207d1fad10": "2026-12-12T19:00:37.713129+00:00",
+    "28c241a7a1e4c187": "2026-12-12T19:00:37.713129+00:00",
+    "5d5b383623a8d8e6": "2026-12-12T19:00:37.713129+00:00",
+    "f896cbb240e6d754": "2026-12-12T19:00:37.713129+00:00",
+    "c3580de8a4b60a23": "2026-12-12T19:00:37.713129+00:00",
+    "93ac4484310ce529": "2026-12-12T19:00:37.713129+00:00",
+    "59827dabda589f22": "2026-12-12T19:00:37.713129+00:00",
+    "7d6787c4d6c66c61": "2026-12-12T19:00:37.713129+00:00",
+    "26777c1046aee991": "2026-12-12T19:00:37.713129+00:00",
+    "59e14cba82621352": "2026-12-12T19:00:37.713129+00:00",
+    "316b9aa36c46497c": "2026-12-12T19:00:37.713129+00:00",
+    "9779c24001ade33f": "2026-12-12T19:00:37.713129+00:00",
+    "b1ff280f1c9d8a69": "2026-12-12T19:00:37.713129+00:00",
+    "182111f9de7d57ff": "2026-12-12T19:00:37.713129+00:00",
+    "1e78c55e509aac0a": "2026-12-12T19:00:37.713129+00:00",
+    "acec2d5952d256a4": "2026-12-12T19:00:37.713129+00:00",
+    "a9bb80f03bcf5614": "2026-12-12T19:00:37.713129+00:00",
+    "62e84a2e6cfb408b": "2026-12-12T19:00:37.713129+00:00",
+    "52880bd02d9e720b": "2026-12-12T19:00:37.713129+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-11-28T18:01:00.703027+00:00",
-      "headline_az": "İsraildə yeni siyasi gediş: Netanyahu baş nazirlikdən vaz keçir",
-      "summary_az": "İsrailin müvəqqəti Baş naziri Binyamin Netanyahu \"milli birlik hökuməti\" yaratmaq üçün dönüşümlü baş nazirlik təklif edib. O, postu ilk olaraq Gadi Eisenkotun tutmasına razılıq verib.",
-      "topic_key": "netanyahu-coalition-offer",
-      "sources": [
-        "NTV Dünya"
-      ]
-    },
-    {
-      "published_at": "2026-11-28T18:45:29.162100+00:00",
-      "headline_az": "Google və SpaceX yeni nəhəng müqaviləyə hazırlanır",
-      "summary_az": "Texnologiya nəhəngi Google süni intellekt infrastrukturunu sürətlə genişləndirmək üçün İlon Maskın şirkəti olan SpaceX ilə mövcud hesablam gücü razılaşmasını daha da artırmağı nəzərdən keçirir. Bu əməkdaşlıq rəqəmsal sektorda hesablam gücünə olan artan tələbatı qarşılamaq məqsədi daşıyır.",
-      "topic_key": "google-spacex-computing-deal",
-      "sources": [
-        "AzerNews"
-      ]
-    },
     {
       "published_at": "2026-11-29T04:30:34.639696+00:00",
       "headline_az": "Zədələnmiş sinirlərin sağalmasına mane olan tək bir protein tapıldı",
@@ -14753,31 +14735,18 @@
       "sources": [
         "AzerNews"
       ]
+    },
+    {
+      "published_at": "2026-12-12T19:00:38.266251+00:00",
+      "headline_az": "Avropa Niyə Yenidən Silahlanır? 800 Milyard Avroluq Planın Pərdə Arxası",
+      "summary_az": "Dəyişən qlobal təhlükəsizlik siyasəti və ABŞ-nin Avropanın müdafiəsindəki roluna dair qeyri-müəyyənliklər qitə ölkələrini hərəkətə keçirib. Müdafiə büdcələrini kəskin şəkildə artıran Avropa ölkələri nəhəng hərbi modernləşdirmə planlarını həyata keçirir.",
+      "topic_key": "europe-rearmament-800-billion-plan",
+      "sources": [
+        "CNN Türk"
+      ]
     }
   ],
   "pending_queue": [
-    {
-      "headline_az": "Avropa Niyə Yenidən Silahlanır? 800 Milyard Avroluq Planın Pərdə Arxası",
-      "summary_az": "Dəyişən qlobal təhlükəsizlik siyasəti və ABŞ-nin Avropanın müdafiəsindəki roluna dair qeyri-müəyyənliklər qitə ölkələrini hərəkətə keçirib. Müdafiə büdcələrini kəskin şəkildə artıran Avropa ölkələri nəhəng hərbi modernləşdirmə planlarını həyata keçirir.",
-      "category": "Dünya",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "europe-rearmament-800-billion-plan",
-      "source_indices": [
-        19
-      ],
-      "sources": [
-        {
-          "name": "CNN Türk",
-          "url": "https://www.cnnturk.com/dunya/detay-haber-avrupa-neden-yeniden-silahlaniyor-800-milyar-avroluk-planin-perde-arkasi-3506091"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-12T17:00:42.232614+00:00"
-    },
     {
       "headline_az": "İngiltərə Atom Enerjisi Kurumuna kiberhücum: Nüvə tədqiqatları risk altındadır",
       "summary_az": "Britaniyanın qabaqcıl nüvə füzyon tədqiqatlarına ev sahibliyi edən Atom Enerjisi Qurumu kiberhücuma məruz qalıb. Təhlükəsizlik tədbiri olaraq bəzi rəqəmsal sistemlərə girişlər müvəqqəti dayandırılıb.",
