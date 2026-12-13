@@ -1,35 +1,5 @@
 {
   "seen_urls": {
-    "6761873ab3e950bf": "2026-11-29T18:15:36.502272+00:00",
-    "c272e42ebe7c17b7": "2026-11-29T18:15:36.502272+00:00",
-    "41c1adeeb08cffc0": "2026-11-29T18:15:36.502272+00:00",
-    "fac540d039d74365": "2026-11-29T18:15:36.502272+00:00",
-    "0e46245bacb41648": "2026-11-29T18:15:36.502272+00:00",
-    "85d53e0cc8c5455e": "2026-11-29T18:30:45.261520+00:00",
-    "3bfe0b5ac1d20487": "2026-11-29T18:30:45.261520+00:00",
-    "ef3a4b0a6b71b0e5": "2026-11-29T18:30:45.261520+00:00",
-    "c590983645e9fee6": "2026-11-29T18:30:45.261520+00:00",
-    "16e28f7f72b575f9": "2026-11-29T18:30:45.261520+00:00",
-    "675b99239da9e98b": "2026-11-29T18:45:28.511277+00:00",
-    "6b706331d4d0f681": "2026-11-29T18:45:28.511277+00:00",
-    "9a52f5c5b8bc1bc0": "2026-11-29T18:45:28.511277+00:00",
-    "7fccaf4541baafcc": "2026-11-29T18:45:28.511277+00:00",
-    "005f96e72265e080": "2026-11-29T18:45:28.511277+00:00",
-    "f0455886d49c0e4a": "2026-11-29T18:45:28.511277+00:00",
-    "95f4a16444d1e3ca": "2026-11-29T18:45:28.511277+00:00",
-    "9a20006200daedc2": "2026-11-29T18:45:28.511277+00:00",
-    "6468bdb988145bb2": "2026-11-29T18:45:28.511277+00:00",
-    "db7be99b1bcfb4cd": "2026-11-29T18:45:28.511277+00:00",
-    "2a1dd48ffacefc10": "2026-11-29T19:00:37.219084+00:00",
-    "793f927789a72888": "2026-11-29T19:00:37.219084+00:00",
-    "357360fe1083ce46": "2026-11-29T19:00:37.219084+00:00",
-    "fc5af0ded2337b89": "2026-11-29T19:00:37.219084+00:00",
-    "f3758bb310bab4c8": "2026-11-29T19:00:37.219084+00:00",
-    "3ab9534b178fabc6": "2026-11-29T19:00:37.219084+00:00",
-    "8ea07ffae3b0df7d": "2026-11-29T19:00:37.219084+00:00",
-    "57ba724e0b11c7d2": "2026-11-29T19:00:37.219084+00:00",
-    "2b3de4ebdcf489ba": "2026-11-29T19:00:37.219084+00:00",
-    "babec6722bf50f57": "2026-11-29T19:00:37.219084+00:00",
     "ed0bb0c627df0780": "2026-11-29T19:15:33.779698+00:00",
     "556ee0e18b8fe2f7": "2026-11-29T19:15:33.779698+00:00",
     "dcdea759813a5e51": "2026-11-29T19:15:33.779698+00:00",
@@ -11303,7 +11273,43 @@
     "4ed7244c4b900b3b": "2026-12-13T18:00:42.966848+00:00",
     "3dd06345d36e44fb": "2026-12-13T18:00:42.966848+00:00",
     "3e628578bad98c42": "2026-12-13T18:00:42.966848+00:00",
-    "5216e4db3e27d822": "2026-12-13T18:00:42.966848+00:00"
+    "5216e4db3e27d822": "2026-12-13T18:00:42.966848+00:00",
+    "d1f056373a1f5408": "2026-12-13T19:00:47.800014+00:00",
+    "84b478b88f758acd": "2026-12-13T19:00:47.800014+00:00",
+    "bcebb9c80386b3c1": "2026-12-13T19:00:47.800014+00:00",
+    "94b28fe313e9876b": "2026-12-13T19:00:47.800014+00:00",
+    "e88227c7edeeaa91": "2026-12-13T19:00:47.800014+00:00",
+    "0ded8edbfb29c9e4": "2026-12-13T19:00:47.800014+00:00",
+    "9b7dacb04035c44e": "2026-12-13T19:00:47.800014+00:00",
+    "530c14ed7ba44b13": "2026-12-13T19:00:47.800014+00:00",
+    "280da2796500118b": "2026-12-13T19:00:47.800014+00:00",
+    "141275be3002d1f3": "2026-12-13T19:00:47.800014+00:00",
+    "cd957644f0c793cf": "2026-12-13T19:00:47.800014+00:00",
+    "85fa58b6a1ae450a": "2026-12-13T19:00:47.800014+00:00",
+    "ca39247ef0cc2b79": "2026-12-13T19:00:47.800014+00:00",
+    "0344f210909185aa": "2026-12-13T19:00:47.800014+00:00",
+    "9bcfc83f9a8ccca1": "2026-12-13T19:00:47.800014+00:00",
+    "ef6e70fb29ae49b5": "2026-12-13T19:00:47.800014+00:00",
+    "9e902ea13ca48e85": "2026-12-13T19:00:47.800014+00:00",
+    "e38ff217d1ab1afe": "2026-12-13T19:00:47.800014+00:00",
+    "b722b54a6aadd214": "2026-12-13T19:00:47.800014+00:00",
+    "a9a7d53159e1e4ad": "2026-12-13T19:00:47.800014+00:00",
+    "1c23dcbe38d644a5": "2026-12-13T19:00:47.800014+00:00",
+    "833cbfaba4bee6ae": "2026-12-13T19:00:47.800014+00:00",
+    "7cc556299b1af6f4": "2026-12-13T19:00:47.800014+00:00",
+    "615078e7cde63e1c": "2026-12-13T19:00:47.800014+00:00",
+    "60c790922a38b34a": "2026-12-13T19:00:47.800014+00:00",
+    "455967c67a965cfa": "2026-12-13T19:00:47.800014+00:00",
+    "3578330dc75fb78d": "2026-12-13T19:00:47.800014+00:00",
+    "7e9d61435b22446f": "2026-12-13T19:00:47.800014+00:00",
+    "f4396000dcc96370": "2026-12-13T19:00:47.800014+00:00",
+    "88dc7942b371ad67": "2026-12-13T19:00:47.800014+00:00",
+    "5160fb510916a615": "2026-12-13T19:00:47.800014+00:00",
+    "4d19989af0ec9602": "2026-12-13T19:00:47.800014+00:00",
+    "70b94cfe4108bab8": "2026-12-13T19:00:47.800014+00:00",
+    "2040f34a103c665f": "2026-12-13T19:00:47.800014+00:00",
+    "3f242bd1a4c2a7e1": "2026-12-13T19:00:47.800014+00:00",
+    "ed97e6f820029829": "2026-12-13T19:00:47.800014+00:00"
   },
   "published_stories": [
     {
@@ -14607,52 +14613,17 @@
       "sources": [
         "Oxu.az"
       ]
-    }
-  ],
-  "pending_queue": [
-    {
-      "headline_az": "Türk elm insanları Marsda yüzlərlə yeni heyelan aşkar etdilər",
-      "summary_az": "İstanbul Texniki Universitetinin rəhbərliyi ilə aparılan araşdırmalar nəticəsində Qırmızı planetin daha əvvəl yetərincə tədqiq olunmayan bölgələrində 411 yeni heyelan qeydə alınıb. Bununla da Marsda müəyyən edilən ümumi heyelanların sayı 3 mini ötüb.",
-      "category": "Elm",
-      "region": "tr",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "turkish-scientists-mars-landslides",
-      "source_indices": [
-        11
-      ],
-      "sources": [
-        {
-          "name": "TRT Haber",
-          "url": "https://www.trthaber.com/haber/bilim-teknoloji/turk-bilim-insanlari-marsta-411-yeni-heyelan-tespit-etti-966405.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-13T10:01:03.698673+00:00"
     },
     {
-      "headline_az": "Bursalı gənclərdən Avropada uğur: Yanğınsöndürən dron qızıl medal qazandı",
-      "summary_az": "Bursada lisey şagirdlərinin meşə yanğınlarına operativ müdaxilə məqsədilə hazırladığı otonom dron İtaliyada keçirilən Fibonacci Uluslararası Robot Olimpiyatlarında birinci olub. Gənc istedadların layihəsi beynəlxalq münsiflər tərəfindən yüksək qiymətləndirilib.",
-      "category": "Texnologiya",
-      "region": "tr",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "bursa-firefighting-drone-award",
-      "source_indices": [
-        15
-      ],
+      "published_at": "2026-12-13T19:00:48.805324+00:00",
+      "headline_az": "Türkiyə daxil 8 ölkədən İsrailə sərt qınaq",
+      "summary_az": "Türkiyə, Səudiyyə Ərəbistanı, Qətər və digər 5 regional ölkənin xarici işlər nazirlikləri birgə bəyanat yayaraq İsrailin son hərbi hücumlarını ən sərt şəkildə qınayıblar. Bəyanatda bölgədə gərginliyin dərhal dayandırılması və humanitar böhranın qarşısının alınması üçün təcili addımlar atılması tələb olunub.",
+      "topic_key": "turkey-8-countries-israel-condemn",
       "sources": [
-        {
-          "name": "TRT Haber",
-          "url": "https://www.trthaber.com/haber/bilim-teknoloji/bursadan-romaya-uzanan-basari-yangin-sondurme-dronuna-altin-madalya-966400.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-13T10:01:03.698673+00:00"
+        "NTV Dünya",
+        "Google News TR"
+      ]
     }
-  ]
+  ],
+  "pending_queue": []
 }
