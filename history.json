@@ -1,58 +1,5 @@
 {
   "seen_urls": {
-    "629f424486b521c3": "2026-11-29T09:15:29.438605+00:00",
-    "bec591bf9e733397": "2026-11-29T09:15:29.438605+00:00",
-    "38df8ea16f115d85": "2026-11-29T09:15:29.438605+00:00",
-    "b1e240327c3aeb92": "2026-11-29T09:15:29.438605+00:00",
-    "328211dec959f89b": "2026-11-29T09:15:29.438605+00:00",
-    "695f921567d553d2": "2026-11-29T09:15:29.438605+00:00",
-    "ab3dd32f36153a9a": "2026-11-29T09:15:29.438605+00:00",
-    "c401814d660d39c0": "2026-11-29T09:15:29.438605+00:00",
-    "a029477d640d9d7b": "2026-11-29T09:15:29.438605+00:00",
-    "7bdd9c4748488518": "2026-11-29T09:15:29.438605+00:00",
-    "b0010bd43341ba9c": "2026-11-29T09:15:29.438605+00:00",
-    "09560e6071e2725b": "2026-11-29T09:15:29.438605+00:00",
-    "3b4aa719e38e179b": "2026-11-29T09:15:29.438605+00:00",
-    "4e024afced297e78": "2026-11-29T09:15:29.438605+00:00",
-    "8a446aa9a8cbe0fe": "2026-11-29T09:15:29.438605+00:00",
-    "9fed1dea1be17427": "2026-11-29T09:15:29.438605+00:00",
-    "fec31a0ef7ccd494": "2026-11-29T09:15:29.438605+00:00",
-    "703ede7d77fbf15c": "2026-11-29T09:15:29.438605+00:00",
-    "cde025568e773cfc": "2026-11-29T09:15:29.438605+00:00",
-    "22fde5ee4d452f23": "2026-11-29T09:30:33.020644+00:00",
-    "09d1dee44f5889e6": "2026-11-29T09:30:33.020644+00:00",
-    "1e4ab99985796f58": "2026-11-29T09:30:33.020644+00:00",
-    "ebec7926e4583902": "2026-11-29T09:30:33.020644+00:00",
-    "51277fefc4274ebd": "2026-11-29T09:30:33.020644+00:00",
-    "f1e264a5c95a5ea5": "2026-11-29T09:30:33.020644+00:00",
-    "ba3cce0831249eb7": "2026-11-29T09:30:33.020644+00:00",
-    "f92ece471f4208ab": "2026-11-29T09:30:33.020644+00:00",
-    "9b0ea1692a7018ae": "2026-11-29T09:30:33.020644+00:00",
-    "4d9c0c70e4a9a3f7": "2026-11-29T09:30:33.020644+00:00",
-    "e9c0e0a66cb13a01": "2026-11-29T09:30:33.020644+00:00",
-    "493ee38409a52d16": "2026-11-29T09:30:33.020644+00:00",
-    "f9bc795902280223": "2026-11-29T09:30:33.020644+00:00",
-    "0c6b9ddfe66f5741": "2026-11-29T09:45:31.581279+00:00",
-    "e68be2c42e6b74b1": "2026-11-29T09:45:31.581279+00:00",
-    "c625dca19dcb3e65": "2026-11-29T09:45:31.581279+00:00",
-    "e38036600ca57c30": "2026-11-29T09:45:31.581279+00:00",
-    "83ec1312c9637a47": "2026-11-29T09:45:31.581279+00:00",
-    "99e617e203c9fe1f": "2026-11-29T09:45:31.581279+00:00",
-    "0a61c5143e95a4d8": "2026-11-29T09:45:31.581279+00:00",
-    "4728459e61b1f9d6": "2026-11-29T09:45:31.581279+00:00",
-    "950b1bf101ec22e4": "2026-11-29T09:45:31.581279+00:00",
-    "8ef01c3f62fce294": "2026-11-29T09:45:31.581279+00:00",
-    "6520f82e603edb24": "2026-11-29T09:45:31.581279+00:00",
-    "38258f764dbf1fa8": "2026-11-29T10:00:41.159066+00:00",
-    "b1719eebb02fa307": "2026-11-29T10:00:41.159066+00:00",
-    "7c1275175a7a6676": "2026-11-29T10:00:41.159066+00:00",
-    "99d691fb263197c0": "2026-11-29T10:00:41.159066+00:00",
-    "771a9af3e334f120": "2026-11-29T10:00:41.159066+00:00",
-    "d03418fa7fbd748f": "2026-11-29T10:00:41.159066+00:00",
-    "95eaed0bdc3bf603": "2026-11-29T10:00:41.159066+00:00",
-    "f3fbc23cfc8e77c8": "2026-11-29T10:00:41.159066+00:00",
-    "d569a81206be8f70": "2026-11-29T10:00:41.159066+00:00",
-    "f51f5d5c9d1106f6": "2026-11-29T10:00:41.159066+00:00",
     "e23812dae5309c8a": "2026-11-29T10:15:47.242435+00:00",
     "760d8093a981bcb7": "2026-11-29T10:15:47.242435+00:00",
     "16dfc5e38fe74933": "2026-11-29T10:15:47.242435+00:00",
@@ -11318,45 +11265,47 @@
     "ae7984e7b883d8a6": "2026-12-13T09:00:43.123268+00:00",
     "2df161d34a02842b": "2026-12-13T09:00:43.123268+00:00",
     "62b1591462dfe83d": "2026-12-13T09:00:43.123268+00:00",
-    "761721542d1cc049": "2026-12-13T09:00:43.123268+00:00"
+    "761721542d1cc049": "2026-12-13T09:00:43.123268+00:00",
+    "936a44301db4e620": "2026-12-13T10:01:03.704926+00:00",
+    "f75a211f1fc42339": "2026-12-13T10:01:03.704926+00:00",
+    "1e8d964b87cb362d": "2026-12-13T10:01:03.704926+00:00",
+    "fca6fda9b7a7bbf0": "2026-12-13T10:01:03.704926+00:00",
+    "eb323eac22e420d0": "2026-12-13T10:01:03.704926+00:00",
+    "cf0cb4ee3920a385": "2026-12-13T10:01:03.704926+00:00",
+    "5c64b4bde43ccdd4": "2026-12-13T10:01:03.704926+00:00",
+    "df6aa9d59ad75562": "2026-12-13T10:01:03.704926+00:00",
+    "cf5a5ced4668b249": "2026-12-13T10:01:03.704926+00:00",
+    "30253bc43800a422": "2026-12-13T10:01:03.704926+00:00",
+    "82219b4180dc6093": "2026-12-13T10:01:03.704926+00:00",
+    "279e9aa8ff7e4776": "2026-12-13T10:01:03.704926+00:00",
+    "c75fe1f591460256": "2026-12-13T10:01:03.704926+00:00",
+    "3233be29976d57d7": "2026-12-13T10:01:03.704926+00:00",
+    "f9fca1925f0d2755": "2026-12-13T10:01:03.704926+00:00",
+    "272830fb0263343a": "2026-12-13T10:01:03.704926+00:00",
+    "3bebdac7540e3b4e": "2026-12-13T10:01:03.704926+00:00",
+    "9c7cb3a4136cab08": "2026-12-13T10:01:03.704926+00:00",
+    "f212ee1bc7f3b07e": "2026-12-13T10:01:03.704926+00:00",
+    "60e3c4bb7675ff6a": "2026-12-13T10:01:03.704926+00:00",
+    "6bb4177bee4e2665": "2026-12-13T10:01:03.704926+00:00",
+    "654a9486d4ea45fc": "2026-12-13T10:01:03.704926+00:00",
+    "22b19c6c54a6a707": "2026-12-13T10:01:03.704926+00:00",
+    "b557abc41d304504": "2026-12-13T10:01:03.704926+00:00",
+    "28ecd063a86625ad": "2026-12-13T10:01:03.704926+00:00",
+    "8ebdb0ce7335ccbf": "2026-12-13T10:01:03.704926+00:00",
+    "7c9ea26fb1142395": "2026-12-13T10:01:03.704926+00:00",
+    "88e6cd8aacac1e07": "2026-12-13T10:01:03.704926+00:00",
+    "2b08781d01f47e49": "2026-12-13T10:01:03.704926+00:00",
+    "3e1482e4486d7502": "2026-12-13T10:01:03.704926+00:00",
+    "211a8d554341b9db": "2026-12-13T10:01:03.704926+00:00",
+    "f6c17922b9c1dffa": "2026-12-13T10:01:03.704926+00:00",
+    "ccb08a45f8f3a238": "2026-12-13T10:01:03.704926+00:00",
+    "e83bbf16a209bd6c": "2026-12-13T10:01:03.704926+00:00",
+    "6f8bca964904c3d8": "2026-12-13T10:01:03.704926+00:00",
+    "2a139ce90e7a5644": "2026-12-13T10:01:03.704926+00:00",
+    "e6bbbafede77da15": "2026-12-13T10:01:03.704926+00:00",
+    "8a10397056d66fb2": "2026-12-13T10:01:03.704926+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-11-29T09:15:29.955118+00:00",
-      "headline_az": "Dəhşətli dələduzluq: Süni intellektlə professorun səsini kopyalayıb saxta şurup satdılar",
-      "summary_az": "Dələduzlar qabaqcıl süni intellekt alətlərindən istifadə edərək tanınmış bir professorun səsini bənzədilər və vətəndaşlara təhlükəli saxta dərmanlar sırğadılar. Hadisə rəqəmsal təhlükəsizlik və səs klonlaması təhlükəsini bir daha gündəmə gətirdi.",
-      "topic_key": "ai-voice-cloning-fraud-syrup",
-      "sources": [
-        "Google News TR"
-      ]
-    },
-    {
-      "published_at": "2026-11-29T09:30:34.069577+00:00",
-      "headline_az": "Qalatasarayın əfsanəvi qapıçısı Fernando Muslera karyerasını başa vurdu",
-      "summary_az": "Türkiyə futbolunun və Qalatasarayın simvolik adlarından biri olan uruqvaylı qapıçı Fernando Muslera yaşıl meydanlarla vidalaşıb. Təcrübəli qolkiper aktiv futbol karyerasına son qoyduğunu açıqlayıb.",
-      "topic_key": "muslera-retires-football",
-      "sources": [
-        "CNN Türk"
-      ]
-    },
-    {
-      "published_at": "2026-11-29T09:45:33.520437+00:00",
-      "headline_az": "8 illik kosmik səyahət başa çatdı: BepiColombo Merkuri planetinə çatdı",
-      "summary_az": "Avropa Kosmik Agentliyi (ESA) və Yaponiya Aerokosmik Tədqiqatlar Agentliyinin (JAXA) birgə layihəsi olan \"BepiColombo\" kosmik aparatı səkkizillik uzun səyahətdən sonra nəhayət Merkuri planetinə çatıb. Missiya planetin sirli qatlarını və maqnit sahəsini tədqiq etməyi hədəfləyir.",
-      "topic_key": "bepicolombo-reaches-mercury",
-      "sources": [
-        "AzerNews"
-      ]
-    },
-    {
-      "published_at": "2026-11-29T10:00:42.544291+00:00",
-      "headline_az": "Ukrayna ordusu Starshield sürət məhdudiyyətlərinə görə İsrail sisteminə keçdi",
-      "summary_az": "SpaceX-in hərbi məqsədli \"Starshield\" internet xidmətinə tətbiq olunan sürət məhdudiyyətləri Ukrayna ordusunu alternativ yollar axtarmağa məcbur edib. Nəticədə Kiyev qüvvələri İsrail mərkəzli \"HiSKY\" peyk rabitəsi sisteminə yönəlib.",
-      "topic_key": "ukraine-starshield-hisky-satellite-shift",
-      "sources": [
-        "NTV Dünya"
-      ]
-    },
     {
       "published_at": "2026-11-29T10:15:47.797203+00:00",
       "headline_az": "Filippinin sabiq prezidenti Rodrigo Duterte Beynəlxalq Cinayət Məhkəməsi qarşısına çıxır",
@@ -14685,7 +14634,61 @@
       "sources": [
         "TRT Haber"
       ]
+    },
+    {
+      "published_at": "2026-12-13T10:01:04.800464+00:00",
+      "headline_az": "Hürmüz boğazında gərginlik: Üç neft tankerində partlayış baş verdi",
+      "summary_az": "İran İnqilabı Keşikçiləri Korpusunun məlumatına görə, Strateji əhəmiyyətli Hürmüz Boğazında dəniz minalarına çırpılan üç petrol tankerində partlayışlar qeydə alınıb. Hadisə bölgədə enerji təhlükəsizliyi ilə bağlı narahatlıqları yenidən artırıb.",
+      "topic_key": "hormuz-strait-tanker-explosions",
+      "sources": [
+        "TRT Haber"
+      ]
     }
   ],
-  "pending_queue": []
+  "pending_queue": [
+    {
+      "headline_az": "Türk elm insanları Marsda yüzlərlə yeni heyelan aşkar etdilər",
+      "summary_az": "İstanbul Texniki Universitetinin rəhbərliyi ilə aparılan araşdırmalar nəticəsində Qırmızı planetin daha əvvəl yetərincə tədqiq olunmayan bölgələrində 411 yeni heyelan qeydə alınıb. Bununla da Marsda müəyyən edilən ümumi heyelanların sayı 3 mini ötüb.",
+      "category": "Elm",
+      "region": "tr",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "turkish-scientists-mars-landslides",
+      "source_indices": [
+        11
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/bilim-teknoloji/turk-bilim-insanlari-marsta-411-yeni-heyelan-tespit-etti-966405.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-13T10:01:03.698673+00:00"
+    },
+    {
+      "headline_az": "Bursalı gənclərdən Avropada uğur: Yanğınsöndürən dron qızıl medal qazandı",
+      "summary_az": "Bursada lisey şagirdlərinin meşə yanğınlarına operativ müdaxilə məqsədilə hazırladığı otonom dron İtaliyada keçirilən Fibonacci Uluslararası Robot Olimpiyatlarında birinci olub. Gənc istedadların layihəsi beynəlxalq münsiflər tərəfindən yüksək qiymətləndirilib.",
+      "category": "Texnologiya",
+      "region": "tr",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "bursa-firefighting-drone-award",
+      "source_indices": [
+        15
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/bilim-teknoloji/bursadan-romaya-uzanan-basari-yangin-sondurme-dronuna-altin-madalya-966400.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-13T10:01:03.698673+00:00"
+    }
+  ]
 }
