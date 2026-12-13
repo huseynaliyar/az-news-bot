@@ -1,38 +1,5 @@
 {
   "seen_urls": {
-    "149d53b2580c2798": "2026-11-29T14:15:34.017318+00:00",
-    "4bfd6a3cee1f5ce8": "2026-11-29T14:15:34.017318+00:00",
-    "86f2d46bdad22b58": "2026-11-29T14:15:34.017318+00:00",
-    "5c69e45d4b847d78": "2026-11-29T14:15:34.017318+00:00",
-    "7c62a91ee663fdbe": "2026-11-29T14:15:34.017318+00:00",
-    "56e37ff69a64aae7": "2026-11-29T14:15:34.017318+00:00",
-    "280d002e42020d82": "2026-11-29T14:15:34.017318+00:00",
-    "79709eca2daeebb8": "2026-11-29T14:15:34.017318+00:00",
-    "29537421cb1631c0": "2026-11-29T14:15:34.017318+00:00",
-    "cbe22f52a3453bb2": "2026-11-29T14:15:34.017318+00:00",
-    "f98a8703e2783b3a": "2026-11-29T14:15:34.017318+00:00",
-    "72048b109b394a0d": "2026-11-29T14:15:34.017318+00:00",
-    "54c9a351a774b865": "2026-11-29T14:15:34.017318+00:00",
-    "8153455aa90873e1": "2026-11-29T14:30:32.227506+00:00",
-    "60085f2b3d9cd116": "2026-11-29T14:30:32.227506+00:00",
-    "1cca4f431711115d": "2026-11-29T14:30:32.227506+00:00",
-    "b8dfc5a37a249f52": "2026-11-29T14:45:30.258939+00:00",
-    "7326e46a34ea4ef6": "2026-11-29T14:45:30.258939+00:00",
-    "09ae35f2f81b2ff0": "2026-11-29T14:45:30.258939+00:00",
-    "127fe7195996d712": "2026-11-29T14:45:30.258939+00:00",
-    "c4c1a361d4bf6b91": "2026-11-29T14:45:30.258939+00:00",
-    "5cec99a1ee632ce7": "2026-11-29T14:45:30.258939+00:00",
-    "5cee46050357153b": "2026-11-29T15:00:38.666918+00:00",
-    "7f88e70be388520a": "2026-11-29T15:00:38.666918+00:00",
-    "de0b4b62003d4a1d": "2026-11-29T15:00:38.666918+00:00",
-    "fb99f1788a4a5683": "2026-11-29T15:00:38.666918+00:00",
-    "524dcc22228fb89c": "2026-11-29T15:00:38.666918+00:00",
-    "547dbe712b1565b4": "2026-11-29T15:00:38.666918+00:00",
-    "50f4a560564f49c6": "2026-11-29T15:00:38.666918+00:00",
-    "d175194034fa1d00": "2026-11-29T15:00:38.666918+00:00",
-    "fa7cd115eed8bad3": "2026-11-29T15:00:38.666918+00:00",
-    "2ad6b619a0c4d9e4": "2026-11-29T15:00:38.666918+00:00",
-    "641e71d819da1e8c": "2026-11-29T15:00:38.666918+00:00",
     "d56ead4187471bde": "2026-11-29T15:15:30.505176+00:00",
     "7fc3d407708325f2": "2026-11-29T15:15:30.505176+00:00",
     "6e16751c252bdfc0": "2026-11-29T15:15:30.505176+00:00",
@@ -11297,18 +11264,41 @@
     "0e4dcd35b174550f": "2026-12-13T14:00:43.491088+00:00",
     "0c1e6823aa610d69": "2026-12-13T14:00:43.491088+00:00",
     "da064fff8f6374c1": "2026-12-13T14:00:43.491088+00:00",
-    "4dc42483fd08bfb8": "2026-12-13T14:00:43.491088+00:00"
+    "4dc42483fd08bfb8": "2026-12-13T14:00:43.491088+00:00",
+    "712ea20bc0e700a3": "2026-12-13T15:00:38.470696+00:00",
+    "66b5cf1d94c51c9c": "2026-12-13T15:00:38.470696+00:00",
+    "578dddd8195a4202": "2026-12-13T15:00:38.470696+00:00",
+    "020dfa6c01963da4": "2026-12-13T15:00:38.470696+00:00",
+    "33327342442b19b0": "2026-12-13T15:00:38.470696+00:00",
+    "43fef1b1516bedb3": "2026-12-13T15:00:38.470696+00:00",
+    "4df5a0b563d5a976": "2026-12-13T15:00:38.470696+00:00",
+    "2d25c2a198c3c987": "2026-12-13T15:00:38.470696+00:00",
+    "07ce0108e92aaf69": "2026-12-13T15:00:38.470696+00:00",
+    "ec8667761f53b8bf": "2026-12-13T15:00:38.470696+00:00",
+    "580cd54ba7597d16": "2026-12-13T15:00:38.470696+00:00",
+    "0677074eb126f74b": "2026-12-13T15:00:38.470696+00:00",
+    "298eb98100c78e05": "2026-12-13T15:00:38.470696+00:00",
+    "dc84d5a455c143e8": "2026-12-13T15:00:38.470696+00:00",
+    "f4699b2b1362fe4f": "2026-12-13T15:00:38.470696+00:00",
+    "c6952b080e461fe9": "2026-12-13T15:00:38.470696+00:00",
+    "178e31055c99a1f0": "2026-12-13T15:00:38.470696+00:00",
+    "70c2a4cd92d93481": "2026-12-13T15:00:38.470696+00:00",
+    "6ec36193e9d71bea": "2026-12-13T15:00:38.470696+00:00",
+    "fde937063bce50b9": "2026-12-13T15:00:38.470696+00:00",
+    "601345c0f72a4dc9": "2026-12-13T15:00:38.470696+00:00",
+    "0bb37bd514b34610": "2026-12-13T15:00:38.470696+00:00",
+    "cd38a005409718fa": "2026-12-13T15:00:38.470696+00:00",
+    "bc3f077be9421743": "2026-12-13T15:00:38.470696+00:00",
+    "725d964dd1f51d11": "2026-12-13T15:00:38.470696+00:00",
+    "a33698c9d05982d9": "2026-12-13T15:00:38.470696+00:00",
+    "999a47ae07a3e388": "2026-12-13T15:00:38.470696+00:00",
+    "d02be38d11b33050": "2026-12-13T15:00:38.470696+00:00",
+    "b7c478e2ea039981": "2026-12-13T15:00:38.470696+00:00",
+    "5cb8810a05a2b3f6": "2026-12-13T15:00:38.470696+00:00",
+    "3651c963154d2b16": "2026-12-13T15:00:38.470696+00:00",
+    "41831c64d0bc84a2": "2026-12-13T15:00:38.470696+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-11-29T15:00:39.499126+00:00",
-      "headline_az": "İrandan UAEA-ya sərt xəbərdarlıq: Təsisatlarımıza hücumlar qınanmasa...",
-      "summary_az": "İran Atom Enerjisi Kurumunun rəhbəri Məhəmməd İslami bildirib ki, Beynəlxalq Atom Enerjisi Agentliyi nüvə obyektlərinə edilən hücumları açıq şəkildə pisləməyincə, həmin obyektlərdə heç bir yoxlama aparılmasına icazə verilməyəcək.",
-      "topic_key": "iran-iaea-nuclear-inspection-warning",
-      "sources": [
-        "TRT Haber"
-      ]
-    },
     {
       "published_at": "2026-11-29T15:15:31.159440+00:00",
       "headline_az": "Fransa iqtisadiyyatı tənəzzülə doğru sürüklənir",
@@ -14610,31 +14600,18 @@
       "sources": [
         "NTV Dünya"
       ]
+    },
+    {
+      "published_at": "2026-12-13T15:00:39.614565+00:00",
+      "headline_az": "ABŞ vitse-prezidenti Vance: Küreselleşmə dövrü qəti şəkildə sona çatıb",
+      "summary_az": "ABŞ-nin vitse-prezidenti JD Vance bildirib ki, qloballaşma dövrü artıq başa çatıb və ölkəsi daxili istehsalı, eləcə də yerli iş qüvvəsini ön plana çəkən yeni iqtisadi mərhələyə qədəm qoyub.",
+      "topic_key": "jd-vance-end-of-globalization",
+      "sources": [
+        "NTV Dünya"
+      ]
     }
   ],
   "pending_queue": [
-    {
-      "headline_az": "ABŞ vitse-prezidenti Vance: Küreselleşmə dövrü qəti şəkildə sona çatıb",
-      "summary_az": "ABŞ-nin vitse-prezidenti JD Vance bildirib ki, qloballaşma dövrü artıq başa çatıb və ölkəsi daxili istehsalı, eləcə də yerli iş qüvvəsini ön plana çəkən yeni iqtisadi mərhələyə qədəm qoyub.",
-      "category": "İqtisadiyyat",
-      "region": "tr",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "jd-vance-end-of-globalization",
-      "source_indices": [
-        12
-      ],
-      "sources": [
-        {
-          "name": "NTV Dünya",
-          "url": "https://www.ntv.com.tr/dunya/abd-baskan-yardimcisi-vance-kuresellesme-donemi-sona-erdi-1755314"
-        }
-      ],
-      "importance": 8,
-      "image_url": "https://images.ntv.com.tr/images/2026-12-12T221010Z_1707649633_RC2L6PAB9U5U_RTRMADP_3_G20-SUMMIT-BUSINESS-ROUNDTABLE-698758.JPG",
-      "queued_at": "2026-12-13T11:00:38.309721+00:00"
-    },
     {
       "headline_az": "Türk elm insanları Marsda yüzlərlə yeni heyelan aşkar etdilər",
       "summary_az": "İstanbul Texniki Universitetinin rəhbərliyi ilə aparılan araşdırmalar nəticəsində Qırmızı planetin daha əvvəl yetərincə tədqiq olunmayan bölgələrində 411 yeni heyelan qeydə alınıb. Bununla da Marsda müəyyən edilən ümumi heyelanların sayı 3 mini ötüb.",
