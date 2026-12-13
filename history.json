@@ -1,32 +1,5 @@
 {
   "seen_urls": {
-    "e23812dae5309c8a": "2026-11-29T10:15:47.242435+00:00",
-    "760d8093a981bcb7": "2026-11-29T10:15:47.242435+00:00",
-    "16dfc5e38fe74933": "2026-11-29T10:15:47.242435+00:00",
-    "265b282d04c80e37": "2026-11-29T10:15:47.242435+00:00",
-    "6dd9fdfd3245ea1b": "2026-11-29T10:30:40.431834+00:00",
-    "4854914b78439549": "2026-11-29T10:30:40.431834+00:00",
-    "96c4ee6ed4d3248a": "2026-11-29T10:30:40.431834+00:00",
-    "07c92eced2f09269": "2026-11-29T10:30:40.431834+00:00",
-    "6c8f9f9f3df01941": "2026-11-29T10:30:40.431834+00:00",
-    "11180f1da32a75e9": "2026-11-29T10:30:40.431834+00:00",
-    "63f708d1b9808d61": "2026-11-29T10:30:40.431834+00:00",
-    "530f233225d6163d": "2026-11-29T10:30:40.431834+00:00",
-    "a584fff18f967af9": "2026-11-29T10:30:40.431834+00:00",
-    "bf527ea591d4b3cb": "2026-11-29T10:30:40.431834+00:00",
-    "5f4e81c152544932": "2026-11-29T10:30:40.431834+00:00",
-    "dd306e245f3e55c1": "2026-11-29T10:30:40.431834+00:00",
-    "ccc4f3f2787bb1b1": "2026-11-29T10:45:35.612798+00:00",
-    "dd321d7ae0317668": "2026-11-29T10:45:35.612798+00:00",
-    "959cbf373711aeaf": "2026-11-29T10:45:35.612798+00:00",
-    "d20f3eae99a63aa3": "2026-11-29T10:45:35.612798+00:00",
-    "dde7e7e66527626e": "2026-11-29T10:45:35.612798+00:00",
-    "3b51d8aab222012b": "2026-11-29T10:45:35.612798+00:00",
-    "ce89c60d980f60ad": "2026-11-29T10:45:35.612798+00:00",
-    "15b84d062315c872": "2026-11-29T10:45:35.612798+00:00",
-    "c4e58324d6dff7fe": "2026-11-29T10:45:35.612798+00:00",
-    "66c8b46111749df7": "2026-11-29T10:45:35.612798+00:00",
-    "d047f40c54547d35": "2026-11-29T10:45:35.612798+00:00",
     "4aa2aaa02566fd85": "2026-11-29T11:00:45.526054+00:00",
     "22819d5c773f9311": "2026-11-29T11:00:45.526054+00:00",
     "3d6438152d5fd6bb": "2026-11-29T11:00:45.526054+00:00",
@@ -11303,36 +11276,41 @@
     "6f8bca964904c3d8": "2026-12-13T10:01:03.704926+00:00",
     "2a139ce90e7a5644": "2026-12-13T10:01:03.704926+00:00",
     "e6bbbafede77da15": "2026-12-13T10:01:03.704926+00:00",
-    "8a10397056d66fb2": "2026-12-13T10:01:03.704926+00:00"
+    "8a10397056d66fb2": "2026-12-13T10:01:03.704926+00:00",
+    "1b7048a2c77361d9": "2026-12-13T11:00:38.315440+00:00",
+    "e0d9afa767a99671": "2026-12-13T11:00:38.315440+00:00",
+    "431454c78bcc3a4b": "2026-12-13T11:00:38.315440+00:00",
+    "08f9cc0083cb1f87": "2026-12-13T11:00:38.315440+00:00",
+    "fd0bf781861ce320": "2026-12-13T11:00:38.315440+00:00",
+    "3209e3a1dc96889a": "2026-12-13T11:00:38.315440+00:00",
+    "15e574d8b9611592": "2026-12-13T11:00:38.315440+00:00",
+    "d76c77e0e8e0799d": "2026-12-13T11:00:38.315440+00:00",
+    "3e7fbbb6c9ec3ea7": "2026-12-13T11:00:38.315440+00:00",
+    "1e6c8728a27e6efb": "2026-12-13T11:00:38.315440+00:00",
+    "5bc762607d3ba47e": "2026-12-13T11:00:38.315440+00:00",
+    "2ee4bb30517b58a1": "2026-12-13T11:00:38.315440+00:00",
+    "c9357e1e0961baea": "2026-12-13T11:00:38.315440+00:00",
+    "342c2ddab139631a": "2026-12-13T11:00:38.315440+00:00",
+    "a0ce65eb56fc990d": "2026-12-13T11:00:38.315440+00:00",
+    "736909bccace156e": "2026-12-13T11:00:38.315440+00:00",
+    "096f3e8ec7887f9c": "2026-12-13T11:00:38.315440+00:00",
+    "1f026a15b8089bbe": "2026-12-13T11:00:38.315440+00:00",
+    "f92ece471f4208ab": "2026-12-13T11:00:38.315440+00:00",
+    "ee9f5af92f76927b": "2026-12-13T11:00:38.315440+00:00",
+    "bbac296bbee99d07": "2026-12-13T11:00:38.315440+00:00",
+    "2de932581ac2d70e": "2026-12-13T11:00:38.315440+00:00",
+    "f27a4956c167a94f": "2026-12-13T11:00:38.315440+00:00",
+    "f8d4a15620189699": "2026-12-13T11:00:38.315440+00:00",
+    "021c48f3b4e3b802": "2026-12-13T11:00:38.315440+00:00",
+    "b62e05609267576e": "2026-12-13T11:00:38.315440+00:00",
+    "a514afaa1d4d529d": "2026-12-13T11:00:38.315440+00:00",
+    "a2d78d74c76e6fa1": "2026-12-13T11:00:38.315440+00:00",
+    "fa5377ad6f283a64": "2026-12-13T11:00:38.315440+00:00",
+    "cbc426201d222fff": "2026-12-13T11:00:38.315440+00:00",
+    "058522fb6c3e95fb": "2026-12-13T11:00:38.315440+00:00",
+    "bb98c4b26c110959": "2026-12-13T11:00:38.315440+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-11-29T10:15:47.797203+00:00",
-      "headline_az": "Filippinin sabiq prezidenti Rodrigo Duterte Beynəlxalq Cinayət Məhkəməsi qarşısına çıxır",
-      "summary_az": "Filippinin keçmiş prezidenti Rodrigo Duterte insanlığa qarşı cinayətlər ittihamı ilə BCM-də mühakimə olunmağa başlayır. Proses onun sərt narkotik siyasəti dövründə törədilən qətlləri yenidən gündəmə gətirib.",
-      "topic_key": "rodrigo-duterte-icc-trial",
-      "sources": [
-        "Google News World"
-      ]
-    },
-    {
-      "published_at": "2026-11-29T10:30:41.658680+00:00",
-      "headline_az": "Mersində milyardlıq əməliyyat: Tonlarla kokain ələ keçirildi",
-      "summary_az": "Türkiyənin daxili işlər naziri Mersində keçirilən son əməliyyatda 136 kiloqram kokainin yaxalandığını açıqlayıb. Sentyabr ayındakı əməliyyatla birlikdə beynəlxalq narkotik şəbəkələrinə 2,1 milyard TL dəyərində zərbə vurulub.",
-      "topic_key": "mersin-drug-operation-cocaine",
-      "sources": [
-        "TRT Haber"
-      ]
-    },
-    {
-      "published_at": "2026-11-29T10:45:36.576043+00:00",
-      "headline_az": "İsraildən Yunanıstana yeni nəsil silah sistemlərinin tədarükü başlayıb",
-      "summary_az": "Yunanıstanın İsraildən sifariş etdiyi SPICE tipli dəqiq güdüm dəstləri və Rampage havadan karaya balistik füzələrinin təslim prosesinə başlanılıb. Bu addım bölgədə hərbi balans və təchizat sahəsində yeni müzakirələrə yol açıb.",
-      "topic_key": "israel-greece-weapon-delivery",
-      "sources": [
-        "NTV Dünya"
-      ]
-    },
     {
       "published_at": "2026-11-29T11:30:36.539328+00:00",
       "headline_az": "Böyük Britaniyada kiberhücum: Pensiya və sosial ödəniş xidmətlərində ciddi fasilələr yaranıb",
@@ -14643,9 +14621,40 @@
       "sources": [
         "TRT Haber"
       ]
+    },
+    {
+      "published_at": "2026-12-13T11:00:39.071480+00:00",
+      "headline_az": "Erkən kainatda sirli kosmik cütlük: Supermassiv qara dəliklər aşkarlandı",
+      "summary_az": "Astronomlar erkən kainatda bir-birinə olduqca yaxın yerləşən iki supermassiv qara dəlik müəyyən ediblər. Bu kəşf həmin kosmik obyektlərin gələcəkdə nəhəng birləşmə yaşaya biləcəyini göstərir.",
+      "topic_key": "early-universe-supermassive-black-holes",
+      "sources": [
+        "AzerNews"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "ABŞ vitse-prezidenti Vance: Küreselleşmə dövrü qəti şəkildə sona çatıb",
+      "summary_az": "ABŞ-nin vitse-prezidenti JD Vance bildirib ki, qloballaşma dövrü artıq başa çatıb və ölkəsi daxili istehsalı, eləcə də yerli iş qüvvəsini ön plana çəkən yeni iqtisadi mərhələyə qədəm qoyub.",
+      "category": "İqtisadiyyat",
+      "region": "tr",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "jd-vance-end-of-globalization",
+      "source_indices": [
+        12
+      ],
+      "sources": [
+        {
+          "name": "NTV Dünya",
+          "url": "https://www.ntv.com.tr/dunya/abd-baskan-yardimcisi-vance-kuresellesme-donemi-sona-erdi-1755314"
+        }
+      ],
+      "importance": 8,
+      "image_url": "https://images.ntv.com.tr/images/2026-12-12T221010Z_1707649633_RC2L6PAB9U5U_RTRMADP_3_G20-SUMMIT-BUSINESS-ROUNDTABLE-698758.JPG",
+      "queued_at": "2026-12-13T11:00:38.309721+00:00"
+    },
     {
       "headline_az": "Türk elm insanları Marsda yüzlərlə yeni heyelan aşkar etdilər",
       "summary_az": "İstanbul Texniki Universitetinin rəhbərliyi ilə aparılan araşdırmalar nəticəsində Qırmızı planetin daha əvvəl yetərincə tədqiq olunmayan bölgələrində 411 yeni heyelan qeydə alınıb. Bununla da Marsda müəyyən edilən ümumi heyelanların sayı 3 mini ötüb.",
