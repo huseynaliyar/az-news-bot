@@ -1,41 +1,5 @@
 {
   "seen_urls": {
-    "d56ead4187471bde": "2026-11-29T15:15:30.505176+00:00",
-    "7fc3d407708325f2": "2026-11-29T15:15:30.505176+00:00",
-    "6e16751c252bdfc0": "2026-11-29T15:15:30.505176+00:00",
-    "44f587555e869a36": "2026-11-29T15:15:30.505176+00:00",
-    "b514f61c3ab37af8": "2026-11-29T15:15:30.505176+00:00",
-    "7c3582efacad5e73": "2026-11-29T15:15:30.505176+00:00",
-    "d30a93a159c8a42c": "2026-11-29T15:15:30.505176+00:00",
-    "e4c384aa14d52ffe": "2026-11-29T15:30:36.587721+00:00",
-    "5830cd22fc141b8a": "2026-11-29T15:30:36.587721+00:00",
-    "c412b2fcbef962f6": "2026-11-29T15:30:36.587721+00:00",
-    "2874162f6fe249a0": "2026-11-29T15:30:36.587721+00:00",
-    "f738f1e37ab6cdd9": "2026-11-29T15:30:36.587721+00:00",
-    "de70e4433d83d231": "2026-11-29T15:30:36.587721+00:00",
-    "49f8e2341c7fd487": "2026-11-29T15:30:36.587721+00:00",
-    "1f06ff513f945af4": "2026-11-29T15:30:36.587721+00:00",
-    "6fc5c9ffd319aa1e": "2026-11-29T15:30:36.587721+00:00",
-    "84ca3a7f639c0e90": "2026-11-29T15:30:36.587721+00:00",
-    "71a58385d1d924e1": "2026-11-29T15:30:36.587721+00:00",
-    "ac6de428118931de": "2026-11-29T15:30:36.587721+00:00",
-    "1b9530d1e51a64cc": "2026-11-29T15:45:33.867649+00:00",
-    "25d6ddc39c4429a9": "2026-11-29T15:45:33.867649+00:00",
-    "7aa81b197602573c": "2026-11-29T15:45:33.867649+00:00",
-    "52f1ecf7c6bae211": "2026-11-29T15:45:33.867649+00:00",
-    "2fc4e54fcae310d8": "2026-11-29T15:45:33.867649+00:00",
-    "3bf29fd3653b3823": "2026-11-29T15:45:33.867649+00:00",
-    "44b080a48223c3d5": "2026-11-29T15:45:33.867649+00:00",
-    "30e4572ad33a3a5c": "2026-11-29T15:45:33.867649+00:00",
-    "844dc09249d52915": "2026-11-29T15:45:33.867649+00:00",
-    "357dfc9cdadffc92": "2026-11-29T15:45:33.867649+00:00",
-    "4ec1b444051211ac": "2026-11-29T16:00:37.467350+00:00",
-    "c501047204f4ec87": "2026-11-29T16:00:37.467350+00:00",
-    "a1bc94a4195b42b3": "2026-11-29T16:00:37.467350+00:00",
-    "0a5f8eb652aafe12": "2026-11-29T16:00:37.467350+00:00",
-    "095e8f09fdd0f506": "2026-11-29T16:00:37.467350+00:00",
-    "f180eaad43ad584d": "2026-11-29T16:00:37.467350+00:00",
-    "b384064c439b4184": "2026-11-29T16:00:37.467350+00:00",
     "efa8a413dffae15b": "2026-11-29T16:15:30.767514+00:00",
     "21a70f70065da424": "2026-11-29T16:15:30.767514+00:00",
     "3af267fb4ff6298e": "2026-11-29T16:15:30.767514+00:00",
@@ -11296,27 +11260,50 @@
     "b7c478e2ea039981": "2026-12-13T15:00:38.470696+00:00",
     "5cb8810a05a2b3f6": "2026-12-13T15:00:38.470696+00:00",
     "3651c963154d2b16": "2026-12-13T15:00:38.470696+00:00",
-    "41831c64d0bc84a2": "2026-12-13T15:00:38.470696+00:00"
+    "41831c64d0bc84a2": "2026-12-13T15:00:38.470696+00:00",
+    "1c1ee4a4671eeaa3": "2026-12-13T16:00:40.116428+00:00",
+    "7791d8d81ec38597": "2026-12-13T16:00:40.116428+00:00",
+    "3ac2ccf760c1eca1": "2026-12-13T16:00:40.116428+00:00",
+    "58570978c4017506": "2026-12-13T16:00:40.116428+00:00",
+    "9fb47f538d12a97f": "2026-12-13T16:00:40.116428+00:00",
+    "7b5c09ddf7ec7aa4": "2026-12-13T16:00:40.116428+00:00",
+    "3a126620209ea3f1": "2026-12-13T16:00:40.116428+00:00",
+    "719aecd4b9150dd2": "2026-12-13T16:00:40.116428+00:00",
+    "0c5efacd438ca69e": "2026-12-13T16:00:40.116428+00:00",
+    "e38dc1518bd03ebb": "2026-12-13T16:00:40.116428+00:00",
+    "aa242fbdcab4291d": "2026-12-13T16:00:40.116428+00:00",
+    "21f04d42d85cce41": "2026-12-13T16:00:40.116428+00:00",
+    "f53e75f05070e80b": "2026-12-13T16:00:40.116428+00:00",
+    "ccb662981838730c": "2026-12-13T16:00:40.116428+00:00",
+    "41da74e9fefe8a28": "2026-12-13T16:00:40.116428+00:00",
+    "f8563b3c5b9ac17f": "2026-12-13T16:00:40.116428+00:00",
+    "069de574cab54f53": "2026-12-13T16:00:40.116428+00:00",
+    "07aa748bb4b2164a": "2026-12-13T16:00:40.116428+00:00",
+    "1c112dfdf14e20df": "2026-12-13T16:00:40.116428+00:00",
+    "ba427f1d9c2bc124": "2026-12-13T16:00:40.116428+00:00",
+    "07173eb32bb6770f": "2026-12-13T16:00:40.116428+00:00",
+    "1d915d89da56c42c": "2026-12-13T16:00:40.116428+00:00",
+    "9e70dd1e830b5ad1": "2026-12-13T16:00:40.116428+00:00",
+    "814bde5803fe1f89": "2026-12-13T16:00:40.116428+00:00",
+    "579762eda1c4bec2": "2026-12-13T16:00:40.116428+00:00",
+    "b2efe339ed5f2e37": "2026-12-13T16:00:40.116428+00:00",
+    "57d6b5044d4301bd": "2026-12-13T16:00:40.116428+00:00",
+    "4148e586ba25a80c": "2026-12-13T16:00:40.116428+00:00",
+    "6e9b99ec9de09395": "2026-12-13T16:00:40.116428+00:00",
+    "59a3b51d426b678a": "2026-12-13T16:00:40.116428+00:00",
+    "bbeb09ae68402416": "2026-12-13T16:00:40.116428+00:00",
+    "eb32cdfd5b0bb903": "2026-12-13T16:00:40.116428+00:00",
+    "50fa3daf6d4f54bb": "2026-12-13T16:00:40.116428+00:00",
+    "ef428904749130ab": "2026-12-13T16:00:40.116428+00:00",
+    "0f604b3cb8d3b6fc": "2026-12-13T16:00:40.116428+00:00",
+    "813bf69267e9135c": "2026-12-13T16:00:40.116428+00:00",
+    "be0d035cc46cc858": "2026-12-13T16:00:40.116428+00:00",
+    "f89367413d06df9a": "2026-12-13T16:00:40.116428+00:00",
+    "dd5cc1bdc2f8f37c": "2026-12-13T16:00:40.116428+00:00",
+    "799f01580f7d2762": "2026-12-13T16:00:40.116428+00:00",
+    "1ff2d24641ae4da6": "2026-12-13T16:00:40.116428+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-11-29T15:15:31.159440+00:00",
-      "headline_az": "Fransa iqtisadiyyatı tənəzzülə doğru sürüklənir",
-      "summary_az": "Fransanın milli statistika idmkanı INSEE-nin məlumatına görə, ölkə iqtisadiyyatı 0.2 faiz kiçilib. Yaxınlaşan seçkilər fonunda böhranın fonunda hökuməti qarşıda çətin qərarlar gözləyir.",
-      "topic_key": "france-economy-recession-elections",
-      "sources": [
-        "Al Jazeera"
-      ]
-    },
-    {
-      "published_at": "2026-11-29T15:45:34.454999+00:00",
-      "headline_az": "Konqoda Ebola epidemiyası dəhşət saçır: Ölənlərin sayı 6 mini keçdi",
-      "summary_az": "Konqo Demokratik Respublikasında tarixin ən ağır Ebola epidemiyası nəticəsində həyatını itirənlərin sayı 6 min nəfəri ötüb. Silahlı münaqişələr və səhiyyə xidmətindəki boşluqlar virusla mübarizəni son dərəcə çətinləşdirir.",
-      "topic_key": "congo-ebola-outbreak-deaths",
-      "sources": [
-        "Al Jazeera"
-      ]
-    },
     {
       "published_at": "2026-11-29T16:45:30.180314+00:00",
       "headline_az": "İsveçrə silah ixracındakı sərt qaydaları yumşaldır",
@@ -14609,9 +14596,41 @@
       "sources": [
         "NTV Dünya"
       ]
+    },
+    {
+      "published_at": "2026-12-13T16:00:41.823013+00:00",
+      "headline_az": "Prezident İlham Əliyev Mayamidə ABŞ Ticarət Palatasının rəhbərləri ilə görüşüb",
+      "summary_az": "Azərbaycan Prezidenti İlham Əliyev ABŞ-nin Mayami şəhərində \"Franklin Templeton\" şirkətinin baş direktoru Cenni Conson və ABŞ Milli Ticarət Palatasına üzv şirkətlərin rəhbərləri ilə görüşlər keçirib. Danışıqlar zamanı ikitərəfli iqtisadi əlaqələr və ölkəmizdə həyata keçirilən layihələr müzakirə olunub.",
+      "topic_key": "aliyev-miami-business-meetings-dec",
+      "sources": [
+        "Oxu.az",
+        "AzerNews"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Azərbaycanda 2027-ci ildən ödənişsiz dərman təminatı mexanizmi işə düşür",
+      "summary_az": "Gələn ildən etibarən ölkəmizdə ambulator şəraitdə müalicə alan vətəndaşların müəyyən qrupu üçün vacib dərman vasitələri icbari tibbi sığorta zərfi çərçivəsində ödənişsiz təmin ediləcək. Bu yenilik vətəndaşların müalicə xərclərini əhəmiyyətli dərəcədə azaldacaq.",
+      "category": "İqtisadiyyat",
+      "region": "az",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "azerbaijan-free-medication-2027",
+      "source_indices": [
+        9
+      ],
+      "sources": [
+        {
+          "name": "Oxu.az",
+          "url": "https://oxu.az/cemiyyet/azerbaycanda-2027-ci-ilden-odenissiz-derman-teminati-kimler-yararlana-bilecekler-foto"
+        }
+      ],
+      "importance": 8,
+      "image_url": "https://images.oxu.az/2026/12/13/lIXMsPNYJQ8aCalEJYoT44V49MdA6eDQIJ1EwJQ1:640.jpg",
+      "queued_at": "2026-12-13T16:00:40.112975+00:00"
+    },
     {
       "headline_az": "Türk elm insanları Marsda yüzlərlə yeni heyelan aşkar etdilər",
       "summary_az": "İstanbul Texniki Universitetinin rəhbərliyi ilə aparılan araşdırmalar nəticəsində Qırmızı planetin daha əvvəl yetərincə tədqiq olunmayan bölgələrində 411 yeni heyelan qeydə alınıb. Bununla da Marsda müəyyən edilən ümumi heyelanların sayı 3 mini ötüb.",
