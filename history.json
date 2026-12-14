@@ -1,44 +1,5 @@
 {
   "seen_urls": {
-    "071d376a4985cb0f": "2026-11-30T16:15:31.631945+00:00",
-    "749de287a0fe0115": "2026-11-30T16:15:31.631945+00:00",
-    "fb2c5223b2f24d11": "2026-11-30T16:15:31.631945+00:00",
-    "bbbb6786760e2cd5": "2026-11-30T16:15:31.631945+00:00",
-    "a218c03e8c1e43ee": "2026-11-30T16:15:31.631945+00:00",
-    "d889be6d47b100a5": "2026-11-30T16:15:31.631945+00:00",
-    "979e700d55ae7c1b": "2026-11-30T16:15:31.631945+00:00",
-    "20ceeae03e84eefe": "2026-11-30T16:15:31.631945+00:00",
-    "5bd9e66f36e18e0c": "2026-11-30T16:15:31.631945+00:00",
-    "98c0943862418d16": "2026-11-30T16:15:31.631945+00:00",
-    "5d03f7a68386af4c": "2026-11-30T16:15:31.631945+00:00",
-    "3d2dac317400ef04": "2026-11-30T16:30:37.829747+00:00",
-    "b7712ae4ee513c67": "2026-11-30T16:30:37.829747+00:00",
-    "5f295f586429ee1f": "2026-11-30T16:30:37.829747+00:00",
-    "6667185e006ae833": "2026-11-30T16:30:37.829747+00:00",
-    "db625c4e861beacf": "2026-11-30T16:30:37.829747+00:00",
-    "989ee2f6ef143138": "2026-11-30T16:30:37.829747+00:00",
-    "26527a025f3b83f9": "2026-11-30T16:30:37.829747+00:00",
-    "b89732e86f376960": "2026-11-30T16:30:37.829747+00:00",
-    "ab534a9f94d36bb9": "2026-11-30T16:30:37.829747+00:00",
-    "5928302af95c6101": "2026-11-30T16:45:32.310257+00:00",
-    "f0616fbae5e041e3": "2026-11-30T16:45:32.310257+00:00",
-    "73f6d0340fe7f436": "2026-11-30T16:45:32.310257+00:00",
-    "028b19ec3c6d4bb6": "2026-11-30T16:45:32.310257+00:00",
-    "0a194c12750dfa39": "2026-11-30T16:45:32.310257+00:00",
-    "2cf5ff7d717dbecf": "2026-11-30T16:45:32.310257+00:00",
-    "5a5d0142b5b11481": "2026-11-30T16:45:32.310257+00:00",
-    "55e4b7f3ae36eb38": "2026-11-30T16:45:32.310257+00:00",
-    "f30145d2ccadc44f": "2026-11-30T16:45:32.310257+00:00",
-    "99cbb65983abd2da": "2026-11-30T16:45:32.310257+00:00",
-    "5b54bff10e7c74b4": "2026-11-30T17:00:39.816439+00:00",
-    "d3fe325fb2d3f142": "2026-11-30T17:00:39.816439+00:00",
-    "3e748479c9d5a1a6": "2026-11-30T17:00:39.816439+00:00",
-    "6ac97e3d3e927524": "2026-11-30T17:00:39.816439+00:00",
-    "45f24756ecc2d6cc": "2026-11-30T17:00:39.816439+00:00",
-    "ff82f4a416c32215": "2026-11-30T17:00:39.816439+00:00",
-    "4ec8742af9a3b6f9": "2026-11-30T17:00:39.816439+00:00",
-    "4a35f27c9fcb84ca": "2026-11-30T17:00:39.816439+00:00",
-    "53a793f075e087f4": "2026-11-30T17:00:39.816439+00:00",
     "fbcfd4f4460104c4": "2026-11-30T17:15:34.761837+00:00",
     "e4c99956df08c2e8": "2026-11-30T17:15:34.761837+00:00",
     "0633d5ba44a0e88d": "2026-11-30T17:15:34.761837+00:00",
@@ -11182,46 +11143,51 @@
     "afa2b23d62d6a749": "2026-12-14T16:00:56.961805+00:00",
     "e8ebb3c86fff5249": "2026-12-14T16:00:56.961805+00:00",
     "34e3f7bbc21577ad": "2026-12-14T16:00:56.961805+00:00",
-    "1236dcd22c13a155": "2026-12-14T16:00:56.961805+00:00"
+    "1236dcd22c13a155": "2026-12-14T16:00:56.961805+00:00",
+    "20d40f0ef6fca4eb": "2026-12-14T17:01:01.018812+00:00",
+    "44e4e0bbb38a4dfb": "2026-12-14T17:01:01.018812+00:00",
+    "0e79a6ab81e29868": "2026-12-14T17:01:01.018812+00:00",
+    "4a19f0c98e43eab2": "2026-12-14T17:01:01.018812+00:00",
+    "883d7fa8f49775e8": "2026-12-14T17:01:01.018812+00:00",
+    "4859ca682c211489": "2026-12-14T17:01:01.018812+00:00",
+    "9b29625ea856979c": "2026-12-14T17:01:01.018812+00:00",
+    "ce44b942f7becdd6": "2026-12-14T17:01:01.018812+00:00",
+    "9cb0b83ee3cb66ec": "2026-12-14T17:01:01.018812+00:00",
+    "ebf474684cbbd933": "2026-12-14T17:01:01.018812+00:00",
+    "f64f150879dd0ac2": "2026-12-14T17:01:01.018812+00:00",
+    "db247ac50efffe32": "2026-12-14T17:01:01.018812+00:00",
+    "171b368210be7823": "2026-12-14T17:01:01.018812+00:00",
+    "803748764402aa6e": "2026-12-14T17:01:01.018812+00:00",
+    "bff6e4b27a2ce2fe": "2026-12-14T17:01:01.018812+00:00",
+    "f37f2419c62b8cf3": "2026-12-14T17:01:01.018812+00:00",
+    "b0ede6c2dc9f9fdc": "2026-12-14T17:01:01.018812+00:00",
+    "941ef9bdf26dd95d": "2026-12-14T17:01:01.018812+00:00",
+    "4ae3c97a47095a56": "2026-12-14T17:01:01.018812+00:00",
+    "780c443f7fcb868b": "2026-12-14T17:01:01.018812+00:00",
+    "19cfab77660167ce": "2026-12-14T17:01:01.018812+00:00",
+    "cb1dd12ae5559025": "2026-12-14T17:01:01.018812+00:00",
+    "1fd6d72d0585c5e7": "2026-12-14T17:01:01.018812+00:00",
+    "57d757d5af94bc72": "2026-12-14T17:01:01.018812+00:00",
+    "e9155b7d0aede09c": "2026-12-14T17:01:01.018812+00:00",
+    "7d3ba2bd3132fff0": "2026-12-14T17:01:01.018812+00:00",
+    "a039bba2ce6d3051": "2026-12-14T17:01:01.018812+00:00",
+    "efa3fc98fad32e37": "2026-12-14T17:01:01.018812+00:00",
+    "aa149d83f937d6ab": "2026-12-14T17:01:01.018812+00:00",
+    "c1d5bed6f849559f": "2026-12-14T17:01:01.018812+00:00",
+    "bf79bd18dfb136a7": "2026-12-14T17:01:01.018812+00:00",
+    "a681ce0d48de81b0": "2026-12-14T17:01:01.018812+00:00",
+    "5af6e15bc8c9e189": "2026-12-14T17:01:01.018812+00:00",
+    "710d2256f590ac74": "2026-12-14T17:01:01.018812+00:00",
+    "e655a2321a60c22f": "2026-12-14T17:01:01.018812+00:00",
+    "f5d7d82a4a9f0aac": "2026-12-14T17:01:01.018812+00:00",
+    "ae3cca5032b1e7ea": "2026-12-14T17:01:01.018812+00:00",
+    "982aedd855f6c78b": "2026-12-14T17:01:01.018812+00:00",
+    "c1917c71246c979a": "2026-12-14T17:01:01.018812+00:00",
+    "bb8e81276c9515ae": "2026-12-14T17:01:01.018812+00:00",
+    "2d43dc5adaf90bab": "2026-12-14T17:01:01.018812+00:00",
+    "29a3ef63e2b36467": "2026-12-14T17:01:01.018812+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-11-30T16:15:32.612053+00:00",
-      "headline_az": "Amazon Microsoft-a meydan oxuyur: Süni intellektli yeni ofis tətbiqləri təqdim olundu",
-      "summary_az": "Texnologiya nəhəngi Amazon Microsoft-un Word, Excel və PowerPoint proqramlarına rəqib olacaq yeni süni intellekt əsaslı mətn və cədvəl redaktorlarını elan edib. Bulud xidmətləri bazarındakı rəqabətin yeni mərhələsində bu addımın həm korporativ, həm də fərdi istifadəçilər üçün böyük dəyişikliklərə səbəb olacağı gözlənilir.",
-      "topic_key": "amazon-ai-office-apps-microsoft",
-      "sources": [
-        "CNBC World"
-      ]
-    },
-    {
-      "published_at": "2026-11-30T16:30:38.370214+00:00",
-      "headline_az": "Fransanın keçmiş prezidenti Nikola Sarkozinin həbs cəzası qüvvədə saxlanıldı",
-      "summary_az": "",
-      "topic_key": "sarkozy-prison-sentence-upheld",
-      "sources": [
-        "Google News World"
-      ]
-    },
-    {
-      "published_at": "2026-11-30T16:45:33.728500+00:00",
-      "headline_az": "CHP qurultayı davasında q Gərəkçə açıqlandı: İmamoğlu və digər 9 sanıqla bağlı detallar",
-      "summary_az": "Türkiyənin əsas müxalifət partiyası olan CHP-nin 38-ci Qurultayı ilə əlaqədar aralarında Əkrəm İmamoğlunun da olduğu sanıqların mühakimə olunduğu davada məhkəmə gərəkçəli qərarını açıqlayıb. Qərarda İmamoğlu və digər təqsirləndirilən şəxslərlə bağlı diqqətçəkən hüquqi qiymətləndirmələr yer alıb.",
-      "topic_key": "chp-kurultay-gerekceli-karar",
-      "sources": [
-        "NTV Gündem",
-        "CNN Türk"
-      ]
-    },
-    {
-      "published_at": "2026-11-30T17:00:40.634853+00:00",
-      "headline_az": "Süni intellekt elmi kəşflər astanasında: Laboratoriyalar dəyişir",
-      "summary_az": "Google və Molecule.one süni intellekt vasitəsilə kommersiya baxımından mühüm kimyəvi reaksiya kəşf ediblər. Bu uğur avtomatlaşdırılmış laboratoriyaların dərman kəşfiyyatından materialşünaslığa qədər bir çox sahəni kökündən dəyişəcəyini göstərir.",
-      "topic_key": "ai-scientific-discovery-google",
-      "sources": [
-        "TechCrunch"
-      ]
-    },
     {
       "published_at": "2026-11-30T17:16:06.694353+00:00",
       "headline_az": "Myanmada dəhşətli qəza: Məktəb avtobusu dərəyə yuvarlandı",
@@ -14222,6 +14188,15 @@
       "topic_key": "turkey-armenia-railway-trade",
       "sources": [
         "Oxu.az"
+      ]
+    },
+    {
+      "published_at": "2026-12-14T17:01:02.276122+00:00",
+      "headline_az": "Rusiyadan Aİ-yə sərt reaksiya: Dondurulmuş aktivlər planı qəbul oluna bilməz",
+      "summary_az": "Rusiya Xarici İşlər Nazirliyi Avropa Birliyinin dondurulmuş rus aktivlərindən əldə olunan gəlirləri Ukraynaya dəstək üçün istifadə etmə planlarını qəti şəkildə rədd edib. Moskva bu addımın hüquqa zidd və qəbuledilməz olduğunu bildirib.",
+      "topic_key": "russia-eu-frozen-assets-dispute",
+      "sources": [
+        "TRT Haber"
       ]
     }
   ],
