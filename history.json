@@ -1,46 +1,5 @@
 {
   "seen_urls": {
-    "e9c794bb6d2148bc": "2026-12-01T05:15:34.044789+00:00",
-    "ffb7d98ae14c0234": "2026-12-01T05:15:34.044789+00:00",
-    "4e4a41c957dc4aa2": "2026-12-01T05:15:34.044789+00:00",
-    "9b45dd25bca54ba2": "2026-12-01T05:15:34.044789+00:00",
-    "e276e4272174ddc2": "2026-12-01T05:15:34.044789+00:00",
-    "dc713f56909b3a8e": "2026-12-01T05:15:34.044789+00:00",
-    "a8e9fac6d5f55a9a": "2026-12-01T05:30:35.672301+00:00",
-    "aa6ed327bb6dfa2a": "2026-12-01T05:30:35.672301+00:00",
-    "2ca2890d8e65c672": "2026-12-01T05:30:35.672301+00:00",
-    "dc5716414e7d6b74": "2026-12-01T05:30:35.672301+00:00",
-    "c63427d800152148": "2026-12-01T05:30:35.672301+00:00",
-    "abd5699f1f19f05f": "2026-12-01T05:30:35.672301+00:00",
-    "aaee6f1d058b684b": "2026-12-01T05:30:35.672301+00:00",
-    "984defdb06572d6f": "2026-12-01T05:30:35.672301+00:00",
-    "c11c277479a37aca": "2026-12-01T05:30:35.672301+00:00",
-    "9074da623c875ad6": "2026-12-01T05:30:35.672301+00:00",
-    "c569bf955e3f259f": "2026-12-01T05:45:33.959373+00:00",
-    "ce67159cb242ccef": "2026-12-01T05:45:33.959373+00:00",
-    "3c624d13345fc729": "2026-12-01T05:45:33.959373+00:00",
-    "90264f11a549f0d6": "2026-12-01T05:45:33.959373+00:00",
-    "0b94df916a70d8e3": "2026-12-01T05:45:33.959373+00:00",
-    "05613e5be60c50b2": "2026-12-01T05:45:33.959373+00:00",
-    "ba4ab753174e8590": "2026-12-01T05:45:33.959373+00:00",
-    "822942f66749507a": "2026-12-01T05:45:33.959373+00:00",
-    "7a7dc6b897e73901": "2026-12-01T05:45:33.959373+00:00",
-    "cd90ceb2f661048c": "2026-12-01T05:45:33.959373+00:00",
-    "4f69223cd688bb71": "2026-12-01T05:45:33.959373+00:00",
-    "2e58652d73139768": "2026-12-01T05:45:33.959373+00:00",
-    "59f6b26aeed2a43c": "2026-12-01T05:45:33.959373+00:00",
-    "027e5ab0f4620428": "2026-12-01T05:45:33.959373+00:00",
-    "8c42cbe42dfc5095": "2026-12-01T05:45:33.959373+00:00",
-    "63b8ad6bc3d99853": "2026-12-01T06:00:38.934147+00:00",
-    "26c0762f3232e1ac": "2026-12-01T06:00:38.934147+00:00",
-    "4160695a3eddc41b": "2026-12-01T06:00:38.934147+00:00",
-    "5824816a1039821d": "2026-12-01T06:00:38.934147+00:00",
-    "7cb8cd10ae878637": "2026-12-01T06:00:38.934147+00:00",
-    "ac67d38e60001d1e": "2026-12-01T06:00:38.934147+00:00",
-    "cecb1a96a6ace0b9": "2026-12-01T06:00:38.934147+00:00",
-    "561671dc673d6b1e": "2026-12-01T06:00:38.934147+00:00",
-    "2c2655b9728c281e": "2026-12-01T06:00:38.934147+00:00",
-    "84570bab0156a61c": "2026-12-01T06:00:38.934147+00:00",
     "6b16e9ac06ff9e4e": "2026-12-01T06:15:32.881439+00:00",
     "9baf434343805063": "2026-12-01T06:15:32.881439+00:00",
     "31e3831ab88dbaa6": "2026-12-01T06:15:32.881439+00:00",
@@ -11152,33 +11111,6 @@
   },
   "published_stories": [
     {
-      "published_at": "2026-12-01T05:15:35.093177+00:00",
-      "headline_az": "Pentaqonda F-16 və F-35 müzakirəsi",
-      "summary_az": "Türkiyənin milli müdafiə naziri Yaşar Güler ABŞ-də həmkarı Pete Hegseth ilə görüşüb. Tərəflər ikili hərbi əməkdaşlıqla yanaşı, F-16 və F-35 təyyarələri ilə bağlı prosesləri müzakirə ediblər.",
-      "topic_key": "pentagon-yasar-guler-hegseth",
-      "sources": [
-        "CNN Türk"
-      ]
-    },
-    {
-      "published_at": "2026-12-01T05:45:35.126468+00:00",
-      "headline_az": "Nevada çölündə dəhşətli tapıntı: Yüzlərlə insan qalıqları aşkarlandı",
-      "summary_az": "ABŞ-nin Nevada ştatında keçmiş bir cenaze evi müdürünün yüzlərlə yanmış insan qalıqlarını çölə atdığı məlum olub. Hadisə ilə bağlı federal səviyyədə cinayət işi açılıb və istintaq aparılır.",
-      "topic_key": "nevada-desert-human-remains",
-      "sources": [
-        "TRT Haber"
-      ]
-    },
-    {
-      "published_at": "2026-12-01T06:00:39.476793+00:00",
-      "headline_az": "Azərbaycanda sahibkarlara 20 ilədək vergi güzəşti təsdiqləndi",
-      "summary_az": "2027-ci ilin əvvəlindən etibarən texnologiyalar parkının rezidenti olan və müəyyən şərtləri ödəyən sahibkarlar fəaliyyət sahələri üzrə istifadə etdikləri əmlak və torpaq vergisindən 20 il müddətinə azad olunacaqlar. Bu addım ölkədə texnoloji sahibkarlığın inkişafına güclü təkan verəcək.",
-      "topic_key": "azerbaijan-tech-park-tax-exemption",
-      "sources": [
-        "Oxu.az"
-      ]
-    },
-    {
       "published_at": "2026-12-01T06:15:34.179963+00:00",
       "headline_az": "ABŞ ordusu Karib dənizində əməliyyat keçirdi: Narkotik daşıyan gəmi vuruldu",
       "summary_az": "ABŞ Silahlı Qüvvələrinin Cənub Komandanlığı Karib dənizində narkotik qaçaqmalçılığı ilə məşğul olan gəmini zərərsizləşdirib. 'Cənub nizəsi' əməliyyatı çərçivəsində altı narkoterrorçu məhv edilib.",
@@ -14125,30 +14057,16 @@
       "sources": [
         "Oxu.az"
       ]
-    }
-  ],
-  "pending_queue": [
+    },
     {
+      "published_at": "2026-12-15T06:00:48.566283+00:00",
       "headline_az": "Ərdoğandan G20-də Aİ-yə sərt xəbərdarlıq: \"Türkiyəsiz olmaz!\"",
       "summary_az": "Türkiyə Prezidenti Rəcəb Tayyib Ərdoğan G20 sammitində Avropa Birliyinin \"Made in EU\" yanaşmasını tənqid edib. O bildirib ki, Türkiyənin kənarda qaldığı bir Avropa iqtisadiyyatı bütün kıtanın rəqabət gücünə zərər vuracaq.",
-      "category": "Türkiyə",
-      "region": "tr",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
       "topic_key": "erdogan-g20-eu-warning",
-      "source_indices": [
-        16
-      ],
       "sources": [
-        {
-          "name": "CNN Türk",
-          "url": "https://www.cnnturk.com/turkiye/cumhurbaskani-erdogandan-g20de-abye-made-in-eu-uyarisi-turkiyesiz-olmaz-3507034"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-15T05:00:54.659830+00:00"
+        "CNN Türk"
+      ]
     }
-  ]
+  ],
+  "pending_queue": []
 }
