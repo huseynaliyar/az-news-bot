@@ -1,64 +1,5 @@
 {
   "seen_urls": {
-    "13a45b70b4214ed5": "2026-12-01T14:15:32.508557+00:00",
-    "61635267ac2cf133": "2026-12-01T14:15:32.508557+00:00",
-    "33d00bb405dd8ec9": "2026-12-01T14:15:32.508557+00:00",
-    "21d4540794cd45a1": "2026-12-01T14:15:32.508557+00:00",
-    "58eca75cb1b7afab": "2026-12-01T14:15:32.508557+00:00",
-    "c370f70000f26a5e": "2026-12-01T14:15:32.508557+00:00",
-    "b36ec55b900750df": "2026-12-01T14:15:32.508557+00:00",
-    "ed1a3a81809d69c2": "2026-12-01T14:15:32.508557+00:00",
-    "4c1bf4b3aeb39f27": "2026-12-01T14:15:32.508557+00:00",
-    "b5626f9dce0d7aa6": "2026-12-01T14:15:32.508557+00:00",
-    "ea432db94ef7fc72": "2026-12-01T14:15:32.508557+00:00",
-    "2a56ca3403334447": "2026-12-01T14:15:32.508557+00:00",
-    "0f1bde8ec505a398": "2026-12-01T14:15:32.508557+00:00",
-    "139a60de8062a356": "2026-12-01T14:30:40.630878+00:00",
-    "339906d2aae4f48c": "2026-12-01T14:30:40.630878+00:00",
-    "9017a596056e4c9c": "2026-12-01T14:30:40.630878+00:00",
-    "fef9079e3b1f0373": "2026-12-01T14:30:40.630878+00:00",
-    "86c214380bf37ed7": "2026-12-01T14:30:40.630878+00:00",
-    "f6540af02263b5ff": "2026-12-01T14:30:40.630878+00:00",
-    "f887d2a7c4db0039": "2026-12-01T14:30:40.630878+00:00",
-    "2e51c2c8e3885d5a": "2026-12-01T14:30:40.630878+00:00",
-    "e93e5737a951097b": "2026-12-01T14:30:40.630878+00:00",
-    "98ae5d48c219e773": "2026-12-01T14:30:40.630878+00:00",
-    "32c696d98109d89d": "2026-12-01T14:30:40.630878+00:00",
-    "0dc86ae922303f20": "2026-12-01T14:30:40.630878+00:00",
-    "18ede71fa5aec38c": "2026-12-01T14:30:40.630878+00:00",
-    "c9f4f7d432ffee79": "2026-12-01T14:30:40.630878+00:00",
-    "ed3dffc20cab745b": "2026-12-01T14:30:40.630878+00:00",
-    "27c21e53754881f0": "2026-12-01T14:30:40.630878+00:00",
-    "e243f0831e059815": "2026-12-01T14:30:40.630878+00:00",
-    "c4cdfd9ca17ffb38": "2026-12-01T14:45:35.450799+00:00",
-    "7d8d43f386cf0a01": "2026-12-01T14:45:35.450799+00:00",
-    "c76082c8a4846fd8": "2026-12-01T14:45:35.450799+00:00",
-    "923b499f7b3a3866": "2026-12-01T14:45:35.450799+00:00",
-    "cb85694818679a46": "2026-12-01T14:45:35.450799+00:00",
-    "a5f828714cd78616": "2026-12-01T14:45:35.450799+00:00",
-    "688e60349dfe472f": "2026-12-01T14:45:35.450799+00:00",
-    "bed37bc958809902": "2026-12-01T14:45:35.450799+00:00",
-    "96f5ccd9d4f630f6": "2026-12-01T14:45:35.450799+00:00",
-    "def9c0eb4c7f05aa": "2026-12-01T14:45:35.450799+00:00",
-    "b119220466070e08": "2026-12-01T14:45:35.450799+00:00",
-    "f308d2091ee52db3": "2026-12-01T14:45:35.450799+00:00",
-    "43a850700bbbcb98": "2026-12-01T14:45:35.450799+00:00",
-    "7e7728b424b7fb36": "2026-12-01T14:45:35.450799+00:00",
-    "29c1cc325e9541fa": "2026-12-01T14:45:35.450799+00:00",
-    "81b09921c66525f7": "2026-12-01T14:45:35.450799+00:00",
-    "f19629d178d7c6e2": "2026-12-01T14:45:35.450799+00:00",
-    "3cd5af18860ac78c": "2026-12-01T14:45:35.450799+00:00",
-    "c808491f7873d592": "2026-12-01T14:45:35.450799+00:00",
-    "600888902f9b6863": "2026-12-01T15:00:45.881685+00:00",
-    "c0b851dbfe30b044": "2026-12-01T15:00:45.881685+00:00",
-    "f20349d9a57faf25": "2026-12-01T15:00:45.881685+00:00",
-    "f7f3faa9b6d7e2da": "2026-12-01T15:00:45.881685+00:00",
-    "343dd135089329f8": "2026-12-01T15:00:45.881685+00:00",
-    "a69ffc241a3ce96a": "2026-12-01T15:00:45.881685+00:00",
-    "ad347817a1433584": "2026-12-01T15:00:45.881685+00:00",
-    "eb09f30281c87431": "2026-12-01T15:00:45.881685+00:00",
-    "fa68750eab711b50": "2026-12-01T15:00:45.881685+00:00",
-    "4fad988d940cbbef": "2026-12-01T15:00:45.881685+00:00",
     "b55349f57198bc2d": "2026-12-01T15:15:35.295325+00:00",
     "84bd10503cb3e58c": "2026-12-01T15:15:35.295325+00:00",
     "50515c6aca63e887": "2026-12-01T15:15:35.295325+00:00",
@@ -10952,38 +10893,65 @@
     "6ed05aa41a4f18ea": "2026-12-15T14:00:59.038568+00:00",
     "586bf182bbd731de": "2026-12-15T14:00:59.038568+00:00",
     "d505a11dad3b272f": "2026-12-15T14:00:59.038568+00:00",
-    "d7a4064fa7ab6927": "2026-12-15T14:00:59.038568+00:00"
+    "d7a4064fa7ab6927": "2026-12-15T14:00:59.038568+00:00",
+    "c826fd40b4820687": "2026-12-15T15:01:08.542089+00:00",
+    "c16a01f5fd99652d": "2026-12-15T15:01:08.542089+00:00",
+    "4a1a00dd7b4c5af4": "2026-12-15T15:01:08.542089+00:00",
+    "90b32195295f51bb": "2026-12-15T15:01:08.542089+00:00",
+    "5463fca9d3655ec7": "2026-12-15T15:01:08.542089+00:00",
+    "4b7c1c98fb2bd86d": "2026-12-15T15:01:08.542089+00:00",
+    "0f18c0a66cb48d8e": "2026-12-15T15:01:08.542089+00:00",
+    "eaa94812a534e75c": "2026-12-15T15:01:08.542089+00:00",
+    "15fc17c818684a85": "2026-12-15T15:01:08.542089+00:00",
+    "5df578b4b00c2dd5": "2026-12-15T15:01:08.542089+00:00",
+    "81dd2748ac6a656b": "2026-12-15T15:01:08.542089+00:00",
+    "922db2ab17e235a7": "2026-12-15T15:01:08.542089+00:00",
+    "a74fe16dbc90124c": "2026-12-15T15:01:08.542089+00:00",
+    "ba67f0a1f0d8b686": "2026-12-15T15:01:08.542089+00:00",
+    "9fa65e481e80e5da": "2026-12-15T15:01:08.542089+00:00",
+    "e928bb877b84f20b": "2026-12-15T15:01:08.542089+00:00",
+    "d235215147f6651b": "2026-12-15T15:01:08.542089+00:00",
+    "bf872b5008514009": "2026-12-15T15:01:08.542089+00:00",
+    "79a4ff84a230e9bd": "2026-12-15T15:01:08.542089+00:00",
+    "1cadefc88a2e5334": "2026-12-15T15:01:08.542089+00:00",
+    "ebb6dee288f7fb13": "2026-12-15T15:01:08.542089+00:00",
+    "64e7508c5420be51": "2026-12-15T15:01:08.542089+00:00",
+    "28e368f1ea9180c2": "2026-12-15T15:01:08.542089+00:00",
+    "f48353aee11e4162": "2026-12-15T15:01:08.542089+00:00",
+    "6295da46199cccfa": "2026-12-15T15:01:08.542089+00:00",
+    "4d7de20d481e64d2": "2026-12-15T15:01:08.542089+00:00",
+    "274b21f2307b594c": "2026-12-15T15:01:08.542089+00:00",
+    "145775b8a4ad0856": "2026-12-15T15:01:08.542089+00:00",
+    "e560a7906529cfb9": "2026-12-15T15:01:08.542089+00:00",
+    "4a8ba2b014cc9629": "2026-12-15T15:01:08.542089+00:00",
+    "d2cba2f82c5644a8": "2026-12-15T15:01:08.542089+00:00",
+    "5de9aaedf09a1769": "2026-12-15T15:01:08.542089+00:00",
+    "5789f1bd02f93306": "2026-12-15T15:01:08.542089+00:00",
+    "2cc08f2467a84033": "2026-12-15T15:01:08.542089+00:00",
+    "dd22b12b312fd586": "2026-12-15T15:01:08.542089+00:00",
+    "5265c1edf67b9c17": "2026-12-15T15:01:08.542089+00:00",
+    "5d6daf26ea2e6530": "2026-12-15T15:01:08.542089+00:00",
+    "2f833277792ac8b7": "2026-12-15T15:01:08.542089+00:00",
+    "765319ab7a216516": "2026-12-15T15:01:08.542089+00:00",
+    "a7f7285b596c8464": "2026-12-15T15:01:08.542089+00:00",
+    "7a321986c26610a8": "2026-12-15T15:01:08.542089+00:00",
+    "0dab79d345289a0c": "2026-12-15T15:01:08.542089+00:00",
+    "5da868486e197eaa": "2026-12-15T15:01:08.542089+00:00",
+    "03371db2529ea666": "2026-12-15T15:01:08.542089+00:00",
+    "d272d0d98ddd997c": "2026-12-15T15:01:08.542089+00:00",
+    "9ee2b3e3484dd91a": "2026-12-15T15:01:08.542089+00:00",
+    "4cb2a5154e69ad06": "2026-12-15T15:01:08.542089+00:00",
+    "e06c34739e0138a8": "2026-12-15T15:01:08.542089+00:00",
+    "8623b4bc31deda0d": "2026-12-15T15:01:08.542089+00:00",
+    "601c0ea36790d321": "2026-12-15T15:01:08.542089+00:00",
+    "4cb2fe5709297167": "2026-12-15T15:01:08.542089+00:00",
+    "b6e9a1526cd0372b": "2026-12-15T15:01:08.542089+00:00",
+    "3dff1d2b629f3616": "2026-12-15T15:01:08.542089+00:00",
+    "e09ee2ea55933226": "2026-12-15T15:01:08.542089+00:00",
+    "538e361e942f7d90": "2026-12-15T15:01:08.542089+00:00",
+    "e1ee395485636084": "2026-12-15T15:01:08.542089+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-12-01T14:15:32.995467+00:00",
-      "headline_az": "Mauritaniya sahillərində dəhşətli faciə: 100-dən çox miqrant boğuldu",
-      "summary_az": "İspaniyaya doğru hərəkət edən və içərisində miqrantların olduğu qayığın Mauritaniya yaxınlığında aşması nəticəsində 100-dən çox insan həyatını itirib. Xilasetmə işləri davam etdirilir, lakin qurbanların sayının artacağı ehtimal olunur.",
-      "topic_key": "mauritania-migrant-boat-capsule",
-      "sources": [
-        "Al Jazeera"
-      ]
-    },
-    {
-      "published_at": "2026-12-01T14:30:41.248634+00:00",
-      "headline_az": "Genetik mühəndislikdə növbəti addım: İki yeni nəhəng qurd balası dünyaya gəldi",
-      "summary_az": "Colossal Biosciences şirkətinin nəsli kəsilmiş növlərin bərpası layihəsi çərçivəsində genetik olaraq yenidən yaradılan iki yeni nəhəng qurd balası təqdim olunub. Alimlər bu uğurun digər nəsli kəsilmiş heyvanların qaytarılması üçün ümidverici olduğunu bildirirlər.",
-      "topic_key": "colossal-biosciences-dire-wolf-cubs",
-      "sources": [
-        "TechCrunch"
-      ]
-    },
-    {
-      "published_at": "2026-12-01T14:45:36.935865+00:00",
-      "headline_az": "İsraildə siyasi böhran: Trump və Eisenkot telefon danışığı apardılar",
-      "summary_az": "ABŞ Prezidenti Donald Trump İsraildə hökumət qurmağa çalışan Gadi Eisenkot ilə ilk dəfə telefon danışığı həyata keçirib. Tərəflər görüşü müsbət qiymətləndirib, bu isə Netanyahu hökumətinin gələcəyini sual altına qoyur.",
-      "topic_key": "trump-israel-eisenkot-call",
-      "sources": [
-        "TRT Haber",
-        "Al Jazeera",
-        "Google News World"
-      ]
-    },
     {
       "published_at": "2026-12-01T16:00:44.043063+00:00",
       "headline_az": "İsrail kilsələrinə hücum: Qərbi Şərtdə sərt qınaq dalğası",
@@ -13693,9 +13661,64 @@
       "sources": [
         "TRT Haber"
       ]
+    },
+    {
+      "published_at": "2026-12-15T15:01:17.192432+00:00",
+      "headline_az": "G20 sammitində tarixi an: Zəngəzur dəhlizi üçün imzalar atıldı",
+      "summary_az": "ABŞ-nin Mayami şəhərində keçirilən G20 sammiti çərçivəsində Azərbaycan, Türkiyə və digər liderlərin iştirakı ilə \"Tramp marşrutu\" və Zəngəzur dəhlizi ilə bağlı mühüm bəyannamə imzalanıb. Bu addım regionda nəqliyyat və ticarət əlaqələrinin yeni mərhələyə keçəcəyini vəd edir.",
+      "topic_key": "g20-miami-zangezur-agreement",
+      "sources": [
+        "Oxu.az",
+        "AzerNews",
+        "NTV Dünya"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Türkiyənin yerli süni intellekt modeli BİLGE beynəlxalq sistemə inteqrasiya edildi",
+      "summary_az": "TÜBİTAK BİLGEM tərəfindən hazırlanan milli böyük dil modeli BİLGE, İletişim Başkanlığının \"Uluslararası Medya İzleme Sistemi\"nə inteqrasiya olunub. Bu addım yerli texnologiyaların qlobal informasiya məkanında tətbiqi üçün mühüm addımdır.",
+      "category": "Texnologiya",
+      "region": "tr",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "turkey-bilge-ai-integration",
+      "source_indices": [
+        22
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/gundem/bilge-uluslararasi-medya-izleme-sistemine-entegre-edildi-966662.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-15T15:01:08.536035+00:00"
+    },
+    {
+      "headline_az": "Rusiyadan Şimal-Cənub dəhlizi ilə bağlı yeni qərar",
+      "summary_az": "Rusiya Dəmir Yolları 2027-ci ildən etibarən Azərbaycan ərazisindən keçən \"Şimal-Cənub\" beynəlxalq nəqliyyat dəhlizinin qərb marşrutu üzrə yük daşınma tariflərini 50 faizədək endirəcək. Bu qərar regionun tranzit potensialını daha da artıracaq.",
+      "category": "İqtisadiyyat",
+      "region": "az",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "russia-azerbaijan-freight-tariffs",
+      "source_indices": [
+        13
+      ],
+      "sources": [
+        {
+          "name": "AzerNews",
+          "url": "https://www.azernews.az/business/269280.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "https://www.azernews.az/media/2026/08/18/kazakhstan_railways_middle_corridor_01.jpg",
+      "queued_at": "2026-12-15T15:01:08.536035+00:00"
+    },
     {
       "headline_az": "Almaniyada aşırı sağçı hökumətdən sərt miqrasiya qərarı",
       "summary_az": "Almaniyanın Saksonya-Anhalt əyalətində hakimiyyətə gələn aşırı sağçı hökumət miqrantların ölkədən çıxarılmasını sürətləndirmək üçün \"tərs göç\" ofisi yaradacağını açıqlayıb. Bu addım Avropada miqrasiya siyasəti ilə bağlı gərginliyin artdığı bir dövrdə ciddi müzakirələrə səbəb olub.",
@@ -13783,28 +13806,6 @@
       "importance": 8,
       "image_url": "https://www.azernews.az/media/2026/12/15/image26.webp",
       "queued_at": "2026-12-15T13:01:00.761725+00:00"
-    },
-    {
-      "headline_az": "Rusiya və Ukrayna arasında böyük əsir mübadiləsi planlaşdırılır",
-      "summary_az": "Rusiya və Ukrayna dekabrın 15-16-da Belarus ərazisində müharibənin ən miqyaslı əsir mübadiləsi əməliyyatını həyata keçirməyə hazırlaşırlar. Tərəflər arasında danışıqların müsbət nəticə verdiyi bildirilir.",
-      "category": "Dünya",
-      "region": "world",
-      "verified": false,
-      "verification_note": "Tək mənbə / Yoxlanılmalıdır",
-      "is_update": false,
-      "topic_key": "russia-ukraine-prisoner-exchange-belarus",
-      "source_indices": [
-        10
-      ],
-      "sources": [
-        {
-          "name": "AzerNews",
-          "url": "https://www.azernews.az/region/269251.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "https://www.azernews.az/media/2026/12/15/prisoner_exchange_esir_mubadilesi.jfif",
-      "queued_at": "2026-12-15T07:00:47.421282+00:00"
     }
   ]
 }
