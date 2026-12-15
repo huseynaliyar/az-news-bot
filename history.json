@@ -1,57 +1,5 @@
 {
   "seen_urls": {
-    "d977c784d5517dd0": "2026-12-01T11:15:30.373736+00:00",
-    "125a501e107e5a2e": "2026-12-01T11:15:30.373736+00:00",
-    "52b76b5ddcbb65be": "2026-12-01T11:15:30.373736+00:00",
-    "541e02eb36afa42a": "2026-12-01T11:15:30.373736+00:00",
-    "aaf497acd7f1db52": "2026-12-01T11:15:30.373736+00:00",
-    "708aa02d62829dfc": "2026-12-01T11:15:30.373736+00:00",
-    "e4610921266e2e34": "2026-12-01T11:15:30.373736+00:00",
-    "fb683018dfe70fcb": "2026-12-01T11:15:30.373736+00:00",
-    "8c59b49531a2e15d": "2026-12-01T11:15:30.373736+00:00",
-    "f513614d739bd514": "2026-12-01T11:15:30.373736+00:00",
-    "66bb4ca6a44435df": "2026-12-01T11:15:30.373736+00:00",
-    "cc56271bd90c5700": "2026-12-01T11:15:30.373736+00:00",
-    "799ce2da3f389e8f": "2026-12-01T11:15:30.373736+00:00",
-    "19ad7310270758e3": "2026-12-01T11:15:30.373736+00:00",
-    "d9fc0aaebb5f1106": "2026-12-01T11:15:30.373736+00:00",
-    "bcaf403ee15c6008": "2026-12-01T11:15:30.373736+00:00",
-    "d837c6e60982b604": "2026-12-01T11:15:30.373736+00:00",
-    "7e5716b4a8941c31": "2026-12-01T11:15:30.373736+00:00",
-    "8ff34829f948372b": "2026-12-01T11:15:30.373736+00:00",
-    "24fa63563292f4f2": "2026-12-01T11:15:30.373736+00:00",
-    "83d5dfeb57867e7d": "2026-12-01T11:15:30.373736+00:00",
-    "a77eafb1b2ea4c52": "2026-12-01T11:15:30.373736+00:00",
-    "c2ef70f8ede96057": "2026-12-01T11:15:30.373736+00:00",
-    "67e5fc9bb5f17b47": "2026-12-01T11:30:33.551315+00:00",
-    "569a76511366cce2": "2026-12-01T11:30:33.551315+00:00",
-    "a0d82386548ecfe2": "2026-12-01T11:30:33.551315+00:00",
-    "1fe19edd9557735c": "2026-12-01T11:30:33.551315+00:00",
-    "7f12e0b9fcc225e2": "2026-12-01T11:30:33.551315+00:00",
-    "41fc992c99a71628": "2026-12-01T11:30:33.551315+00:00",
-    "1d51d2ae4257638a": "2026-12-01T11:30:33.551315+00:00",
-    "919609ffb11f013f": "2026-12-01T11:30:33.551315+00:00",
-    "a6f1430ccdd9529e": "2026-12-01T11:30:33.551315+00:00",
-    "9bdaeb95530f7f75": "2026-12-01T11:30:33.551315+00:00",
-    "00fdea6d3a23881a": "2026-12-01T11:30:33.551315+00:00",
-    "0cf5bd396531da5b": "2026-12-01T11:30:33.551315+00:00",
-    "140815b17b343ea0": "2026-12-01T11:30:33.551315+00:00",
-    "850aa1bbe06a11ec": "2026-12-01T11:30:33.551315+00:00",
-    "c5fc34efe729e5f1": "2026-12-01T11:30:33.551315+00:00",
-    "d1188bd8b6910f00": "2026-12-01T11:45:31.573288+00:00",
-    "9b0a2620fe739405": "2026-12-01T11:45:31.573288+00:00",
-    "39e440d309d3ff72": "2026-12-01T11:45:31.573288+00:00",
-    "9be0aa35d887a99d": "2026-12-01T11:45:31.573288+00:00",
-    "d9ec6f4f6fa13b0a": "2026-12-01T11:45:31.573288+00:00",
-    "f97b785a52146a24": "2026-12-01T11:45:31.573288+00:00",
-    "b5d08bc85e813c31": "2026-12-01T11:45:31.573288+00:00",
-    "c192617080aafa79": "2026-12-01T11:45:31.573288+00:00",
-    "297660f1f811dc25": "2026-12-01T11:45:31.573288+00:00",
-    "c7eebb67add3c8e3": "2026-12-01T11:45:31.573288+00:00",
-    "4f63d93ce1b792e1": "2026-12-01T11:45:31.573288+00:00",
-    "f5b988f6742b13a7": "2026-12-01T11:45:31.573288+00:00",
-    "9504afebe626e712": "2026-12-01T11:45:31.573288+00:00",
-    "78eae46b137c9e65": "2026-12-01T11:45:31.573288+00:00",
     "4079ea3c7127050c": "2026-12-01T12:00:45.998077+00:00",
     "66b17e629ee0b0e7": "2026-12-01T12:00:45.998077+00:00",
     "4571adbb81803561": "2026-12-01T12:00:45.998077+00:00",
@@ -10998,37 +10946,61 @@
     "16cb1221653f7755": "2026-12-15T11:01:07.661986+00:00",
     "ac197714fe6ebaf7": "2026-12-15T11:01:07.661986+00:00",
     "db340446e2bfaed0": "2026-12-15T11:01:07.661986+00:00",
-    "5724ed88302ef52e": "2026-12-15T11:01:07.661986+00:00"
+    "5724ed88302ef52e": "2026-12-15T11:01:07.661986+00:00",
+    "a5af61506e0d7a0c": "2026-12-15T12:00:41.291670+00:00",
+    "012b96fd86ae6188": "2026-12-15T12:00:41.291670+00:00",
+    "10ccb4e766dd8e42": "2026-12-15T12:00:41.291670+00:00",
+    "84b0a32925346466": "2026-12-15T12:00:41.291670+00:00",
+    "a800c3cce6bae3f5": "2026-12-15T12:00:41.291670+00:00",
+    "2ea8ae48e50dadd0": "2026-12-15T12:00:41.291670+00:00",
+    "90f276d0e7d654b9": "2026-12-15T12:00:41.291670+00:00",
+    "bd266d32045d7897": "2026-12-15T12:00:41.291670+00:00",
+    "41f52291303e02d6": "2026-12-15T12:00:41.291670+00:00",
+    "562ae64f7259414b": "2026-12-15T12:00:41.291670+00:00",
+    "5dc6cea55170b4bb": "2026-12-15T12:00:41.291670+00:00",
+    "9b001cf654d86927": "2026-12-15T12:00:41.291670+00:00",
+    "3d72b1606fa7bd58": "2026-12-15T12:00:41.291670+00:00",
+    "a4b0562aece5f559": "2026-12-15T12:00:41.291670+00:00",
+    "46c31002d621d3c8": "2026-12-15T12:00:41.291670+00:00",
+    "317f1aba76b7dfc6": "2026-12-15T12:00:41.291670+00:00",
+    "12a1777f0467b4ea": "2026-12-15T12:00:41.291670+00:00",
+    "486ec8221e025532": "2026-12-15T12:00:41.291670+00:00",
+    "968fbea0d3b552e8": "2026-12-15T12:00:41.291670+00:00",
+    "433b18a2a83c19f6": "2026-12-15T12:00:41.291670+00:00",
+    "36504c8218992608": "2026-12-15T12:00:41.291670+00:00",
+    "7fbc2207e302affe": "2026-12-15T12:00:41.291670+00:00",
+    "e642ee80b4ce7f27": "2026-12-15T12:00:41.291670+00:00",
+    "d4570d9041e14324": "2026-12-15T12:00:41.291670+00:00",
+    "d0f5681f3f145b3e": "2026-12-15T12:00:41.291670+00:00",
+    "247b1dbd386ee80c": "2026-12-15T12:00:41.291670+00:00",
+    "75dc9368f65a7069": "2026-12-15T12:00:41.291670+00:00",
+    "d54c916ada77f609": "2026-12-15T12:00:41.291670+00:00",
+    "dab416f17f5b579f": "2026-12-15T12:00:41.291670+00:00",
+    "74fe119534640c76": "2026-12-15T12:00:41.291670+00:00",
+    "39d614a26af07f05": "2026-12-15T12:00:41.291670+00:00",
+    "4c91c79556d6b5c9": "2026-12-15T12:00:41.291670+00:00",
+    "faaf5280f5c84f29": "2026-12-15T12:00:41.291670+00:00",
+    "989cbac469aa0c80": "2026-12-15T12:00:41.291670+00:00",
+    "376a2a301006b058": "2026-12-15T12:00:41.291670+00:00",
+    "3b85852b8c1b3c11": "2026-12-15T12:00:41.291670+00:00",
+    "88a3143ff244468b": "2026-12-15T12:00:41.291670+00:00",
+    "ec230b0c7865adf9": "2026-12-15T12:00:41.291670+00:00",
+    "0e4ac0c8e2abd479": "2026-12-15T12:00:41.291670+00:00",
+    "9b22003aa7e7ec74": "2026-12-15T12:00:41.291670+00:00",
+    "c60c62f1f070712a": "2026-12-15T12:00:41.291670+00:00",
+    "e057322d21981ebf": "2026-12-15T12:00:41.291670+00:00",
+    "8d4a5e1a35e7cae1": "2026-12-15T12:00:41.291670+00:00",
+    "6d19406496b35bc0": "2026-12-15T12:00:41.291670+00:00",
+    "d86772dabe1ba254": "2026-12-15T12:00:41.291670+00:00",
+    "460ec8a3e5b0e02a": "2026-12-15T12:00:41.291670+00:00",
+    "f586f7d435428e1d": "2026-12-15T12:00:41.291670+00:00",
+    "16e6a33fea261d9b": "2026-12-15T12:00:41.291670+00:00",
+    "26b95f4dad397c21": "2026-12-15T12:00:41.291670+00:00",
+    "02aa10514418946c": "2026-12-15T12:00:41.291670+00:00",
+    "2d9bda0683b86570": "2026-12-15T12:00:41.291670+00:00",
+    "314dc862e33b1161": "2026-12-15T12:00:41.291670+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-12-01T11:15:31.986735+00:00",
-      "headline_az": "Prezident İlham Əliyev Ağ Evdə: ABŞ-Azərbaycan əlaqələrində yeni strateji mərhələ",
-      "summary_az": "Azərbaycan Respublikasının Prezidenti İlham Əliyev ABŞ Prezidenti Donald Trampın dəvəti ilə Vaşinqtona səfər edib. Ekspertlərin fikrincə, bu görüş Vaşinqtonun Cənubi Qafqaz və Mərkəzi Asiya regionu ilə əməkdaşlığı genişləndirmək istiqamətində mühüm strateji addımıdır.",
-      "topic_key": "azerbaijan-usa-presidents-meeting",
-      "sources": [
-        "Oxu.az",
-        "AzerNews"
-      ]
-    },
-    {
-      "published_at": "2026-12-01T11:30:34.373860+00:00",
-      "headline_az": "Türkiyədə tibb aləmində ilk: Kansere qarşı hüceyrəvi müalicə mərkəzi açıldı",
-      "summary_az": "Akdeniz Universitetində qurulan Türkiyənin ilk CART və Hüceyrəvi Tedaviler Üretim Merkezi rəsmi olaraq fəaliyyətə başlayıb. Mərkəzdə xərçəng xəstəliklərinin müalicəsi üçün ən müasir texnologiyaya əsaslanan hüceyrəvi üsullar tətbiq olunacaq.",
-      "topic_key": "turkiye-first-cellular-therapy-center",
-      "sources": [
-        "TRT Haber"
-      ]
-    },
-    {
-      "published_at": "2026-12-01T11:45:32.234331+00:00",
-      "headline_az": "Kongo Demokratik Respublikasında gərginlik: Minlərlə insan Burundiyə qaçır",
-      "summary_az": "Keçmiş prezident Cozef Kabilanın rəhbərlik etdiyi üsyançı ittifaqın ölkə daxilində irəliləməsi ciddi humanitar böhrana səbəb olub. Minlərlə yerli sakin təhlükəsizlik məqsədilə qonşu Burundiyə sığınmağa məcbur qalıb.",
-      "topic_key": "dr-congo-rebel-advance-refugees",
-      "sources": [
-        "BBC World"
-      ]
-    },
     {
       "published_at": "2026-12-01T12:00:47.992415+00:00",
       "headline_az": "Türkiyə və ABŞ arasında \"F-35\" danışıqlarında yeni gəlişmə",
@@ -13821,31 +13793,18 @@
       "sources": [
         "AzerNews"
       ]
+    },
+    {
+      "published_at": "2026-12-15T12:00:42.334199+00:00",
+      "headline_az": "OpenAI kompüterləri idarə edən \"Skydive\" interfeysini təqdim etdi",
+      "summary_az": "Tanınmış süni intellekt şirkəti OpenAI istifadəçilərə kompüterlərini səsli və yazılı əmrlərlə tam idarə etməyə imkan verən \"Skydive\" adlı yeni interfeysini istifadəyə verdi. Yenilik texnologiya dünyasında böyük maraqla qarşılanıb.",
+      "topic_key": "openai-skydive-ai-interface",
+      "sources": [
+        "TRT Haber"
+      ]
     }
   ],
   "pending_queue": [
-    {
-      "headline_az": "OpenAI kompüterləri idarə edən \"Skydive\" interfeysini təqdim etdi",
-      "summary_az": "Tanınmış süni intellekt şirkəti OpenAI istifadəçilərə kompüterlərini səsli və yazılı əmrlərlə tam idarə etməyə imkan verən \"Skydive\" adlı yeni interfeysini istifadəyə verdi. Yenilik texnologiya dünyasında böyük maraqla qarşılanıb.",
-      "category": "Texnologiya",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "openai-skydive-ai-interface",
-      "source_indices": [
-        23
-      ],
-      "sources": [
-        {
-          "name": "TRT Haber",
-          "url": "https://www.trthaber.com/haber/dunya/openai-bilgisayarlari-sesli-ve-yazili-komutlarla-kontrol-edebilen-skydivei-duyurdu-966602.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-15T08:00:44.811924+00:00"
-    },
     {
       "headline_az": "Rusiya və Ukrayna arasında böyük əsir mübadiləsi planlaşdırılır",
       "summary_az": "Rusiya və Ukrayna dekabrın 15-16-da Belarus ərazisində müharibənin ən miqyaslı əsir mübadiləsi əməliyyatını həyata keçirməyə hazırlaşırlar. Tərəflər arasında danışıqların müsbət nəticə verdiyi bildirilir.",
