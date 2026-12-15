@@ -1,66 +1,5 @@
 {
   "seen_urls": {
-    "5673be9f72f1023a": "2026-12-01T17:15:34.308561+00:00",
-    "6c555b0d9fa12ba2": "2026-12-01T17:15:34.308561+00:00",
-    "4454722375284003": "2026-12-01T17:15:34.308561+00:00",
-    "9cdfdfb5c5df9f6c": "2026-12-01T17:15:34.308561+00:00",
-    "a777549b30d5ee5c": "2026-12-01T17:15:34.308561+00:00",
-    "cf2efa02f86ab288": "2026-12-01T17:15:34.308561+00:00",
-    "d0950ff453b523b8": "2026-12-01T17:15:34.308561+00:00",
-    "d53d610ac48a5575": "2026-12-01T17:15:34.308561+00:00",
-    "c2bc8104c9978ec0": "2026-12-01T17:15:34.308561+00:00",
-    "a65a6c20044819b2": "2026-12-01T17:15:34.308561+00:00",
-    "dde78af0e18e08f3": "2026-12-01T17:15:34.308561+00:00",
-    "786d0f4573f4f802": "2026-12-01T17:15:34.308561+00:00",
-    "703b7d26dee608e0": "2026-12-01T17:15:34.308561+00:00",
-    "88324b8e3d67eba1": "2026-12-01T17:15:34.308561+00:00",
-    "4a94ee9790fa287c": "2026-12-01T17:15:34.308561+00:00",
-    "1e86739a8ffad6ae": "2026-12-01T17:15:34.308561+00:00",
-    "fadd6c754c6913ef": "2026-12-01T17:30:46.438476+00:00",
-    "8d58e8d148942b38": "2026-12-01T17:30:46.438476+00:00",
-    "35a9b3045bdbd40f": "2026-12-01T17:30:46.438476+00:00",
-    "3c816ebd8e4a5a91": "2026-12-01T17:30:46.438476+00:00",
-    "854d76395cbfa198": "2026-12-01T17:30:46.438476+00:00",
-    "4a88ec206784848f": "2026-12-01T17:30:46.438476+00:00",
-    "fcf37321de30b5bb": "2026-12-01T17:30:46.438476+00:00",
-    "217aa001607892bf": "2026-12-01T17:30:46.438476+00:00",
-    "0b0457cc23447a70": "2026-12-01T17:30:46.438476+00:00",
-    "e2ac8349b041b768": "2026-12-01T17:30:46.438476+00:00",
-    "bdcf1db2fb837fcb": "2026-12-01T17:30:46.438476+00:00",
-    "74b8ec11a932d6a7": "2026-12-01T17:30:46.438476+00:00",
-    "ce82dce2d13fe21a": "2026-12-01T17:30:46.438476+00:00",
-    "019da7fed0535aa3": "2026-12-01T17:30:46.438476+00:00",
-    "3943613949082ac1": "2026-12-01T17:30:46.438476+00:00",
-    "e291a2569359e69a": "2026-12-01T17:30:46.438476+00:00",
-    "60f724c1d3dc3ffa": "2026-12-01T17:45:31.929219+00:00",
-    "b7e7678c14f17caf": "2026-12-01T17:45:31.929219+00:00",
-    "1402c9ceff56ffd9": "2026-12-01T17:45:31.929219+00:00",
-    "504cfabcb1973e95": "2026-12-01T17:45:31.929219+00:00",
-    "7c9e070f815a8037": "2026-12-01T17:45:31.929219+00:00",
-    "1b8f960ba66c48a1": "2026-12-01T17:45:31.929219+00:00",
-    "ca39d101eebf49e9": "2026-12-01T17:45:31.929219+00:00",
-    "d295aad0d8e4b479": "2026-12-01T17:45:31.929219+00:00",
-    "e9cf0543e05b66a5": "2026-12-01T17:45:31.929219+00:00",
-    "c500ae9b9efe21e5": "2026-12-01T17:45:31.929219+00:00",
-    "8386994e07ad113b": "2026-12-01T17:45:31.929219+00:00",
-    "571db98a335359f0": "2026-12-01T17:45:31.929219+00:00",
-    "75b4ce6d18d7b9a7": "2026-12-01T17:45:31.929219+00:00",
-    "0bea87060579e2b4": "2026-12-01T17:45:31.929219+00:00",
-    "f172c5cf35c8778b": "2026-12-01T17:45:31.929219+00:00",
-    "595cdffaf0bd3715": "2026-12-01T17:45:31.929219+00:00",
-    "26b6a1d268d925a2": "2026-12-01T17:45:31.929219+00:00",
-    "c187802d395a215b": "2026-12-01T17:45:31.929219+00:00",
-    "b0403f846c576e2b": "2026-12-01T18:00:46.057685+00:00",
-    "b8ac4abdf6de00f0": "2026-12-01T18:00:46.057685+00:00",
-    "355c54e40594a353": "2026-12-01T18:00:46.057685+00:00",
-    "aeb2b6a58032bcc4": "2026-12-01T18:00:46.057685+00:00",
-    "74b4a259cb502bdd": "2026-12-01T18:00:46.057685+00:00",
-    "e899c3e9f70067f6": "2026-12-01T18:00:46.057685+00:00",
-    "d3922a33a4f666f3": "2026-12-01T18:00:46.057685+00:00",
-    "5fcd4ace5e2632aa": "2026-12-01T18:00:46.057685+00:00",
-    "f878f4b4024bfd2d": "2026-12-01T18:00:46.057685+00:00",
-    "af2fc8c5b0dddac8": "2026-12-01T18:00:46.057685+00:00",
-    "831bfd1e24bffca0": "2026-12-01T18:00:46.057685+00:00",
     "1b5326c04e2cce93": "2026-12-01T18:15:36.974392+00:00",
     "ba21f0eda3c6ab2d": "2026-12-01T18:15:36.974392+00:00",
     "1a05951e0f6d65f4": "2026-12-01T18:15:36.974392+00:00",
@@ -10935,39 +10874,57 @@
     "052d346efed73251": "2026-12-15T17:00:50.683427+00:00",
     "0168902f0e41da4d": "2026-12-15T17:00:50.683427+00:00",
     "17d820101c9ec175": "2026-12-15T17:00:50.683427+00:00",
-    "d0fc08ea1cef69d4": "2026-12-15T17:00:50.683427+00:00"
+    "d0fc08ea1cef69d4": "2026-12-15T17:00:50.683427+00:00",
+    "628734ed24979267": "2026-12-15T18:00:46.995618+00:00",
+    "91491386fd3b3d81": "2026-12-15T18:00:46.995618+00:00",
+    "1959d4017d552802": "2026-12-15T18:00:46.995618+00:00",
+    "5f396631ec918b11": "2026-12-15T18:00:46.995618+00:00",
+    "fa2ef6a566706191": "2026-12-15T18:00:46.995618+00:00",
+    "f92d0cc183857798": "2026-12-15T18:00:46.995618+00:00",
+    "84539b1617b788e2": "2026-12-15T18:00:46.995618+00:00",
+    "b0528fa9d6787af4": "2026-12-15T18:00:46.995618+00:00",
+    "e2296573e41577b1": "2026-12-15T18:00:46.995618+00:00",
+    "3c86a47e16697ec4": "2026-12-15T18:00:46.995618+00:00",
+    "2242deb5f44c5b82": "2026-12-15T18:00:46.995618+00:00",
+    "59eb17d42b3a0042": "2026-12-15T18:00:46.995618+00:00",
+    "579b5376b21893a1": "2026-12-15T18:00:46.995618+00:00",
+    "9cefecee0ccdcdcf": "2026-12-15T18:00:46.995618+00:00",
+    "7580261e99c13e46": "2026-12-15T18:00:46.995618+00:00",
+    "4195aa9d668a40b8": "2026-12-15T18:00:46.995618+00:00",
+    "c5cdbf181e8b2ee6": "2026-12-15T18:00:46.995618+00:00",
+    "892b1d55ca713350": "2026-12-15T18:00:46.995618+00:00",
+    "845d213cc2971a9f": "2026-12-15T18:00:46.995618+00:00",
+    "eea7ff53b2530004": "2026-12-15T18:00:46.995618+00:00",
+    "26b35b86b2a42571": "2026-12-15T18:00:46.995618+00:00",
+    "611ca465c4c36a3c": "2026-12-15T18:00:46.995618+00:00",
+    "550366f9fa45bc9a": "2026-12-15T18:00:46.995618+00:00",
+    "daa1b61a4b37616a": "2026-12-15T18:00:46.995618+00:00",
+    "96759a958e5f6c4c": "2026-12-15T18:00:46.995618+00:00",
+    "ed7e0edfad36a4a4": "2026-12-15T18:00:46.995618+00:00",
+    "a4a27dc10bf1cbd7": "2026-12-15T18:00:46.995618+00:00",
+    "928fcbf766a661ad": "2026-12-15T18:00:46.995618+00:00",
+    "64782d2b51351b68": "2026-12-15T18:00:46.995618+00:00",
+    "9b157f85af3f9423": "2026-12-15T18:00:46.995618+00:00",
+    "ebf5d45e33180f01": "2026-12-15T18:00:46.995618+00:00",
+    "5c3dbb4fb75b6f31": "2026-12-15T18:00:46.995618+00:00",
+    "fe0c628b5ace41a0": "2026-12-15T18:00:46.995618+00:00",
+    "0fc3a1fa2cbcfea6": "2026-12-15T18:00:46.995618+00:00",
+    "87fe5fc055bb8874": "2026-12-15T18:00:46.995618+00:00",
+    "4cd6177d65beb1b6": "2026-12-15T18:00:46.995618+00:00",
+    "daa8c7ad21f7d06d": "2026-12-15T18:00:46.995618+00:00",
+    "80d96c53403a4cec": "2026-12-15T18:00:46.995618+00:00",
+    "a733c17391f940ff": "2026-12-15T18:00:46.995618+00:00",
+    "d0bfb508fbca1360": "2026-12-15T18:00:46.995618+00:00",
+    "29f2844c96396cd7": "2026-12-15T18:00:46.995618+00:00",
+    "a02791fbc558d2e0": "2026-12-15T18:00:46.995618+00:00",
+    "29d395c315efd53f": "2026-12-15T18:00:46.995618+00:00",
+    "169808dcd35ef6cc": "2026-12-15T18:00:46.995618+00:00",
+    "4284d72e47bff60d": "2026-12-15T18:00:46.995618+00:00",
+    "7cf24077b251ffee": "2026-12-15T18:00:46.995618+00:00",
+    "3482788127ab5564": "2026-12-15T18:00:46.995618+00:00",
+    "28af24eae40c5e01": "2026-12-15T18:00:46.995618+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-12-01T17:45:35.013937+00:00",
-      "headline_az": "Azərbaycan ilə ABŞ arasında Strateji Tərəfdaşlıq Xartiyası imzalandı",
-      "summary_az": "Vaşinqtonda Azərbaycan və ABŞ hökumətləri arasında 'Hərtərəfli Strateji Tərəfdaşlıq haqqında Xartiya'nın imzalanma mərasimi keçirilib. Prezident İlham Əliyev və ABŞ Prezidenti Donald Trampın görüşü iki ölkə əlaqələrində yeni səhifə açıb.",
-      "topic_key": "azerbaijan-us-strategic-partnership-charter",
-      "sources": [
-        "Oxu.az",
-        "AzerNews"
-      ]
-    },
-    {
-      "published_at": "2026-12-01T17:45:37.278617+00:00",
-      "headline_az": "Dünya kinosunun əfsanəsi Maykl Keyn 93 yaşında vəfat etdi",
-      "summary_az": "İkiqat 'Oscar' mükafatçısı, britaniyalı əfsanəvi aktyor Maykl Keyn 93 yaşında dünyasını dəyişib. 160-dan çox filmdə unudulmaz obrazlar yaradan aktyorun vəfatı kino aləmini yasa boğub.",
-      "topic_key": "michael-caine-death",
-      "sources": [
-        "Oxu.az",
-        "CNN Türk",
-        "Al Jazeera"
-      ]
-    },
-    {
-      "published_at": "2026-12-01T18:00:46.715185+00:00",
-      "headline_az": "Amazon ilk açıq çəkili süni intellekt modeli olan 'Ergo'nu təqdim etdi",
-      "summary_az": "AWS şirkəti müəssisələrin məlumat məxfiliyini qorumaq məqsədilə ilk daxili işlənib hazırlanmış 'Ergo' adlı açıq çəkili süni intellekt modelini buraxıb. Yeni model şirkətlərin öz sorğu və məlumatlarını qapalı saxlamaqla təhlükəsiz işləməsinə imkan verir.",
-      "topic_key": "amazon-ergo-open-weight-ai",
-      "sources": [
-        "TechCrunch"
-      ]
-    },
     {
       "published_at": "2026-12-01T18:15:39.798633+00:00",
       "headline_az": "Azərbaycan və ABŞ arasında çoxmilyardlıq yeni iqtisadi sazişlər müzakirə olunur",
@@ -13634,9 +13591,62 @@
         "AzerNews",
         "TRT Haber"
       ]
+    },
+    {
+      "published_at": "2026-12-15T18:00:47.499913+00:00",
+      "headline_az": "İlham Əliyevə \"Heydər Əliyev\" ordeni təqdim edildi",
+      "summary_az": "Prezident İlham Əliyev ABŞ lideri Donald Trampın \"Heydər Əliyev\" ordeni ilə təltif edilməsi haqqında Sərəncam imzalayıb. Xatırladaq ki, G20 sammiti çərçivəsində \"Tramp Marşrutu\" (TRIPP) layihəsi və Zəngəzur dəhlizi ətrafında mühüm razılaşmalar əldə olunub.",
+      "topic_key": "trump-heyder-aliyev-order",
+      "sources": [
+        "Oxu.az"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Süni intellekt dünyasında yeni addım: ABŞ-yə xüsusi agentlik təklif olunur",
+      "summary_az": "OpenAI şirkətinin rəhbərliyi Birləşmiş Ştatlarda süni intellekt sahəsinə nəzarət edəcək xüsusi federal agentliyin yaradılması təklifi ilə çıxış etməyə hazırlaşır. Bu addım sürətlə inkişaf edən texnologiyanın tənzimlənməsi və təhlükəsizliyi baxımından mühüm dönüş nöqtəsi ola bilər.",
+      "category": "Texnologiya",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "openai-us-federal-ai-agency",
+      "source_indices": [
+        11
+      ],
+      "sources": [
+        {
+          "name": "AzerNews",
+          "url": "https://www.azernews.az/region/269287.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "https://www.azernews.az/media/2026/12/15/416603.jpg",
+      "queued_at": "2026-12-15T18:00:46.982253+00:00"
+    },
+    {
+      "headline_az": "Rusiya və Ukrayna arasında genişmiqyaslı əsir mübadiləsi başladı",
+      "summary_az": "Tərəflər arasında hərbi əsirlərin ən irimiqyaslı mübadiləsinin ilk mərhələsi uğurla baş tutub. Beynəlxalq ictimaiyyət bu addımı gərginliyin azaldılması istiqamətində müsbət siqnal kimi qiymətləndirir.",
+      "category": "Dünya",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "russia-ukraine-prisoner-exchange",
+      "source_indices": [
+        19
+      ],
+      "sources": [
+        {
+          "name": "Google News AZ",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOamFXSURmQVprd1BBYmZtVU8xWFhvNG5iS1EySl9JUFkzMUFEeUE1Tm5sLTd4RFktYWw0Y2FuMDQ1Z2xKOEFNcDdCV3F0X2hMQVhQX2pseFFqSk9oRnUyRDZsMW9rMU1TVE4tZzVYOFl1RVNCS0t6a1h1ZDdDZ01hZWxB?oc=5"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-15T18:00:46.982253+00:00"
+    },
     {
       "headline_az": "Türkiyənin yerli süni intellekt modeli BİLGE beynəlxalq sistemə inteqrasiya edildi",
       "summary_az": "TÜBİTAK BİLGEM tərəfindən hazırlanan milli böyük dil modeli BİLGE, İletişim Başkanlığının \"Uluslararası Medya İzleme Sistemi\"nə inteqrasiya olunub. Bu addım yerli texnologiyaların qlobal informasiya məkanında tətbiqi üçün mühüm addımdır.",
