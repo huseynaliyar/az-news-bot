@@ -1,79 +1,5 @@
 {
   "seen_urls": {
-    "d36c259d025d4f6a": "2026-12-01T13:15:37.364526+00:00",
-    "50a3d8483a97e645": "2026-12-01T13:15:37.364526+00:00",
-    "642d9c6c15d77238": "2026-12-01T13:15:37.364526+00:00",
-    "2a1ae01918dedefb": "2026-12-01T13:15:37.364526+00:00",
-    "e60893bf271cd01a": "2026-12-01T13:15:37.364526+00:00",
-    "0cf741d025653c61": "2026-12-01T13:15:37.364526+00:00",
-    "98feb6ee4a839161": "2026-12-01T13:15:37.364526+00:00",
-    "723ea9a80092eae6": "2026-12-01T13:15:37.364526+00:00",
-    "d2242b3ed90604b6": "2026-12-01T13:15:37.364526+00:00",
-    "b4bf5681482b2f15": "2026-12-01T13:15:37.364526+00:00",
-    "f03427990b2412fd": "2026-12-01T13:15:37.364526+00:00",
-    "aa9d5e6fbfeedc38": "2026-12-01T13:15:37.364526+00:00",
-    "8ff3e2f6dd26cd5f": "2026-12-01T13:15:37.364526+00:00",
-    "2867b4620af2c72c": "2026-12-01T13:15:37.364526+00:00",
-    "94162613c6143b43": "2026-12-01T13:15:37.364526+00:00",
-    "b9186237ec96d444": "2026-12-01T13:15:37.364526+00:00",
-    "38d15238e1e4d428": "2026-12-01T13:15:37.364526+00:00",
-    "afeb05f92011dc88": "2026-12-01T13:15:37.364526+00:00",
-    "f8ed21d0f5645f40": "2026-12-01T13:30:35.088662+00:00",
-    "4b5ac74d87176447": "2026-12-01T13:30:35.088662+00:00",
-    "5e314c30682e0fdf": "2026-12-01T13:30:35.088662+00:00",
-    "074d9c29adccc650": "2026-12-01T13:30:35.088662+00:00",
-    "54109b3b0a75c88f": "2026-12-01T13:30:35.088662+00:00",
-    "5db4ffc2e03b901a": "2026-12-01T13:30:35.088662+00:00",
-    "ffa4c91d81e1c277": "2026-12-01T13:30:35.088662+00:00",
-    "08335b706a91a975": "2026-12-01T13:30:35.088662+00:00",
-    "3c6435e8bcd1d9cb": "2026-12-01T13:30:35.088662+00:00",
-    "0c8a47cb810a8f5a": "2026-12-01T13:30:35.088662+00:00",
-    "e7094c29973a4a85": "2026-12-01T13:30:35.088662+00:00",
-    "d5cafe848b9040ce": "2026-12-01T13:30:35.088662+00:00",
-    "1e6ee56893ec273a": "2026-12-01T13:30:35.088662+00:00",
-    "94a1d3f2c1d86081": "2026-12-01T13:30:35.088662+00:00",
-    "24d48685c2d62d93": "2026-12-01T13:30:35.088662+00:00",
-    "7510f5571aa6b2a0": "2026-12-01T13:30:35.088662+00:00",
-    "a07e680c0d33cf4e": "2026-12-01T13:30:35.088662+00:00",
-    "f424c2b1003db1b9": "2026-12-01T13:30:35.088662+00:00",
-    "1e0e0471f2aa8d31": "2026-12-01T13:45:36.429633+00:00",
-    "77dd4b66fbb3edcf": "2026-12-01T13:45:36.429633+00:00",
-    "21f681c2804cf92d": "2026-12-01T13:45:36.429633+00:00",
-    "0fe6f9cf5d3a1654": "2026-12-01T13:45:36.429633+00:00",
-    "1c0b6d2ee27a73a5": "2026-12-01T13:45:36.429633+00:00",
-    "71b62669325ddb30": "2026-12-01T13:45:36.429633+00:00",
-    "7e02827e826f9e4e": "2026-12-01T13:45:36.429633+00:00",
-    "a6895bb056d6ca1d": "2026-12-01T13:45:36.429633+00:00",
-    "22345b2a9fc82cd2": "2026-12-01T13:45:36.429633+00:00",
-    "6eac957b353de4a7": "2026-12-01T13:45:36.429633+00:00",
-    "f3b8f7c3c6ec909a": "2026-12-01T13:45:36.429633+00:00",
-    "532518a43e4169b1": "2026-12-01T13:45:36.429633+00:00",
-    "6390c8cbb6e5cbe7": "2026-12-01T13:45:36.429633+00:00",
-    "5bbb77737fdb9f28": "2026-12-01T13:45:36.429633+00:00",
-    "421477feec725ab0": "2026-12-01T13:45:36.429633+00:00",
-    "bc7b817355b9b752": "2026-12-01T13:45:36.429633+00:00",
-    "05fed764b2fad2ac": "2026-12-01T13:45:36.429633+00:00",
-    "9d7c05ac973e94fe": "2026-12-01T13:45:36.429633+00:00",
-    "bbecd68ab3ec9fea": "2026-12-01T14:00:47.111746+00:00",
-    "eed037527658f492": "2026-12-01T14:00:47.111746+00:00",
-    "dbbecb9e83fac22d": "2026-12-01T14:00:47.111746+00:00",
-    "e1eb3304affc735c": "2026-12-01T14:00:47.111746+00:00",
-    "d4874a0b2bce0843": "2026-12-01T14:00:47.111746+00:00",
-    "75d9dab088f6733d": "2026-12-01T14:00:47.111746+00:00",
-    "994026f951b35dd5": "2026-12-01T14:00:47.111746+00:00",
-    "5f85a071bdbf0d0d": "2026-12-01T14:00:47.111746+00:00",
-    "cca83626d87d9416": "2026-12-01T14:00:47.111746+00:00",
-    "e4c6208fd94dde97": "2026-12-01T14:00:47.111746+00:00",
-    "679e6d32b3a10189": "2026-12-01T14:00:47.111746+00:00",
-    "d78efc9979ef4568": "2026-12-01T14:00:47.111746+00:00",
-    "f8dafee1c51733a8": "2026-12-01T14:00:47.111746+00:00",
-    "96d1bd943170e056": "2026-12-01T14:00:47.111746+00:00",
-    "c68c69946cb4804b": "2026-12-01T14:00:47.111746+00:00",
-    "fb60f48558220813": "2026-12-01T14:00:47.111746+00:00",
-    "9d92c78bfc088a89": "2026-12-01T14:00:47.111746+00:00",
-    "5dbe83f54d461242": "2026-12-01T14:00:47.111746+00:00",
-    "768672444dbd1140": "2026-12-01T14:00:47.111746+00:00",
-    "e29fa04da7658a06": "2026-12-01T14:00:47.111746+00:00",
     "13a45b70b4214ed5": "2026-12-01T14:15:32.508557+00:00",
     "61635267ac2cf133": "2026-12-01T14:15:32.508557+00:00",
     "33d00bb405dd8ec9": "2026-12-01T14:15:32.508557+00:00",
@@ -10972,45 +10898,63 @@
     "3ad90ec020b4e104": "2026-12-15T13:01:00.767761+00:00",
     "dac1554ba7135fd5": "2026-12-15T13:01:00.767761+00:00",
     "fd3d07bf20bfdba8": "2026-12-15T13:01:00.767761+00:00",
-    "d7067696ee4fe2b5": "2026-12-15T13:01:00.767761+00:00"
+    "d7067696ee4fe2b5": "2026-12-15T13:01:00.767761+00:00",
+    "3a241db755535174": "2026-12-15T14:00:59.038568+00:00",
+    "96206efcea1945a1": "2026-12-15T14:00:59.038568+00:00",
+    "615f452c098182fe": "2026-12-15T14:00:59.038568+00:00",
+    "a0d854acd3a1d9ff": "2026-12-15T14:00:59.038568+00:00",
+    "2e86699380a99852": "2026-12-15T14:00:59.038568+00:00",
+    "76e9b403f29c4cfa": "2026-12-15T14:00:59.038568+00:00",
+    "a90c5bd77e359ad1": "2026-12-15T14:00:59.038568+00:00",
+    "2e295dc868db07ae": "2026-12-15T14:00:59.038568+00:00",
+    "888171806410dbb3": "2026-12-15T14:00:59.038568+00:00",
+    "79f6151b32271556": "2026-12-15T14:00:59.038568+00:00",
+    "9973167d7b6195d0": "2026-12-15T14:00:59.038568+00:00",
+    "1f67769cb7001a1b": "2026-12-15T14:00:59.038568+00:00",
+    "18cabc5322808758": "2026-12-15T14:00:59.038568+00:00",
+    "88238b6219664602": "2026-12-15T14:00:59.038568+00:00",
+    "7ef29911135c1bf9": "2026-12-15T14:00:59.038568+00:00",
+    "e7110c27f8a187f1": "2026-12-15T14:00:59.038568+00:00",
+    "091fb405672b4a08": "2026-12-15T14:00:59.038568+00:00",
+    "bf0002e528307741": "2026-12-15T14:00:59.038568+00:00",
+    "0a66aec17f449caf": "2026-12-15T14:00:59.038568+00:00",
+    "129fa727251c3cdd": "2026-12-15T14:00:59.038568+00:00",
+    "995d4b55b8fe72fe": "2026-12-15T14:00:59.038568+00:00",
+    "c497117d99dcf4dc": "2026-12-15T14:00:59.038568+00:00",
+    "530d1acea4c3406b": "2026-12-15T14:00:59.038568+00:00",
+    "2a257b555b935b2e": "2026-12-15T14:00:59.038568+00:00",
+    "f7548dd677ee4bf8": "2026-12-15T14:00:59.038568+00:00",
+    "6071ae267056dff1": "2026-12-15T14:00:59.038568+00:00",
+    "cdc1b1019abf74d2": "2026-12-15T14:00:59.038568+00:00",
+    "39e27a8a6d6020d6": "2026-12-15T14:00:59.038568+00:00",
+    "d729f84a53336505": "2026-12-15T14:00:59.038568+00:00",
+    "35cb7ce5cd7a2075": "2026-12-15T14:00:59.038568+00:00",
+    "a7aa0356709fbf41": "2026-12-15T14:00:59.038568+00:00",
+    "8b112cafec17b58f": "2026-12-15T14:00:59.038568+00:00",
+    "728e7559476b2e8c": "2026-12-15T14:00:59.038568+00:00",
+    "7dfbd958503d4ff8": "2026-12-15T14:00:59.038568+00:00",
+    "d8eb23b1374e75cf": "2026-12-15T14:00:59.038568+00:00",
+    "4f2656db077028ea": "2026-12-15T14:00:59.038568+00:00",
+    "3cca33449c47c223": "2026-12-15T14:00:59.038568+00:00",
+    "c4ea9ae3dd737d91": "2026-12-15T14:00:59.038568+00:00",
+    "293c17ada0fe1734": "2026-12-15T14:00:59.038568+00:00",
+    "1e2817a59633b505": "2026-12-15T14:00:59.038568+00:00",
+    "2c7b1777457079cd": "2026-12-15T14:00:59.038568+00:00",
+    "3c9db1d5dbec8cf4": "2026-12-15T14:00:59.038568+00:00",
+    "3edf5ce6f701b5d8": "2026-12-15T14:00:59.038568+00:00",
+    "06af58334e8d05ab": "2026-12-15T14:00:59.038568+00:00",
+    "8d70f5b5c06053ff": "2026-12-15T14:00:59.038568+00:00",
+    "41ef253900d11690": "2026-12-15T14:00:59.038568+00:00",
+    "e1385c8378ca060d": "2026-12-15T14:00:59.038568+00:00",
+    "965cfb9d2183f91f": "2026-12-15T14:00:59.038568+00:00",
+    "803e9addcab6e6d1": "2026-12-15T14:00:59.038568+00:00",
+    "07c4be3b8688dc92": "2026-12-15T14:00:59.038568+00:00",
+    "6ed05aa41a4f18ea": "2026-12-15T14:00:59.038568+00:00",
+    "586bf182bbd731de": "2026-12-15T14:00:59.038568+00:00",
+    "d505a11dad3b272f": "2026-12-15T14:00:59.038568+00:00",
+    "d7a4064fa7ab6927": "2026-12-15T14:00:59.038568+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-12-01T13:15:37.811789+00:00",
-      "headline_az": "Dünyada bir ilk: ABŞ-də lazerlə uran zənginləşdirən kompleks tikilir",
-      "summary_az": "ABŞ-nin Nüvə Tənzimləmə Komissiyası dünyada ilk dəfə olaraq lazer texnologiyası vasitəsilə uranı zənginləşdirəcək kommersiya kompleksinin inşasına rəsmi icazə verib. Bu innovativ metod nüvə yanacağı istehsalında yeni dövrün başlanğıcı hesab olunur.",
-      "topic_key": "usa-laser-uranium-enrichment-complex",
-      "sources": [
-        "Oxu.az"
-      ]
-    },
-    {
-      "published_at": "2026-12-01T13:30:35.744279+00:00",
-      "headline_az": "Tarixi partlayışdan sağ çıxan ulduz: 850 illik sirr çözüldü",
-      "summary_az": "Astronomlar təxminən 850 il əvvəl baş verən və nəticəsində məhv olmalı olan supernovanın necə sağ qaldığını müəyyənləşdiriblər. Tədqiqat zamanı əldə edilən yeni görüntülər kosmosun indiyə qədər bilinməyən qatlarındakı prosesləri üzə çıxarıb.",
-      "topic_key": "surviving-supernova-remnant-1181",
-      "sources": [
-        "ScienceDaily"
-      ]
-    },
-    {
-      "published_at": "2026-12-01T13:45:37.310644+00:00",
-      "headline_az": "Viqra xərçəngin yayılmasının qarşısını ala bilər",
-      "summary_az": "Alimlərin apardığı son araşdırmalar məşhur dərmanın xərçəng hüceyrələrinin xolesterinə çıxışını məhdudlaşdıraraq bədxassəli şişlərin yayılmasının qarşısını ala biləcəyini göstərib. Dərmanın digər preparatlarla kombinasiyası zamanı təsirinin daha da artdığı qeyd olunur.",
-      "topic_key": "viagra-cancer-spread-prevention",
-      "sources": [
-        "ScienceDaily"
-      ]
-    },
-    {
-      "published_at": "2026-12-01T14:00:48.260795+00:00",
-      "headline_az": "AWS süni intellekt tarixində bir ilkə imza atır: Claude artıq birbaşa serverlərdə",
-      "summary_az": "Amazon Web Services (AWS) Anthropic-in məşhur süni intellekt modeli Claude-u ilk dəfə olaraq birbaşa müştərilərin daxili məlumat mərkəzlərinə gətirir. Bu addım şirkətlərə məlumat təhlükəsizliyini qorumaqla süni intellektdən daha rahat istifadə etməyə imkan verəcək.",
-      "topic_key": "aws-anthropic-claude-on-premises",
-      "sources": [
-        "TechCrunch"
-      ]
-    },
     {
       "published_at": "2026-12-01T14:15:32.995467+00:00",
       "headline_az": "Mauritaniya sahillərində dəhşətli faciə: 100-dən çox miqrant boğuldu",
@@ -13740,9 +13684,62 @@
       "sources": [
         "TRT Haber"
       ]
+    },
+    {
+      "published_at": "2026-12-15T14:00:59.846966+00:00",
+      "headline_az": "Türkiyə və Misir arasında müdafiə sahəsində tarixi saziş",
+      "summary_az": "Türkiyənin Milli Savunma naziri Yaşar Güler və Misirli həmkarı Ashraf Salem Zaher iki ölkə arasında hərbi əməkdaşlığı yeni səviyyəyə qaldıran \"Savunma İş Birliyi Yol Xəritəsi\"ni imzalayıblar. Bu addım regional təhlükəsizlik və hərbi sənaye sahəsində strateji tərəfdaşlığın gücləndirilməsinə xidmət edir.",
+      "topic_key": "turkey-egypt-defense-cooperation",
+      "sources": [
+        "TRT Haber"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Almaniyada aşırı sağçı hökumətdən sərt miqrasiya qərarı",
+      "summary_az": "Almaniyanın Saksonya-Anhalt əyalətində hakimiyyətə gələn aşırı sağçı hökumət miqrantların ölkədən çıxarılmasını sürətləndirmək üçün \"tərs göç\" ofisi yaradacağını açıqlayıb. Bu addım Avropada miqrasiya siyasəti ilə bağlı gərginliyin artdığı bir dövrdə ciddi müzakirələrə səbəb olub.",
+      "category": "Dünya",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "germany-far-right-migration-policy",
+      "source_indices": [
+        24
+      ],
+      "sources": [
+        {
+          "name": "NTV Dünya",
+          "url": "https://www.ntv.com.tr/dunya/almanyada-asiri-sagin-ilk-eyalet-yonetimi-harekete-gecti-gocmenler-icin-sinir-disi-plani-1755683"
+        }
+      ],
+      "importance": 8,
+      "image_url": "https://images.ntv.com.tr/images/2026-12-15T094309Z_2129022627_RC298PA7AP5G_RTRMADP_3_GERMANY-POLITICS-SAXONY-ANHALT-745200.JPG",
+      "queued_at": "2026-12-15T14:00:59.033779+00:00"
+    },
+    {
+      "headline_az": "Azərbaycan sərhədçilərindən narkotik qaçaqmalçılığına qarşı böyük zərbə",
+      "summary_az": "2026-cı il ərzində Azərbaycanın dövlət sərhədindən 3 tondan çox narkotik vasitənin və 93 mindən çox psixotrop həbin qanunsuz keçirilməsinin qarşısı alınıb. Hüquq-mühafizə orqanlarının həyata keçirdiyi əməliyyatlar ölkənin narkotiklə mübarizə strategiyasının effektivliyini göstərir.",
+      "category": "Azərbaycan",
+      "region": "az",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "azerbaijan-drug-seizure-2026",
+      "source_indices": [
+        4
+      ],
+      "sources": [
+        {
+          "name": "Oxu.az",
+          "url": "https://oxu.az/cemiyyet/azerbaycana-3-tondan-artiq-narkotikin-kecirilmesinin-qarsisi-alinib"
+        }
+      ],
+      "importance": 8,
+      "image_url": "https://images.oxu.az/2026/12/15/chF3OYmlCgJPS0Wt2Z5NcMRDGf4PWZuty7VKAnWI:640.png",
+      "queued_at": "2026-12-15T14:00:59.033779+00:00"
+    },
     {
       "headline_az": "Fransada Meta-ya nəhəng cərimə: 275 milyon avro",
       "summary_az": "Fransa rəsmiləri texnologiya nəhəngi Meta-nı reklam bazarındakı dominant mövqeyindən sui-istifadə etdiyi üçün 275 milyon avro məbləğində cərimələyib. Bu qərar şirkətin Avropadakı fəaliyyətinə qarşı atılan növbəti sərt addım kimi qiymətləndirilir.",
