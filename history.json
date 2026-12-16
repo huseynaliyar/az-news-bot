@@ -1,52 +1,5 @@
 {
   "seen_urls": {
-    "2b3a7378ee1296b3": "2026-12-02T11:15:33.402483+00:00",
-    "f9558bc4981ac41e": "2026-12-02T11:15:33.402483+00:00",
-    "6d4baf34285471f9": "2026-12-02T11:15:33.402483+00:00",
-    "4d135c416f4561eb": "2026-12-02T11:15:33.402483+00:00",
-    "94f56e48f819560b": "2026-12-02T11:15:33.402483+00:00",
-    "45596952fe618c5b": "2026-12-02T11:15:33.402483+00:00",
-    "70da51cdea2b3fcd": "2026-12-02T11:15:33.402483+00:00",
-    "0a7ff3aa6af12b6e": "2026-12-02T11:15:33.402483+00:00",
-    "a09f26200fc6fcd2": "2026-12-02T11:15:33.402483+00:00",
-    "e28e0d9f81baede9": "2026-12-02T11:15:33.402483+00:00",
-    "8637f917ec85255f": "2026-12-02T11:30:42.534987+00:00",
-    "383dc9a9c8f1a077": "2026-12-02T11:30:42.534987+00:00",
-    "59b63262f376fcc2": "2026-12-02T11:30:42.534987+00:00",
-    "a89798612cd46463": "2026-12-02T11:30:42.534987+00:00",
-    "122d7a938ded1d94": "2026-12-02T11:30:42.534987+00:00",
-    "4a13502e2772fa5f": "2026-12-02T11:30:42.534987+00:00",
-    "c68c96c59626bd27": "2026-12-02T11:30:42.534987+00:00",
-    "67d439eab9c0e10d": "2026-12-02T11:30:42.534987+00:00",
-    "1e8c2070a14ce508": "2026-12-02T11:30:42.534987+00:00",
-    "ca0b81f40331a247": "2026-12-02T11:30:42.534987+00:00",
-    "1b8a1afc60be7d96": "2026-12-02T11:30:42.534987+00:00",
-    "c9d4f10cf5202c33": "2026-12-02T11:30:42.534987+00:00",
-    "10a1fa914f0f005d": "2026-12-02T11:45:38.648563+00:00",
-    "6b55d2ba55fe3fac": "2026-12-02T11:45:38.648563+00:00",
-    "22462f29281c18ea": "2026-12-02T11:45:38.648563+00:00",
-    "4b3437c7e05381f1": "2026-12-02T11:45:38.648563+00:00",
-    "5589ec11e496e639": "2026-12-02T11:45:38.648563+00:00",
-    "d4e7779dee3fd646": "2026-12-02T11:45:38.648563+00:00",
-    "3dac17daded30873": "2026-12-02T11:45:38.648563+00:00",
-    "61f3ac3fa3f22f12": "2026-12-02T11:45:38.648563+00:00",
-    "64c9c6137b38723c": "2026-12-02T12:00:43.313967+00:00",
-    "04c4e7912779111f": "2026-12-02T12:00:43.313967+00:00",
-    "7ce0c218facd4746": "2026-12-02T12:00:43.313967+00:00",
-    "6ccdb86b0704e672": "2026-12-02T12:00:43.313967+00:00",
-    "98e75a62c2509bb0": "2026-12-02T12:00:43.313967+00:00",
-    "2b1091416cc8fada": "2026-12-02T12:00:43.313967+00:00",
-    "fb0628b4e4f5bc66": "2026-12-02T12:00:43.313967+00:00",
-    "1dfb9d40f46eb83a": "2026-12-02T12:00:43.313967+00:00",
-    "0ad0ea3f868f5d94": "2026-12-02T12:00:43.313967+00:00",
-    "2bd67321615f8fbd": "2026-12-02T12:00:43.313967+00:00",
-    "8dbb47a7b5c93baa": "2026-12-02T12:00:43.313967+00:00",
-    "00666185834cd990": "2026-12-02T12:00:43.313967+00:00",
-    "9d60d99e482938a8": "2026-12-02T12:00:43.313967+00:00",
-    "93d35bc821be0cfd": "2026-12-02T12:00:43.313967+00:00",
-    "dc3a1d11020577a3": "2026-12-02T12:00:43.313967+00:00",
-    "aecee85b0e1bc0ec": "2026-12-02T12:00:43.313967+00:00",
-    "0834003b9a9c3910": "2026-12-02T12:00:43.313967+00:00",
     "ab79435cd6302c91": "2026-12-02T12:15:34.192645+00:00",
     "e93bcd69528f6c67": "2026-12-02T12:15:34.192645+00:00",
     "3bd187040df49c4f": "2026-12-02T12:15:34.192645+00:00",
@@ -10728,54 +10681,57 @@
     "14ce425f32cedaaa": "2026-12-16T11:00:47.004819+00:00",
     "dd5e98694d9836ba": "2026-12-16T11:00:47.004819+00:00",
     "5cc0425b973d3e64": "2026-12-16T11:00:47.004819+00:00",
-    "795935e6459df83f": "2026-12-16T11:00:47.004819+00:00"
+    "795935e6459df83f": "2026-12-16T11:00:47.004819+00:00",
+    "5ce3f21a6c62e2ff": "2026-12-16T12:01:20.300236+00:00",
+    "0a7b4dcefe4256d9": "2026-12-16T12:01:20.300236+00:00",
+    "4225fc6daeeccbb5": "2026-12-16T12:01:20.300236+00:00",
+    "c45978651b73554e": "2026-12-16T12:01:20.300236+00:00",
+    "f1ad83dc674607e7": "2026-12-16T12:01:20.300236+00:00",
+    "0b938911537e0e99": "2026-12-16T12:01:20.300236+00:00",
+    "3166b6c1dad0b5c0": "2026-12-16T12:01:20.300236+00:00",
+    "1eb3916851dfacfb": "2026-12-16T12:01:20.300236+00:00",
+    "98d2d20a67548936": "2026-12-16T12:01:20.300236+00:00",
+    "e847c80264f59594": "2026-12-16T12:01:20.300236+00:00",
+    "d3fc9ff499912348": "2026-12-16T12:01:20.300236+00:00",
+    "30997c9bd6c76fda": "2026-12-16T12:01:20.300236+00:00",
+    "87f1e2db0afad134": "2026-12-16T12:01:20.300236+00:00",
+    "ecb55733d59c788d": "2026-12-16T12:01:20.300236+00:00",
+    "7f605af721dfad38": "2026-12-16T12:01:20.300236+00:00",
+    "c5b5c08c758bd42e": "2026-12-16T12:01:20.300236+00:00",
+    "08e50cef03122a36": "2026-12-16T12:01:20.300236+00:00",
+    "398f6e4fb8ab5cf6": "2026-12-16T12:01:20.300236+00:00",
+    "12c894b0c48ecd92": "2026-12-16T12:01:20.300236+00:00",
+    "364d99eb0fcc575e": "2026-12-16T12:01:20.300236+00:00",
+    "cab07252f3b1efdd": "2026-12-16T12:01:20.300236+00:00",
+    "b5536cba1ac544a0": "2026-12-16T12:01:20.300236+00:00",
+    "7c298145787ffc7d": "2026-12-16T12:01:20.300236+00:00",
+    "7a4004826f9f513a": "2026-12-16T12:01:20.300236+00:00",
+    "e71e89eaa646cae9": "2026-12-16T12:01:20.300236+00:00",
+    "cb086d73ffa50a98": "2026-12-16T12:01:20.300236+00:00",
+    "e516db544ad13d5d": "2026-12-16T12:01:20.300236+00:00",
+    "67066e074abe842f": "2026-12-16T12:01:20.300236+00:00",
+    "87d6ca3b12f9637a": "2026-12-16T12:01:20.300236+00:00",
+    "4dfa7eb47b956df5": "2026-12-16T12:01:20.300236+00:00",
+    "f8d70d23644efc5b": "2026-12-16T12:01:20.300236+00:00",
+    "ac3ff2f3f6b74516": "2026-12-16T12:01:20.300236+00:00",
+    "ba9868c26a593e66": "2026-12-16T12:01:20.300236+00:00",
+    "8763a4cccf3e7866": "2026-12-16T12:01:20.300236+00:00",
+    "9376acb7cb34b41e": "2026-12-16T12:01:20.300236+00:00",
+    "eb0ba12c012929fa": "2026-12-16T12:01:20.300236+00:00",
+    "363c784bfdb1324c": "2026-12-16T12:01:20.300236+00:00",
+    "4aac66c468669f71": "2026-12-16T12:01:20.300236+00:00",
+    "b7f9ec8c7128988c": "2026-12-16T12:01:20.300236+00:00",
+    "07fee72627a21ab1": "2026-12-16T12:01:20.300236+00:00",
+    "d236c9c46ed99448": "2026-12-16T12:01:20.300236+00:00",
+    "157e2e918709a840": "2026-12-16T12:01:20.300236+00:00",
+    "70386b0d5384fa60": "2026-12-16T12:01:20.300236+00:00",
+    "7f3e5daf066f3be4": "2026-12-16T12:01:20.300236+00:00",
+    "7f4574f716ebd3be": "2026-12-16T12:01:20.300236+00:00",
+    "d71ec429399312e9": "2026-12-16T12:01:20.300236+00:00",
+    "bcc6d708a481007e": "2026-12-16T12:01:20.300236+00:00",
+    "403501b1c3bcbb8f": "2026-12-16T12:01:20.300236+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-12-02T11:00:50.853569+00:00",
-      "headline_az": "Sərhədlərdən keçid asanlaşır: Avropa İttifaqından yeni rəqəmsal pasport sistemi",
-      "summary_az": "Aİ ölkələri Şengen zonasına giriş-çıxışlarda gözləmə müddətlərini minimuma endirmək üçün yeni rəqəmsal səyahət tətbiqi üzrə razılığa gəliblər. Artıq səyahətçilər pasport təsdiqlərini səyahətdən əvvəl birbaşa mobil telefonları vasitəsilə həyata keçirə biləcəklər.",
-      "topic_key": "schengen-digital-passport-app-2026",
-      "sources": [
-        "NTV Dünya"
-      ]
-    },
-    {
-      "published_at": "2026-12-02T11:15:34.045671+00:00",
-      "headline_az": "Dələduzların yeni silahı: Süni intellektlə hazırlanmış sahte videolar",
-      "summary_az": "Sürətlə inkişaf edən süni intellekt texnologiyaları dələduzların da əsas alətinə çevrilib. Tanınmış bürokratların, siyasətçilərin və jurnalistlərin simalarından istifadə edilərək yaradılan saxta videolar sosial şəbəkələrdə və saxta xəbər saytlarında yayılır. Mütəxəssislər vətəndaşları bu cür kiber tələlərə qarşı diqqətli olmağa çağırır.",
-      "topic_key": "ai-video-scams-fraud",
-      "sources": [
-        "CNN Türk"
-      ]
-    },
-    {
-      "published_at": "2026-12-02T11:31:10.489966+00:00",
-      "headline_az": "SOCAR-ın borc yükü əhəmiyyətli dərəcədə azaldı",
-      "summary_az": "Azərbaycan Dövlət Neft Şirkətinin (SOCAR) kreditor borcları da daxil olmaqla ümumi borc yükü 2021-2025-ci illərdə 15.6 milyard manat və ya 36.3 faiz azalıb. Bu göstərici şirkətin maliyyə dayanıqlılığının gücləndiyini və borc idarəetməsində uğurlu nəticələr əldə etdiyini göstərir.",
-      "topic_key": "socar-debt-reduction-2025",
-      "sources": [
-        "Oxu.az"
-      ]
-    },
-    {
-      "published_at": "2026-12-02T11:45:39.463035+00:00",
-      "headline_az": "Kosmik missiyalar üçün İNQİLABİ KƏŞF: Ay torpağında kartof yetişdirildi",
-      "summary_az": "NASA-nın maliyyələşdirdiyi tədqiqatçılar gələcək kosmonavtların Ayda qida əldə etməsi üçün mühüm addım atıblar. Simulyasiya olunmuş Ay torpağına 30% vermikompost əlavə edilməsi nəticəsində təcrübi olaraq kartof yetişdirilməsinə nail olunub.",
-      "topic_key": "scientists-grow-potatoes-moon-soil",
-      "sources": [
-        "ScienceDaily"
-      ]
-    },
-    {
-      "published_at": "2026-12-02T12:00:48.568573+00:00",
-      "headline_az": "SOCAR-ın beynəlxalq uğuru: 2.4 milyardlıq əməliyyat mükafata layiq görüldü",
-      "summary_az": "Azərbaycan Dövlət Neft Şirkətinin (SOCAR) \"Italiana Petroli\"ni satın almaq üçün cəlb etdiyi 2.4 milyard dollarlıq maliyyələşdirmə əməliyyatı beynəlxalq səviyyədə yüksək qiymətləndirilib. Bu uğur şirkətin qlobal maliyyə bazarlarındakı mövqeyini bir daha gücləndirib.",
-      "topic_key": "socar-italiana-petroli-award",
-      "sources": [
-        "Oxu.az"
-      ]
-    },
     {
       "published_at": "2026-12-02T12:15:35.291236+00:00",
       "headline_az": "Xarkovda otobüs terminalına raket zərbəsi: Ölənlər var",
@@ -13205,30 +13161,39 @@
       "sources": [
         "AzerNews"
       ]
+    },
+    {
+      "published_at": "2026-12-16T12:01:21.568281+00:00",
+      "headline_az": "Kosmosda qeyri-adi kəşf: Bu planetdə bir il cəmi 36 saat davam edir",
+      "summary_az": "Türk elm insanlarının da daxil olduğu beynəlxalq tədqiqat qrupu eyni ulduz ətrafında fırlanan iki maraqlı ötegezegen aşkar edib. Alimlərin məlumatına görə, bu planetlərdən birində il cəmi 36 saat sürür.",
+      "topic_key": "exoplanet-36-hour-year",
+      "sources": [
+        "TRT Haber"
+      ]
     }
   ],
   "pending_queue": [
     {
-      "headline_az": "Əsrin ikinci ən uzunmüddətli Günəş tutulması gözlənilir",
-      "summary_az": "Elm adamlarının açıqlamasına görə, gələn ilin avqust ayında əsrin ikinci ən uzunmüddətli tam Günəş tutulması baş verəcək. Yer sakinlərinin maraqla gözlədiyi bu unikal təbiət hadisəsi astronomiya həvəskarları üçün əsl bayram olacaq.",
-      "category": "Elm",
-      "region": "world",
-      "verified": false,
-      "verification_note": "Tək mənbə / Yoxlanılmalıdır",
+      "headline_az": "Böyük Qayıdış davam edir: Xocavəndə daha 27 ailə yola salındı",
+      "summary_az": "Prezident İlham Əliyevin tapşırığına uyğun olaraq işğaldan azad edilən ərazilərin bərpası və sakinlərin doğma yurdlarına qayıdışı uğurla davam edir. Nۆvbəti mərhələdə Xocavənd rayonuna qayıdan 27 ailə uzun həsrətdən sonra evlərinə qovuşur.",
+      "category": "Azərbaycan",
+      "region": "az",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
       "is_update": false,
-      "topic_key": "longest-solar-eclipse-2027",
+      "topic_key": "khojavend-great-return",
       "source_indices": [
-        2
+        13
       ],
       "sources": [
         {
-          "name": "Oxu.az",
-          "url": "https://oxu.az/dunya/esrin-ikinci-en-uzunmuddetli-gunes-tutulmasinin-tarixi-melum-oldu"
+          "name": "AzerNews",
+          "url": "https://www.azernews.az/nation/269358.html"
         }
       ],
       "importance": 8,
-      "image_url": "https://images.oxu.az/2026/12/15/6tFLyrKKQD0bKFUrN4xoNZCRJeHUmnAvL2UWpPB2:640.jpg",
-      "queued_at": "2026-12-16T04:00:40.629998+00:00"
+      "image_url": "https://www.azernews.az/media/2026/12/16/386527_h4c9lds5nj.jpg",
+      "queued_at": "2026-12-16T12:01:20.296288+00:00"
     }
   ]
 }
