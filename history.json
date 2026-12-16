@@ -1,54 +1,5 @@
 {
   "seen_urls": {
-    "b0f19597d73f142c": "2026-12-02T15:15:34.781170+00:00",
-    "66b523c53b996474": "2026-12-02T15:15:34.781170+00:00",
-    "90c04cf4b539e524": "2026-12-02T15:15:34.781170+00:00",
-    "9da5e3df81c8f506": "2026-12-02T15:15:34.781170+00:00",
-    "c718d77e61592b78": "2026-12-02T15:15:34.781170+00:00",
-    "2d2350a92689bafc": "2026-12-02T15:15:34.781170+00:00",
-    "ab25d101ec0943f2": "2026-12-02T15:15:34.781170+00:00",
-    "240ee94ad1f1b326": "2026-12-02T15:15:34.781170+00:00",
-    "bdb4aad2279d6425": "2026-12-02T15:15:34.781170+00:00",
-    "d242112fae52ee0b": "2026-12-02T15:15:34.781170+00:00",
-    "dbc0ab51902445fa": "2026-12-02T15:15:34.781170+00:00",
-    "248c19093f2c08ea": "2026-12-02T15:15:34.781170+00:00",
-    "37b9e45c7a9531b3": "2026-12-02T15:15:34.781170+00:00",
-    "12bdf3cf0099e22f": "2026-12-02T15:15:34.781170+00:00",
-    "7eb9824b4056f5b3": "2026-12-02T15:15:34.781170+00:00",
-    "cd41f0c102169858": "2026-12-02T15:30:34.115712+00:00",
-    "7669a6448641086c": "2026-12-02T15:30:34.115712+00:00",
-    "a47f4de9ebb348eb": "2026-12-02T15:30:34.115712+00:00",
-    "4e4e13207428620b": "2026-12-02T15:30:34.115712+00:00",
-    "11ee0c6c09b8e73e": "2026-12-02T15:30:34.115712+00:00",
-    "4875dbf030c30646": "2026-12-02T15:30:34.115712+00:00",
-    "140b49210fd9ddc7": "2026-12-02T15:30:34.115712+00:00",
-    "b79002df55ee7b73": "2026-12-02T15:45:44.295116+00:00",
-    "a552bcdfdcfe666d": "2026-12-02T15:45:44.295116+00:00",
-    "79137e3f4abb53e6": "2026-12-02T15:45:44.295116+00:00",
-    "9f66ac260db92de9": "2026-12-02T15:45:44.295116+00:00",
-    "303bb640843dd516": "2026-12-02T15:45:44.295116+00:00",
-    "6f6d77bd6f5c0f50": "2026-12-02T15:45:44.295116+00:00",
-    "f683d1a9a1665e06": "2026-12-02T15:45:44.295116+00:00",
-    "0a9177ba409c9bf8": "2026-12-02T15:45:44.295116+00:00",
-    "9eb7396f448f455e": "2026-12-02T15:45:44.295116+00:00",
-    "40c41f84d9813518": "2026-12-02T15:45:44.295116+00:00",
-    "d54b2f4e046e389d": "2026-12-02T15:45:44.295116+00:00",
-    "7206e453ff438ec3": "2026-12-02T15:45:44.295116+00:00",
-    "a60a79e0337645e5": "2026-12-02T16:00:41.458968+00:00",
-    "8d4238fe979ca104": "2026-12-02T16:00:41.458968+00:00",
-    "09806f1084692e8d": "2026-12-02T16:00:41.458968+00:00",
-    "ad4b600d47052c0a": "2026-12-02T16:00:41.458968+00:00",
-    "8ba6d041dc958f0b": "2026-12-02T16:00:41.458968+00:00",
-    "afa1fcc2de5e86eb": "2026-12-02T16:00:41.458968+00:00",
-    "75b8dd1c668b8b91": "2026-12-02T16:00:41.458968+00:00",
-    "8db45a5382ff4101": "2026-12-02T16:00:41.458968+00:00",
-    "fa5a011db2e1ff7e": "2026-12-02T16:00:41.458968+00:00",
-    "87bbbafacf17cd70": "2026-12-02T16:00:41.458968+00:00",
-    "3b355d446a3a1bc5": "2026-12-02T16:00:41.458968+00:00",
-    "cfddc00e86d9fad3": "2026-12-02T16:00:41.458968+00:00",
-    "2a708e0db308f5be": "2026-12-02T16:00:41.458968+00:00",
-    "8f76750868ed567a": "2026-12-02T16:00:41.458968+00:00",
-    "06a301303b3f522d": "2026-12-02T16:00:41.458968+00:00",
     "a826ed8134828ebd": "2026-12-02T16:15:31.107787+00:00",
     "1c7c76799ef9e09b": "2026-12-02T16:15:31.107787+00:00",
     "9259de115d4e4d69": "2026-12-02T16:15:31.107787+00:00",
@@ -10714,46 +10665,57 @@
     "234c7ead5ea105e4": "2026-12-16T15:00:59.618151+00:00",
     "657a84489f8e4f98": "2026-12-16T15:00:59.618151+00:00",
     "b6755d6fdc2a04fd": "2026-12-16T15:00:59.618151+00:00",
-    "afeb05c45a287122": "2026-12-16T15:00:59.618151+00:00"
+    "afeb05c45a287122": "2026-12-16T15:00:59.618151+00:00",
+    "07e11c7ba0937b03": "2026-12-16T16:02:59.581898+00:00",
+    "7507298b292ac990": "2026-12-16T16:02:59.581898+00:00",
+    "8da30f29992c0c54": "2026-12-16T16:02:59.581898+00:00",
+    "edcb637b19656d4c": "2026-12-16T16:02:59.581898+00:00",
+    "b055f4ce6d919828": "2026-12-16T16:02:59.581898+00:00",
+    "cc5ab95be3487a6f": "2026-12-16T16:02:59.581898+00:00",
+    "cce9eeb9ef80f542": "2026-12-16T16:02:59.581898+00:00",
+    "e942f58618adb795": "2026-12-16T16:02:59.581898+00:00",
+    "0d2bb9ffa9bd6812": "2026-12-16T16:02:59.581898+00:00",
+    "400f9321d57e1104": "2026-12-16T16:02:59.581898+00:00",
+    "9c07171d323fb6ae": "2026-12-16T16:02:59.581898+00:00",
+    "2c3e222286a2d884": "2026-12-16T16:02:59.581898+00:00",
+    "820687283d53ef35": "2026-12-16T16:02:59.581898+00:00",
+    "e33efe590ecbac94": "2026-12-16T16:02:59.581898+00:00",
+    "b99664e79cc1e9f9": "2026-12-16T16:02:59.581898+00:00",
+    "a569b75f279a6c43": "2026-12-16T16:02:59.581898+00:00",
+    "d8ea5b4a471f2395": "2026-12-16T16:02:59.581898+00:00",
+    "308bae4b1e5debab": "2026-12-16T16:02:59.581898+00:00",
+    "74dabbf556c48d5a": "2026-12-16T16:02:59.581898+00:00",
+    "92d275578b45e02e": "2026-12-16T16:02:59.581898+00:00",
+    "19f10173c464a6e4": "2026-12-16T16:02:59.581898+00:00",
+    "c0e331b1109c727b": "2026-12-16T16:02:59.581898+00:00",
+    "5b939b0ed579b590": "2026-12-16T16:02:59.581898+00:00",
+    "8e74a203d62aeaa4": "2026-12-16T16:02:59.581898+00:00",
+    "70f66200935f5eb7": "2026-12-16T16:02:59.581898+00:00",
+    "97177f6f4659f526": "2026-12-16T16:02:59.581898+00:00",
+    "b1068ae26ef21072": "2026-12-16T16:02:59.581898+00:00",
+    "119d89b2adcf50de": "2026-12-16T16:02:59.581898+00:00",
+    "12b38b11f0ef4d56": "2026-12-16T16:02:59.581898+00:00",
+    "20f02d502c48233e": "2026-12-16T16:02:59.581898+00:00",
+    "15b71c5880556d9f": "2026-12-16T16:02:59.581898+00:00",
+    "beac2a2389fe7ca8": "2026-12-16T16:02:59.581898+00:00",
+    "8bdbdb3584f657de": "2026-12-16T16:02:59.581898+00:00",
+    "eb2b672a55872a2f": "2026-12-16T16:02:59.581898+00:00",
+    "800a00feb0a965f0": "2026-12-16T16:02:59.581898+00:00",
+    "53863b5ae4c16d5c": "2026-12-16T16:02:59.581898+00:00",
+    "97b5410f672de399": "2026-12-16T16:02:59.581898+00:00",
+    "3da0ad01af82f583": "2026-12-16T16:02:59.581898+00:00",
+    "2376851000fad4ea": "2026-12-16T16:02:59.581898+00:00",
+    "40fed8e2805d13d1": "2026-12-16T16:02:59.581898+00:00",
+    "c70d5728d5c73678": "2026-12-16T16:02:59.581898+00:00",
+    "6b09dccf4dd5616f": "2026-12-16T16:02:59.581898+00:00",
+    "bff7340ebc29410a": "2026-12-16T16:02:59.581898+00:00",
+    "37bc355ac7ada19a": "2026-12-16T16:02:59.581898+00:00",
+    "c29167878524b140": "2026-12-16T16:02:59.581898+00:00",
+    "acb9b63395571516": "2026-12-16T16:02:59.581898+00:00",
+    "aef5335eb7a175c9": "2026-12-16T16:02:59.581898+00:00",
+    "4176c3605cfb29d8": "2026-12-16T16:02:59.581898+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-12-02T15:15:35.347610+00:00",
-      "headline_az": "Cənubi Afrikada şok olay: Mərkəzdə 122 meyit aşkarlandı",
-      "summary_az": "Keyptaun şəhərində polislər dəhşətli mənzərə ilə qarşılaşıb. Hüquq-mühafizə orqanları bir obyekt üzərində araşdırma apararkən təxminən iki il əvvəl kremasiya edildiyi ehtimal olunan 122 meyit aşkarlayıb.",
-      "topic_key": "south-africa-bodies-investigation",
-      "sources": [
-        "BBC World"
-      ]
-    },
-    {
-      "published_at": "2026-12-02T15:30:37.878075+00:00",
-      "headline_az": "Xəzər dənizində dəhşətli qəza: Gəmi batdı, 15 nəfər itkin düşdü",
-      "summary_az": "Xəzər dənizinin Bəndər-Ənzəli limanında Rusiya taxılı daşıyan İrana məxsus 'Morvarid-e Dərya' gəmisi fırtına səbəbindən batıb. Hadisə nəticəsində 15 heyət üzvü itkin düşüb, axtarış-xilasetmə işləri davam etdirilir.",
-      "topic_key": "caspian-sea-shipwreck-iran",
-      "sources": [
-        "Oxu.az"
-      ]
-    },
-    {
-      "published_at": "2026-12-02T15:45:44.915287+00:00",
-      "headline_az": "Algoriddim-dən musiqi sevərlərə: Süni intellektlə tam avtomatlaşdırılmış DJ dövrü",
-      "summary_az": "Algoriddim şirkətinin təqdim etdiyi 'djay Pro 6' proqramı TrackSense texnologiyası sayəsində trekləri tək-tək analiz edərək demək olar ki, sizin əvəzinizə DJ-lik edə bilir. Yenilik yerli treklərlə yanaşı, Apple Music və Spotify axın xidmətləri ilə də mükəmməl işləyir.",
-      "topic_key": "algoriddim-djay-pro-tracksense",
-      "sources": [
-        "The Verge"
-      ]
-    },
-    {
-      "published_at": "2026-12-02T16:00:42.500482+00:00",
-      "headline_az": "Meta-dan Instagram və Facebook-da süni intellekt sərtliyi",
-      "summary_az": "Meta şirkəti sosial şəbəkələrdə istifadəçilərin saxta materiallarla aldadılmasının qarşısını almaq üçün yeni qaydalar tətbiq edir. Reallıqdan seçilməyən süni intellekt məhsulları mütləq şəkildə etiketlənməlidir, əks halda tövsiyə lentlərinə buraxılmayacaq.",
-      "topic_key": "instagram-ai-content-rules",
-      "sources": [
-        "TechCrunch",
-        "The Verge"
-      ]
-    },
     {
       "published_at": "2026-12-02T16:15:31.851045+00:00",
       "headline_az": "Kiyevdə dəhşətli hücum: PUA Almaniya səfirliyinin yaxınlığına düşdü",
@@ -13075,31 +13037,18 @@
       "sources": [
         "NTV Gündem"
       ]
+    },
+    {
+      "published_at": "2026-12-16T16:03:00.200068+00:00",
+      "headline_az": "Azərbaycanda hərbçilərin maaşlarına əlavələr ediləcək",
+      "summary_az": "Müdafiə Nazirliyinin hərbi qulluqçularına məharət dərəcəsinə görə aylıq rütbə maaşlarının 5-20 faizi həcmində əlavə ödənişlər tətbiq olunacaq. Bu addım hərbi qulluqçuların sosial rifahının yaxşılaşdırılmasına xidmət edir.",
+      "topic_key": "azerbaijan-military-salary",
+      "sources": [
+        "Oxu.az"
+      ]
     }
   ],
   "pending_queue": [
-    {
-      "headline_az": "Azərbaycanda hərbçilərin maaşlarına əlavələr ediləcək",
-      "summary_az": "Müdafiə Nazirliyinin hərbi qulluqçularına məharət dərəcəsinə görə aylıq rütbə maaşlarının 5-20 faizi həcmində əlavə ödənişlər tətbiq olunacaq. Bu addım hərbi qulluqçuların sosial rifahının yaxşılaşdırılmasına xidmət edir.",
-      "category": "Azərbaycan",
-      "region": "az",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "azerbaijan-military-salary",
-      "source_indices": [
-        4
-      ],
-      "sources": [
-        {
-          "name": "Oxu.az",
-          "url": "https://oxu.az/ordu/bezi-herbi-qulluqcularin-maaslarina-20-faizedek-elave-odenilecek"
-        }
-      ],
-      "importance": 8,
-      "image_url": "https://images.oxu.az/2026/12/16/zFshvXjfubs7Yyqr1MYSle7Kht6tTPKLwPJd2BY1:640.webp",
-      "queued_at": "2026-12-16T15:00:59.613272+00:00"
-    },
     {
       "headline_az": "ABŞ-də süni intellekt şirkətlərinə qarşı böyük iddia",
       "summary_az": "ABŞ-nin dörd ştatı aparıcı süni intellekt şirkətlərini təhlükəsizlik protokollarını pozmaqda və təhlükəli məhsullar hazırlamaqda ittiham edərək məhkəməyə verib. Bu addım texnologiya dünyasında AI tənzimləmələri ilə bağlı yeni bir dövrün başlanğıcı hesab olunur.",
