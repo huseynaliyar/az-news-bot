@@ -1,144 +1,5 @@
 {
   "seen_urls": {
-    "fc5dce47b992ab86": "2026-12-01T19:15:34.048860+00:00",
-    "3bc174b7b243a9f6": "2026-12-01T19:15:34.048860+00:00",
-    "4480b3a59eaabf08": "2026-12-01T19:15:34.048860+00:00",
-    "f4eea54449d3b389": "2026-12-01T19:15:34.048860+00:00",
-    "a32a67ce1f3d3ba3": "2026-12-01T19:15:34.048860+00:00",
-    "253034792fce57fe": "2026-12-01T19:15:34.048860+00:00",
-    "1ae7b9b169d76e5a": "2026-12-01T19:15:34.048860+00:00",
-    "29382d84de21624a": "2026-12-01T19:15:34.048860+00:00",
-    "8724235400982acf": "2026-12-01T19:15:34.048860+00:00",
-    "e7961aaca9cacc41": "2026-12-01T19:15:34.048860+00:00",
-    "00cbcd3501819cdf": "2026-12-01T19:15:34.048860+00:00",
-    "9975966de12229a2": "2026-12-01T19:15:34.048860+00:00",
-    "295e3af905401843": "2026-12-01T19:15:34.048860+00:00",
-    "845e05db6cd4e81a": "2026-12-01T19:30:37.170656+00:00",
-    "5d7ddfba5513c685": "2026-12-01T19:30:37.170656+00:00",
-    "6697f4f58a86a95a": "2026-12-01T19:30:37.170656+00:00",
-    "87f6279e222d172e": "2026-12-01T19:30:37.170656+00:00",
-    "35f180d973dfec24": "2026-12-01T19:30:37.170656+00:00",
-    "6cf518f88fc36268": "2026-12-01T19:30:37.170656+00:00",
-    "c64fc18ad99ce91b": "2026-12-01T19:30:37.170656+00:00",
-    "ae37e104aad2761f": "2026-12-01T19:30:37.170656+00:00",
-    "849f64f253006f6a": "2026-12-01T19:30:37.170656+00:00",
-    "7e509a9138a659d9": "2026-12-01T19:30:37.170656+00:00",
-    "e189efdb24b09327": "2026-12-01T19:30:37.170656+00:00",
-    "51d4032e166f5f72": "2026-12-01T19:30:37.170656+00:00",
-    "d132f774dcb30bb2": "2026-12-01T19:30:37.170656+00:00",
-    "e4ca4d443567513e": "2026-12-01T19:30:37.170656+00:00",
-    "c58e28f69a809141": "2026-12-01T19:45:29.583924+00:00",
-    "61da1785783fae15": "2026-12-01T19:45:29.583924+00:00",
-    "381ad92697bb93c7": "2026-12-01T19:45:29.583924+00:00",
-    "86c09a742824533a": "2026-12-01T19:45:29.583924+00:00",
-    "e14b5bea01ca2477": "2026-12-01T19:45:29.583924+00:00",
-    "cd7d444d19928633": "2026-12-01T19:45:29.583924+00:00",
-    "3efc09429a777c68": "2026-12-01T19:45:29.583924+00:00",
-    "9796a41a3f4e5288": "2026-12-01T19:45:29.583924+00:00",
-    "359bde004f2cc73e": "2026-12-01T19:45:29.583924+00:00",
-    "007fb0382ac1889c": "2026-12-01T19:45:29.583924+00:00",
-    "c9a4bca8c7b4edd9": "2026-12-01T19:45:29.583924+00:00",
-    "07f12cb937b11a77": "2026-12-01T19:45:29.583924+00:00",
-    "d14befea85e2e5b4": "2026-12-01T19:45:29.583924+00:00",
-    "4cf33eefb7a67f40": "2026-12-02T04:00:37.442115+00:00",
-    "afc21386ae1405c8": "2026-12-02T04:00:37.442115+00:00",
-    "8bc79e51e19d663f": "2026-12-02T04:00:37.442115+00:00",
-    "6a546ce7e15c56bf": "2026-12-02T04:00:37.442115+00:00",
-    "f9e4cba3acb87791": "2026-12-02T04:00:37.442115+00:00",
-    "0d2141f2b5bfaef0": "2026-12-02T04:00:37.442115+00:00",
-    "651b49f7882b182b": "2026-12-02T04:00:37.442115+00:00",
-    "24ac5dc31d3eda13": "2026-12-02T04:00:37.442115+00:00",
-    "002a7012ea1a0715": "2026-12-02T04:00:37.442115+00:00",
-    "36a4d99dfd9f014f": "2026-12-02T04:00:37.442115+00:00",
-    "a1a181835cd5a51e": "2026-12-02T04:00:37.442115+00:00",
-    "a62646a491c84090": "2026-12-02T04:00:37.442115+00:00",
-    "02f1e49b1826c4be": "2026-12-02T04:00:37.442115+00:00",
-    "accbf87aa913954a": "2026-12-02T04:00:37.442115+00:00",
-    "2bdb67cd6da32831": "2026-12-02T04:00:37.442115+00:00",
-    "013f3856eaadc9a0": "2026-12-02T04:00:37.442115+00:00",
-    "2b7b167e15805f78": "2026-12-02T04:00:37.442115+00:00",
-    "6d940ba35c67a1aa": "2026-12-02T04:00:37.442115+00:00",
-    "791f2ff0ed724bd5": "2026-12-02T04:00:37.442115+00:00",
-    "0becd47979900391": "2026-12-02T04:00:37.442115+00:00",
-    "cd67735e2e931263": "2026-12-02T04:00:37.442115+00:00",
-    "f1eabf55b93c9dfb": "2026-12-02T04:00:37.442115+00:00",
-    "b3792c1f05357513": "2026-12-02T04:00:37.442115+00:00",
-    "acac7bec73827777": "2026-12-02T04:00:37.442115+00:00",
-    "c1054d6dcddd90e0": "2026-12-02T04:00:37.442115+00:00",
-    "c6af5bcb19a72b44": "2026-12-02T04:00:37.442115+00:00",
-    "d1c1f7d13ba66089": "2026-12-02T04:00:37.442115+00:00",
-    "c62e44b790212050": "2026-12-02T04:00:37.442115+00:00",
-    "e084c7e6488d5b65": "2026-12-02T04:00:37.442115+00:00",
-    "5c8b9a8881dc1a2f": "2026-12-02T04:00:37.442115+00:00",
-    "f4b261c760578f9c": "2026-12-02T04:00:37.442115+00:00",
-    "bf9eb500a0e3d670": "2026-12-02T04:00:37.442115+00:00",
-    "9e4f3e13cdad9ca7": "2026-12-02T04:00:37.442115+00:00",
-    "be4524237851dda3": "2026-12-02T04:00:37.442115+00:00",
-    "97a1bf93b100c8c1": "2026-12-02T04:00:37.442115+00:00",
-    "e130e4ba6aaee87c": "2026-12-02T04:00:37.442115+00:00",
-    "5787e284567fc843": "2026-12-02T04:00:37.442115+00:00",
-    "1f8521acb3030edf": "2026-12-02T04:00:37.442115+00:00",
-    "baf42a49023880e3": "2026-12-02T04:00:37.442115+00:00",
-    "9471eb02c9663c3b": "2026-12-02T04:00:37.442115+00:00",
-    "afabec2c9dd18617": "2026-12-02T04:00:37.442115+00:00",
-    "b100878f21973d6a": "2026-12-02T04:00:37.442115+00:00",
-    "c8ebd8eff12521da": "2026-12-02T04:00:37.442115+00:00",
-    "cecb4be8cc6b3285": "2026-12-02T04:00:37.442115+00:00",
-    "5841522a3ddebb70": "2026-12-02T04:00:37.442115+00:00",
-    "f7804cfd86684d43": "2026-12-02T04:00:37.442115+00:00",
-    "6bd8bcf400dfe64b": "2026-12-02T04:00:37.442115+00:00",
-    "5f4a1e96b2fe2e1a": "2026-12-02T04:00:37.442115+00:00",
-    "2f6f4be829b662fc": "2026-12-02T04:00:37.442115+00:00",
-    "484ca6f84ba09fe0": "2026-12-02T04:00:37.442115+00:00",
-    "49c364bb0c867223": "2026-12-02T04:00:37.442115+00:00",
-    "f01391bbb2889ecd": "2026-12-02T04:00:37.442115+00:00",
-    "c55e09c1b6bb679e": "2026-12-02T04:00:37.442115+00:00",
-    "443549c22ee02c12": "2026-12-02T04:00:37.442115+00:00",
-    "3937bcebbc86d6e2": "2026-12-02T04:00:37.442115+00:00",
-    "94d80957f24c4c2e": "2026-12-02T04:00:37.442115+00:00",
-    "2e59d84a05dfcf4c": "2026-12-02T04:00:37.442115+00:00",
-    "e10be9090c5ee84e": "2026-12-02T04:00:37.442115+00:00",
-    "653a2461bee3581b": "2026-12-02T04:00:37.442115+00:00",
-    "4abf50d6e6d77221": "2026-12-02T04:00:37.442115+00:00",
-    "486c991364551ef2": "2026-12-02T04:00:37.442115+00:00",
-    "e163f2f7c88dc5d5": "2026-12-02T04:00:37.442115+00:00",
-    "cdbf2656b012a01e": "2026-12-02T04:00:37.442115+00:00",
-    "c68a01ee2d0ce8e8": "2026-12-02T04:00:37.442115+00:00",
-    "ca3c6c5ae14f7231": "2026-12-02T04:00:37.442115+00:00",
-    "16401f4d866d5cbd": "2026-12-02T04:00:37.442115+00:00",
-    "37aaabfdfb8745e6": "2026-12-02T04:00:37.442115+00:00",
-    "e8bc786bcefd719a": "2026-12-02T04:00:37.442115+00:00",
-    "1cff578cefd06031": "2026-12-02T04:00:37.442115+00:00",
-    "ef516281690d2eae": "2026-12-02T04:00:37.442115+00:00",
-    "8aba8b10a1c3397e": "2026-12-02T04:00:37.442115+00:00",
-    "8d864c36271a572f": "2026-12-02T04:00:37.442115+00:00",
-    "b09ee60cd6b9e041": "2026-12-02T04:00:37.442115+00:00",
-    "1f757ccfb01c7136": "2026-12-02T04:00:37.442115+00:00",
-    "c91300a56bac8f0b": "2026-12-02T04:00:37.442115+00:00",
-    "952e6773a27e9434": "2026-12-02T04:00:37.442115+00:00",
-    "63780c262b3d1cd9": "2026-12-02T04:00:37.442115+00:00",
-    "45a15169ea7de86d": "2026-12-02T04:00:37.442115+00:00",
-    "168bf55a76147ee1": "2026-12-02T04:00:37.442115+00:00",
-    "c264aee86b098523": "2026-12-02T04:00:37.442115+00:00",
-    "2611e724b328a815": "2026-12-02T04:00:37.442115+00:00",
-    "a27946baa3e4cb89": "2026-12-02T04:00:37.442115+00:00",
-    "c60c69f046acbf78": "2026-12-02T04:00:37.442115+00:00",
-    "5958387a0e443d61": "2026-12-02T04:00:37.442115+00:00",
-    "7aa0370835449ee7": "2026-12-02T04:00:37.442115+00:00",
-    "1101e012cacf6945": "2026-12-02T04:00:37.442115+00:00",
-    "2e55ff11d4b85821": "2026-12-02T04:00:37.442115+00:00",
-    "e15f62d65c7f4bf4": "2026-12-02T04:00:37.442115+00:00",
-    "31dc78b677ba6823": "2026-12-02T04:00:37.442115+00:00",
-    "2c6e76bef360f77b": "2026-12-02T04:00:37.442115+00:00",
-    "3c06415e6a3cdbed": "2026-12-02T04:00:37.442115+00:00",
-    "d302a2bdb352f8b5": "2026-12-02T04:00:37.442115+00:00",
-    "ad6f8370e28ceb1d": "2026-12-02T04:00:37.442115+00:00",
-    "5485f95e9963682a": "2026-12-02T04:00:37.442115+00:00",
-    "03755e1ccaed64e0": "2026-12-02T04:00:37.442115+00:00",
-    "3add270c2ab09aba": "2026-12-02T04:00:37.442115+00:00",
-    "f7c4202f7c2ff5f5": "2026-12-02T04:00:37.442115+00:00",
-    "6355fefd98cb4386": "2026-12-02T04:00:37.442115+00:00",
-    "3c4b69d68f2f558c": "2026-12-02T04:00:37.442115+00:00",
     "9ef9eabaa56fb182": "2026-12-02T04:15:28.968604+00:00",
     "162493c86b3584c1": "2026-12-02T04:15:28.968604+00:00",
     "4ed696c9f7541b6b": "2026-12-02T04:15:28.968604+00:00",
@@ -10912,38 +10773,118 @@
     "d7bc156dc1a08e53": "2026-12-15T19:00:51.162769+00:00",
     "cdeb01981b0080ef": "2026-12-15T19:00:51.162769+00:00",
     "def00afbb3ce7e55": "2026-12-15T19:00:51.162769+00:00",
-    "0849128df8fca12f": "2026-12-15T19:00:51.162769+00:00"
+    "0849128df8fca12f": "2026-12-15T19:00:51.162769+00:00",
+    "90675e6841133ae7": "2026-12-16T04:00:40.635285+00:00",
+    "d8f13407aac99ffe": "2026-12-16T04:00:40.635285+00:00",
+    "2560a69763f33975": "2026-12-16T04:00:40.635285+00:00",
+    "3c63d84165d588d4": "2026-12-16T04:00:40.635285+00:00",
+    "d3bf39a0454960e6": "2026-12-16T04:00:40.635285+00:00",
+    "7c7998af3bd76db9": "2026-12-16T04:00:40.635285+00:00",
+    "ff258b41cd6ba79a": "2026-12-16T04:00:40.635285+00:00",
+    "f6fda1b17bb92656": "2026-12-16T04:00:40.635285+00:00",
+    "94db931dd44dfa49": "2026-12-16T04:00:40.635285+00:00",
+    "d6775e23ad35cfbc": "2026-12-16T04:00:40.635285+00:00",
+    "ca938437e812e0de": "2026-12-16T04:00:40.635285+00:00",
+    "e66e4306ca523d13": "2026-12-16T04:00:40.635285+00:00",
+    "92972bf51c328863": "2026-12-16T04:00:40.635285+00:00",
+    "c3257c544f436b2e": "2026-12-16T04:00:40.635285+00:00",
+    "0df930e9106557e3": "2026-12-16T04:00:40.635285+00:00",
+    "d41a60c0e5d36f84": "2026-12-16T04:00:40.635285+00:00",
+    "fea225f7efeb8264": "2026-12-16T04:00:40.635285+00:00",
+    "fb52fac19ce39f23": "2026-12-16T04:00:40.635285+00:00",
+    "31d66948f1422366": "2026-12-16T04:00:40.635285+00:00",
+    "10d11870911baeb8": "2026-12-16T04:00:40.635285+00:00",
+    "739a24d6d8dbcfdf": "2026-12-16T04:00:40.635285+00:00",
+    "6a082d1961af76ef": "2026-12-16T04:00:40.635285+00:00",
+    "983dca7b784beda7": "2026-12-16T04:00:40.635285+00:00",
+    "593d4aeee19cded0": "2026-12-16T04:00:40.635285+00:00",
+    "3634d8879282236b": "2026-12-16T04:00:40.635285+00:00",
+    "e658984b5d4a104b": "2026-12-16T04:00:40.635285+00:00",
+    "f7b0a6d0f682f535": "2026-12-16T04:00:40.635285+00:00",
+    "b1d5f7d318371610": "2026-12-16T04:00:40.635285+00:00",
+    "0bacb8108990b278": "2026-12-16T04:00:40.635285+00:00",
+    "60dd5d615d10f42c": "2026-12-16T04:00:40.635285+00:00",
+    "9a4fd576cd1589a6": "2026-12-16T04:00:40.635285+00:00",
+    "4ce112ca4fad3e49": "2026-12-16T04:00:40.635285+00:00",
+    "06cf2100e92c91f0": "2026-12-16T04:00:40.635285+00:00",
+    "0bc83f6e94dcd99f": "2026-12-16T04:00:40.635285+00:00",
+    "252c7eb8e62cd152": "2026-12-16T04:00:40.635285+00:00",
+    "ec200bfef2ecc2f1": "2026-12-16T04:00:40.635285+00:00",
+    "f214635532c127e3": "2026-12-16T04:00:40.635285+00:00",
+    "719ff36ca6590cea": "2026-12-16T04:00:40.635285+00:00",
+    "357b072325135df3": "2026-12-16T04:00:40.635285+00:00",
+    "dd952623890891fd": "2026-12-16T04:00:40.635285+00:00",
+    "a936bbfe892b191d": "2026-12-16T04:00:40.635285+00:00",
+    "c37575ba5e866b17": "2026-12-16T04:00:40.635285+00:00",
+    "bcda66ecc598188a": "2026-12-16T04:00:40.635285+00:00",
+    "e81ce1be5d724cb2": "2026-12-16T04:00:40.635285+00:00",
+    "0f0c725ebdb38914": "2026-12-16T04:00:40.635285+00:00",
+    "8a5ca4285072139f": "2026-12-16T04:00:40.635285+00:00",
+    "9a087537b744e979": "2026-12-16T04:00:40.635285+00:00",
+    "0c6c6f8b0c5e8ee6": "2026-12-16T04:00:40.635285+00:00",
+    "b29eead832746959": "2026-12-16T04:00:40.635285+00:00",
+    "cdb5310128d186fe": "2026-12-16T04:00:40.635285+00:00",
+    "e64ede85e9da3fed": "2026-12-16T04:00:40.635285+00:00",
+    "d08729fc0da1389a": "2026-12-16T04:00:40.635285+00:00",
+    "bded0487fef1b916": "2026-12-16T04:00:40.635285+00:00",
+    "0d17ac2827446927": "2026-12-16T04:00:40.635285+00:00",
+    "430d329c26e0347f": "2026-12-16T04:00:40.635285+00:00",
+    "f0329a56e4a180e9": "2026-12-16T04:00:40.635285+00:00",
+    "1e6013adfac8e01d": "2026-12-16T04:00:40.635285+00:00",
+    "f52b496fd6a0a354": "2026-12-16T04:00:40.635285+00:00",
+    "751a9a2c623a52f9": "2026-12-16T04:00:40.635285+00:00",
+    "2186d160e5c36550": "2026-12-16T04:00:40.635285+00:00",
+    "3911d3ab548b4af6": "2026-12-16T04:00:40.635285+00:00",
+    "dc2081815fb3974a": "2026-12-16T04:00:40.635285+00:00",
+    "a3e06395f55a444e": "2026-12-16T04:00:40.635285+00:00",
+    "d7eb1eba3fd79fae": "2026-12-16T04:00:40.635285+00:00",
+    "6b1b684afeb99d58": "2026-12-16T04:00:40.635285+00:00",
+    "eeb6c0cd8b915662": "2026-12-16T04:00:40.635285+00:00",
+    "250d5bb943c9615e": "2026-12-16T04:00:40.635285+00:00",
+    "183dcf5b7129a917": "2026-12-16T04:00:40.635285+00:00",
+    "54cf4e039b3ce711": "2026-12-16T04:00:40.635285+00:00",
+    "5f3399a12cfccef0": "2026-12-16T04:00:40.635285+00:00",
+    "8e01186b82f1f96d": "2026-12-16T04:00:40.635285+00:00",
+    "4ed6eb906f57a1e4": "2026-12-16T04:00:40.635285+00:00",
+    "cbb201cd638092b4": "2026-12-16T04:00:40.635285+00:00",
+    "01e27afe3812ed0f": "2026-12-16T04:00:40.635285+00:00",
+    "bbdaf8fb541527e7": "2026-12-16T04:00:40.635285+00:00",
+    "667a9aac60d0d439": "2026-12-16T04:00:40.635285+00:00",
+    "b55541bdd18ed2a6": "2026-12-16T04:00:40.635285+00:00",
+    "5d88a7249303c6ae": "2026-12-16T04:00:40.635285+00:00",
+    "a0fb9b3e4b4ff77a": "2026-12-16T04:00:40.635285+00:00",
+    "2d368735e371453f": "2026-12-16T04:00:40.635285+00:00",
+    "30311b347e62b076": "2026-12-16T04:00:40.635285+00:00",
+    "df36a00369765391": "2026-12-16T04:00:40.635285+00:00",
+    "6946ee3607c0dbe6": "2026-12-16T04:00:40.635285+00:00",
+    "8e77cb9a926838a5": "2026-12-16T04:00:40.635285+00:00",
+    "d2b49a59f0385066": "2026-12-16T04:00:40.635285+00:00",
+    "a107087618c69c6e": "2026-12-16T04:00:40.635285+00:00",
+    "a6ff971a36aeffdb": "2026-12-16T04:00:40.635285+00:00",
+    "cb54ba7291cbad39": "2026-12-16T04:00:40.635285+00:00",
+    "ab546075fe29a37c": "2026-12-16T04:00:40.635285+00:00",
+    "f34c6f03dd84ceb4": "2026-12-16T04:00:40.635285+00:00",
+    "40ada73113f72c93": "2026-12-16T04:00:40.635285+00:00",
+    "7f12c5209fb980f6": "2026-12-16T04:00:40.635285+00:00",
+    "36b77b871f4efee6": "2026-12-16T04:00:40.635285+00:00",
+    "dacc1385a1e660ab": "2026-12-16T04:00:40.635285+00:00",
+    "a3de60fc219059d1": "2026-12-16T04:00:40.635285+00:00",
+    "16bed5b74c9fdb49": "2026-12-16T04:00:40.635285+00:00",
+    "ddbe43a512b6ca75": "2026-12-16T04:00:40.635285+00:00",
+    "0ce18873c23c11e0": "2026-12-16T04:00:40.635285+00:00",
+    "283bc23c952e8836": "2026-12-16T04:00:40.635285+00:00",
+    "29d278ae48b8528c": "2026-12-16T04:00:40.635285+00:00",
+    "cf599c9a827925b7": "2026-12-16T04:00:40.635285+00:00",
+    "320fb165d821c281": "2026-12-16T04:00:40.635285+00:00",
+    "8dd3d17eec46ee14": "2026-12-16T04:00:40.635285+00:00",
+    "6b22f15957c0cafd": "2026-12-16T04:00:40.635285+00:00",
+    "f566e9d34d4857a1": "2026-12-16T04:00:40.635285+00:00",
+    "5383e4f9b2729082": "2026-12-16T04:00:40.635285+00:00",
+    "2e1a47fcdd522b44": "2026-12-16T04:00:40.635285+00:00",
+    "7feac34d953cfb3a": "2026-12-16T04:00:40.635285+00:00",
+    "32f01f0d46cd4123": "2026-12-16T04:00:40.635285+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-12-01T19:15:35.243619+00:00",
-      "headline_az": "Cerebras səhmləri kəskin bahalaşdı: Nvidia ilə yeni tərəfdaşlıq",
-      "summary_az": "Cerebras və Nvidia şirkətləri hardware sistemlərini birləşdirmək üçün strateji tərəfdaşlıq elan ediblər. Bu əməkdaşlıq fonunda Cerebras səhmləri bir anda 19 faiz dəyər qazanıb.",
-      "topic_key": "cerebras-nvidia-partnership",
-      "sources": [
-        "CNBC World"
-      ]
-    },
-    {
-      "published_at": "2026-12-02T04:00:38.605898+00:00",
-      "headline_az": "Ağ Evdə imzalanan sənədlər: Azərbaycan və ABŞ əməkdaşlığı dərinləşdirir",
-      "summary_az": "Prezident İlham Əliyevin ABŞ-yə rəsmi səfəri çərçivəsində ölkələrimiz arasında mühüm strateji sənədlərin imzalanması rəsmiləşib. Tərəflər mövcud tərəfdaşlıq əlaqələrini yeni səviyyəyə qaldırmaqda qərarlıdırlar.",
-      "topic_key": "azerbaijan-usa-agreements-signing",
-      "sources": [
-        "Oxu.az",
-        "AzerNews",
-        "Google News AZ"
-      ]
-    },
-    {
-      "published_at": "2026-12-02T04:00:39.469995+00:00",
-      "headline_az": "İnvestisiya dünyasının simvolu getdi: Uorren Baffet 96 yaşında vəfat etdi",
-      "summary_az": "Dünyanın ən böyükholdinqlərindən birini yaradan məşhur milyarder investor və sahibkar Uorren Baffet 96 yaşında həyatını dəyişib. Onun ölümü qlobal maliyyə və sərmayə dünyasında dərin kədərlə qarşılanıb.",
-      "topic_key": "warren-buffett-death",
-      "sources": [
-        "TRT Haber"
-      ]
-    },
     {
       "published_at": "2026-12-02T04:15:29.783329+00:00",
       "headline_az": "Pentaqon açıqladı: Çin Dünya yörüngəsində gizli uzay silahı sınaqdan keçirib",
@@ -13562,184 +13503,40 @@
       "sources": [
         "TRT Haber"
       ]
+    },
+    {
+      "published_at": "2026-12-16T04:00:41.990863+00:00",
+      "headline_az": "Zelenski: \"Savaşı bitirməyə kömək edəcəksə, istefaya hazıram\"",
+      "summary_az": "Ukrayna Prezidenti Volodimir Zelenski Rusiya ilə müharibənin dayanmasına kömək edəcək və sülhə yol açacaqsa, vəzifədən getməyə və yeni seçkilərdə namizəd olmamağa hazır olduğunu bildirib. O, eyni zamanda Avropanın maliyyə dəstəyinin tərəflərin sazişə marağına təsirindən də danışıb.",
+      "topic_key": "zelensky-resignation-peace-offer",
+      "sources": [
+        "Oxu.az",
+        "TRT Haber"
+      ]
     }
   ],
   "pending_queue": [
     {
-      "headline_az": "Süni intellekt dünyasında yeni addım: ABŞ-yə xüsusi agentlik təklif olunur",
-      "summary_az": "OpenAI şirkətinin rəhbərliyi Birləşmiş Ştatlarda süni intellekt sahəsinə nəzarət edəcək xüsusi federal agentliyin yaradılması təklifi ilə çıxış etməyə hazırlaşır. Bu addım sürətlə inkişaf edən texnologiyanın tənzimlənməsi və təhlükəsizliyi baxımından mühüm dönüş nöqtəsi ola bilər.",
-      "category": "Texnologiya",
+      "headline_az": "Əsrin ikinci ən uzunmüddətli Günəş tutulması gözlənilir",
+      "summary_az": "Elm adamlarının açıqlamasına görə, gələn ilin avqust ayında əsrin ikinci ən uzunmüddətli tam Günəş tutulması baş verəcək. Yer sakinlərinin maraqla gözlədiyi bu unikal təbiət hadisəsi astronomiya həvəskarları üçün əsl bayram olacaq.",
+      "category": "Elm",
       "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
+      "verified": false,
+      "verification_note": "Tək mənbə / Yoxlanılmalıdır",
       "is_update": false,
-      "topic_key": "openai-us-federal-ai-agency",
+      "topic_key": "longest-solar-eclipse-2027",
       "source_indices": [
-        11
-      ],
-      "sources": [
-        {
-          "name": "AzerNews",
-          "url": "https://www.azernews.az/region/269287.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "https://www.azernews.az/media/2026/12/15/416603.jpg",
-      "queued_at": "2026-12-15T18:00:46.982253+00:00"
-    },
-    {
-      "headline_az": "Rusiya və Ukrayna arasında genişmiqyaslı əsir mübadiləsi başladı",
-      "summary_az": "Tərəflər arasında hərbi əsirlərin ən irimiqyaslı mübadiləsinin ilk mərhələsi uğurla baş tutub. Beynəlxalq ictimaiyyət bu addımı gərginliyin azaldılması istiqamətində müsbət siqnal kimi qiymətləndirir.",
-      "category": "Dünya",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "russia-ukraine-prisoner-exchange",
-      "source_indices": [
-        19
-      ],
-      "sources": [
-        {
-          "name": "Google News AZ",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOamFXSURmQVprd1BBYmZtVU8xWFhvNG5iS1EySl9JUFkzMUFEeUE1Tm5sLTd4RFktYWw0Y2FuMDQ1Z2xKOEFNcDdCV3F0X2hMQVhQX2pseFFqSk9oRnUyRDZsMW9rMU1TVE4tZzVYOFl1RVNCS0t6a1h1ZDdDZ01hZWxB?oc=5"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-15T18:00:46.982253+00:00"
-    },
-    {
-      "headline_az": "Türkiyənin yerli süni intellekt modeli BİLGE beynəlxalq sistemə inteqrasiya edildi",
-      "summary_az": "TÜBİTAK BİLGEM tərəfindən hazırlanan milli böyük dil modeli BİLGE, İletişim Başkanlığının \"Uluslararası Medya İzleme Sistemi\"nə inteqrasiya olunub. Bu addım yerli texnologiyaların qlobal informasiya məkanında tətbiqi üçün mühüm addımdır.",
-      "category": "Texnologiya",
-      "region": "tr",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "turkey-bilge-ai-integration",
-      "source_indices": [
-        22
-      ],
-      "sources": [
-        {
-          "name": "TRT Haber",
-          "url": "https://www.trthaber.com/haber/gundem/bilge-uluslararasi-medya-izleme-sistemine-entegre-edildi-966662.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-15T15:01:08.536035+00:00"
-    },
-    {
-      "headline_az": "Rusiyadan Şimal-Cənub dəhlizi ilə bağlı yeni qərar",
-      "summary_az": "Rusiya Dəmir Yolları 2027-ci ildən etibarən Azərbaycan ərazisindən keçən \"Şimal-Cənub\" beynəlxalq nəqliyyat dəhlizinin qərb marşrutu üzrə yük daşınma tariflərini 50 faizədək endirəcək. Bu qərar regionun tranzit potensialını daha da artıracaq.",
-      "category": "İqtisadiyyat",
-      "region": "az",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "russia-azerbaijan-freight-tariffs",
-      "source_indices": [
-        13
-      ],
-      "sources": [
-        {
-          "name": "AzerNews",
-          "url": "https://www.azernews.az/business/269280.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "https://www.azernews.az/media/2026/08/18/kazakhstan_railways_middle_corridor_01.jpg",
-      "queued_at": "2026-12-15T15:01:08.536035+00:00"
-    },
-    {
-      "headline_az": "Almaniyada aşırı sağçı hökumətdən sərt miqrasiya qərarı",
-      "summary_az": "Almaniyanın Saksonya-Anhalt əyalətində hakimiyyətə gələn aşırı sağçı hökumət miqrantların ölkədən çıxarılmasını sürətləndirmək üçün \"tərs göç\" ofisi yaradacağını açıqlayıb. Bu addım Avropada miqrasiya siyasəti ilə bağlı gərginliyin artdığı bir dövrdə ciddi müzakirələrə səbəb olub.",
-      "category": "Dünya",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "germany-far-right-migration-policy",
-      "source_indices": [
-        24
-      ],
-      "sources": [
-        {
-          "name": "NTV Dünya",
-          "url": "https://www.ntv.com.tr/dunya/almanyada-asiri-sagin-ilk-eyalet-yonetimi-harekete-gecti-gocmenler-icin-sinir-disi-plani-1755683"
-        }
-      ],
-      "importance": 8,
-      "image_url": "https://images.ntv.com.tr/images/2026-12-15T094309Z_2129022627_RC298PA7AP5G_RTRMADP_3_GERMANY-POLITICS-SAXONY-ANHALT-745200.JPG",
-      "queued_at": "2026-12-15T14:00:59.033779+00:00"
-    },
-    {
-      "headline_az": "Azərbaycan sərhədçilərindən narkotik qaçaqmalçılığına qarşı böyük zərbə",
-      "summary_az": "2026-cı il ərzində Azərbaycanın dövlət sərhədindən 3 tondan çox narkotik vasitənin və 93 mindən çox psixotrop həbin qanunsuz keçirilməsinin qarşısı alınıb. Hüquq-mühafizə orqanlarının həyata keçirdiyi əməliyyatlar ölkənin narkotiklə mübarizə strategiyasının effektivliyini göstərir.",
-      "category": "Azərbaycan",
-      "region": "az",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "azerbaijan-drug-seizure-2026",
-      "source_indices": [
-        4
+        2
       ],
       "sources": [
         {
           "name": "Oxu.az",
-          "url": "https://oxu.az/cemiyyet/azerbaycana-3-tondan-artiq-narkotikin-kecirilmesinin-qarsisi-alinib"
+          "url": "https://oxu.az/dunya/esrin-ikinci-en-uzunmuddetli-gunes-tutulmasinin-tarixi-melum-oldu"
         }
       ],
       "importance": 8,
-      "image_url": "https://images.oxu.az/2026/12/15/chF3OYmlCgJPS0Wt2Z5NcMRDGf4PWZuty7VKAnWI:640.png",
-      "queued_at": "2026-12-15T14:00:59.033779+00:00"
-    },
-    {
-      "headline_az": "Fransada Meta-ya nəhəng cərimə: 275 milyon avro",
-      "summary_az": "Fransa rəsmiləri texnologiya nəhəngi Meta-nı reklam bazarındakı dominant mövqeyindən sui-istifadə etdiyi üçün 275 milyon avro məbləğində cərimələyib. Bu qərar şirkətin Avropadakı fəaliyyətinə qarşı atılan növbəti sərt addım kimi qiymətləndirilir.",
-      "category": "Texnologiya",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "meta-france-fine-2026",
-      "source_indices": [
-        20
-      ],
-      "sources": [
-        {
-          "name": "TRT Haber",
-          "url": "https://www.trthaber.com/haber/dunya/fransada-metaya-275-milyon-euroluk-para-cezasi-966652.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-15T13:01:00.761725+00:00"
-    },
-    {
-      "headline_az": "Mərakeşdən İsraillə bağlı tarixi diplomatik qərar",
-      "summary_az": "Mərakeş Kralı VI Məhəmməd ölkənin İsraildəki ilk diplomatik nümayəndəsinin təyin edilməsi barədə göstəriş verib. Bu addım iki ölkə arasında diplomatik əlaqələrin rəsmiləşməsi istiqamətində mühüm mərhələdir.",
-      "category": "Siyasət",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "morocco-israel-ambassador",
-      "source_indices": [
-        12
-      ],
-      "sources": [
-        {
-          "name": "AzerNews",
-          "url": "https://www.azernews.az/region/269276.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "https://www.azernews.az/media/2026/12/15/image26.webp",
-      "queued_at": "2026-12-15T13:01:00.761725+00:00"
+      "image_url": "https://images.oxu.az/2026/12/15/6tFLyrKKQD0bKFUrN4xoNZCRJeHUmnAvL2UWpPB2:640.jpg",
+      "queued_at": "2026-12-16T04:00:40.629998+00:00"
     }
   ]
 }
