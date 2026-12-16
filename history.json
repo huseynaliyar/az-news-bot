@@ -1,48 +1,5 @@
 {
   "seen_urls": {
-    "9ef9eabaa56fb182": "2026-12-02T04:15:28.968604+00:00",
-    "162493c86b3584c1": "2026-12-02T04:15:28.968604+00:00",
-    "4ed696c9f7541b6b": "2026-12-02T04:15:28.968604+00:00",
-    "7e166b51ffe087ab": "2026-12-02T04:15:28.968604+00:00",
-    "7997b8a5c0638383": "2026-12-02T04:15:28.968604+00:00",
-    "f7dba5caeb8313fa": "2026-12-02T04:15:28.968604+00:00",
-    "3d995c9e626c1e08": "2026-12-02T04:15:28.968604+00:00",
-    "7cdcffbaad6464b7": "2026-12-02T04:15:28.968604+00:00",
-    "68f31012cd5f5e61": "2026-12-02T04:15:28.968604+00:00",
-    "186f5fe8f6f2d8b3": "2026-12-02T04:15:28.968604+00:00",
-    "490b8f51dff5b967": "2026-12-02T04:30:32.660854+00:00",
-    "726eeb019437c5f3": "2026-12-02T04:30:32.660854+00:00",
-    "1a36f985eeee1e43": "2026-12-02T04:30:32.660854+00:00",
-    "3d0acaa44887cd2d": "2026-12-02T04:30:32.660854+00:00",
-    "1b73c7e7af6a3557": "2026-12-02T04:30:32.660854+00:00",
-    "68fcba151244b513": "2026-12-02T04:30:32.660854+00:00",
-    "0adfd3f95947a8f2": "2026-12-02T04:30:32.660854+00:00",
-    "1cc4f19be0fd10f6": "2026-12-02T04:30:32.660854+00:00",
-    "c031beb84ddcd089": "2026-12-02T04:30:32.660854+00:00",
-    "e158a06a46dbe0ef": "2026-12-02T04:30:32.660854+00:00",
-    "1f0b3f0201a6a039": "2026-12-02T04:30:32.660854+00:00",
-    "5a1d0fcf41e264e9": "2026-12-02T04:30:32.660854+00:00",
-    "9bb7e4dd3a6fc7f7": "2026-12-02T04:30:32.660854+00:00",
-    "fb44ef889d1e6894": "2026-12-02T04:45:29.631199+00:00",
-    "e06e2f216509059e": "2026-12-02T04:45:29.631199+00:00",
-    "6fcf6b2041cf3c24": "2026-12-02T04:45:29.631199+00:00",
-    "e8702b147715300c": "2026-12-02T04:45:29.631199+00:00",
-    "c4d4a2676f903c5f": "2026-12-02T04:45:29.631199+00:00",
-    "25abc983c1bf4641": "2026-12-02T04:45:29.631199+00:00",
-    "f7b1a4a087828fa6": "2026-12-02T04:45:29.631199+00:00",
-    "2fd35b1d38e1bce8": "2026-12-02T04:45:29.631199+00:00",
-    "cfa4694944379a51": "2026-12-02T04:45:29.631199+00:00",
-    "4bf8874d0eaefda4": "2026-12-02T04:45:29.631199+00:00",
-    "08029096a53c7c52": "2026-12-02T05:00:40.182322+00:00",
-    "eb7519468705b82e": "2026-12-02T05:00:40.182322+00:00",
-    "4e8112a6df4dd806": "2026-12-02T05:00:40.182322+00:00",
-    "c7e9bd8e3964f93e": "2026-12-02T05:00:40.182322+00:00",
-    "56cfe31f7af052a1": "2026-12-02T05:00:40.182322+00:00",
-    "037cacb0272f6203": "2026-12-02T05:00:40.182322+00:00",
-    "d436713036a30f84": "2026-12-02T05:00:40.182322+00:00",
-    "0af38f82ff46d394": "2026-12-02T05:00:40.182322+00:00",
-    "d42b7a8d8f20fa09": "2026-12-02T05:00:40.182322+00:00",
-    "92347ad7c16f57dc": "2026-12-02T05:00:40.182322+00:00",
     "19e49ed4f8861dad": "2026-12-02T05:15:34.719174+00:00",
     "4d862a1cbc7e9ffe": "2026-12-02T05:15:34.719174+00:00",
     "5712a2136f11a5ec": "2026-12-02T05:15:34.719174+00:00",
@@ -10882,27 +10839,47 @@
     "5383e4f9b2729082": "2026-12-16T04:00:40.635285+00:00",
     "2e1a47fcdd522b44": "2026-12-16T04:00:40.635285+00:00",
     "7feac34d953cfb3a": "2026-12-16T04:00:40.635285+00:00",
-    "32f01f0d46cd4123": "2026-12-16T04:00:40.635285+00:00"
+    "32f01f0d46cd4123": "2026-12-16T04:00:40.635285+00:00",
+    "47ee30631e6b8a96": "2026-12-16T05:00:42.027675+00:00",
+    "8e6f032c96dae7a2": "2026-12-16T05:00:42.027675+00:00",
+    "9b14ba64c5e14dbc": "2026-12-16T05:00:42.027675+00:00",
+    "9ee7ae0638ac7786": "2026-12-16T05:00:42.027675+00:00",
+    "9f0836c0c9b0a055": "2026-12-16T05:00:42.027675+00:00",
+    "37061b9843d35495": "2026-12-16T05:00:42.027675+00:00",
+    "90c633c62a5fe05f": "2026-12-16T05:00:42.027675+00:00",
+    "e798bd409547b2a5": "2026-12-16T05:00:42.027675+00:00",
+    "912dadc63b2c8f4f": "2026-12-16T05:00:42.027675+00:00",
+    "8170e07b840e9d8c": "2026-12-16T05:00:42.027675+00:00",
+    "46feeb2c367da77d": "2026-12-16T05:00:42.027675+00:00",
+    "256a9e3fd891b6a0": "2026-12-16T05:00:42.027675+00:00",
+    "b09c1adec8aba99e": "2026-12-16T05:00:42.027675+00:00",
+    "a14721757aa94643": "2026-12-16T05:00:42.027675+00:00",
+    "f42a28ec205fa713": "2026-12-16T05:00:42.027675+00:00",
+    "5065009b50348e8b": "2026-12-16T05:00:42.027675+00:00",
+    "7316b0caf57c0225": "2026-12-16T05:00:42.027675+00:00",
+    "02b6f555d450122c": "2026-12-16T05:00:42.027675+00:00",
+    "7e19998bd4e7dfd4": "2026-12-16T05:00:42.027675+00:00",
+    "f0742b353cd4fa6e": "2026-12-16T05:00:42.027675+00:00",
+    "73b1bf31f9c461ce": "2026-12-16T05:00:42.027675+00:00",
+    "32694e6583c852f1": "2026-12-16T05:00:42.027675+00:00",
+    "2aeced6ee347f38a": "2026-12-16T05:00:42.027675+00:00",
+    "32cfbe520545ca9c": "2026-12-16T05:00:42.027675+00:00",
+    "bac391bace8cad10": "2026-12-16T05:00:42.027675+00:00",
+    "00d907d3c5f94f25": "2026-12-16T05:00:42.027675+00:00",
+    "c02022c19950244c": "2026-12-16T05:00:42.027675+00:00",
+    "abf9106642993a86": "2026-12-16T05:00:42.027675+00:00",
+    "74a0960d111080a8": "2026-12-16T05:00:42.027675+00:00",
+    "980971eb1f5c6ec5": "2026-12-16T05:00:42.027675+00:00",
+    "0ef8ab56a49df252": "2026-12-16T05:00:42.027675+00:00",
+    "2736f60136ccee2c": "2026-12-16T05:00:42.027675+00:00",
+    "987ea09dd700622b": "2026-12-16T05:00:42.027675+00:00",
+    "17eaf884db4c46ef": "2026-12-16T05:00:42.027675+00:00",
+    "21e63eac6c1789d2": "2026-12-16T05:00:42.027675+00:00",
+    "64a90bbcefa50628": "2026-12-16T05:00:42.027675+00:00",
+    "1ee85655a971a706": "2026-12-16T05:00:42.027675+00:00",
+    "7746410a4d6d3613": "2026-12-16T05:00:42.027675+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-12-02T04:15:29.783329+00:00",
-      "headline_az": "Pentaqon açıqladı: Çin Dünya yörüngəsində gizli uzay silahı sınaqdan keçirib",
-      "summary_az": "ABŞ ordusu süper güclər arasında hərbi rəqabətin uzaya daşındığı bir dövrdə Çinin yaxın vaxtlarda Dünya yörüngəsində növbəti uzay silahını sınaqdan keçirdiyini bəyan edib. Bu addım beynəlxalq müstəvidə narahatlıq doğurub.",
-      "topic_key": "china-space-weapon-test",
-      "sources": [
-        "TRT Haber"
-      ]
-    },
-    {
-      "published_at": "2026-12-02T05:00:41.028312+00:00",
-      "headline_az": "Ayın səthinin altında gizli və nəhəng struktur tapıldı",
-      "summary_az": "Alimlər Apollon missiyaları və kosmik aparatların məlumatlarını təhlil edərək Ayın qabığı ilə mantiyası arasında nəhəng radioaktiv təbəqə aşkar ediblər. Bu kəşf peykimizin geoloji tarixi ilə bağlı bilinməyən sirləri üzə çıxarır.",
-      "topic_key": "moon-underground-radioactive-layer",
-      "sources": [
-        "TRT Haber"
-      ]
-    },
     {
       "published_at": "2026-12-02T05:15:36.148739+00:00",
       "headline_az": "İlham Əliyevdən Donald Trump-a təşəkkür",
@@ -13513,9 +13490,40 @@
         "Oxu.az",
         "TRT Haber"
       ]
+    },
+    {
+      "published_at": "2026-12-16T05:00:43.056253+00:00",
+      "headline_az": "ABŞ-də tək qan testi ilə onlarla xərçəng növü aşkarlanacaq",
+      "summary_az": "ABŞ səhiyyə rəsmiləri 50 yaş və üzəri şəxslərdə bir çox şiş növünü hələ ilkin mərhələdə erkən aşkar edən yeni qan testinə rəsmi icazə veriblər. Bu inqilabi tibbi yenilik xərçənglə mübarizədə və vaxtında diaqnoz qoyulmasında mühüm mərhələ hesab olunur.",
+      "topic_key": "us-cancer-blood-test-approved",
+      "sources": [
+        "TRT Haber"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Rusiya və Ukrayna arasında müharibənin ən böyük əsir mübadiləsi baş tutdu",
+      "summary_az": "Rusiya və Ukrayna nümayəndələri demək olar ki, beşildir davam edən münaqişənin ən iri miqyaslı əsir mübadiləsinin ilk mərhələsində qarşılıqlı olaraq 500-şər əsiri azad ediblər. Tərəflər arasında bu addım humanitar baxımdan mühüm irəliləyiş kimi qiymətləndirilir.",
+      "category": "Dünya",
+      "region": "tr",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "russia-ukraine-largest-prisoner-swap",
+      "source_indices": [
+        10
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/dunya/rusya-ve-ukrayna-en-buyuk-esir-takasinin-ilk-asamasinda-500er-esiri-serbest-birakti-966721.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-16T05:00:42.023909+00:00"
+    },
     {
       "headline_az": "Əsrin ikinci ən uzunmüddətli Günəş tutulması gözlənilir",
       "summary_az": "Elm adamlarının açıqlamasına görə, gələn ilin avqust ayında əsrin ikinci ən uzunmüddətli tam Günəş tutulması baş verəcək. Yer sakinlərinin maraqla gözlədiyi bu unikal təbiət hadisəsi astronomiya həvəskarları üçün əsl bayram olacaq.",
