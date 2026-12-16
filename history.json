@@ -1,87 +1,5 @@
 {
   "seen_urls": {
-    "ee28d765b60eca06": "2026-12-02T07:01:05.702450+00:00",
-    "7945a0b4a9736709": "2026-12-02T07:01:05.702450+00:00",
-    "b48a13801248b553": "2026-12-02T07:01:05.702450+00:00",
-    "ff3e19d421749a5d": "2026-12-02T07:01:05.702450+00:00",
-    "a47d66eec0bfe42f": "2026-12-02T07:01:05.702450+00:00",
-    "aae804e651836ad9": "2026-12-02T07:01:05.702450+00:00",
-    "c8f8f59061b8bed6": "2026-12-02T07:01:05.702450+00:00",
-    "46e628036b373a67": "2026-12-02T07:01:05.702450+00:00",
-    "ec276c22763baf86": "2026-12-02T07:01:05.702450+00:00",
-    "7f69438ad453de17": "2026-12-02T07:01:05.702450+00:00",
-    "6078a227ff941f8c": "2026-12-02T07:01:05.702450+00:00",
-    "40fbb86356882a76": "2026-12-02T07:01:05.702450+00:00",
-    "a924c2aceb0ca438": "2026-12-02T07:01:05.702450+00:00",
-    "6f9739a714d42ad9": "2026-12-02T07:15:29.673517+00:00",
-    "47833c5efd1c2581": "2026-12-02T07:15:29.673517+00:00",
-    "0c3e12aad89974d9": "2026-12-02T07:15:29.673517+00:00",
-    "7bf4fe8967c613f2": "2026-12-02T07:15:29.673517+00:00",
-    "63e8926954132f90": "2026-12-02T07:15:29.673517+00:00",
-    "db0efdc7b3d55e04": "2026-12-02T07:15:29.673517+00:00",
-    "df86acab877ae784": "2026-12-02T07:15:29.673517+00:00",
-    "bda4fb4505e09969": "2026-12-02T07:15:29.673517+00:00",
-    "74c3075873feb86b": "2026-12-02T07:15:29.673517+00:00",
-    "8aa9441f0623b90b": "2026-12-02T07:15:29.673517+00:00",
-    "54a18ded429f2eed": "2026-12-02T07:15:29.673517+00:00",
-    "168bfecfec6c36dd": "2026-12-02T07:15:29.673517+00:00",
-    "90d9b57fa4c36109": "2026-12-02T07:15:29.673517+00:00",
-    "c1e2463569c0705a": "2026-12-02T07:15:29.673517+00:00",
-    "b431d82bb51e3a99": "2026-12-02T07:15:29.673517+00:00",
-    "276a85a75f23649a": "2026-12-02T07:15:29.673517+00:00",
-    "d7a5fe89adf8bb9d": "2026-12-02T07:15:29.673517+00:00",
-    "dc93e868a7ef796e": "2026-12-02T07:15:29.673517+00:00",
-    "adc0ffa008d46de4": "2026-12-02T07:15:29.673517+00:00",
-    "590ef1930bd51947": "2026-12-02T07:15:29.673517+00:00",
-    "fb9ece6c2a2b9728": "2026-12-02T07:15:29.673517+00:00",
-    "9447a30cc86eb946": "2026-12-02T07:15:29.673517+00:00",
-    "ab0602a7c1eb5de0": "2026-12-02T07:30:48.981506+00:00",
-    "5482a5c141648656": "2026-12-02T07:30:48.981506+00:00",
-    "18116db861c07103": "2026-12-02T07:30:48.981506+00:00",
-    "81312d03d3cde7f1": "2026-12-02T07:30:48.981506+00:00",
-    "5dd81559cd5e4303": "2026-12-02T07:30:48.981506+00:00",
-    "8761140d82309fdb": "2026-12-02T07:30:48.981506+00:00",
-    "5c2cdcae6413e8ed": "2026-12-02T07:30:48.981506+00:00",
-    "cf28b3939b990ba6": "2026-12-02T07:30:48.981506+00:00",
-    "b5c5fd284b18df20": "2026-12-02T07:30:48.981506+00:00",
-    "1ec8c613905652d3": "2026-12-02T07:30:48.981506+00:00",
-    "05551a09f16bf41a": "2026-12-02T07:30:48.981506+00:00",
-    "ae668da32ba34988": "2026-12-02T07:30:48.981506+00:00",
-    "59aeec8aca95b994": "2026-12-02T07:30:48.981506+00:00",
-    "3cfe5883674bc812": "2026-12-02T07:30:48.981506+00:00",
-    "a22e3dad200f7f22": "2026-12-02T07:30:48.981506+00:00",
-    "ae8c85692dc6bf5f": "2026-12-02T07:30:48.981506+00:00",
-    "3ad8967d6db86733": "2026-12-02T07:30:48.981506+00:00",
-    "9765dcb6b78fc35a": "2026-12-02T07:30:48.981506+00:00",
-    "85c4098f8bcf0830": "2026-12-02T07:30:48.981506+00:00",
-    "d768069bb8eaa489": "2026-12-02T07:30:48.981506+00:00",
-    "61084f1a5e09fe7b": "2026-12-02T07:30:48.981506+00:00",
-    "75c039a5614a2d99": "2026-12-02T07:30:48.981506+00:00",
-    "766351b2a0614b87": "2026-12-02T07:30:48.981506+00:00",
-    "264a1b3bf00a38ad": "2026-12-02T07:45:43.628634+00:00",
-    "6d7becb2127fca1d": "2026-12-02T07:45:43.628634+00:00",
-    "1399e47909cf4269": "2026-12-02T07:45:43.628634+00:00",
-    "8bfd3a345d1cce3f": "2026-12-02T07:45:43.628634+00:00",
-    "3d5150a14dd76d95": "2026-12-02T07:45:43.628634+00:00",
-    "f365c1a4d143a12a": "2026-12-02T07:45:43.628634+00:00",
-    "44340cab3c4db653": "2026-12-02T07:45:43.628634+00:00",
-    "28f47556eead3728": "2026-12-02T08:00:40.736089+00:00",
-    "350aaf2463fabfcf": "2026-12-02T08:00:40.736089+00:00",
-    "baefc5f5c9af478e": "2026-12-02T08:00:40.736089+00:00",
-    "f6cd230e29f79390": "2026-12-02T08:00:40.736089+00:00",
-    "a119f7eb4c6d5623": "2026-12-02T08:00:40.736089+00:00",
-    "c4ea9f6531063853": "2026-12-02T08:00:40.736089+00:00",
-    "2466f07967df71b3": "2026-12-02T08:00:40.736089+00:00",
-    "db54496cd2b1bc53": "2026-12-02T08:00:40.736089+00:00",
-    "6cefc631a751a51d": "2026-12-02T08:00:40.736089+00:00",
-    "acadcb442b038013": "2026-12-02T08:00:40.736089+00:00",
-    "2cbe45e5459f44ec": "2026-12-02T08:00:40.736089+00:00",
-    "4b63ade8b00b2f8f": "2026-12-02T08:00:40.736089+00:00",
-    "58543c573d03ca20": "2026-12-02T08:00:40.736089+00:00",
-    "7a4397d88a65e1cb": "2026-12-02T08:00:40.736089+00:00",
-    "135e209c57dc5484": "2026-12-02T08:00:40.736089+00:00",
-    "eb945f2515c7b6df": "2026-12-02T08:00:40.736089+00:00",
-    "98b040a39532bc3e": "2026-12-02T08:00:40.736089+00:00",
     "5ae5a1ed815651d4": "2026-12-02T08:15:33.267723+00:00",
     "a589cf98cb5d2f8d": "2026-12-02T08:15:33.267723+00:00",
     "127240347bbc0c8f": "2026-12-02T08:15:33.267723+00:00",
@@ -10848,55 +10766,62 @@
     "de34a1b1406e9d14": "2026-12-16T07:00:50.452733+00:00",
     "47e01c2cce203224": "2026-12-16T07:00:50.452733+00:00",
     "a5e8df3145840f67": "2026-12-16T07:00:50.452733+00:00",
-    "bfbc5c1772e9b705": "2026-12-16T07:00:50.452733+00:00"
+    "bfbc5c1772e9b705": "2026-12-16T07:00:50.452733+00:00",
+    "563ad23621c24be9": "2026-12-16T08:00:44.994790+00:00",
+    "cafa36a11079e3b5": "2026-12-16T08:00:44.994790+00:00",
+    "48ac8f6555124a5f": "2026-12-16T08:00:44.994790+00:00",
+    "142775d5023c1fed": "2026-12-16T08:00:44.994790+00:00",
+    "44e36a24eb7cb812": "2026-12-16T08:00:44.994790+00:00",
+    "6328a8e915f7e793": "2026-12-16T08:00:44.994790+00:00",
+    "92c89350c8a9d345": "2026-12-16T08:00:44.994790+00:00",
+    "7ddf0c089c602c3b": "2026-12-16T08:00:44.994790+00:00",
+    "849b6505cddac49b": "2026-12-16T08:00:44.994790+00:00",
+    "dd551dde7660a035": "2026-12-16T08:00:44.994790+00:00",
+    "efcda4f84d5921db": "2026-12-16T08:00:44.994790+00:00",
+    "12eebbcd0d54604e": "2026-12-16T08:00:44.994790+00:00",
+    "33d47a0f619f480d": "2026-12-16T08:00:44.994790+00:00",
+    "395191646515615c": "2026-12-16T08:00:44.994790+00:00",
+    "3254069d514d692e": "2026-12-16T08:00:44.994790+00:00",
+    "2874e8fa25eacf93": "2026-12-16T08:00:44.994790+00:00",
+    "6385c83f6c7aaedc": "2026-12-16T08:00:44.994790+00:00",
+    "ec617e818adfeacb": "2026-12-16T08:00:44.994790+00:00",
+    "2583805db18977d5": "2026-12-16T08:00:44.994790+00:00",
+    "6da2ebd16a234023": "2026-12-16T08:00:44.994790+00:00",
+    "8eb9726ea0e208ec": "2026-12-16T08:00:44.994790+00:00",
+    "9975b69b2bfd2b93": "2026-12-16T08:00:44.994790+00:00",
+    "014f59effa541b31": "2026-12-16T08:00:44.994790+00:00",
+    "d27aee516d43090d": "2026-12-16T08:00:44.994790+00:00",
+    "9debcd037e7814f0": "2026-12-16T08:00:44.994790+00:00",
+    "e6dbaf67c4ae697a": "2026-12-16T08:00:44.994790+00:00",
+    "47b7ba89e3cd9281": "2026-12-16T08:00:44.994790+00:00",
+    "8ed36a773e2f56f5": "2026-12-16T08:00:44.994790+00:00",
+    "2d5f6f1cb9a14e72": "2026-12-16T08:00:44.994790+00:00",
+    "afc098b55b5c8447": "2026-12-16T08:00:44.994790+00:00",
+    "a099d8a8ebcccff1": "2026-12-16T08:00:44.994790+00:00",
+    "22aeb6baab6935a6": "2026-12-16T08:00:44.994790+00:00",
+    "5cf068d8abd2b001": "2026-12-16T08:00:44.994790+00:00",
+    "a5d25815e9f9a6fe": "2026-12-16T08:00:44.994790+00:00",
+    "9aae9caf1665b38d": "2026-12-16T08:00:44.994790+00:00",
+    "ea57ed2d5e284307": "2026-12-16T08:00:44.994790+00:00",
+    "1a49bc35f63aa3ce": "2026-12-16T08:00:44.994790+00:00",
+    "9e1ddae318d78f96": "2026-12-16T08:00:44.994790+00:00",
+    "90acbab76faf8858": "2026-12-16T08:00:44.994790+00:00",
+    "f586e625e279c6d0": "2026-12-16T08:00:44.994790+00:00",
+    "6781c00137cb3898": "2026-12-16T08:00:44.994790+00:00",
+    "56868e31bd5fbe87": "2026-12-16T08:00:44.994790+00:00",
+    "97a89f7c7fd1a78a": "2026-12-16T08:00:44.994790+00:00",
+    "a6e3ad3205788a06": "2026-12-16T08:00:44.994790+00:00",
+    "6c7c8aefc4af39d7": "2026-12-16T08:00:44.994790+00:00",
+    "307ebdfd6a21745a": "2026-12-16T08:00:44.994790+00:00",
+    "fb97af7d51d0330d": "2026-12-16T08:00:44.994790+00:00",
+    "7a6214e98df140e8": "2026-12-16T08:00:44.994790+00:00",
+    "97925fcc7b42861e": "2026-12-16T08:00:44.994790+00:00",
+    "d2901f76bd829f52": "2026-12-16T08:00:44.994790+00:00",
+    "4dcd591f51372ca9": "2026-12-16T08:00:44.994790+00:00",
+    "d7686871a763dcb7": "2026-12-16T08:00:44.994790+00:00",
+    "5cb436241754c075": "2026-12-16T08:00:44.994790+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-12-02T07:01:06.319258+00:00",
-      "headline_az": "SOCAR-ın Türkiyədəkı STAR zavodu Rusiya neftindən imtina edir",
-      "summary_az": "Azərbaycan Dövlət Neft Şirkətinin (SOCAR) Türkiyədəki STAR neft emalı zavodu Avropa İttifaqı bazarına yenidən qayıtmaq üçün dəniz yolu ilə Rusiya xam neftinin idxalını dayandırıb. Zavod bu məqsədlə tədarükləri əsasən İraq mənbələrinə yönəldib.",
-      "topic_key": "socar-star-refinery-drops-russian-oil",
-      "sources": [
-        "AzerNews"
-      ]
-    },
-    {
-      "published_at": "2026-12-02T07:15:30.272182+00:00",
-      "headline_az": "Dünya bazarında neft bahalaşır: 'Azeri Light' 105 dolları keçdi",
-      "summary_az": "İtaliyanın Avqusta limanında Azərbaycanın 'Azeri Light' markalı neftinin qiyməti 3.56 dollar bahalaşaraq 105.06 dollara çatıb. Bu artım qlobal enerji bazarındakı son dəyişikliklər fonunda qeydə alınıb.",
-      "topic_key": "azeri-light-oil-price-105",
-      "sources": [
-        "AzerNews"
-      ]
-    },
-    {
-      "published_at": "2026-12-02T07:30:50.674783+00:00",
-      "headline_az": "Türkiyədə milyonlarla insanı maraqlandıran yeni minimum əmək haqqı müzakirələri başlayır",
-      "summary_az": "Türkiyədə milyonlarla işçi və işverənin diqqətlə gözlədiyi yeni minimum əmək haqqının müəyyənləşdirilməsi üçün Komissiya ilk toplantısını dekabrın 9-da keçirəcək. Danışıqlar ərəfəsində mümkün artım faizləri və tərəflərin gözləntiləri gündəmin əsas mövzusuna çevrilib.",
-      "topic_key": "turkiye-minimum-wage-december-2026",
-      "sources": [
-        "TRT Haber",
-        "CNN Türk"
-      ]
-    },
-    {
-      "published_at": "2026-12-02T07:45:44.354378+00:00",
-      "headline_az": "Avropada bank sisteminə siber təhlükə: Evdə nakit pul saxlayın xəbərdarlığı",
-      "summary_az": "Belçika Mərkəzi Bankı artan siber hücumların bankçılıq sistemini günlərlə sıradan çıxara biləcəyi barədə xəbərdarlıq edib. Mütəxəssislər yarana biləcək fövqəladə hallara qarşı vətəndaşlara evdə nağd pul saxlamağı tövsiyə edirlər.",
-      "topic_key": "belgium-central-bank-cyber-cash-warning",
-      "sources": [
-        "CNN Türk"
-      ]
-    },
-    {
-      "published_at": "2026-12-02T08:00:41.937876+00:00",
-      "headline_az": "Texnologiya dünyasında şok etiraf: Nvidia rəhbəri qadağan olunmuş çiplərin Çinə ötürüldüyünü təsdiqlədi",
-      "summary_az": "'Nvidia'nın baş direktoru Censen Huanq şirkətin bəzi süni intellekt çiplərinin ABŞ-nin ixrac məhdudiyyətlərini pozaraq Çinə ötürüldüyünü etiraf edib. Bu açıqlama texnologiya bazarlarında və Vaşinqtonda ciddi rezonans doğurub.",
-      "topic_key": "nvidia-ceo-china-chip-leak",
-      "sources": [
-        "Oxu.az"
-      ]
-    },
     {
       "published_at": "2026-12-02T08:15:34.944704+00:00",
       "headline_az": "Kahramanmaraşdakı dəhşətli məktəb qətliamı ilə bağlı 2 polisə dava açıldı",
@@ -13435,31 +13360,18 @@
       "sources": [
         "AzerNews"
       ]
+    },
+    {
+      "published_at": "2026-12-16T08:00:46.135549+00:00",
+      "headline_az": "Rusiya və Ukrayna arasında müharibənin ən böyük əsir mübadiləsi baş tutdu",
+      "summary_az": "Rusiya və Ukrayna nümayəndələri demək olar ki, beşildir davam edən münaqişənin ən iri miqyaslı əsir mübadiləsinin ilk mərhələsində qarşılıqlı olaraq 500-şər əsiri azad ediblər. Tərəflər arasında bu addım humanitar baxımdan mühüm irəliləyiş kimi qiymətləndirilir.",
+      "topic_key": "russia-ukraine-largest-prisoner-swap",
+      "sources": [
+        "TRT Haber"
+      ]
     }
   ],
   "pending_queue": [
-    {
-      "headline_az": "Rusiya və Ukrayna arasında müharibənin ən böyük əsir mübadiləsi baş tutdu",
-      "summary_az": "Rusiya və Ukrayna nümayəndələri demək olar ki, beşildir davam edən münaqişənin ən iri miqyaslı əsir mübadiləsinin ilk mərhələsində qarşılıqlı olaraq 500-şər əsiri azad ediblər. Tərəflər arasında bu addım humanitar baxımdan mühüm irəliləyiş kimi qiymətləndirilir.",
-      "category": "Dünya",
-      "region": "tr",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "russia-ukraine-largest-prisoner-swap",
-      "source_indices": [
-        10
-      ],
-      "sources": [
-        {
-          "name": "TRT Haber",
-          "url": "https://www.trthaber.com/haber/dunya/rusya-ve-ukrayna-en-buyuk-esir-takasinin-ilk-asamasinda-500er-esiri-serbest-birakti-966721.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-16T05:00:42.023909+00:00"
-    },
     {
       "headline_az": "Əsrin ikinci ən uzunmüddətli Günəş tutulması gözlənilir",
       "summary_az": "Elm adamlarının açıqlamasına görə, gələn ilin avqust ayında əsrin ikinci ən uzunmüddətli tam Günəş tutulması baş verəcək. Yer sakinlərinin maraqla gözlədiyi bu unikal təbiət hadisəsi astronomiya həvəskarları üçün əsl bayram olacaq.",
