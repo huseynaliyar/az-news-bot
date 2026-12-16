@@ -1,72 +1,5 @@
 {
   "seen_urls": {
-    "368c11dec7a14744": "2026-12-02T13:15:32.000483+00:00",
-    "cb9716c38f0280d3": "2026-12-02T13:15:32.000483+00:00",
-    "183bd3cbe20e287b": "2026-12-02T13:15:32.000483+00:00",
-    "8ef3dae3481495b6": "2026-12-02T13:15:32.000483+00:00",
-    "e00ba3349fd07c2b": "2026-12-02T13:15:32.000483+00:00",
-    "3502ad9198523bf9": "2026-12-02T13:15:32.000483+00:00",
-    "4a756e7b031cbb4b": "2026-12-02T13:15:32.000483+00:00",
-    "dcea7db160bb1f66": "2026-12-02T13:15:32.000483+00:00",
-    "d675eab8e8c6634d": "2026-12-02T13:15:32.000483+00:00",
-    "8d3ef52e32eb442e": "2026-12-02T13:15:32.000483+00:00",
-    "37d9db18320a2c0f": "2026-12-02T13:15:32.000483+00:00",
-    "0087bc644ec7ce03": "2026-12-02T13:15:32.000483+00:00",
-    "8b77985ddf4ea08e": "2026-12-02T13:15:32.000483+00:00",
-    "241862db4d7afb27": "2026-12-02T13:15:32.000483+00:00",
-    "951a947da99f05de": "2026-12-02T13:30:36.420948+00:00",
-    "fd5d44f6d0bf16b6": "2026-12-02T13:30:36.420948+00:00",
-    "b308d7125ebde877": "2026-12-02T13:30:36.420948+00:00",
-    "53608def286d04cb": "2026-12-02T13:30:36.420948+00:00",
-    "da4d1cac55368b8d": "2026-12-02T13:30:36.420948+00:00",
-    "dfb97aa0d7c7987b": "2026-12-02T13:30:36.420948+00:00",
-    "5ecc3c0fa5eac4dc": "2026-12-02T13:30:36.420948+00:00",
-    "f55198f09b927190": "2026-12-02T13:30:36.420948+00:00",
-    "4897c06df84a3e55": "2026-12-02T13:30:36.420948+00:00",
-    "7f877122a6776c25": "2026-12-02T13:30:36.420948+00:00",
-    "ade2f4a8445083bf": "2026-12-02T13:30:36.420948+00:00",
-    "0888bae0429a42af": "2026-12-02T13:30:36.420948+00:00",
-    "a9563ee14ac73c90": "2026-12-02T13:30:36.420948+00:00",
-    "960ff12cfaf04f88": "2026-12-02T13:30:36.420948+00:00",
-    "8ff11acdad01c08c": "2026-12-02T13:30:36.420948+00:00",
-    "6f3d932afbb0588e": "2026-12-02T13:30:36.420948+00:00",
-    "b6dd83fe7b326bbf": "2026-12-02T13:30:36.420948+00:00",
-    "0438d381510d3063": "2026-12-02T13:30:36.420948+00:00",
-    "4da2450b09760bc3": "2026-12-02T13:30:36.420948+00:00",
-    "fe6824dd9c6b9bb0": "2026-12-02T13:45:30.671263+00:00",
-    "b09fbd71367f3da1": "2026-12-02T13:45:30.671263+00:00",
-    "e775c5387ac34504": "2026-12-02T13:45:30.671263+00:00",
-    "3f6075cae9b0f252": "2026-12-02T13:45:30.671263+00:00",
-    "bf93b9df67fabeb0": "2026-12-02T13:45:30.671263+00:00",
-    "3ec25a106aaba80d": "2026-12-02T13:45:30.671263+00:00",
-    "53161437120b0540": "2026-12-02T13:45:30.671263+00:00",
-    "5e313324fee720ae": "2026-12-02T13:45:30.671263+00:00",
-    "03236b042f66071a": "2026-12-02T13:45:30.671263+00:00",
-    "c43a4c88b7ad72f7": "2026-12-02T13:45:30.671263+00:00",
-    "825a3c5f04553a38": "2026-12-02T13:45:30.671263+00:00",
-    "2f3b9d3614b101e9": "2026-12-02T13:45:30.671263+00:00",
-    "188985aa1cb4d360": "2026-12-02T13:45:30.671263+00:00",
-    "bcb06ab3643e89d4": "2026-12-02T13:45:30.671263+00:00",
-    "727ddc728b40cd93": "2026-12-02T13:45:30.671263+00:00",
-    "a3f0ceee7ecaa43b": "2026-12-02T13:45:30.671263+00:00",
-    "3de1e64880dfba3e": "2026-12-02T13:45:30.671263+00:00",
-    "ac4acce8bc0f302d": "2026-12-02T13:45:30.671263+00:00",
-    "f441511703848dc5": "2026-12-02T13:45:30.671263+00:00",
-    "b7817e18740c0cab": "2026-12-02T13:45:30.671263+00:00",
-    "723e9ce0869bfbc0": "2026-12-02T13:45:30.671263+00:00",
-    "3ab22dd336c93181": "2026-12-02T13:45:30.671263+00:00",
-    "4cbabd0f8e0e2c1a": "2026-12-02T13:45:30.671263+00:00",
-    "cd6d5fed39f246bc": "2026-12-02T14:00:49.144714+00:00",
-    "bd6d443998393f03": "2026-12-02T14:00:49.144714+00:00",
-    "61ea6b5488ceca17": "2026-12-02T14:00:49.144714+00:00",
-    "12df38fa1dc42ef1": "2026-12-02T14:00:49.144714+00:00",
-    "d990590835b7e503": "2026-12-02T14:00:49.144714+00:00",
-    "1e3996c1af1627b1": "2026-12-02T14:00:49.144714+00:00",
-    "0e05cf4c2eaff101": "2026-12-02T14:00:49.144714+00:00",
-    "31e41f6408b92522": "2026-12-02T14:00:49.144714+00:00",
-    "0b40558ebabff640": "2026-12-02T14:00:49.144714+00:00",
-    "b37546f7332cb249": "2026-12-02T14:00:49.144714+00:00",
-    "9c24255ea816555a": "2026-12-02T14:00:49.144714+00:00",
     "347dab656d03297f": "2026-12-02T14:15:35.730902+00:00",
     "c8baa3f81b19ce88": "2026-12-02T14:15:35.730902+00:00",
     "e248cd7fe7001979": "2026-12-02T14:15:35.730902+00:00",
@@ -10734,45 +10667,61 @@
     "89991f1bd0b112a5": "2026-12-16T13:00:55.509533+00:00",
     "0742b7a18bd0d957": "2026-12-16T13:00:55.509533+00:00",
     "bcb32bec381a68d5": "2026-12-16T13:00:55.509533+00:00",
-    "f8616f9faf32a1e3": "2026-12-16T13:00:55.509533+00:00"
+    "f8616f9faf32a1e3": "2026-12-16T13:00:55.509533+00:00",
+    "a7e882f34be5a812": "2026-12-16T14:01:00.676737+00:00",
+    "ec293e73aaa71bfa": "2026-12-16T14:01:00.676737+00:00",
+    "0508540ff6c647b9": "2026-12-16T14:01:00.676737+00:00",
+    "5e9bdd963a19aa16": "2026-12-16T14:01:00.676737+00:00",
+    "03b6ab4df06fa860": "2026-12-16T14:01:00.676737+00:00",
+    "411cfa12ee3cdbe8": "2026-12-16T14:01:00.676737+00:00",
+    "3576a89dcf0526ab": "2026-12-16T14:01:00.676737+00:00",
+    "325f5c5503af806a": "2026-12-16T14:01:00.676737+00:00",
+    "98f27458c59f461e": "2026-12-16T14:01:00.676737+00:00",
+    "b3cc8482aa79f520": "2026-12-16T14:01:00.676737+00:00",
+    "3f05c74543acf4fa": "2026-12-16T14:01:00.676737+00:00",
+    "de915ad4fdae4c11": "2026-12-16T14:01:00.676737+00:00",
+    "d191d11fc874cbd3": "2026-12-16T14:01:00.676737+00:00",
+    "b57ab45229115ce2": "2026-12-16T14:01:00.676737+00:00",
+    "28d5cfa67ebec255": "2026-12-16T14:01:00.676737+00:00",
+    "15c43d03765dc6b7": "2026-12-16T14:01:00.676737+00:00",
+    "63b3192b56f06e17": "2026-12-16T14:01:00.676737+00:00",
+    "0fdedd12e8045265": "2026-12-16T14:01:00.676737+00:00",
+    "026ec69fd2ecc1a1": "2026-12-16T14:01:00.676737+00:00",
+    "e56cfc3f09a35252": "2026-12-16T14:01:00.676737+00:00",
+    "219b0600ccbdc614": "2026-12-16T14:01:00.676737+00:00",
+    "291f1f0b27565277": "2026-12-16T14:01:00.676737+00:00",
+    "720d613080f63e41": "2026-12-16T14:01:00.676737+00:00",
+    "82333a0a76b58a68": "2026-12-16T14:01:00.676737+00:00",
+    "2a842ca377583856": "2026-12-16T14:01:00.676737+00:00",
+    "a2f36537622ce1ae": "2026-12-16T14:01:00.676737+00:00",
+    "fb7ac40fc555c643": "2026-12-16T14:01:00.676737+00:00",
+    "69e5e19a80eaf75f": "2026-12-16T14:01:00.676737+00:00",
+    "076ec7d29f9169ee": "2026-12-16T14:01:00.676737+00:00",
+    "7b63b49da98876e2": "2026-12-16T14:01:00.676737+00:00",
+    "6c6e3c864f8184c2": "2026-12-16T14:01:00.676737+00:00",
+    "80eeb7b6be18fa9f": "2026-12-16T14:01:00.676737+00:00",
+    "879bb1aa9f295d5b": "2026-12-16T14:01:00.676737+00:00",
+    "71a4a2c8e6d3a7c0": "2026-12-16T14:01:00.676737+00:00",
+    "37b3e8cc054e89d9": "2026-12-16T14:01:00.676737+00:00",
+    "7b82740fc6511fbb": "2026-12-16T14:01:00.676737+00:00",
+    "bf337ea4f1955884": "2026-12-16T14:01:00.676737+00:00",
+    "3dd8d5c08e3492a6": "2026-12-16T14:01:00.676737+00:00",
+    "4c76452f63dc9cc8": "2026-12-16T14:01:00.676737+00:00",
+    "5ba7331573b3849f": "2026-12-16T14:01:00.676737+00:00",
+    "912a0daed4ad3a68": "2026-12-16T14:01:00.676737+00:00",
+    "d41e10d756e799e5": "2026-12-16T14:01:00.676737+00:00",
+    "63fc7f2de7a1dd9e": "2026-12-16T14:01:00.676737+00:00",
+    "e3fd4307c334c151": "2026-12-16T14:01:00.676737+00:00",
+    "66130c59e5ef3a3e": "2026-12-16T14:01:00.676737+00:00",
+    "db1eaa2d3365b28a": "2026-12-16T14:01:00.676737+00:00",
+    "53d2c9388ac818ff": "2026-12-16T14:01:00.676737+00:00",
+    "14951339487a180d": "2026-12-16T14:01:00.676737+00:00",
+    "122f378f108a503e": "2026-12-16T14:01:00.676737+00:00",
+    "086152c51d8034cc": "2026-12-16T14:01:00.676737+00:00",
+    "99fb27b751efcb18": "2026-12-16T14:01:00.676737+00:00",
+    "7cbe778296143b40": "2026-12-16T14:01:00.676737+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-12-02T13:15:32.756158+00:00",
-      "headline_az": "Cio və Accenture-dan ABŞ-nin süni intellekt bazarına 480 milyonluq yatırım",
-      "summary_az": "Ambani-yə məxsus \"Jio\" şirkəti \"Accenture\" ilə birlikdə ABŞ-nin müəssisə süni intellekt bazarını hədəfləyən 480 milyon dollarlıq birgə müəssisə qurur. Bu tərəfdaşlıq süni intellekt məhsullarının qlobal miqyasda tətbiqini sürətləndirəcək.",
-      "topic_key": "jio-accenture-ai-venture",
-      "sources": [
-        "TechCrunch"
-      ]
-    },
-    {
-      "published_at": "2026-12-02T13:30:37.003379+00:00",
-      "headline_az": "3,5 milyard şifr oğurlandı: Rəqəmsal dünyada böyük təhlükə",
-      "summary_az": "Kiberdünyanı silkələyən yeni məlumat sızmasında 3,5 milyarddan çox istifadəçinin e-poçt ünvanı, adı və şifrləri oğurlanıb. Mütəxəssislər istifadəçiləri hesablarının təhlükəsizliyini dərhal yoxlamağa çağırırlar.",
-      "topic_key": "massive-cyber-password-leak",
-      "sources": [
-        "CNN Türk"
-      ]
-    },
-    {
-      "published_at": "2026-12-02T13:45:31.636647+00:00",
-      "headline_az": "Türkiyə Avropanın təbii qaz mərkəzinə çevrilir",
-      "summary_az": "Enerji və təbii sərvətlər naziri Alparslan Bayraktar ölkənin LNG sahəsindəki potensialını açıqlayıb. O, Türkiyənin mayeləşdirilmiş təbii qazı Avropaya çatdıran əsas regional mərkəzə çevrilə biləcəyini vurğulayıb.",
-      "topic_key": "turkey-lng-regional-gas-hub",
-      "sources": [
-        "TRT Haber"
-      ]
-    },
-    {
-      "published_at": "2026-12-02T14:00:52.155464+00:00",
-      "headline_az": "Yunanıstanda F-35 böhranı: Müxalifətdən sərt reaksiya",
-      "summary_az": "ABŞ tərəfindən Türkiyəyə F-35 qırıcılarının verilməsi ehtimalı Afinada siyasi gərginlik yaradıb. Müxalifət partiyaları Miçotakis hökumətini Vaşinqton qarşısında uğursuzluqda günahlandıraraq baş verənləri milli məğlubiyyət adlandırıblar.",
-      "topic_key": "greece-f35-political-crisis",
-      "sources": [
-        "CNN Türk"
-      ]
-    },
     {
       "published_at": "2026-12-02T14:15:36.459839+00:00",
       "headline_az": "Qlobal istiləşmə El Nino riskini 6 dəfə artırıb",
@@ -13148,9 +13097,41 @@
       "sources": [
         "AzerNews"
       ]
+    },
+    {
+      "published_at": "2026-12-16T14:01:05.233691+00:00",
+      "headline_az": "Rusiya-Ukrayna cəbhəsində gərginlik: Permdəki barıt zavodu vuruldu",
+      "summary_az": "Ukrayna qüvvələri Rusiyanın ən böyük hərbi sənaye müəssisələrindən olan Perm barıt zavoduna zərbə endirib. Hücum nəticəsində zavodun fəaliyyəti ciddi zərər görüb, bölgədə xəsarət alanların olduğu bildirilir.",
+      "topic_key": "russia-ukraine-perm-strike",
+      "sources": [
+        "AzerNews",
+        "Google News AZ"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "ABŞ-də süni intellekt şirkətlərinə qarşı böyük iddia",
+      "summary_az": "ABŞ-nin dörd ştatı aparıcı süni intellekt şirkətlərini təhlükəsizlik protokollarını pozmaqda və təhlükəli məhsullar hazırlamaqda ittiham edərək məhkəməyə verib. Bu addım texnologiya dünyasında AI tənzimləmələri ilə bağlı yeni bir dövrün başlanğıcı hesab olunur.",
+      "category": "Texnologiya",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "us-ai-lawsuit",
+      "source_indices": [
+        24
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/dunya/abdde-4-eyalet-onde-gelen-yapay-zeka-sirketlerine-dava-acti-966804.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-16T14:01:00.671354+00:00"
+    },
     {
       "headline_az": "Böyük Qayıdış davam edir: Xocavəndə daha 27 ailə yola salındı",
       "summary_az": "Prezident İlham Əliyevin tapşırığına uyğun olaraq işğaldan azad edilən ərazilərin bərpası və sakinlərin doğma yurdlarına qayıdışı uğurla davam edir. Nۆvbəti mərhələdə Xocavənd rayonuna qayıdan 27 ailə uzun həsrətdən sonra evlərinə qovuşur.",
