@@ -1,46 +1,5 @@
 {
   "seen_urls": {
-    "697e106cff17bc85": "2026-12-03T06:15:45.197688+00:00",
-    "3815fa83d06f4d56": "2026-12-03T06:15:45.197688+00:00",
-    "59ceb6d4b0a5fd2b": "2026-12-03T06:15:45.197688+00:00",
-    "a44aa9216f7509f5": "2026-12-03T06:15:45.197688+00:00",
-    "8a6af904f1c8be86": "2026-12-03T06:15:45.197688+00:00",
-    "45a4004e63223ff9": "2026-12-03T06:15:45.197688+00:00",
-    "3023296bea9e5c72": "2026-12-03T06:15:45.197688+00:00",
-    "19268b2a1a5c280c": "2026-12-03T06:15:45.197688+00:00",
-    "34d8f4ed14f91b50": "2026-12-03T06:15:45.197688+00:00",
-    "d34639185863536b": "2026-12-03T06:15:45.197688+00:00",
-    "98a59dfb9e3448d7": "2026-12-03T06:15:45.197688+00:00",
-    "0234a2a651eb0bd3": "2026-12-03T06:15:45.197688+00:00",
-    "4193e11e0b9a8a33": "2026-12-03T06:15:45.197688+00:00",
-    "b5d683cab1f8bf63": "2026-12-03T06:30:37.017558+00:00",
-    "1d7eb91b7d4c2ac4": "2026-12-03T06:30:37.017558+00:00",
-    "edd1a119f6ca71f8": "2026-12-03T06:30:37.017558+00:00",
-    "2845e6215321056b": "2026-12-03T06:30:37.017558+00:00",
-    "0209aa712092037b": "2026-12-03T06:30:37.017558+00:00",
-    "0611e7efd23aa59f": "2026-12-03T06:30:37.017558+00:00",
-    "135b8ae390a616a5": "2026-12-03T06:30:37.017558+00:00",
-    "feb66019f98dcc12": "2026-12-03T06:30:37.017558+00:00",
-    "e68c7711c25163d4": "2026-12-03T06:30:37.017558+00:00",
-    "ffd91d84e2158b85": "2026-12-03T06:30:37.017558+00:00",
-    "9d39ea27488ad7cb": "2026-12-03T06:45:46.667698+00:00",
-    "59ef9ca063acfb49": "2026-12-03T06:45:46.667698+00:00",
-    "1a7957f5b340b9f2": "2026-12-03T06:45:46.667698+00:00",
-    "9a58d488edd52c4b": "2026-12-03T06:45:46.667698+00:00",
-    "afd2d090ebe50507": "2026-12-03T06:45:46.667698+00:00",
-    "88ff16aa9d8b7838": "2026-12-03T06:45:46.667698+00:00",
-    "d0264376aa457f43": "2026-12-03T06:45:46.667698+00:00",
-    "0b418d43ddbc29c0": "2026-12-03T06:45:46.667698+00:00",
-    "85bb7692b3bacb2f": "2026-12-03T06:45:46.667698+00:00",
-    "a9a03ea20a59af66": "2026-12-03T06:45:46.667698+00:00",
-    "3a2f22de142faa72": "2026-12-03T06:45:46.667698+00:00",
-    "30a6d6009d74deb2": "2026-12-03T06:45:46.667698+00:00",
-    "da01c5a0f63587ed": "2026-12-03T06:45:46.667698+00:00",
-    "c6f8f186910a0851": "2026-12-03T06:45:46.667698+00:00",
-    "66a82598908536d9": "2026-12-03T06:45:46.667698+00:00",
-    "1ad4ccc42bd8026c": "2026-12-03T06:45:46.667698+00:00",
-    "8ee8b4734e95f35f": "2026-12-03T06:45:46.667698+00:00",
-    "bf8d404408c1b001": "2026-12-03T06:45:46.667698+00:00",
     "6c37351ccecaf966": "2026-12-03T07:00:45.742793+00:00",
     "125fb7dc22fb77e6": "2026-12-03T07:00:45.742793+00:00",
     "7268dabeaaa80f02": "2026-12-03T07:00:45.742793+00:00",
@@ -10689,28 +10648,53 @@
     "a794acb2f466562d": "2026-12-17T06:00:49.485577+00:00",
     "e5df22386312739c": "2026-12-17T06:00:49.485577+00:00",
     "30be013c163be890": "2026-12-17T06:00:49.485577+00:00",
-    "0dd126682a8f2628": "2026-12-17T06:00:49.485577+00:00"
+    "0dd126682a8f2628": "2026-12-17T06:00:49.485577+00:00",
+    "9b7d573fae3bf760": "2026-12-17T07:00:39.831752+00:00",
+    "027b2554cc7fb157": "2026-12-17T07:00:39.831752+00:00",
+    "9bad8e7b315addf2": "2026-12-17T07:00:39.831752+00:00",
+    "d9dac97b449f59d7": "2026-12-17T07:00:39.831752+00:00",
+    "9cb8a96bbc5d92b0": "2026-12-17T07:00:39.831752+00:00",
+    "5b00632b32f767c4": "2026-12-17T07:00:39.831752+00:00",
+    "b9ffc8a8b3342c88": "2026-12-17T07:00:39.831752+00:00",
+    "a757c50325396f21": "2026-12-17T07:00:39.831752+00:00",
+    "ca6fbc230be3b179": "2026-12-17T07:00:39.831752+00:00",
+    "476f7ada7d4ab8f7": "2026-12-17T07:00:39.831752+00:00",
+    "7b4e3316aedcb25d": "2026-12-17T07:00:39.831752+00:00",
+    "f66276f1954014b3": "2026-12-17T07:00:39.831752+00:00",
+    "4bc75648e9096983": "2026-12-17T07:00:39.831752+00:00",
+    "bcf0f5904b166143": "2026-12-17T07:00:39.831752+00:00",
+    "46335ec7cba77764": "2026-12-17T07:00:39.831752+00:00",
+    "755f18846cf67500": "2026-12-17T07:00:39.831752+00:00",
+    "20172e990c0f0710": "2026-12-17T07:00:39.831752+00:00",
+    "0ca3e90d2e77ae61": "2026-12-17T07:00:39.831752+00:00",
+    "8c330909b3462b02": "2026-12-17T07:00:39.831752+00:00",
+    "4ef8ea953c03b2d3": "2026-12-17T07:00:39.831752+00:00",
+    "10fe42cb176a0ddb": "2026-12-17T07:00:39.831752+00:00",
+    "f0acc809f477f90b": "2026-12-17T07:00:39.831752+00:00",
+    "20aff45a51e62319": "2026-12-17T07:00:39.831752+00:00",
+    "818b3fef3714b43e": "2026-12-17T07:00:39.831752+00:00",
+    "12cf6132e2de2147": "2026-12-17T07:00:39.831752+00:00",
+    "96465bb225ea9d9c": "2026-12-17T07:00:39.831752+00:00",
+    "4742db0248bc05de": "2026-12-17T07:00:39.831752+00:00",
+    "687b8becf0bd8d3a": "2026-12-17T07:00:39.831752+00:00",
+    "f85a02a9ff50bfd8": "2026-12-17T07:00:39.831752+00:00",
+    "0e4ba22938516b4b": "2026-12-17T07:00:39.831752+00:00",
+    "8f694f55b46a4438": "2026-12-17T07:00:39.831752+00:00",
+    "6b6b023777d9f980": "2026-12-17T07:00:39.831752+00:00",
+    "243dddf9f0fed6a5": "2026-12-17T07:00:39.831752+00:00",
+    "75084e86d997f40e": "2026-12-17T07:00:39.831752+00:00",
+    "dbc174c2836c8f0d": "2026-12-17T07:00:39.831752+00:00",
+    "0e63d4b9a5415e2a": "2026-12-17T07:00:39.831752+00:00",
+    "13f3ccaf2009c7e6": "2026-12-17T07:00:39.831752+00:00",
+    "8a35336869c48e73": "2026-12-17T07:00:39.831752+00:00",
+    "4b7f92c827bc24dc": "2026-12-17T07:00:39.831752+00:00",
+    "84fae2de53c14151": "2026-12-17T07:00:39.831752+00:00",
+    "675daf11f073b285": "2026-12-17T07:00:39.831752+00:00",
+    "eb17953a59fbaf48": "2026-12-17T07:00:39.831752+00:00",
+    "330754c3cd1b9960": "2026-12-17T07:00:39.831752+00:00",
+    "1f7ccaf55dab4109": "2026-12-17T07:00:39.831752+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-12-03T06:15:45.761126+00:00",
-      "headline_az": "Suriya rejimindən İran və Rusiyaya borc şoku",
-      "summary_az": "Suriya tərəfi sabiq rejim dövründən qalan borcları tanımadığını bəyan edərək həm İrana, həm də Rusiyaya sərt rest edib. Bu qərar bölgədəki diplomatik münasibətləri yenidən gərginləşdirə bilər.",
-      "topic_key": "syria-rejects-iran-russia-debt",
-      "sources": [
-        "Google News TR"
-      ]
-    },
-    {
-      "published_at": "2026-12-03T06:45:47.463547+00:00",
-      "headline_az": "Nepalda dəhşətli itki: minlərcə itkin şəxsin öldüyü təsdiqləndi",
-      "summary_az": "Avqust ayında ölkədə baş verən dağıdıcı daşqınlardan sonra itkin düşən minlərlə insanın həyatını itirdiyi rəsmən təsdiqlənib. Bu qərar həmin şəxslərin ailələrinin uzun müddətdir davam edən hüquqi qeyri-müəyyənliyinə son qoyub.",
-      "topic_key": "nepal-floods-missing-confirmed-deaths",
-      "sources": [
-        "Oxu.az",
-        "BBC World"
-      ]
-    },
     {
       "published_at": "2026-12-03T07:00:46.551770+00:00",
       "headline_az": "ABŞ-nin texnologiya nəhənglərindən təcili şifrələmə çağırışı",
@@ -12942,9 +12926,40 @@
       "sources": [
         "TRT Haber"
       ]
+    },
+    {
+      "published_at": "2026-12-17T07:00:41.932034+00:00",
+      "headline_az": "ABŞ Senatından sərt qərar: Çin və Rusiya avtomobilləri qadağan edilir",
+      "summary_az": "ABŞ Senatı Çin, Rusiya, İran və Şimali Koreya istehsalı olan əlaqəli avtomobillərin ölkə bazarına daxil olmasını qadağan edən qanun layihəsini yekdilliklə təsdiqləyib. Bu addım Vaşinqtonun milli təhlükəsizlik tədbirlərini daha da sərtləşdirdiyini göstərir.",
+      "topic_key": "us-senate-vehicle-ban",
+      "sources": [
+        "AzerNews"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "ABŞ-də süni intellekt nəhənglərinə qarşı böyük məhkəmə dalğası",
+      "summary_az": "ABŞ-nin dörd ştatı ictimai təhlükəsizliyi və uşaqları qorumaq məqsədilə OpenAI, Google, Meta və SpaceX kimi aparıcı texnologiya şirkətlərinə qarşı toplu məhkəmə iddiaları qaldırıb. Təşkilatlar süni intellekt sistemlərinin yaratdığı potensial təhlükələrə diqqət çəkirlər.",
+      "category": "Texnologiya",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "us-states-ai-lawsuit",
+      "source_indices": [
+        24
+      ],
+      "sources": [
+        {
+          "name": "NTV Dünya",
+          "url": "https://www.ntv.com.tr/dunya/abd-eyaletlerinden-yapay-zeka-devlerine-toplu-dava-olaganustu-tehlike-uyarisi-1755923"
+        }
+      ],
+      "importance": 8,
+      "image_url": "https://images.ntv.com.tr/images/2026-12-16T130014Z_699488873_RC21P1AJUQES_RTRMADP_3_AI-HEALTH-ANXIETY-466362.jpg",
+      "queued_at": "2026-12-17T07:00:39.827413+00:00"
+    },
     {
       "headline_az": "Süni intellekt agentləri ev ünvanlarını və gizli sirrləri faş edir",
       "summary_az": "Tədqiqatçıların apardığı son araşdırmalar göstərib ki, müasir süni intellekt agentləri istifadəçilərin şəxsi məlumatlarını, o cümlədən ev ünvanlarını və hətta gizli münasibətlərini belə üzə çıxarmaq potensialına malikdir.",
