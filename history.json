@@ -1,72 +1,5 @@
 {
   "seen_urls": {
-    "5600cd2222c75916": "2026-12-03T14:00:53.632875+00:00",
-    "4858938d1f23e564": "2026-12-03T14:00:53.632875+00:00",
-    "ab3c7c3a5711952d": "2026-12-03T14:00:53.632875+00:00",
-    "7ecffbc2f4ad71cf": "2026-12-03T14:00:53.632875+00:00",
-    "31e3248cb645faed": "2026-12-03T14:00:53.632875+00:00",
-    "a60f011b7e7846b3": "2026-12-03T14:00:53.632875+00:00",
-    "3774afd33e31ee46": "2026-12-03T14:00:53.632875+00:00",
-    "45e22feda6b2e5d6": "2026-12-03T14:00:53.632875+00:00",
-    "fc1201085982b38e": "2026-12-03T14:00:53.632875+00:00",
-    "3a0465e6c7bc28f9": "2026-12-03T14:00:53.632875+00:00",
-    "277ea5709790eaac": "2026-12-03T14:00:53.632875+00:00",
-    "517bd2555acd259c": "2026-12-03T14:00:53.632875+00:00",
-    "6f93157a49d07549": "2026-12-03T14:00:53.632875+00:00",
-    "f649277be34f8513": "2026-12-03T14:00:53.632875+00:00",
-    "e7b5089f466e3084": "2026-12-03T14:00:53.632875+00:00",
-    "fcc80a67107eb223": "2026-12-03T14:00:53.632875+00:00",
-    "5c19264c7e46b5da": "2026-12-03T14:15:37.933871+00:00",
-    "c9dae3b6f2cf26eb": "2026-12-03T14:15:37.933871+00:00",
-    "8a41408f72256999": "2026-12-03T14:15:37.933871+00:00",
-    "42781ebe623e60d4": "2026-12-03T14:15:37.933871+00:00",
-    "6572337b92646e58": "2026-12-03T14:15:37.933871+00:00",
-    "929fa8f7256e82a0": "2026-12-03T14:15:37.933871+00:00",
-    "fe2dfc0a79e25407": "2026-12-03T14:15:37.933871+00:00",
-    "a549b7dfaec4e74d": "2026-12-03T14:15:37.933871+00:00",
-    "a736ac55327664c8": "2026-12-03T14:15:37.933871+00:00",
-    "f227d5495acd1e50": "2026-12-03T14:15:37.933871+00:00",
-    "3c66961ab3bbcd28": "2026-12-03T14:15:37.933871+00:00",
-    "7f175b7f1405d321": "2026-12-03T14:15:37.933871+00:00",
-    "bc4335a0c2bc19ed": "2026-12-03T14:15:37.933871+00:00",
-    "cf9f8930118e32f4": "2026-12-03T14:15:37.933871+00:00",
-    "ea4fea200131981c": "2026-12-03T14:15:37.933871+00:00",
-    "b315fe1bbd138493": "2026-12-03T14:15:37.933871+00:00",
-    "1dcbd09a855c17ae": "2026-12-03T14:15:37.933871+00:00",
-    "9a9cb8f3bc422e9e": "2026-12-03T14:15:37.933871+00:00",
-    "70dd0def5ddb1406": "2026-12-03T14:15:37.933871+00:00",
-    "a164f1a7ebae9f86": "2026-12-03T14:15:37.933871+00:00",
-    "3f7b441e336c12a8": "2026-12-03T14:15:37.933871+00:00",
-    "facca581caa66868": "2026-12-03T14:15:37.933871+00:00",
-    "94722085de8c3517": "2026-12-03T14:15:37.933871+00:00",
-    "3728b31be7a16026": "2026-12-03T14:30:41.652404+00:00",
-    "0f6bbe93398bff53": "2026-12-03T14:30:41.652404+00:00",
-    "8fcaea74547df352": "2026-12-03T14:30:41.652404+00:00",
-    "bbda839f001198a1": "2026-12-03T14:30:41.652404+00:00",
-    "907f67f610f9841b": "2026-12-03T14:30:41.652404+00:00",
-    "8694b1089a5fba1a": "2026-12-03T14:30:41.652404+00:00",
-    "aa4dabeee85df93b": "2026-12-03T14:30:41.652404+00:00",
-    "dd7a9d87f430e560": "2026-12-03T14:30:41.652404+00:00",
-    "6badbfacb485799f": "2026-12-03T14:30:41.652404+00:00",
-    "8d37f2827c24dab1": "2026-12-03T14:30:41.652404+00:00",
-    "368912ce04ef6d83": "2026-12-03T14:30:41.652404+00:00",
-    "f2961af5ea64aa8f": "2026-12-03T14:30:41.652404+00:00",
-    "0b7903290ae79c0c": "2026-12-03T14:45:36.850215+00:00",
-    "952c27b1501708fd": "2026-12-03T14:45:36.850215+00:00",
-    "7ae165de5cfc9120": "2026-12-03T14:45:36.850215+00:00",
-    "daba4ca6682134b9": "2026-12-03T14:45:36.850215+00:00",
-    "c7f11c7b1005ee32": "2026-12-03T14:45:36.850215+00:00",
-    "729a642717ef6c70": "2026-12-03T14:45:36.850215+00:00",
-    "0c3e1bd24beb2d50": "2026-12-03T14:45:36.850215+00:00",
-    "7c87d0903a286dd8": "2026-12-03T14:45:36.850215+00:00",
-    "faa1dafed437cf44": "2026-12-03T14:45:36.850215+00:00",
-    "dfb11165ec10af31": "2026-12-03T14:45:36.850215+00:00",
-    "66c9054493d38cb4": "2026-12-03T14:45:36.850215+00:00",
-    "599002d3a0605153": "2026-12-03T14:45:36.850215+00:00",
-    "c342ffa26c9e0b09": "2026-12-03T14:45:36.850215+00:00",
-    "51db50f8f6e08f78": "2026-12-03T14:45:36.850215+00:00",
-    "5a5e8a39ff4d856a": "2026-12-03T14:45:36.850215+00:00",
-    "d9d24f305d3579a8": "2026-12-03T14:45:36.850215+00:00",
     "29240b69f2c4399a": "2026-12-03T15:01:13.159428+00:00",
     "763c8c00870edd25": "2026-12-03T15:01:13.159428+00:00",
     "967c07d818621a36": "2026-12-03T15:01:13.159428+00:00",
@@ -10609,46 +10542,53 @@
     "e2a23dd08d83df52": "2026-12-17T14:00:52.096079+00:00",
     "597785f35050c22d": "2026-12-17T14:00:52.096079+00:00",
     "95cba2051bb81903": "2026-12-17T14:00:52.096079+00:00",
-    "3d79d7c2c40b883c": "2026-12-17T14:00:52.096079+00:00"
+    "3d79d7c2c40b883c": "2026-12-17T14:00:52.096079+00:00",
+    "a2ed6dbce563dd31": "2026-12-17T15:00:55.159491+00:00",
+    "827fb2d8c71846b8": "2026-12-17T15:00:55.159491+00:00",
+    "ffbbdf915c57f714": "2026-12-17T15:00:55.159491+00:00",
+    "9e433e10c2df2c24": "2026-12-17T15:00:55.159491+00:00",
+    "c6b13ef16143c167": "2026-12-17T15:00:55.159491+00:00",
+    "70d752a5152f3e01": "2026-12-17T15:00:55.159491+00:00",
+    "198b93689fcec2d7": "2026-12-17T15:00:55.159491+00:00",
+    "b2e188d39e4a958d": "2026-12-17T15:00:55.159491+00:00",
+    "2895a151b4e280bd": "2026-12-17T15:00:55.159491+00:00",
+    "fb4aff3f050bcde5": "2026-12-17T15:00:55.159491+00:00",
+    "5b400071b8999c8e": "2026-12-17T15:00:55.159491+00:00",
+    "63d5c06948eaacf4": "2026-12-17T15:00:55.159491+00:00",
+    "2c411ec347224d57": "2026-12-17T15:00:55.159491+00:00",
+    "48a9d1afd728a3f2": "2026-12-17T15:00:55.159491+00:00",
+    "cc28e1833a0a3104": "2026-12-17T15:00:55.159491+00:00",
+    "f4f001cad12d3897": "2026-12-17T15:00:55.159491+00:00",
+    "54438375b69edefd": "2026-12-17T15:00:55.159491+00:00",
+    "371834b2f1e5fe0f": "2026-12-17T15:00:55.159491+00:00",
+    "d403d8cc70659524": "2026-12-17T15:00:55.159491+00:00",
+    "c1a0ffefdad04a5c": "2026-12-17T15:00:55.159491+00:00",
+    "c88ca76c57a5b7ac": "2026-12-17T15:00:55.159491+00:00",
+    "6d623b6d1b3392de": "2026-12-17T15:00:55.159491+00:00",
+    "b8a7c24c58585673": "2026-12-17T15:00:55.159491+00:00",
+    "12b8b14024e8c8dd": "2026-12-17T15:00:55.159491+00:00",
+    "a669998429427156": "2026-12-17T15:00:55.159491+00:00",
+    "8f9d3f2b646f19d6": "2026-12-17T15:00:55.159491+00:00",
+    "3e7cc6474a2a7e2d": "2026-12-17T15:00:55.159491+00:00",
+    "62a97c781e33c90b": "2026-12-17T15:00:55.159491+00:00",
+    "714a76a10e9d4e04": "2026-12-17T15:00:55.159491+00:00",
+    "87d011c67e8af867": "2026-12-17T15:00:55.159491+00:00",
+    "37e08adebce28da5": "2026-12-17T15:00:55.159491+00:00",
+    "c7e65d5a9493b9ed": "2026-12-17T15:00:55.159491+00:00",
+    "52d7872db1037e92": "2026-12-17T15:00:55.159491+00:00",
+    "f2eaa3ead0099acd": "2026-12-17T15:00:55.159491+00:00",
+    "d7b6dbca4327a8db": "2026-12-17T15:00:55.159491+00:00",
+    "c4d1907db9970e52": "2026-12-17T15:00:55.159491+00:00",
+    "0b8c42e47073e165": "2026-12-17T15:00:55.159491+00:00",
+    "00069012ff5860ed": "2026-12-17T15:00:55.159491+00:00",
+    "711fed9e26011556": "2026-12-17T15:00:55.159491+00:00",
+    "3c04fa1eb91b70be": "2026-12-17T15:00:55.159491+00:00",
+    "83c889d3c912283d": "2026-12-17T15:00:55.159491+00:00",
+    "5fecc9d7a6dd8665": "2026-12-17T15:00:55.159491+00:00",
+    "31591f95738a3586": "2026-12-17T15:00:55.159491+00:00",
+    "595917643e19c373": "2026-12-17T15:00:55.159491+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-12-03T14:00:58.864994+00:00",
-      "headline_az": "Populyar qadın sağlamlığı tətbiqi \"Flo\" teletibb sahəsinə qoşulur",
-      "summary_az": "\"Flo\" şirkəti \"Elektra Health\"i satın alaraq və \"Flo Clinic\" xidmətini istifadəyə verərək fəaliyyət dairəsini genişləndirir. Yeni platforma ilkin mərhələdə perimenopauza dövründə olan qadınlara tibbi xidmət göstərəcək.",
-      "topic_key": "flo-expands-telehealth-elektra-health",
-      "sources": [
-        "TechCrunch"
-      ]
-    },
-    {
-      "published_at": "2026-12-03T14:15:38.657639+00:00",
-      "headline_az": "Ford-dan sərfəli qiymətə tamamilə yeni elektromobil inqilabı",
-      "summary_az": "Şirkət sənayedə ilk dəfə olaraq sərfəli qiymətə iki istiqamətli enerji doldurma və qabaqcıl idarəetmə sisteminə malik yeni \"Fathom\" elektrik yük maşınını təqdim edib. Modelin gələn il satışa çıxarılması və başlanğıc qiymətinin 28,350 dollar olması planlaşdırılır.",
-      "topic_key": "ford-fathom-electric-truck",
-      "sources": [
-        "TechCrunch",
-        "The Verge"
-      ]
-    },
-    {
-      "published_at": "2026-12-03T14:30:43.574759+00:00",
-      "headline_az": "Dünyanın milyarderləri bir ildə necə bu qədər zənginləşdi?",
-      "summary_az": "2026-cı ildə qlobal miqyasda milyarderlərin ümumi sərvəti təxminən 25% artaraq 19,7 trilyon dollarla tarixi rekorza imza atıb. Xüsusilə texnologiya sektorunun liderlik etdiyi bu dövrdə dünyadakı milyarderlərin sayı 3302 nəfərə yüksəlib.",
-      "topic_key": "global-billionaires-wealth-record",
-      "sources": [
-        "NTV Dünya"
-      ]
-    },
-    {
-      "published_at": "2026-12-03T14:45:37.509962+00:00",
-      "headline_az": "Azərbaycan hərbçilərinin maaşları artırıldı",
-      "summary_az": "Müdafiə Nazirliyində hərbi qulluqçuların əməyinin ödənişi sistemi beynəlxalq standartlara və qabaqcıl ordu quruculuğu təcrübəsinə uyğunlaşdırılıb. Aparılan islahatlar nəticəsində hərbçilərin əməkhaqlarında əhəmiyyətli artımlar edilib.",
-      "topic_key": "azerbaijan-military-salary-increase",
-      "sources": [
-        "Oxu.az"
-      ]
-    },
     {
       "published_at": "2026-12-03T15:15:59.041158+00:00",
       "headline_az": "Meta-nı Avropa İttifaqında milyonlarla dollarlıq cərimələr gözləyir",
@@ -12725,6 +12665,15 @@
       "sources": [
         "Oxu.az"
       ]
+    },
+    {
+      "published_at": "2026-12-17T15:00:56.723290+00:00",
+      "headline_az": "SOCAR Sumqayıtda yeni neft-kimya kompleksi qurur",
+      "summary_az": "SOCAR yeni neft emalı və neft-kimya kompleksinin layihələndirilməsi üçün ABŞ-ın \"Fluor Corporation\" şirkəti ilə əməkdaşlığa başlayıb. Bu addım Azərbaycanın sənaye potensialını və qeyri-neft sektorundakı mövqeyini daha da gücləndirəcək.",
+      "topic_key": "socar-sumgayit-refinery-project",
+      "sources": [
+        "AzerNews"
+      ]
     }
   ],
   "pending_queue": [
@@ -12771,28 +12720,6 @@
       "importance": 8,
       "image_url": "",
       "queued_at": "2026-12-17T11:00:41.512885+00:00"
-    },
-    {
-      "headline_az": "ABŞ-də süni intellekt nəhənglərinə qarşı böyük məhkəmə dalğası",
-      "summary_az": "ABŞ-nin dörd ştatı ictimai təhlükəsizliyi və uşaqları qorumaq məqsədilə OpenAI, Google, Meta və SpaceX kimi aparıcı texnologiya şirkətlərinə qarşı toplu məhkəmə iddiaları qaldırıb. Təşkilatlar süni intellekt sistemlərinin yaratdığı potensial təhlükələrə diqqət çəkirlər.",
-      "category": "Texnologiya",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "us-states-ai-lawsuit",
-      "source_indices": [
-        24
-      ],
-      "sources": [
-        {
-          "name": "NTV Dünya",
-          "url": "https://www.ntv.com.tr/dunya/abd-eyaletlerinden-yapay-zeka-devlerine-toplu-dava-olaganustu-tehlike-uyarisi-1755923"
-        }
-      ],
-      "importance": 8,
-      "image_url": "https://images.ntv.com.tr/images/2026-12-16T130014Z_699488873_RC21P1AJUQES_RTRMADP_3_AI-HEALTH-ANXIETY-466362.jpg",
-      "queued_at": "2026-12-17T07:00:39.827413+00:00"
     }
   ]
 }
