@@ -1,36 +1,5 @@
 {
   "seen_urls": {
-    "6e399c1cfea7ab76": "2026-12-03T04:15:29.845949+00:00",
-    "793b8750edd3498f": "2026-12-03T04:15:29.845949+00:00",
-    "c9de9d38446f36d5": "2026-12-03T04:15:29.845949+00:00",
-    "aa564900445b3292": "2026-12-03T04:15:29.845949+00:00",
-    "b75d4058495db92b": "2026-12-03T04:15:29.845949+00:00",
-    "d3276e7b76296c4a": "2026-12-03T04:30:42.528991+00:00",
-    "593162c951dd3cba": "2026-12-03T04:30:42.528991+00:00",
-    "fd6c8b15c914b315": "2026-12-03T04:30:42.528991+00:00",
-    "81a01c87c8787df0": "2026-12-03T04:30:42.528991+00:00",
-    "6513425f8a8a3121": "2026-12-03T04:30:42.528991+00:00",
-    "a62bd72f7563cece": "2026-12-03T04:30:42.528991+00:00",
-    "a9a7ef4b426ce604": "2026-12-03T04:30:42.528991+00:00",
-    "c80d04481fef45c0": "2026-12-03T04:30:42.528991+00:00",
-    "ac08ef2748cae6c5": "2026-12-03T04:45:30.275940+00:00",
-    "4e4dd13e76283fcf": "2026-12-03T04:45:30.275940+00:00",
-    "3d66cfcb87089999": "2026-12-03T04:45:30.275940+00:00",
-    "b21dd5b59dc87af6": "2026-12-03T04:45:30.275940+00:00",
-    "c22edda82488fbac": "2026-12-03T04:45:30.275940+00:00",
-    "93afd8259f682587": "2026-12-03T04:45:30.275940+00:00",
-    "42c36c9f3bfe4741": "2026-12-03T04:45:30.275940+00:00",
-    "803aa7af6c609df6": "2026-12-03T04:45:30.275940+00:00",
-    "0b5c7c821d834119": "2026-12-03T04:45:30.275940+00:00",
-    "447b28174a2d58d5": "2026-12-03T04:45:30.275940+00:00",
-    "205c2fde28215c78": "2026-12-03T05:00:38.716195+00:00",
-    "b3b0d9016d7a488d": "2026-12-03T05:00:38.716195+00:00",
-    "3b188c962be4db31": "2026-12-03T05:00:38.716195+00:00",
-    "8ad8a92ff86ced77": "2026-12-03T05:00:38.716195+00:00",
-    "547a16118578a4eb": "2026-12-03T05:00:38.716195+00:00",
-    "01280c652b9341d8": "2026-12-03T05:00:38.716195+00:00",
-    "f9eceaed67e657a9": "2026-12-03T05:00:38.716195+00:00",
-    "27f9bc8119237639": "2026-12-03T05:00:38.716195+00:00",
     "81f6fb69cf668592": "2026-12-03T05:15:30.867741+00:00",
     "34303524a3b20ee2": "2026-12-03T05:15:30.867741+00:00",
     "cc087bda68bd0469": "2026-12-03T05:15:30.867741+00:00",
@@ -10694,27 +10663,44 @@
     "24220cfe432d4457": "2026-12-17T04:00:50.681748+00:00",
     "45f16bc93b5dbe41": "2026-12-17T04:00:50.681748+00:00",
     "9d74c2b479eb9b7d": "2026-12-17T04:00:50.681748+00:00",
-    "c59d778c7d776857": "2026-12-17T04:00:50.681748+00:00"
+    "c59d778c7d776857": "2026-12-17T04:00:50.681748+00:00",
+    "488ed9989f01ea50": "2026-12-17T05:00:40.125731+00:00",
+    "3e76ff3cfd73721e": "2026-12-17T05:00:40.125731+00:00",
+    "171dc00d98df7aab": "2026-12-17T05:00:40.125731+00:00",
+    "6827554c24b54bf0": "2026-12-17T05:00:40.125731+00:00",
+    "96b1cd0dc3f8f251": "2026-12-17T05:00:40.125731+00:00",
+    "c29ae59b826d4c11": "2026-12-17T05:00:40.125731+00:00",
+    "4267a5003bd6a62f": "2026-12-17T05:00:40.125731+00:00",
+    "446374b49fbae8f2": "2026-12-17T05:00:40.125731+00:00",
+    "f7e989f79feab43f": "2026-12-17T05:00:40.125731+00:00",
+    "d32df0c39397842c": "2026-12-17T05:00:40.125731+00:00",
+    "5040f9d5023cb9c5": "2026-12-17T05:00:40.125731+00:00",
+    "553342d635bf6dc3": "2026-12-17T05:00:40.125731+00:00",
+    "5d90b46bc0200584": "2026-12-17T05:00:40.125731+00:00",
+    "2af4bc526ca803f7": "2026-12-17T05:00:40.125731+00:00",
+    "47165dd53bfaca4e": "2026-12-17T05:00:40.125731+00:00",
+    "4fa54c7ca13ed931": "2026-12-17T05:00:40.125731+00:00",
+    "40d951de34766df1": "2026-12-17T05:00:40.125731+00:00",
+    "e1a9b7267816f1f7": "2026-12-17T05:00:40.125731+00:00",
+    "ec6bd9789a14e526": "2026-12-17T05:00:40.125731+00:00",
+    "29c301b589330d16": "2026-12-17T05:00:40.125731+00:00",
+    "c1d5f8ce4965411f": "2026-12-17T05:00:40.125731+00:00",
+    "ecc7b8e8fc487836": "2026-12-17T05:00:40.125731+00:00",
+    "065ff1852ecab6f3": "2026-12-17T05:00:40.125731+00:00",
+    "7012c095ac2f6e48": "2026-12-17T05:00:40.125731+00:00",
+    "8cd6f72216b17ce8": "2026-12-17T05:00:40.125731+00:00",
+    "268457e048e468cd": "2026-12-17T05:00:40.125731+00:00",
+    "922e6562591874df": "2026-12-17T05:00:40.125731+00:00",
+    "2422da88a39e99e5": "2026-12-17T05:00:40.125731+00:00",
+    "6314f34c0c1f3cb8": "2026-12-17T05:00:40.125731+00:00",
+    "96979342c720b9fb": "2026-12-17T05:00:40.125731+00:00",
+    "196d926af7a05a70": "2026-12-17T05:00:40.125731+00:00",
+    "a29327f39a8eea49": "2026-12-17T05:00:40.125731+00:00",
+    "e709cab5d571d598": "2026-12-17T05:00:40.125731+00:00",
+    "c98840d649ee9ede": "2026-12-17T05:00:40.125731+00:00",
+    "b5ebdfb36c251ece": "2026-12-17T05:00:40.125731+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-12-03T04:45:30.889483+00:00",
-      "headline_az": "ABŞ Konqresindən şəffaflıq addımı: Ceffri Epşteynin gizli sənədləri açıqlanır",
-      "summary_az": "ABŞ Konqresi hər iki partiyanın nadir həmrəyliyi ilə Ceffri Epşteyn işinə aid daha çox sənədin ictimaiyyətə açıqlanmasına səs verdi. Qərar ölkədə şəffaflığın təmin olunması istiqamətində mühüm addım kimi qiymətləndirilir.",
-      "topic_key": "us-congress-epstein-files",
-      "sources": [
-        "Al Jazeera"
-      ]
-    },
-    {
-      "published_at": "2026-12-03T05:00:39.900943+00:00",
-      "headline_az": "Pentaqonda istefa şoku: Tramp Hegseth-in yerinə kimləri axtarır?",
-      "summary_az": "ABŞ Prezidenti Donald Trampın müdafiə naziri Pit Hegseth-in fəaliyyətindən narazı olduğu və onun yerinə keçə biləcək namizədləri müzakirə etdiyi bildirilir. Kulis məlumatlarına görə, Vaşinqtonda yeni rəhbərlik üçün artıq əsas favoritlərin adları səslənir.",
-      "topic_key": "trump-pentagon-hegseth-replacement",
-      "sources": [
-        "CNN Türk"
-      ]
-    },
     {
       "published_at": "2026-12-03T05:15:31.725443+00:00",
       "headline_az": "Google-dan nəhəng yatırım: Corciyada 17 milyard dollarlıq data mərkəzi tikilir",
@@ -12974,9 +12960,62 @@
       "sources": [
         "Oxu.az"
       ]
+    },
+    {
+      "published_at": "2026-12-17T05:00:43.416692+00:00",
+      "headline_az": "Kosmosda möhtəşəm an: Hubble ulduz partlayışını görüntülədi",
+      "summary_az": "NASA-nın Hubble Uzay Teleskobu uzaq bir sarmal qalaktikada baş verən nəhəng ulduz partlayışını (supernova) obyektivinə yaxalayıb. Bu kəşf kainatın genişlənmə sürətinin daha dəqiq hesablanmasına kömək edəcək.",
+      "topic_key": "hubble-telescope-supernova-capture",
+      "sources": [
+        "TRT Haber"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Bədəni 12 dərəcə sərinlədən möcüzəvi kumaş hazırlanıb",
+      "summary_az": "Alimlər qlobal istiləşməyə qarşı mübarizədə inqilabi addım ataraq həddindən artıq isti havalarda insan dərisini təbii pambıqla müqayisədə 12 dərəcəyə qədər sərin saxlaya bilən xüsusi parça istehsal ediblər.",
+      "category": "Texnologiya",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "skin-cooling-fabric-development",
+      "source_indices": [
+        16
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/dunya/bilim-insanlari-asiri-sicakta-cildi-12-santigrat-dereceye-kadar-sogutan-bir-kumas-gelistirdi-966875.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-17T05:00:40.119463+00:00"
+    },
+    {
+      "headline_az": "Süni intellekt agentləri ev ünvanlarını və gizli sirrləri faş edir",
+      "summary_az": "Tədqiqatçıların apardığı son araşdırmalar göstərib ki, müasir süni intellekt agentləri istifadəçilərin şəxsi məlumatlarını, o cümlədən ev ünvanlarını və hətta gizli münasibətlərini belə üzə çıxarmaq potensialına malikdir.",
+      "category": "Texnologiya",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "ai-agents-privacy-risks",
+      "source_indices": [
+        19
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/dunya/arastirmacilara-gore-yapay-zeka-ajanlari-ev-adresinden-gizli-iliskilere-kadar-her-seyi-ortaya-cikarabiliyor-966872.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-17T05:00:40.119463+00:00"
+    },
     {
       "headline_az": "Meta-nın süni intellekt planı: Milyonlarla kitab skan edilib məhv ediləcək",
       "summary_az": "Yazarlar və yayınevlərinin Meta-ya qarşı qaldırdığı məhkəmə işində ortaya çıxan sənədlər şirkətin süni intellekt modellərini öyrütmək üçün milyonlarla kitabın səhifələrini kəsərək rəqəmsallaşdırdığını üzə çıxarıb. Bu addım müəllif hüquqları ilə bağlı ciddi mübahisələrə səbəb olub.",
