@@ -1,47 +1,5 @@
 {
   "seen_urls": {
-    "81f6fb69cf668592": "2026-12-03T05:15:30.867741+00:00",
-    "34303524a3b20ee2": "2026-12-03T05:15:30.867741+00:00",
-    "cc087bda68bd0469": "2026-12-03T05:15:30.867741+00:00",
-    "7eea361f6d1975a1": "2026-12-03T05:15:30.867741+00:00",
-    "325fd753bfd7e532": "2026-12-03T05:15:30.867741+00:00",
-    "dc7b4b076c10fde6": "2026-12-03T05:15:30.867741+00:00",
-    "ae3d471ffe4e1c3a": "2026-12-03T05:15:30.867741+00:00",
-    "3d936e90260d67bb": "2026-12-03T05:15:30.867741+00:00",
-    "d6531e88eb0741d0": "2026-12-03T05:15:30.867741+00:00",
-    "e4c1e5420d7afd74": "2026-12-03T05:15:30.867741+00:00",
-    "94027d03092e028f": "2026-12-03T05:30:34.824333+00:00",
-    "2eff0ca9c2f63ea2": "2026-12-03T05:30:34.824333+00:00",
-    "73bc496620521d81": "2026-12-03T05:30:34.824333+00:00",
-    "157775a45dda4724": "2026-12-03T05:30:34.824333+00:00",
-    "bda4eafd3bdeeee3": "2026-12-03T05:30:34.824333+00:00",
-    "10469d0762655b43": "2026-12-03T05:30:34.824333+00:00",
-    "685742a369b47765": "2026-12-03T05:30:34.824333+00:00",
-    "0714081d282c043c": "2026-12-03T05:30:34.824333+00:00",
-    "861ff957da170ca7": "2026-12-03T05:30:34.824333+00:00",
-    "9a43a8df55a806c1": "2026-12-03T05:45:28.713579+00:00",
-    "3f7ada0e65e441d3": "2026-12-03T05:45:28.713579+00:00",
-    "32495eebd0571d9e": "2026-12-03T05:45:28.713579+00:00",
-    "f27123c94a963b97": "2026-12-03T05:45:28.713579+00:00",
-    "fcd4fe2d5aef2ef5": "2026-12-03T05:45:28.713579+00:00",
-    "0b0d2debc35449e0": "2026-12-03T05:45:28.713579+00:00",
-    "dfa4df8c25e2ffed": "2026-12-03T05:45:28.713579+00:00",
-    "76d0257b9a4c5f55": "2026-12-03T05:45:28.713579+00:00",
-    "0badf618a116f8e9": "2026-12-03T05:45:28.713579+00:00",
-    "c27e2e92c90b8d93": "2026-12-03T05:45:28.713579+00:00",
-    "bd16c536aa3b4bbf": "2026-12-03T06:00:41.150527+00:00",
-    "144d2afd1f21d76d": "2026-12-03T06:00:41.150527+00:00",
-    "13f9613447764cdc": "2026-12-03T06:00:41.150527+00:00",
-    "f582b2ad92ff09e0": "2026-12-03T06:00:41.150527+00:00",
-    "fc8e3d87e9b24bb5": "2026-12-03T06:00:41.150527+00:00",
-    "1c5bfdd28ff2aee6": "2026-12-03T06:00:41.150527+00:00",
-    "f92bbd361b181754": "2026-12-03T06:00:41.150527+00:00",
-    "ba268d8e67e360c0": "2026-12-03T06:00:41.150527+00:00",
-    "2e97041089e6bb20": "2026-12-03T06:00:41.150527+00:00",
-    "c422a63f445a8998": "2026-12-03T06:00:41.150527+00:00",
-    "9b8297beaa3b21ec": "2026-12-03T06:00:41.150527+00:00",
-    "523d6107de7191d3": "2026-12-03T06:00:41.150527+00:00",
-    "2de6c7625d7f0d6f": "2026-12-03T06:00:41.150527+00:00",
     "697e106cff17bc85": "2026-12-03T06:15:45.197688+00:00",
     "3815fa83d06f4d56": "2026-12-03T06:15:45.197688+00:00",
     "59ceb6d4b0a5fd2b": "2026-12-03T06:15:45.197688+00:00",
@@ -10698,36 +10656,42 @@
     "a29327f39a8eea49": "2026-12-17T05:00:40.125731+00:00",
     "e709cab5d571d598": "2026-12-17T05:00:40.125731+00:00",
     "c98840d649ee9ede": "2026-12-17T05:00:40.125731+00:00",
-    "b5ebdfb36c251ece": "2026-12-17T05:00:40.125731+00:00"
+    "b5ebdfb36c251ece": "2026-12-17T05:00:40.125731+00:00",
+    "7603f0d08ad5fa4a": "2026-12-17T06:00:49.485577+00:00",
+    "4bd4479e69ff3e6a": "2026-12-17T06:00:49.485577+00:00",
+    "a758eec33516ecaf": "2026-12-17T06:00:49.485577+00:00",
+    "c1e14879253df09c": "2026-12-17T06:00:49.485577+00:00",
+    "ad7e79244f330926": "2026-12-17T06:00:49.485577+00:00",
+    "9e5b140944b128fd": "2026-12-17T06:00:49.485577+00:00",
+    "d1a8a62f949e6a4c": "2026-12-17T06:00:49.485577+00:00",
+    "2f0cccbfdd365d6a": "2026-12-17T06:00:49.485577+00:00",
+    "68c2fb6a1fface5a": "2026-12-17T06:00:49.485577+00:00",
+    "34d93706395a0662": "2026-12-17T06:00:49.485577+00:00",
+    "692984b2cc802107": "2026-12-17T06:00:49.485577+00:00",
+    "c41b3912083b385d": "2026-12-17T06:00:49.485577+00:00",
+    "54e45a2fea63093d": "2026-12-17T06:00:49.485577+00:00",
+    "7a73ba586c963eee": "2026-12-17T06:00:49.485577+00:00",
+    "494f6f69b36b66f1": "2026-12-17T06:00:49.485577+00:00",
+    "3e358270aa32eb81": "2026-12-17T06:00:49.485577+00:00",
+    "17e2e4af867627f2": "2026-12-17T06:00:49.485577+00:00",
+    "60a348d1c48ed6cd": "2026-12-17T06:00:49.485577+00:00",
+    "1473bc1183f6cc8b": "2026-12-17T06:00:49.485577+00:00",
+    "459312a23787c906": "2026-12-17T06:00:49.485577+00:00",
+    "6a766a512bc0029f": "2026-12-17T06:00:49.485577+00:00",
+    "bd16a4077e58affe": "2026-12-17T06:00:49.485577+00:00",
+    "ed9a6d0820357ce9": "2026-12-17T06:00:49.485577+00:00",
+    "06fa66a4d1c771d3": "2026-12-17T06:00:49.485577+00:00",
+    "43bdf3a0240a061c": "2026-12-17T06:00:49.485577+00:00",
+    "1d62149ad2ce4da3": "2026-12-17T06:00:49.485577+00:00",
+    "4bd11a2f433e4d15": "2026-12-17T06:00:49.485577+00:00",
+    "e326f385242fa644": "2026-12-17T06:00:49.485577+00:00",
+    "fe2f3907dd9fccdc": "2026-12-17T06:00:49.485577+00:00",
+    "a794acb2f466562d": "2026-12-17T06:00:49.485577+00:00",
+    "e5df22386312739c": "2026-12-17T06:00:49.485577+00:00",
+    "30be013c163be890": "2026-12-17T06:00:49.485577+00:00",
+    "0dd126682a8f2628": "2026-12-17T06:00:49.485577+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-12-03T05:15:31.725443+00:00",
-      "headline_az": "Google-dan nəhəng yatırım: Corciyada 17 milyard dollarlıq data mərkəzi tikilir",
-      "summary_az": "Alphabet şirkəti ABŞ-nin Corciya ştatında yeni data mərkəzləri kampusunun inşası üçün 17 milyard dollar sərmayə yatıracağını açıqlayıb. Layihə bölgədə birbaşa iş yerlərinin açılmasına və texnoloji infrastrukturun gücləndirilməsinə təkan verəcək.",
-      "topic_key": "google-georgia-datacenter-investment",
-      "sources": [
-        "AzerNews"
-      ]
-    },
-    {
-      "published_at": "2026-12-03T05:45:29.776497+00:00",
-      "headline_az": "Çinli texnologiya nəhəngləri Nvidia-dan imtina edərək yerli çiplərə keçir",
-      "summary_az": "ABŞ-nin tətbiq etdiyi yeni ixrac məhdudiyyətləri fonunda Çin şirkətləri büdcələrini Nvidia məhsulları əvəzinə yerli çip istehsalçılarına yönəldirlər. Bu addım qlobal yarımkeçirici bazarında yeni tarazlıqlar yarada bilər.",
-      "topic_key": "china-tech-shift-local-chips",
-      "sources": [
-        "NTV Dünya"
-      ]
-    },
-    {
-      "published_at": "2026-12-03T06:00:41.870374+00:00",
-      "headline_az": "Oxford alimlərindən günəş enerjisində inqilabi kəşf",
-      "summary_az": "Alimlər günəş işığını güclü şəkildə udan və ənənəvi materiallarla müqayisədə enerji itkisini təxminən 75% azaldan qeyri-adi yarımkeçirici material aşkar ediblər. Bu kəşf gələcəkdə günəş panellərinin səmərəliliyini kəskin şəkildə artra bilər.",
-      "topic_key": "oxford-solar-energy-material",
-      "sources": [
-        "ScienceDaily"
-      ]
-    },
     {
       "published_at": "2026-12-03T06:15:45.761126+00:00",
       "headline_az": "Suriya rejimindən İran və Rusiyaya borc şoku",
@@ -12969,31 +12933,18 @@
       "sources": [
         "TRT Haber"
       ]
+    },
+    {
+      "published_at": "2026-12-17T06:00:50.301092+00:00",
+      "headline_az": "Bədəni 12 dərəcə sərinlədən möcüzəvi kumaş hazırlanıb",
+      "summary_az": "Alimlər qlobal istiləşməyə qarşı mübarizədə inqilabi addım ataraq həddindən artıq isti havalarda insan dərisini təbii pambıqla müqayisədə 12 dərəcəyə qədər sərin saxlaya bilən xüsusi parça istehsal ediblər.",
+      "topic_key": "skin-cooling-fabric-development",
+      "sources": [
+        "TRT Haber"
+      ]
     }
   ],
   "pending_queue": [
-    {
-      "headline_az": "Bədəni 12 dərəcə sərinlədən möcüzəvi kumaş hazırlanıb",
-      "summary_az": "Alimlər qlobal istiləşməyə qarşı mübarizədə inqilabi addım ataraq həddindən artıq isti havalarda insan dərisini təbii pambıqla müqayisədə 12 dərəcəyə qədər sərin saxlaya bilən xüsusi parça istehsal ediblər.",
-      "category": "Texnologiya",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "skin-cooling-fabric-development",
-      "source_indices": [
-        16
-      ],
-      "sources": [
-        {
-          "name": "TRT Haber",
-          "url": "https://www.trthaber.com/haber/dunya/bilim-insanlari-asiri-sicakta-cildi-12-santigrat-dereceye-kadar-sogutan-bir-kumas-gelistirdi-966875.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-17T05:00:40.119463+00:00"
-    },
     {
       "headline_az": "Süni intellekt agentləri ev ünvanlarını və gizli sirrləri faş edir",
       "summary_az": "Tədqiqatçıların apardığı son araşdırmalar göstərib ki, müasir süni intellekt agentləri istifadəçilərin şəxsi məlumatlarını, o cümlədən ev ünvanlarını və hətta gizli münasibətlərini belə üzə çıxarmaq potensialına malikdir.",
