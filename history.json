@@ -1,40 +1,5 @@
 {
   "seen_urls": {
-    "e964fd243ca7b8f3": "2026-12-03T13:15:33.626873+00:00",
-    "412a6496d24e5995": "2026-12-03T13:15:33.626873+00:00",
-    "e6b75729908f0722": "2026-12-03T13:15:33.626873+00:00",
-    "2798969cc08fc121": "2026-12-03T13:15:33.626873+00:00",
-    "359296cf47de4046": "2026-12-03T13:15:33.626873+00:00",
-    "9268f21021449f0b": "2026-12-03T13:15:33.626873+00:00",
-    "35a4cb53c2f7f5ce": "2026-12-03T13:15:33.626873+00:00",
-    "3cb408481c87d6fa": "2026-12-03T13:15:33.626873+00:00",
-    "2098c6432b27e85b": "2026-12-03T13:15:33.626873+00:00",
-    "e4d29409d1c91766": "2026-12-03T13:15:33.626873+00:00",
-    "d2122ba289a14b2d": "2026-12-03T13:30:36.585177+00:00",
-    "cb852236187352e5": "2026-12-03T13:30:36.585177+00:00",
-    "6e53a068131a05a4": "2026-12-03T13:30:36.585177+00:00",
-    "035a6ecc058e3d03": "2026-12-03T13:30:36.585177+00:00",
-    "f55cbec6bd13ed5c": "2026-12-03T13:30:36.585177+00:00",
-    "f4a3d6f5edaf2a0e": "2026-12-03T13:30:36.585177+00:00",
-    "aceef6791f0000bd": "2026-12-03T13:30:36.585177+00:00",
-    "b53b51a67e1c2127": "2026-12-03T13:30:36.585177+00:00",
-    "523b837917c5d6c3": "2026-12-03T13:30:36.585177+00:00",
-    "3c76564187bb7a09": "2026-12-03T13:30:36.585177+00:00",
-    "fce5a9f17854dce9": "2026-12-03T13:30:36.585177+00:00",
-    "f1440f301eec45cc": "2026-12-03T13:30:36.585177+00:00",
-    "5c65b59ec59f7a14": "2026-12-03T13:30:36.585177+00:00",
-    "42e7b6056090c165": "2026-12-03T13:30:36.585177+00:00",
-    "4e31e396fe6a6a9f": "2026-12-03T13:30:36.585177+00:00",
-    "f341ca350ca41cbf": "2026-12-03T13:45:33.331531+00:00",
-    "774541b05f94257b": "2026-12-03T13:45:33.331531+00:00",
-    "f89dfcdcd669b4bd": "2026-12-03T13:45:33.331531+00:00",
-    "d9f4166af51899aa": "2026-12-03T13:45:33.331531+00:00",
-    "dcbb9bf5cd960d7a": "2026-12-03T13:45:33.331531+00:00",
-    "59c8a516d782e75c": "2026-12-03T13:45:33.331531+00:00",
-    "487bb7d951dbe4dd": "2026-12-03T13:45:33.331531+00:00",
-    "6e270ea915fe7836": "2026-12-03T13:45:33.331531+00:00",
-    "d51470717106ac72": "2026-12-03T13:45:33.331531+00:00",
-    "77ee0b47727252f2": "2026-12-03T13:45:33.331531+00:00",
     "5600cd2222c75916": "2026-12-03T14:00:53.632875+00:00",
     "4858938d1f23e564": "2026-12-03T14:00:53.632875+00:00",
     "ab3c7c3a5711952d": "2026-12-03T14:00:53.632875+00:00",
@@ -10599,36 +10564,54 @@
     "3294889c28d8fc7e": "2026-12-17T13:01:01.524391+00:00",
     "c2a98f79d29db30c": "2026-12-17T13:01:01.524391+00:00",
     "ac52dc058093ca0a": "2026-12-17T13:01:01.524391+00:00",
-    "19d7932753b9a95c": "2026-12-17T13:01:01.524391+00:00"
+    "19d7932753b9a95c": "2026-12-17T13:01:01.524391+00:00",
+    "7bec85be1390b807": "2026-12-17T14:00:52.096079+00:00",
+    "59a19d9c4f103ea4": "2026-12-17T14:00:52.096079+00:00",
+    "35e7ce7267056533": "2026-12-17T14:00:52.096079+00:00",
+    "ae75b9c86af8d900": "2026-12-17T14:00:52.096079+00:00",
+    "57f4e4d85427b968": "2026-12-17T14:00:52.096079+00:00",
+    "2b57b8596bf19461": "2026-12-17T14:00:52.096079+00:00",
+    "08227ef417b0dbb4": "2026-12-17T14:00:52.096079+00:00",
+    "7a6d3a70f84c7d89": "2026-12-17T14:00:52.096079+00:00",
+    "98ec05cd86306456": "2026-12-17T14:00:52.096079+00:00",
+    "81b2ff42be64e8cc": "2026-12-17T14:00:52.096079+00:00",
+    "6b0ea39810d7b3e0": "2026-12-17T14:00:52.096079+00:00",
+    "1f2bbd780eeb3482": "2026-12-17T14:00:52.096079+00:00",
+    "280a0d725c50489d": "2026-12-17T14:00:52.096079+00:00",
+    "0d42ae6b08fa9868": "2026-12-17T14:00:52.096079+00:00",
+    "a80e9203c4251fd5": "2026-12-17T14:00:52.096079+00:00",
+    "306b3a8a930f21ed": "2026-12-17T14:00:52.096079+00:00",
+    "3e882b2b1f8d88c7": "2026-12-17T14:00:52.096079+00:00",
+    "56abd13f3e0b1933": "2026-12-17T14:00:52.096079+00:00",
+    "03b79cfe6dff87e2": "2026-12-17T14:00:52.096079+00:00",
+    "e12bac66021d4f5f": "2026-12-17T14:00:52.096079+00:00",
+    "03b9eb2fd8a0a1b2": "2026-12-17T14:00:52.096079+00:00",
+    "d7c0519635e61998": "2026-12-17T14:00:52.096079+00:00",
+    "a4f27610c1543b1d": "2026-12-17T14:00:52.096079+00:00",
+    "b637a29921fc423b": "2026-12-17T14:00:52.096079+00:00",
+    "b903065a78f15b22": "2026-12-17T14:00:52.096079+00:00",
+    "4d815c652c6f3f96": "2026-12-17T14:00:52.096079+00:00",
+    "d68becf5a9b0d049": "2026-12-17T14:00:52.096079+00:00",
+    "66389e909fe3fdcc": "2026-12-17T14:00:52.096079+00:00",
+    "b100f349522cf5d1": "2026-12-17T14:00:52.096079+00:00",
+    "96ad9a5a5bb7e936": "2026-12-17T14:00:52.096079+00:00",
+    "ed671e0d172a6e7e": "2026-12-17T14:00:52.096079+00:00",
+    "c4b9e68c344c8aa2": "2026-12-17T14:00:52.096079+00:00",
+    "b911972503920d33": "2026-12-17T14:00:52.096079+00:00",
+    "d61925c13071b65e": "2026-12-17T14:00:52.096079+00:00",
+    "4e32d04ab9000b0b": "2026-12-17T14:00:52.096079+00:00",
+    "a3e92d391c7decfc": "2026-12-17T14:00:52.096079+00:00",
+    "8d0106d598cb3aed": "2026-12-17T14:00:52.096079+00:00",
+    "40dbfac25aab41f7": "2026-12-17T14:00:52.096079+00:00",
+    "1cf7b9a7516f7be5": "2026-12-17T14:00:52.096079+00:00",
+    "af794cbfc82c1828": "2026-12-17T14:00:52.096079+00:00",
+    "0be2ea131d9deeee": "2026-12-17T14:00:52.096079+00:00",
+    "e2a23dd08d83df52": "2026-12-17T14:00:52.096079+00:00",
+    "597785f35050c22d": "2026-12-17T14:00:52.096079+00:00",
+    "95cba2051bb81903": "2026-12-17T14:00:52.096079+00:00",
+    "3d79d7c2c40b883c": "2026-12-17T14:00:52.096079+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-12-03T13:15:34.773084+00:00",
-      "headline_az": "Aİ-dən elm adamlarına böyük dəstək: Vizalar asanlaşır",
-      "summary_az": "Avropa Komissiyası dünyanın müxtəlif yerlərindən olan tədqiqatçıları qitəyə cəlb etmək üçün hərəkətə keçib. Avropa Araşdırma Konseyinə ayrılan 700 milyon avroluq əlavə fond sayəsində elm insanları üçün viza prosedurları və maliyyə dəstəyi sadələşdiriləcək.",
-      "topic_key": "eu-researchers-visa-funding",
-      "sources": [
-        "TRT Haber"
-      ]
-    },
-    {
-      "published_at": "2026-12-03T13:30:37.167816+00:00",
-      "headline_az": "BMT-dən XƏBƏRDARLIQ: Ən güclü \"El Nino\" zirvəyə çatır",
-      "summary_az": "BMT-nin meteorologiya qurumu qeydə alınmış tarixçənin ən güclü \"El Nino\" təsirinin dekabr və yanvar aylarında pik həddə çatacağını açıqlayıb. Bu fenomen qlobal iqlimə və hava şəraitinə ciddi təsir göstərəcək.",
-      "topic_key": "un-strongest-el-nino-warning",
-      "sources": [
-        "Al Jazeera"
-      ]
-    },
-    {
-      "published_at": "2026-12-03T13:45:34.329913+00:00",
-      "headline_az": "Avropa Şurasından Fransaya sərt çağırış: Polis zorakılığına son qoyulsun",
-      "summary_az": "Avropa Şurasının İnsan Hüquqları üzrə Komissarı Maykl O'Flaherti Fransanı etiraz aksiyaları zamanı polisin güc tətbiqi və davranışlarına yenidən baxmağa çağırıb. Bəyanatda nümayişçilərə qarşı həddindən artıq güc istifadə edilməsindən narahatlıq ifadə olunub.",
-      "topic_key": "coe-urges-france-police-conduct",
-      "sources": [
-        "AzerNews"
-      ]
-    },
     {
       "published_at": "2026-12-03T14:00:58.864994+00:00",
       "headline_az": "Populyar qadın sağlamlığı tətbiqi \"Flo\" teletibb sahəsinə qoşulur",
@@ -12733,31 +12716,18 @@
         "AzerNews",
         "TRT Haber"
       ]
+    },
+    {
+      "published_at": "2026-12-17T14:00:52.540166+00:00",
+      "headline_az": "Azərbaycan və Gürcüstan arasında 20 illik qaz sazişi",
+      "summary_az": "SOCAR və Gürcüstan Neft və Qaz Korporasiyası arasında təbii qazın alqı-satqısı ilə bağlı 20 illik yeni müqavilənin danışıqları uğurla yekunlaşıb. Bu saziş iki ölkə arasında enerji təhlükəsizliyi sahəsində əməkdaşlığı uzunmüddətli perspektivdə möhkəmləndirir.",
+      "topic_key": "azerbaijan-georgia-gas-deal",
+      "sources": [
+        "Oxu.az"
+      ]
     }
   ],
   "pending_queue": [
-    {
-      "headline_az": "Azərbaycan və Gürcüstan arasında 20 illik qaz sazişi",
-      "summary_az": "SOCAR və Gürcüstan Neft və Qaz Korporasiyası arasında təbii qazın alqı-satqısı ilə bağlı 20 illik yeni müqavilənin danışıqları uğurla yekunlaşıb. Bu saziş iki ölkə arasında enerji təhlükəsizliyi sahəsində əməkdaşlığı uzunmüddətli perspektivdə möhkəmləndirir.",
-      "category": "İqtisadiyyat",
-      "region": "az",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "azerbaijan-georgia-gas-deal",
-      "source_indices": [
-        6
-      ],
-      "sources": [
-        {
-          "name": "Oxu.az",
-          "url": "https://oxu.az/iqtisadiyyat/gurcustan-ve-azerbaycan-20-illik-qaz-muqavilesi-imzaladi"
-        }
-      ],
-      "importance": 8,
-      "image_url": "https://images.oxu.az/2026/12/17/zNewa3dRxWNnky5QzYAPFW8Yb4T5bAkcmraYsfnt:640.webp",
-      "queued_at": "2026-12-17T13:01:01.518953+00:00"
-    },
     {
       "headline_az": "İranın \"qara siyahısı\": 14 Azərbaycan vətəndaşının ölkəyə girişi qadağan edildi",
       "summary_az": "İran rəsmi qurumları 14 Azərbaycan vətəndaşını ölkəyə girişinə qadağa qoyulan şəxslər siyahısına daxil edib. Siyahıda komitə sədri və bir qrup deputatın da yer aldığı bildirilir.",
