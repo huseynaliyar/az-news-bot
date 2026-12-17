@@ -1,84 +1,5 @@
 {
   "seen_urls": {
-    "f9965334f4e104af": "2026-12-03T12:00:51.200122+00:00",
-    "805a8b1cf08610f6": "2026-12-03T12:00:51.200122+00:00",
-    "4f4a8196e452f548": "2026-12-03T12:00:51.200122+00:00",
-    "6020d1ea11513e6e": "2026-12-03T12:00:51.200122+00:00",
-    "9a9b0396d5ef218a": "2026-12-03T12:00:51.200122+00:00",
-    "074d39b32818449e": "2026-12-03T12:00:51.200122+00:00",
-    "60d9890e5b3295c3": "2026-12-03T12:00:51.200122+00:00",
-    "532f6a1b666d8dbd": "2026-12-03T12:00:51.200122+00:00",
-    "4f9b6926907d9721": "2026-12-03T12:00:51.200122+00:00",
-    "a4274613bd0ce193": "2026-12-03T12:00:51.200122+00:00",
-    "c2549de538873729": "2026-12-03T12:00:51.200122+00:00",
-    "31b3b8ecd4b090e3": "2026-12-03T12:00:51.200122+00:00",
-    "25f3861f366fa7b6": "2026-12-03T12:00:51.200122+00:00",
-    "12dec49b29041025": "2026-12-03T12:00:51.200122+00:00",
-    "aeb3d75f11ae59ea": "2026-12-03T12:00:51.200122+00:00",
-    "320d7fcd5c99351b": "2026-12-03T12:15:56.107128+00:00",
-    "48910af978fad7f8": "2026-12-03T12:15:56.107128+00:00",
-    "190892d8153d0ee5": "2026-12-03T12:15:56.107128+00:00",
-    "fc7dc9c947a2cf66": "2026-12-03T12:15:56.107128+00:00",
-    "0f0f7583f14ade72": "2026-12-03T12:15:56.107128+00:00",
-    "4849d6134720e95c": "2026-12-03T12:15:56.107128+00:00",
-    "1c97c2bf8033cf46": "2026-12-03T12:15:56.107128+00:00",
-    "2ce2b2d756a58dc7": "2026-12-03T12:15:56.107128+00:00",
-    "03a00c53c766a6ff": "2026-12-03T12:15:56.107128+00:00",
-    "8fc2e86c8b3c3ede": "2026-12-03T12:15:56.107128+00:00",
-    "a3c48775f1c000e9": "2026-12-03T12:15:56.107128+00:00",
-    "0019f5b12680daba": "2026-12-03T12:15:56.107128+00:00",
-    "61340f0a032a20ee": "2026-12-03T12:30:35.930232+00:00",
-    "0b5edc3d5cdfba25": "2026-12-03T12:30:35.930232+00:00",
-    "6fe7c4d7f6ad702c": "2026-12-03T12:30:35.930232+00:00",
-    "d2df949c2826a6a1": "2026-12-03T12:30:35.930232+00:00",
-    "f942dbe3d4945c9b": "2026-12-03T12:30:35.930232+00:00",
-    "e9cda8d772ec079a": "2026-12-03T12:30:35.930232+00:00",
-    "4568a0b9522e1b22": "2026-12-03T12:30:35.930232+00:00",
-    "e428600ac3f0987a": "2026-12-03T12:30:35.930232+00:00",
-    "15cf3e9f6f4b49fb": "2026-12-03T12:30:35.930232+00:00",
-    "937bdceed6dec938": "2026-12-03T12:30:35.930232+00:00",
-    "b15697d2ed229fad": "2026-12-03T12:30:35.930232+00:00",
-    "34c6dcfff84d9647": "2026-12-03T12:30:35.930232+00:00",
-    "1a7f21db6ede9778": "2026-12-03T12:30:35.930232+00:00",
-    "05dfd0dda31826bb": "2026-12-03T12:30:35.930232+00:00",
-    "cce723a1b5433542": "2026-12-03T12:30:35.930232+00:00",
-    "c7820546e2464087": "2026-12-03T12:30:35.930232+00:00",
-    "c4507d0627e093e0": "2026-12-03T12:30:35.930232+00:00",
-    "7561d88877d6b75a": "2026-12-03T12:30:35.930232+00:00",
-    "96d8e5bf51c710f9": "2026-12-03T12:30:35.930232+00:00",
-    "40b55fe5270310a0": "2026-12-03T12:30:35.930232+00:00",
-    "e0bcb66e1311486f": "2026-12-03T12:30:35.930232+00:00",
-    "28a81f1b0963a790": "2026-12-03T12:30:35.930232+00:00",
-    "dedc3197c9f9d79d": "2026-12-03T12:30:35.930232+00:00",
-    "59982089a34c582f": "2026-12-03T12:45:42.784084+00:00",
-    "4d12d1f07f9f57e3": "2026-12-03T12:45:42.784084+00:00",
-    "89d500f6ffac6cfe": "2026-12-03T12:45:42.784084+00:00",
-    "a23e898ce1766fc0": "2026-12-03T12:45:42.784084+00:00",
-    "48247fcb5a4b572c": "2026-12-03T12:45:42.784084+00:00",
-    "c3741579c7542a2d": "2026-12-03T12:45:42.784084+00:00",
-    "eee4b5760f929dc5": "2026-12-03T12:45:42.784084+00:00",
-    "ae651f1e59d7f174": "2026-12-03T12:45:42.784084+00:00",
-    "3bdb1dd3ab172a4c": "2026-12-03T12:45:42.784084+00:00",
-    "2c504632363fb5dd": "2026-12-03T12:45:42.784084+00:00",
-    "3f7e2782b913d46a": "2026-12-03T12:45:42.784084+00:00",
-    "d6b9625db8ca4db5": "2026-12-03T12:45:42.784084+00:00",
-    "b3704c01bea72cea": "2026-12-03T13:00:53.613199+00:00",
-    "171e56c3dc523171": "2026-12-03T13:00:53.613199+00:00",
-    "6a7dd407c85770d5": "2026-12-03T13:00:53.613199+00:00",
-    "cb4fab2d69021ad2": "2026-12-03T13:00:53.613199+00:00",
-    "28d445feb0e494b8": "2026-12-03T13:00:53.613199+00:00",
-    "fa2c225294097e69": "2026-12-03T13:00:53.613199+00:00",
-    "3f98f18d17726545": "2026-12-03T13:00:53.613199+00:00",
-    "4d5e6f681c26b7ea": "2026-12-03T13:00:53.613199+00:00",
-    "12cfe3937f42c959": "2026-12-03T13:00:53.613199+00:00",
-    "de78904db8fc8711": "2026-12-03T13:00:53.613199+00:00",
-    "289c3914c0b8e00b": "2026-12-03T13:00:53.613199+00:00",
-    "27fcaa9d5efd20cb": "2026-12-03T13:00:53.613199+00:00",
-    "ed2970d40a7971af": "2026-12-03T13:00:53.613199+00:00",
-    "6185e553668355f5": "2026-12-03T13:00:53.613199+00:00",
-    "f5283dc20ed4eafe": "2026-12-03T13:00:53.613199+00:00",
-    "ad4a3a2a47f8be8e": "2026-12-03T13:00:53.613199+00:00",
-    "b26edd5c0ead0ae0": "2026-12-03T13:00:53.613199+00:00",
     "e964fd243ca7b8f3": "2026-12-03T13:15:33.626873+00:00",
     "412a6496d24e5995": "2026-12-03T13:15:33.626873+00:00",
     "e6b75729908f0722": "2026-12-03T13:15:33.626873+00:00",
@@ -10611,37 +10532,76 @@
     "8912906198a33004": "2026-12-17T12:00:49.205313+00:00",
     "f0d2485c47b000c3": "2026-12-17T12:00:49.205313+00:00",
     "7b1f086d624076a1": "2026-12-17T12:00:49.205313+00:00",
-    "49a9b00cfe102630": "2026-12-17T12:00:49.205313+00:00"
+    "49a9b00cfe102630": "2026-12-17T12:00:49.205313+00:00",
+    "3d9c367e3f331907": "2026-12-17T13:01:01.524391+00:00",
+    "ef1f1fd1e2cd8d49": "2026-12-17T13:01:01.524391+00:00",
+    "739fe006dd1a1e16": "2026-12-17T13:01:01.524391+00:00",
+    "82cfa30352c93240": "2026-12-17T13:01:01.524391+00:00",
+    "8bf8cd8fdd09998e": "2026-12-17T13:01:01.524391+00:00",
+    "0e68b160a39b3f91": "2026-12-17T13:01:01.524391+00:00",
+    "67d35275179038cc": "2026-12-17T13:01:01.524391+00:00",
+    "21d225e4a6681856": "2026-12-17T13:01:01.524391+00:00",
+    "4325ff06cdb4b35f": "2026-12-17T13:01:01.524391+00:00",
+    "1c1f735a01033497": "2026-12-17T13:01:01.524391+00:00",
+    "3f17069f01586e43": "2026-12-17T13:01:01.524391+00:00",
+    "6f9cb50697081375": "2026-12-17T13:01:01.524391+00:00",
+    "cba4642804b8d8c7": "2026-12-17T13:01:01.524391+00:00",
+    "1f19d0c3120ace01": "2026-12-17T13:01:01.524391+00:00",
+    "9b062155d0b19254": "2026-12-17T13:01:01.524391+00:00",
+    "bd1cc4c4419ccfb9": "2026-12-17T13:01:01.524391+00:00",
+    "cf8903b573539404": "2026-12-17T13:01:01.524391+00:00",
+    "42324af96320fba9": "2026-12-17T13:01:01.524391+00:00",
+    "c8fb3a6d30fb3042": "2026-12-17T13:01:01.524391+00:00",
+    "448e43892b3f5c1a": "2026-12-17T13:01:01.524391+00:00",
+    "474dd27c85a8d88b": "2026-12-17T13:01:01.524391+00:00",
+    "3ef536588d3cf16c": "2026-12-17T13:01:01.524391+00:00",
+    "dc89c76e3d02bfa1": "2026-12-17T13:01:01.524391+00:00",
+    "9ae857ff345338c1": "2026-12-17T13:01:01.524391+00:00",
+    "c08a230a0559cd14": "2026-12-17T13:01:01.524391+00:00",
+    "2f6b856ceade5253": "2026-12-17T13:01:01.524391+00:00",
+    "6e149555fcc357a0": "2026-12-17T13:01:01.524391+00:00",
+    "c36f1c7023fbdc2a": "2026-12-17T13:01:01.524391+00:00",
+    "9dc1898094d8cba6": "2026-12-17T13:01:01.524391+00:00",
+    "3aee779307b7d002": "2026-12-17T13:01:01.524391+00:00",
+    "40e6f381f5603ab2": "2026-12-17T13:01:01.524391+00:00",
+    "45d06cd3cbf7735b": "2026-12-17T13:01:01.524391+00:00",
+    "37a14fca8f9bf686": "2026-12-17T13:01:01.524391+00:00",
+    "f146f54753a6a8aa": "2026-12-17T13:01:01.524391+00:00",
+    "15f3b03b53907122": "2026-12-17T13:01:01.524391+00:00",
+    "55220f43d66aba64": "2026-12-17T13:01:01.524391+00:00",
+    "176e2138c6fac900": "2026-12-17T13:01:01.524391+00:00",
+    "759bb82e678ac2b4": "2026-12-17T13:01:01.524391+00:00",
+    "00e5a0caf2979c9d": "2026-12-17T13:01:01.524391+00:00",
+    "6d48a29236e39c2e": "2026-12-17T13:01:01.524391+00:00",
+    "632337ba802e1ed4": "2026-12-17T13:01:01.524391+00:00",
+    "5ac92f5df59cdd2a": "2026-12-17T13:01:01.524391+00:00",
+    "cbff6c08450b5e0a": "2026-12-17T13:01:01.524391+00:00",
+    "f8a7c469543d1f7b": "2026-12-17T13:01:01.524391+00:00",
+    "8efdb58aedb60f68": "2026-12-17T13:01:01.524391+00:00",
+    "588f1c7fa9ab1f57": "2026-12-17T13:01:01.524391+00:00",
+    "5c7fe12f5c179452": "2026-12-17T13:01:01.524391+00:00",
+    "420b59a683900064": "2026-12-17T13:01:01.524391+00:00",
+    "330f9789917540b6": "2026-12-17T13:01:01.524391+00:00",
+    "53828b51aca76721": "2026-12-17T13:01:01.524391+00:00",
+    "7f21fd4edc937e68": "2026-12-17T13:01:01.524391+00:00",
+    "5ed5e12ccf48c192": "2026-12-17T13:01:01.524391+00:00",
+    "357c163cf5d8b32f": "2026-12-17T13:01:01.524391+00:00",
+    "dd0c20cfbda02ab6": "2026-12-17T13:01:01.524391+00:00",
+    "d029777122c04ca9": "2026-12-17T13:01:01.524391+00:00",
+    "c32faee06b2f0836": "2026-12-17T13:01:01.524391+00:00",
+    "9acda85703c60648": "2026-12-17T13:01:01.524391+00:00",
+    "260756547fef8820": "2026-12-17T13:01:01.524391+00:00",
+    "5c1d317197ddebec": "2026-12-17T13:01:01.524391+00:00",
+    "6530a8abc9b34cb5": "2026-12-17T13:01:01.524391+00:00",
+    "29f35f256b19cca8": "2026-12-17T13:01:01.524391+00:00",
+    "f2c51dee4bdbe4d4": "2026-12-17T13:01:01.524391+00:00",
+    "93c5a57b358ef4b3": "2026-12-17T13:01:01.524391+00:00",
+    "3294889c28d8fc7e": "2026-12-17T13:01:01.524391+00:00",
+    "c2a98f79d29db30c": "2026-12-17T13:01:01.524391+00:00",
+    "ac52dc058093ca0a": "2026-12-17T13:01:01.524391+00:00",
+    "19d7932753b9a95c": "2026-12-17T13:01:01.524391+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-12-03T12:15:57.660762+00:00",
-      "headline_az": "Ankarada və Çorumda zəlzələ: Yeraltı təkanlar hiss edilib",
-      "summary_az": "Türkiyənin Ankara və Çorum vilayətlərində zəlzələ baş verib. Yeraltı təkanlar ətraf bölgələrdə də hiss olunub, rəsmi qurumlar tərəfindən ətraflı məlumatın verilməsi gözlənilir.",
-      "topic_key": "ankara-corum-earthquake",
-      "sources": [
-        "TRT Haber",
-        "NTV Gündem"
-      ]
-    },
-    {
-      "published_at": "2026-12-03T12:45:43.431920+00:00",
-      "headline_az": "Azərbaycan ATƏT-ə sədrlik etməyə razılıq verdi",
-      "summary_az": "Azərbaycan ATƏT çərçivəsində yaranmış çıxılmaz vəziyyətin həlli üçün quruma sədrlik etməyə hazır olduğunu bildirib. Ölkəmiz çoxtərəfli əməkdaşlığın və regional sabitliyin qəti tərəfdarı kimi çıxış edir.",
-      "topic_key": "azerbaijan-osce-chairmanship",
-      "sources": [
-        "Oxu.az"
-      ]
-    },
-    {
-      "published_at": "2026-12-03T13:00:54.127550+00:00",
-      "headline_az": "Nüvə sintezi üçün nəhəng addım: 100 milyon lazer diodu tələb olunur",
-      "summary_az": "\"Inertia Enterprises\" şirkəti tək bir nüvə sintezi stansiyası üçün 100 milyon lazer dioduna ehtiyac duyulduğunu açıqlayıb. Startap bu mürəkkəb texnologiyanın inkişaf etdirilməsi istiqamətində yeni planlarını bölüşüb.",
-      "topic_key": "fusion-power-laser-diodes",
-      "sources": [
-        "TechCrunch"
-      ]
-    },
     {
       "published_at": "2026-12-03T13:15:34.773084+00:00",
       "headline_az": "Aİ-dən elm adamlarına böyük dəstək: Vizalar asanlaşır",
@@ -12763,9 +12723,41 @@
       "sources": [
         "Google News AZ"
       ]
+    },
+    {
+      "published_at": "2026-12-17T13:01:03.083253+00:00",
+      "headline_az": "İran və ABŞ arasında gərginlik: Hürmüz boğazında dron vuruldu",
+      "summary_az": "İran ordusu Hürmüz boğazı yaxınlığında ABŞ-yə məxsus MQM-170 tipli pilotsuz uçuş aparatının vurulduğunu bəyan edib. Hadisə bölgədə hərbi gərginliyin artdığı bir dövrə təsadüf edir.",
+      "topic_key": "hormuz-drone-incident",
+      "sources": [
+        "AzerNews",
+        "TRT Haber"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Azərbaycan və Gürcüstan arasında 20 illik qaz sazişi",
+      "summary_az": "SOCAR və Gürcüstan Neft və Qaz Korporasiyası arasında təbii qazın alqı-satqısı ilə bağlı 20 illik yeni müqavilənin danışıqları uğurla yekunlaşıb. Bu saziş iki ölkə arasında enerji təhlükəsizliyi sahəsində əməkdaşlığı uzunmüddətli perspektivdə möhkəmləndirir.",
+      "category": "İqtisadiyyat",
+      "region": "az",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "azerbaijan-georgia-gas-deal",
+      "source_indices": [
+        6
+      ],
+      "sources": [
+        {
+          "name": "Oxu.az",
+          "url": "https://oxu.az/iqtisadiyyat/gurcustan-ve-azerbaycan-20-illik-qaz-muqavilesi-imzaladi"
+        }
+      ],
+      "importance": 8,
+      "image_url": "https://images.oxu.az/2026/12/17/zNewa3dRxWNnky5QzYAPFW8Yb4T5bAkcmraYsfnt:640.webp",
+      "queued_at": "2026-12-17T13:01:01.518953+00:00"
+    },
     {
       "headline_az": "İranın \"qara siyahısı\": 14 Azərbaycan vətəndaşının ölkəyə girişi qadağan edildi",
       "summary_az": "İran rəsmi qurumları 14 Azərbaycan vətəndaşını ölkəyə girişinə qadağa qoyulan şəxslər siyahısına daxil edib. Siyahıda komitə sədri və bir qrup deputatın da yer aldığı bildirilir.",
@@ -12831,72 +12823,6 @@
       "importance": 8,
       "image_url": "https://images.ntv.com.tr/images/2026-12-16T130014Z_699488873_RC21P1AJUQES_RTRMADP_3_AI-HEALTH-ANXIETY-466362.jpg",
       "queued_at": "2026-12-17T07:00:39.827413+00:00"
-    },
-    {
-      "headline_az": "Süni intellekt agentləri ev ünvanlarını və gizli sirrləri faş edir",
-      "summary_az": "Tədqiqatçıların apardığı son araşdırmalar göstərib ki, müasir süni intellekt agentləri istifadəçilərin şəxsi məlumatlarını, o cümlədən ev ünvanlarını və hətta gizli münasibətlərini belə üzə çıxarmaq potensialına malikdir.",
-      "category": "Texnologiya",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "ai-agents-privacy-risks",
-      "source_indices": [
-        19
-      ],
-      "sources": [
-        {
-          "name": "TRT Haber",
-          "url": "https://www.trthaber.com/haber/dunya/arastirmacilara-gore-yapay-zeka-ajanlari-ev-adresinden-gizli-iliskilere-kadar-her-seyi-ortaya-cikarabiliyor-966872.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-17T05:00:40.119463+00:00"
-    },
-    {
-      "headline_az": "Meta-nın süni intellekt planı: Milyonlarla kitab skan edilib məhv ediləcək",
-      "summary_az": "Yazarlar və yayınevlərinin Meta-ya qarşı qaldırdığı məhkəmə işində ortaya çıxan sənədlər şirkətin süni intellekt modellərini öyrütmək üçün milyonlarla kitabın səhifələrini kəsərək rəqəmsallaşdırdığını üzə çıxarıb. Bu addım müəllif hüquqları ilə bağlı ciddi mübahisələrə səbəb olub.",
-      "category": "Texnologiya",
-      "region": "tr",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "meta-ai-book-scanning-lawsuit",
-      "source_indices": [
-        17
-      ],
-      "sources": [
-        {
-          "name": "TRT Haber",
-          "url": "https://www.trthaber.com/haber/dunya/metanin-yapay-zeka-egitimi-icin-kitaplari-tarayip-imha-etmeyi-planladigi-ortaya-cikti-966865.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-17T04:00:50.675963+00:00"
-    },
-    {
-      "headline_az": "BMT-də 65 il sonra bir ilk yaşana bilər: Geçici baş katib təyin oluna bilər",
-      "summary_az": "Birləşmiş Millətlər Təşkilatının Təhlükəsizlik Şurası Antoniu Guterrisdən sonra yeni rəhbərin seçilməsi məsələsində hələ də razılığa gələ bilməyib. Əgər böhran davam edərsə, 1961-ci ildən bəri ilk dəfə olaraq quruma geçici baş katib təyin oluna bilər.",
-      "category": "Siyasət",
-      "region": "tr",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "un-interim-secretary-general-crisis",
-      "source_indices": [
-        18
-      ],
-      "sources": [
-        {
-          "name": "TRT Haber",
-          "url": "https://www.trthaber.com/haber/dunya/bm-kilitlendi-65-yil-sonra-ilk-kez-gecici-genel-sekreter-atanabilir-966864.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-17T04:00:50.675963+00:00"
     }
   ]
 }
