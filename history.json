@@ -1,40 +1,5 @@
 {
   "seen_urls": {
-    "e12c8df5cd16232b": "2026-12-03T18:15:49.870114+00:00",
-    "2ecc1eb64fcbdfe8": "2026-12-03T18:15:49.870114+00:00",
-    "5a1bac56b0da3474": "2026-12-03T18:15:49.870114+00:00",
-    "305fdc011e034232": "2026-12-03T18:15:49.870114+00:00",
-    "72b9aed9d9eb4b9b": "2026-12-03T18:15:49.870114+00:00",
-    "b0a520a608b86a69": "2026-12-03T18:15:49.870114+00:00",
-    "73dec8017b274567": "2026-12-03T18:15:49.870114+00:00",
-    "7593834fdc3eeb43": "2026-12-03T18:15:49.870114+00:00",
-    "48b884c8c929aabb": "2026-12-03T18:15:49.870114+00:00",
-    "e80007847ac4e2bd": "2026-12-03T18:15:49.870114+00:00",
-    "335b9072edbbbed1": "2026-12-03T18:15:49.870114+00:00",
-    "93883e45992e6ad2": "2026-12-03T18:15:49.870114+00:00",
-    "1bbf65678157dd6b": "2026-12-03T18:15:49.870114+00:00",
-    "581ebc79f3016ec0": "2026-12-03T18:30:41.676595+00:00",
-    "581d25e8778df98b": "2026-12-03T18:30:41.676595+00:00",
-    "cae55e95fd5d904f": "2026-12-03T18:30:41.676595+00:00",
-    "c06d01b9d6dae9e5": "2026-12-03T18:30:41.676595+00:00",
-    "d3958596ab85cb07": "2026-12-03T18:30:41.676595+00:00",
-    "0ff1366e916c4c8f": "2026-12-03T18:30:41.676595+00:00",
-    "5c547be38e0d8a48": "2026-12-03T18:45:41.194909+00:00",
-    "ca15029cc19eadcc": "2026-12-03T18:45:41.194909+00:00",
-    "69b4e08a01147a85": "2026-12-03T18:45:41.194909+00:00",
-    "b069615246970035": "2026-12-03T18:45:41.194909+00:00",
-    "457e76700185acdb": "2026-12-03T18:45:41.194909+00:00",
-    "b4c35f3cd61f3027": "2026-12-03T18:45:41.194909+00:00",
-    "8aa45dd21bbb2e87": "2026-12-03T18:45:41.194909+00:00",
-    "83a1a177bee32cad": "2026-12-03T18:45:41.194909+00:00",
-    "d6857156c1bff755": "2026-12-03T18:45:41.194909+00:00",
-    "a6753b4ed0cca133": "2026-12-03T19:00:50.315426+00:00",
-    "f9d2f809784121e6": "2026-12-03T19:00:50.315426+00:00",
-    "ce0f1000ee321c62": "2026-12-03T19:00:50.315426+00:00",
-    "4bfa97a2e615b3c3": "2026-12-03T19:00:50.315426+00:00",
-    "1eadd3930910164c": "2026-12-03T19:00:50.315426+00:00",
-    "fa44861c92924b28": "2026-12-03T19:00:50.315426+00:00",
-    "96b30e7cbd168048": "2026-12-03T19:00:50.315426+00:00",
     "cf3dcc52e9785962": "2026-12-03T19:15:29.374227+00:00",
     "bb38f7876abf2b6b": "2026-12-03T19:15:29.374227+00:00",
     "7e88ce83be54b01b": "2026-12-03T19:15:29.374227+00:00",
@@ -10551,19 +10516,42 @@
     "4a51a68157a5e17f": "2026-12-17T18:01:03.269869+00:00",
     "e2de2cc2e0fe0f8f": "2026-12-17T18:01:03.269869+00:00",
     "bfa39291013322db": "2026-12-17T18:01:03.269869+00:00",
-    "114bf0ec37cd4890": "2026-12-17T18:01:03.269869+00:00"
+    "114bf0ec37cd4890": "2026-12-17T18:01:03.269869+00:00",
+    "1bfec97aacc984fd": "2026-12-17T19:00:54.321181+00:00",
+    "5c2cf0ff76cca1ba": "2026-12-17T19:00:54.321181+00:00",
+    "df6681f6e2098cdd": "2026-12-17T19:00:54.321181+00:00",
+    "8049948aec918698": "2026-12-17T19:00:54.321181+00:00",
+    "f8bbf1b23fbcc4bc": "2026-12-17T19:00:54.321181+00:00",
+    "3f4dcc3ebe62a8b9": "2026-12-17T19:00:54.321181+00:00",
+    "07ac6e974a04fdc2": "2026-12-17T19:00:54.321181+00:00",
+    "a553542444e3b4ac": "2026-12-17T19:00:54.321181+00:00",
+    "32023d789d4636da": "2026-12-17T19:00:54.321181+00:00",
+    "964e9fee49091c78": "2026-12-17T19:00:54.321181+00:00",
+    "87dd65f28a321920": "2026-12-17T19:00:54.321181+00:00",
+    "ebd2fa0ec4ea6f83": "2026-12-17T19:00:54.321181+00:00",
+    "0bfe10368375a1e6": "2026-12-17T19:00:54.321181+00:00",
+    "3784d81f15d4ced4": "2026-12-17T19:00:54.321181+00:00",
+    "317d8fce0af9b7db": "2026-12-17T19:00:54.321181+00:00",
+    "aee35b3234569248": "2026-12-17T19:00:54.321181+00:00",
+    "2aa1a8f531d65eea": "2026-12-17T19:00:54.321181+00:00",
+    "6a23f3ce9bb4734d": "2026-12-17T19:00:54.321181+00:00",
+    "8ad79d6bb1035441": "2026-12-17T19:00:54.321181+00:00",
+    "01f5ace1845ce5e1": "2026-12-17T19:00:54.321181+00:00",
+    "ecfbaab7cee50203": "2026-12-17T19:00:54.321181+00:00",
+    "c248aa90bda847da": "2026-12-17T19:00:54.321181+00:00",
+    "ef1950fd9670f617": "2026-12-17T19:00:54.321181+00:00",
+    "e6cb8e0b4c51ec66": "2026-12-17T19:00:54.321181+00:00",
+    "c47c0591aefe19b8": "2026-12-17T19:00:54.321181+00:00",
+    "38e5efc14c86b8b7": "2026-12-17T19:00:54.321181+00:00",
+    "dd88f38e213b1046": "2026-12-17T19:00:54.321181+00:00",
+    "fa4fe6f1d0157298": "2026-12-17T19:00:54.321181+00:00",
+    "c5a093e7cb1bfb6e": "2026-12-17T19:00:54.321181+00:00",
+    "5b22c12081187622": "2026-12-17T19:00:54.321181+00:00",
+    "26bf876358f1e7ad": "2026-12-17T19:00:54.321181+00:00",
+    "a862f1c6b90bf8fe": "2026-12-17T19:00:54.321181+00:00",
+    "06f80a5cb4cc9ae9": "2026-12-17T19:00:54.321181+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-12-03T18:30:44.680734+00:00",
-      "headline_az": "Almaniyanın müdafiə nazirindən Putinə rus dilində sərt xəbərdarlıq",
-      "summary_az": "Almaniyanın müdafiə naziri Boris Pistorius Kiyevdə Almaniya səfirliyinə dəyən zərəri sərt şəkildə qınayıb. O, Vladimir Putinə birbaşa rus dilində müraciət edərək baş verənləri təhlükəli və qəbuledilməz adlandırıb.",
-      "topic_key": "german-defense-minister-condemns-russia",
-      "sources": [
-        "AzerNews",
-        "Google News AZ"
-      ]
-    },
     {
       "published_at": "2026-12-03T19:15:30.156143+00:00",
       "headline_az": "Çində robotlarla münasibətlərə yeni qadağalar gəlir",
@@ -12631,30 +12619,42 @@
       "sources": [
         "Oxu.az"
       ]
+    },
+    {
+      "published_at": "2026-12-17T19:00:57.519898+00:00",
+      "headline_az": "Trampın Epstein vetosu Konqresdə dağıldı: Sənədlər açılır!",
+      "summary_az": "ABŞ Nümayəndələr Palatası Prezident Donald Trampın Ceffri Epşteyn işi üzrə istintaq materiallarının açıqlanmasına qoyduğu vetonu böyük səs çoxluğu ilə ləğv edib. 200-dən çox respublikaçının da dəstəklədiyi qərarla məxfi sənədlərin ictimaiyyətə təqdim olun yol açılıb.",
+      "topic_key": "trump-epstein-veto-crisis",
+      "sources": [
+        "Oxu.az",
+        "NTV Dünya",
+        "CNN Türk",
+        "Al Jazeera"
+      ]
     }
   ],
   "pending_queue": [
     {
-      "headline_az": "Kanadada verəmə qarşı möcüzəvi antibiyotik kəşf edildi",
-      "summary_az": "Elm insanları Kanadada torpaq nümunələrindən istifadə edərək vərəm bakteriyasına qarşı yüksək təsirə malik yeni bir antibiyotik kəşf ediblər. Bu tapıntı tibb dünyasında infeksion xəstəliklərlə mübarizədə mühüm irəliləyiş ola bilər.",
-      "category": "Elm",
-      "region": "tr",
+      "headline_az": "BMT-dən İsrailin hücumuna sərt reaksiya: Təhqiqat başladı",
+      "summary_az": "Birləşmiş Millətlər Təşkilatı Suriyanın cənubunda 4 sülhməramlının həyatını itirdiyi BMT obyektinə edilən İsrail hücumu ilə bağlı rəsmi təhqiqat başladıb. Hadisə bölgəsindəki xüsusi qrup sahadakı araşdırmalarını davam etdirir.",
+      "category": "Dünya",
+      "region": "world",
       "verified": true,
       "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "canada-tuberculosis-antibiotic-discovery",
+      "is_update": true,
+      "topic_key": "israel-un-facility-strike-syria",
       "source_indices": [
-        22
+        10
       ],
       "sources": [
         {
           "name": "TRT Haber",
-          "url": "https://www.trthaber.com/haber/dunya/kanadada-verem-bakterisine-karsi-etkili-yeni-antibiyotik-kesfedildi-966939.html"
+          "url": "https://www.trthaber.com/haber/dunya/bm-suriyenin-guneyindeki-yerleskesine-yonelik-saldiri-icin-sorusturma-baslatti-966987.html"
         }
       ],
       "importance": 8,
       "image_url": "",
-      "queued_at": "2026-12-17T11:00:41.512885+00:00"
+      "queued_at": "2026-12-17T19:00:54.316272+00:00"
     }
   ]
 }
