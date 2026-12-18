@@ -1,48 +1,5 @@
 {
   "seen_urls": {
-    "bbb544e23ede5303": "2026-12-04T05:15:45.469479+00:00",
-    "f18d297d3b955f79": "2026-12-04T05:15:45.469479+00:00",
-    "c474103ee4c5f029": "2026-12-04T05:15:45.469479+00:00",
-    "7a172bd6eb061e80": "2026-12-04T05:15:45.469479+00:00",
-    "714a3d44c1a459c0": "2026-12-04T05:30:40.008463+00:00",
-    "ecdd7d98b911aa27": "2026-12-04T05:30:40.008463+00:00",
-    "a23f02c669441c64": "2026-12-04T05:30:40.008463+00:00",
-    "fef88ada4d480316": "2026-12-04T05:30:40.008463+00:00",
-    "97b1a7f3b6ddb7ba": "2026-12-04T05:30:40.008463+00:00",
-    "e33badbfda1953ae": "2026-12-04T05:30:40.008463+00:00",
-    "7ab85fa22f44b0bb": "2026-12-04T05:30:40.008463+00:00",
-    "434d6c7b46662900": "2026-12-04T05:30:40.008463+00:00",
-    "ea21fe3041fcce40": "2026-12-04T05:30:40.008463+00:00",
-    "70b947973f4f5c9a": "2026-12-04T05:30:40.008463+00:00",
-    "cfce46c4e2119d69": "2026-12-04T05:30:40.008463+00:00",
-    "39bf6a61e2e653d4": "2026-12-04T05:45:27.039714+00:00",
-    "f891ab5c562e820f": "2026-12-04T05:45:27.039714+00:00",
-    "80d05a71d3885e5d": "2026-12-04T05:45:27.039714+00:00",
-    "a9967a8079b9c548": "2026-12-04T05:45:27.039714+00:00",
-    "0da082e3147b481f": "2026-12-04T05:45:27.039714+00:00",
-    "f6a664c7f22827a4": "2026-12-04T05:45:27.039714+00:00",
-    "4b145cd711a2b37e": "2026-12-04T05:45:27.039714+00:00",
-    "cd43cf1821d28377": "2026-12-04T05:45:27.039714+00:00",
-    "dd087070e5bcfac3": "2026-12-04T05:45:27.039714+00:00",
-    "02b227725d058094": "2026-12-04T05:45:27.039714+00:00",
-    "207c729b68988073": "2026-12-04T05:45:27.039714+00:00",
-    "097ae82805f004ef": "2026-12-04T05:45:27.039714+00:00",
-    "1b83dec7c5c4ad82": "2026-12-04T05:45:27.039714+00:00",
-    "da1b9db2d0ff802d": "2026-12-04T05:45:27.039714+00:00",
-    "fdf74d82f3eb41ef": "2026-12-04T06:00:45.521612+00:00",
-    "80d389f96ee5a110": "2026-12-04T06:00:45.521612+00:00",
-    "41f0d1794c86d2e3": "2026-12-04T06:00:45.521612+00:00",
-    "3eef9fd40b9af429": "2026-12-04T06:00:45.521612+00:00",
-    "fcb78230e2b1f389": "2026-12-04T06:00:45.521612+00:00",
-    "6ad847e7af890b1f": "2026-12-04T06:00:45.521612+00:00",
-    "b9e2dc1d4e75fdf7": "2026-12-04T06:00:45.521612+00:00",
-    "2d0b2a57f9f797c9": "2026-12-04T06:00:45.521612+00:00",
-    "58a16bd1ead91278": "2026-12-04T06:00:45.521612+00:00",
-    "aec66b91052ad022": "2026-12-04T06:00:45.521612+00:00",
-    "a768fcf88d6a11c6": "2026-12-04T06:00:45.521612+00:00",
-    "a1fc70bf2de86a45": "2026-12-04T06:00:45.521612+00:00",
-    "7867e3f0c000253a": "2026-12-04T06:00:45.521612+00:00",
-    "39ed4f504261bf58": "2026-12-04T06:00:45.521612+00:00",
     "978aadadad3be884": "2026-12-04T07:00:43.134552+00:00",
     "043d036331872ddc": "2026-12-04T07:00:43.134552+00:00",
     "950a2b7f2bcc2c05": "2026-12-04T07:00:43.134552+00:00",
@@ -10514,45 +10471,41 @@
     "d0b643b8b09429ff": "2026-12-18T05:00:43.595959+00:00",
     "f1d5c25ad79a48c1": "2026-12-18T05:00:43.595959+00:00",
     "44e1be65a73ef1b5": "2026-12-18T05:00:43.595959+00:00",
-    "947f812718ef59ac": "2026-12-18T05:00:43.595959+00:00"
+    "947f812718ef59ac": "2026-12-18T05:00:43.595959+00:00",
+    "d63a5dc6c47d8d81": "2026-12-18T06:00:48.884274+00:00",
+    "05b06760ab8818d9": "2026-12-18T06:00:48.884274+00:00",
+    "c352f32da6b500db": "2026-12-18T06:00:48.884274+00:00",
+    "d8af119b9cea6085": "2026-12-18T06:00:48.884274+00:00",
+    "6cdeddfb6b85a9c2": "2026-12-18T06:00:48.884274+00:00",
+    "97f7b6f5918e5ebc": "2026-12-18T06:00:48.884274+00:00",
+    "af12a9567c359dbb": "2026-12-18T06:00:48.884274+00:00",
+    "98678b97e54f3660": "2026-12-18T06:00:48.884274+00:00",
+    "64b81f3375423b9f": "2026-12-18T06:00:48.884274+00:00",
+    "eb6f9bca3edee7e9": "2026-12-18T06:00:48.884274+00:00",
+    "c8c7089934840caf": "2026-12-18T06:00:48.884274+00:00",
+    "7cbc008dccf50f20": "2026-12-18T06:00:48.884274+00:00",
+    "5d032d7cdc2d88e5": "2026-12-18T06:00:48.884274+00:00",
+    "03866a5dc5820ad4": "2026-12-18T06:00:48.884274+00:00",
+    "f5871693e4c2ffee": "2026-12-18T06:00:48.884274+00:00",
+    "d85c87e79c90e8d0": "2026-12-18T06:00:48.884274+00:00",
+    "dad30a3f8d8bcadc": "2026-12-18T06:00:48.884274+00:00",
+    "8605a5b96655c70a": "2026-12-18T06:00:48.884274+00:00",
+    "0b5f13a7d3d6fde4": "2026-12-18T06:00:48.884274+00:00",
+    "10886b60cd296e40": "2026-12-18T06:00:48.884274+00:00",
+    "250b81717e7fb281": "2026-12-18T06:00:48.884274+00:00",
+    "c892c5cfc116346b": "2026-12-18T06:00:48.884274+00:00",
+    "3479d5f31de37e7f": "2026-12-18T06:00:48.884274+00:00",
+    "74c8157663ac2283": "2026-12-18T06:00:48.884274+00:00",
+    "9746f9e50695e88b": "2026-12-18T06:00:48.884274+00:00",
+    "d2d1820c94a70d67": "2026-12-18T06:00:48.884274+00:00",
+    "f92e4ff84914e0b5": "2026-12-18T06:00:48.884274+00:00",
+    "ce4b11193d54ccd7": "2026-12-18T06:00:48.884274+00:00",
+    "0246f84baf9bae55": "2026-12-18T06:00:48.884274+00:00",
+    "755c1d1b535fe5cc": "2026-12-18T06:00:48.884274+00:00",
+    "1936c1586774055b": "2026-12-18T06:00:48.884274+00:00",
+    "7fc762c4835a1d42": "2026-12-18T06:00:48.884274+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-12-04T05:15:46.025559+00:00",
-      "headline_az": "Nobel Sülh Mükafatı komitəsinin rəhbəri vəzifəsindən kənarlaşdırılır",
-      "summary_az": "Norveçin hakim partiyası Nobel Sülh Mükafatı Komitəsinin sədri ilə bağlı nadir addım ataraq ona ikinci dördiillik səlahiyyət müddəti verməmək qərarına gəlib. Qlobal miqyasda rezonans doğuran bu qərar beynəlxalq KİV-lərin diqqət mərkəzindədir.",
-      "topic_key": "nobel-peace-prize-committee-chair",
-      "sources": [
-        "Google News World"
-      ]
-    },
-    {
-      "published_at": "2026-12-04T05:30:40.640988+00:00",
-      "headline_az": "Süni intellekt dövründə kütləvi izləmə təhlükəsi artır",
-      "summary_az": "Mütəxəssislərin apardığı son araşdırmalar göstərir ki, süni intellekt alətləri cəmiyyətin izlənilməsini və profilləşdirilməsini asanlaşdırır. Bu texnologiyalar şəxsi həyatın toxunulmazlığına ciddi təhdid yaradır.",
-      "topic_key": "ai-mass-surveillance-study",
-      "sources": [
-        "Al Jazeera"
-      ]
-    },
-    {
-      "published_at": "2026-12-04T05:45:27.559439+00:00",
-      "headline_az": "Türkiyənin F-35 proqramına qayıtma ehtimalı Afinada panikə səbəb olub",
-      "summary_az": "Ankaranın F-35 proqramına yenidən daxil ola biləcəyi xəbərləri Yunanıstanda narahatlıq yaradıb. Atina rəhbərliyi vəziyyətlə əlaqədar Səudiyyə Ərəbistanı ilə təmasları artırıb və Vaşinqtondakı lobbisini hərəkətə keçirib.",
-      "topic_key": "athens-f35-panic-turkey",
-      "sources": [
-        "CNN Türk"
-      ]
-    },
-    {
-      "published_at": "2026-12-04T06:00:45.928409+00:00",
-      "headline_az": "İndoneziyada 200 milyard dollardan çox nadir torpaq elementləri tapıldı",
-      "summary_az": "İndoneziya Prezidenti Prabowo Subianto ölkə ərazisində 200 milyard dollar dəyərində yeni nadir torpaq elementləri ehtiyatlarının aşkar edildiyini açıqlayıb. Bu kəşf ölkənin qlobal mədənçilik və yüksək texnologiyalar bazarındakı mövqeyini əhəmiyyətli dərəcədə gücləndirəcək.",
-      "topic_key": "indonesia-rare-earth-reserves",
-      "sources": [
-        "CNBC World"
-      ]
-    },
     {
       "published_at": "2026-12-04T07:00:44.026611+00:00",
       "headline_az": "Dünya İqtisadi Forumu: 2032-ci ilə qədər 89 milyon yeni iş yeri açılacaq",
@@ -12569,9 +12522,45 @@
       "sources": [
         "Al Jazeera"
       ]
+    },
+    {
+      "published_at": "2026-12-18T06:00:51.645884+00:00",
+      "headline_az": "Stanford Universitetinin siyahısı: 45 azərbaycanlı alim dünyanın nüfuzlu reytinqində",
+      "summary_az": "Dünyanın ən çox istinad edilən tədqiqatçılarını müəyyən edən nüfuzlu “World’s Top 2% Scientists” siyahısının 2026-cı il nəşrində 45 Azərbaycan alimi də yer alıb. Ölkəmiz bu göstərici ilə 169 dövlət arasında 81-ci yerdə qərarlaşıb.",
+      "topic_key": "azerbaijani-scientists-stanford-ranking-2026",
+      "sources": [
+        "AzerNews"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "TFF-də böyük şok: A Milli Komandanın məsul şəxsi yasaq bahis soruşturmasında saxlanıldı",
+      "summary_az": "İstanbulda aparılan yasaq bahis və çirkli pulların yuyulması istintaqı çərçivəsində Türkiyə Futbol Federasiyasının A Milli Komandadan məsul İdarə Heyətinin üzvü Tahir Ediz Kıray nəzarətə götürülüb. Hadisə Türkiyə idman gündəmində geniş əks-səda doğurub.",
+      "category": "Türkiyə",
+      "region": "tr",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "tff-official-illegal-betting-arrest",
+      "source_indices": [
+        14,
+        15
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/gundem/yasa-disi-bahis-sorusturmasi-tff-yoneticisi-kiray-gozaltina-alindi-967023.html"
+        },
+        {
+          "name": "CNN Türk",
+          "url": "https://www.cnnturk.com/spor/futbol/son-dakika-a-milli-takim-sorumlusu-kiray-yasa-disi-bahis-sorusturmasinda-gozaltina-alindi-3508761"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-18T06:00:48.877859+00:00"
+    },
     {
       "headline_az": "Yaponiyada tarixi qərar: Faizlər 31 ilin zirvəsinə qaldırıldı",
       "summary_az": "Yaponiyanın Mərkəzi Bankı inflyasiyanı nəzarət altında saxlamaq üçün uzun müddətdən sonra sərt addım atıb. Tənzimləyici politika faizini 25 baza bəndi artıraraq son 31 ilin ən yüksək həddinə - 1,5 faizə çatdırıb.",
