@@ -1,52 +1,5 @@
 {
   "seen_urls": {
-    "846d2c18124114b1": "2026-12-04T04:15:36.232105+00:00",
-    "f2ccb53f843795d5": "2026-12-04T04:15:36.232105+00:00",
-    "6a125a417254b063": "2026-12-04T04:15:36.232105+00:00",
-    "d5c2d38f1811df18": "2026-12-04T04:15:36.232105+00:00",
-    "a87b5592c271322c": "2026-12-04T04:15:36.232105+00:00",
-    "22b43a7dfb66ecc0": "2026-12-04T04:15:36.232105+00:00",
-    "e0135b0acbe47b9e": "2026-12-04T04:15:36.232105+00:00",
-    "94709509cbb150a5": "2026-12-04T04:15:36.232105+00:00",
-    "25dcbaeb6cbbc24c": "2026-12-04T04:15:36.232105+00:00",
-    "93fef56c20a157dd": "2026-12-04T04:15:36.232105+00:00",
-    "ab8027f6250dc080": "2026-12-04T04:30:41.815233+00:00",
-    "324b1ccbc3c8f4c6": "2026-12-04T04:30:41.815233+00:00",
-    "9cb01b654ec745bd": "2026-12-04T04:30:41.815233+00:00",
-    "1069cb6d9cfbd377": "2026-12-04T04:30:41.815233+00:00",
-    "fe60445bdebb61c3": "2026-12-04T04:30:41.815233+00:00",
-    "c8be7d445b4ce769": "2026-12-04T04:30:41.815233+00:00",
-    "2830f6e520afac5d": "2026-12-04T04:30:41.815233+00:00",
-    "1bbec811adf42c57": "2026-12-04T04:30:41.815233+00:00",
-    "25f2b8b2c384c8ba": "2026-12-04T04:30:41.815233+00:00",
-    "c898fbbaef292e48": "2026-12-04T04:30:41.815233+00:00",
-    "eecec51205fb75d6": "2026-12-04T04:30:41.815233+00:00",
-    "1f18f893a1fc5211": "2026-12-04T04:30:41.815233+00:00",
-    "f9bc5f60a6400565": "2026-12-04T04:30:41.815233+00:00",
-    "31f86384b14adb3c": "2026-12-04T04:45:36.072761+00:00",
-    "4323d036abc53606": "2026-12-04T04:45:36.072761+00:00",
-    "add813d09308c19b": "2026-12-04T04:45:36.072761+00:00",
-    "131e5ad8ddf3b77b": "2026-12-04T04:45:36.072761+00:00",
-    "092d72caeb6ad6ac": "2026-12-04T04:45:36.072761+00:00",
-    "2dab2013b8c928e4": "2026-12-04T04:45:36.072761+00:00",
-    "de7e712612b8a101": "2026-12-04T04:45:36.072761+00:00",
-    "c5d260915a648773": "2026-12-04T04:45:36.072761+00:00",
-    "2cce3ffa05be2149": "2026-12-04T04:45:36.072761+00:00",
-    "1c805864f6617e15": "2026-12-04T04:45:36.072761+00:00",
-    "e21e7874ac6f99d7": "2026-12-04T05:00:38.393123+00:00",
-    "2b2c0c924681a551": "2026-12-04T05:00:38.393123+00:00",
-    "44ed851b1468815a": "2026-12-04T05:00:38.393123+00:00",
-    "135a1a119666286d": "2026-12-04T05:00:38.393123+00:00",
-    "20a36e2bd71c4c91": "2026-12-04T05:00:38.393123+00:00",
-    "e36690a856bbec29": "2026-12-04T05:00:38.393123+00:00",
-    "65c2b4f14833517b": "2026-12-04T05:00:38.393123+00:00",
-    "997364b2d7c0d94c": "2026-12-04T05:00:38.393123+00:00",
-    "f36c5ec47621e464": "2026-12-04T05:00:38.393123+00:00",
-    "f04379ae52ffd691": "2026-12-04T05:00:38.393123+00:00",
-    "cc58fc1fc4fa19c8": "2026-12-04T05:00:38.393123+00:00",
-    "e723b22fe5752f7b": "2026-12-04T05:00:38.393123+00:00",
-    "6f4af2deddceef77": "2026-12-04T05:00:38.393123+00:00",
-    "e92014cef246db70": "2026-12-04T05:00:38.393123+00:00",
     "bbb544e23ede5303": "2026-12-04T05:15:45.469479+00:00",
     "f18d297d3b955f79": "2026-12-04T05:15:45.469479+00:00",
     "c474103ee4c5f029": "2026-12-04T05:15:45.469479+00:00",
@@ -10531,36 +10484,39 @@
     "df74ad2e0936f0ca": "2026-12-18T04:00:46.202748+00:00",
     "2d7a1ad2f6ef3cb3": "2026-12-18T04:00:46.202748+00:00",
     "4f8ebc40c232703a": "2026-12-18T04:00:46.202748+00:00",
-    "4f1b388cc8102300": "2026-12-18T04:00:46.202748+00:00"
+    "4f1b388cc8102300": "2026-12-18T04:00:46.202748+00:00",
+    "cb40c3e7d20eab28": "2026-12-18T05:00:43.595959+00:00",
+    "3c7c18c4f20ea257": "2026-12-18T05:00:43.595959+00:00",
+    "e81d3e37f39af081": "2026-12-18T05:00:43.595959+00:00",
+    "de37c612fdb56480": "2026-12-18T05:00:43.595959+00:00",
+    "0ea9720f5685d628": "2026-12-18T05:00:43.595959+00:00",
+    "10d378c98947ad39": "2026-12-18T05:00:43.595959+00:00",
+    "ecff6bb6683bbe27": "2026-12-18T05:00:43.595959+00:00",
+    "8d7ebea96d293f3d": "2026-12-18T05:00:43.595959+00:00",
+    "9dabd67672d3b302": "2026-12-18T05:00:43.595959+00:00",
+    "f6ec22e801b13684": "2026-12-18T05:00:43.595959+00:00",
+    "8369e113a8cdc4e8": "2026-12-18T05:00:43.595959+00:00",
+    "ad48519f70338aaa": "2026-12-18T05:00:43.595959+00:00",
+    "7250fb4eb355bd02": "2026-12-18T05:00:43.595959+00:00",
+    "48d2d844b79e5844": "2026-12-18T05:00:43.595959+00:00",
+    "fd8952fd75487b2e": "2026-12-18T05:00:43.595959+00:00",
+    "3587e2541dc12a4a": "2026-12-18T05:00:43.595959+00:00",
+    "b155416b20a0b5e7": "2026-12-18T05:00:43.595959+00:00",
+    "d2ea2ad78c45a83d": "2026-12-18T05:00:43.595959+00:00",
+    "4e1894ad1cfe0141": "2026-12-18T05:00:43.595959+00:00",
+    "528c07afe0942bb1": "2026-12-18T05:00:43.595959+00:00",
+    "4ac5cbe33def8eac": "2026-12-18T05:00:43.595959+00:00",
+    "d18de86c220d1552": "2026-12-18T05:00:43.595959+00:00",
+    "ace30cae40137ca2": "2026-12-18T05:00:43.595959+00:00",
+    "bb1bb2fc11cf54ec": "2026-12-18T05:00:43.595959+00:00",
+    "f4f40da55c7d3d10": "2026-12-18T05:00:43.595959+00:00",
+    "525551744f35db75": "2026-12-18T05:00:43.595959+00:00",
+    "d0b643b8b09429ff": "2026-12-18T05:00:43.595959+00:00",
+    "f1d5c25ad79a48c1": "2026-12-18T05:00:43.595959+00:00",
+    "44e1be65a73ef1b5": "2026-12-18T05:00:43.595959+00:00",
+    "947f812718ef59ac": "2026-12-18T05:00:43.595959+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-12-04T04:30:42.242950+00:00",
-      "headline_az": "Vatikan rəsmilərindən şok hesabat: Katolik rahibələr təzyiqlə üzləşir",
-      "summary_az": "Vatikanın dərc etdiyi son hesabatda bir çox rahibə və monaxların dini rəhbərləri tərəfindən müxtəlif formalarda sui-istifadəyə və basqılara məruz qaldığı müəyyən edilib. Bu açıqlama kilsə daxilindəki həssas problemləri yenidən gündəmə gətirib.",
-      "topic_key": "vatican-abuse-report",
-      "sources": [
-        "Google News World"
-      ]
-    },
-    {
-      "published_at": "2026-12-04T04:45:37.322863+00:00",
-      "headline_az": "Guatemala meşələrində Maya tarixinə işıq salan yeni kəşf",
-      "summary_az": "",
-      "topic_key": "maya-ancient-tombs-guatemala",
-      "sources": [
-        "TRT Haber"
-      ]
-    },
-    {
-      "published_at": "2026-12-04T05:00:39.295483+00:00",
-      "headline_az": "Tesla və SpaceX-in nəhəng birləşməsi üçün müzakirələr sürətlənir",
-      "summary_az": "Elon Muska məxsus iki nəhəng şirkət - Tesla və SpaceX-in birləşməsi istiqamətində danışıqlar sürətləndirilib. Mənbələrin məlumatına görə, tərəflər Noel bayramına qədər razılığa gəlməyi hədəfləyirlər.",
-      "topic_key": "tesla-spacex-merger-talks",
-      "sources": [
-        "TRT Haber"
-      ]
-    },
     {
       "published_at": "2026-12-04T05:15:46.025559+00:00",
       "headline_az": "Nobel Sülh Mükafatı komitəsinin rəhbəri vəzifəsindən kənarlaşdırılır",
@@ -12604,9 +12560,84 @@
       "sources": [
         "Oxu.az"
       ]
+    },
+    {
+      "published_at": "2026-12-18T05:00:44.408228+00:00",
+      "headline_az": "Rumıniyada şok: Rusىya bağlantılı təxribat cəhdlerinin qarşısı alındı",
+      "summary_az": "Rumıniya Müdafiə Nazirliyi ölkə ərazisində mühüm NATO aviabazasına, həmçinin enerji və hərbi obyektlərə qarşı planlaşdırılan kütləvi təxribat cəhdlərinin deşifrə edilərək önləndiyini açıqlayıb.",
+      "topic_key": "romania-foiled-sabotage-attempts",
+      "sources": [
+        "Al Jazeera"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Yaponiyada tarixi qərar: Faizlər 31 ilin zirvəsinə qaldırıldı",
+      "summary_az": "Yaponiyanın Mərkəzi Bankı inflyasiyanı nəzarət altında saxlamaq üçün uzun müddətdən sonra sərt addım atıb. Tənzimləyici politika faizini 25 baza bəndi artıraraq son 31 ilin ən yüksək həddinə - 1,5 faizə çatdırıb.",
+      "category": "İqtisadiyyat",
+      "region": "tr",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "japan-interest-rate-hike-31-years",
+      "source_indices": [
+        7
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/dunya/japonya-merkez-bankasi-politika-faizini-31-yilin-en-yuksek-seviyesine-cikardi-967021.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-18T05:00:43.589661+00:00"
+    },
+    {
+      "headline_az": "Kibercinayətkarlıqda antirekord: 10 milyard dollardan çox kriptovalyuta oğurlandı",
+      "summary_az": "2026-cı il kibertəhlükəsizlik sahəsində qara il kimi yadda qalıb. Mütəxəssislərin hesablamalarına görə, il ərzində hakerlər 10 milyard dollardan çox rəqəmsal aktiv oğurlamağa nail olublar.",
+      "category": "Texnologiya",
+      "region": "az",
+      "verified": false,
+      "verification_note": "Tək mənbə / Yoxlanılmalıdır",
+      "is_update": false,
+      "topic_key": "crypto-theft-record-2026",
+      "source_indices": [
+        2
+      ],
+      "sources": [
+        {
+          "name": "Oxu.az",
+          "url": "https://oxu.az/dunya/2026-ci-ilde-kriptovalyuta-ogurlugu-rekord-hedde-catib"
+        }
+      ],
+      "importance": 8,
+      "image_url": "https://images.oxu.az/2026/12/17/dVLcU01cnvZacQQuVcCbl4y8W2pPouzfH83q4O8G:640.jpg",
+      "queued_at": "2026-12-18T05:00:43.589661+00:00"
+    },
+    {
+      "headline_az": "Elm adamlarından inqilabi kəşf: İlaçsız və pəhrizsiz arıqlamağın yolu tapıldı",
+      "summary_az": "Kornell Universitetinin tədqiqatçıları iştahı tənzimləyən sinirə tətbiq olunan yüngül elektrik impulsunun insanlara artıq çəkidən qurtulmağa kömək edə biləcəyini sübut ediblər. Bu metod gələcəkdə çəki idarəetməsində tamamilə yeni səhifə aça bilər.",
+      "category": "Elm",
+      "region": "tr",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "electric-nerve-stimulation-weight-loss",
+      "source_indices": [
+        9
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/dunya/bilim-insanlari-ilac-veya-bilincli-caba-olmadan-daha-az-yemenin-yolunu-kesfetti-967019.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-18T05:00:43.589661+00:00"
+    },
     {
       "headline_az": "Süni intellekt təhlükəsi: Rihanna-nın evinə hücum edən qadın ChatGPT-dən məsləhət alıbmış",
       "summary_az": "Məşhur müğənni Rihanna-nın evinə silahlı hücum etməkdə təqsirləndirilən qadının məhkəmə sənədlərindən şokeedici detallar üzə çıxıb. Məlum olub ki, o, hücumdan əvvəl silahlı qarşıdurmadan necə sağ çıxmağın yollarını ChatGPT-dən soruşub.",
