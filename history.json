@@ -1,45 +1,5 @@
 {
   "seen_urls": {
-    "29bd808e79d45958": "2026-12-04T15:00:57.523351+00:00",
-    "c3689bec3e273633": "2026-12-04T15:00:57.523351+00:00",
-    "d115a803931092e1": "2026-12-04T15:00:57.523351+00:00",
-    "15bfec24f1654220": "2026-12-04T15:00:57.523351+00:00",
-    "82c07937493e9e5e": "2026-12-04T15:00:57.523351+00:00",
-    "812a8a3475b5bc53": "2026-12-04T15:00:57.523351+00:00",
-    "ae36815651d8fd45": "2026-12-04T15:00:57.523351+00:00",
-    "d2a66716a2f1c1fa": "2026-12-04T15:00:57.523351+00:00",
-    "0b4e4338d246bc01": "2026-12-04T15:00:57.523351+00:00",
-    "418fa2c68c8dc6f2": "2026-12-04T15:00:57.523351+00:00",
-    "7f8858ac5c0e2922": "2026-12-04T15:00:57.523351+00:00",
-    "e04c64df5a9eab00": "2026-12-04T15:00:57.523351+00:00",
-    "b0d406613ba599e1": "2026-12-04T15:00:57.523351+00:00",
-    "a536bc7deca93617": "2026-12-04T15:00:57.523351+00:00",
-    "197cdfd714e58d34": "2026-12-04T15:00:57.523351+00:00",
-    "f630e856c46f86ba": "2026-12-04T15:00:57.523351+00:00",
-    "8632c0b336bd63b5": "2026-12-04T15:00:57.523351+00:00",
-    "84440a0402fbc0c2": "2026-12-04T15:00:57.523351+00:00",
-    "489c4921d524a965": "2026-12-04T15:00:57.523351+00:00",
-    "e43f2e66d1f86d99": "2026-12-04T15:00:57.523351+00:00",
-    "fee60388710e3375": "2026-12-04T15:00:57.523351+00:00",
-    "5df8bd6eacb7f1e6": "2026-12-04T15:00:57.523351+00:00",
-    "9169bd069573b6ef": "2026-12-04T15:00:57.523351+00:00",
-    "7f75cf670509c57f": "2026-12-04T15:00:57.523351+00:00",
-    "20c08761e6dfc5af": "2026-12-04T15:00:57.523351+00:00",
-    "cad06d7ae7b337b5": "2026-12-04T15:00:57.523351+00:00",
-    "c1b920b9ee5211d0": "2026-12-04T15:00:57.523351+00:00",
-    "548cc4cfd63462f0": "2026-12-04T15:00:57.523351+00:00",
-    "9cbe77967a99fde4": "2026-12-04T15:00:57.523351+00:00",
-    "0c1222bac4b7688c": "2026-12-04T15:00:57.523351+00:00",
-    "c799733f36923266": "2026-12-04T15:00:57.523351+00:00",
-    "a0c200bd362face4": "2026-12-04T15:00:57.523351+00:00",
-    "884aa0fc0e07d291": "2026-12-04T15:00:57.523351+00:00",
-    "34a4f1ef579b5dea": "2026-12-04T15:00:57.523351+00:00",
-    "883da66982fcf545": "2026-12-04T15:00:57.523351+00:00",
-    "cd7565b23aa68c05": "2026-12-04T15:00:57.523351+00:00",
-    "7d5e3428b2a845aa": "2026-12-04T15:00:57.523351+00:00",
-    "ae5d33c4c7004819": "2026-12-04T15:00:57.523351+00:00",
-    "1d502caba8d42844": "2026-12-04T15:00:57.523351+00:00",
-    "775919d3e6cdc82e": "2026-12-04T15:00:57.523351+00:00",
     "7ea56ca9b8bc53b8": "2026-12-04T16:00:49.443614+00:00",
     "42c7b8e981ec1c04": "2026-12-04T16:00:49.443614+00:00",
     "a9fcb43a2ae36642": "2026-12-04T16:00:49.443614+00:00",
@@ -10521,18 +10481,53 @@
     "a693be9426885240": "2026-12-18T14:01:11.086418+00:00",
     "5f605c0264f8daed": "2026-12-18T14:01:11.086418+00:00",
     "e76eedbb97256248": "2026-12-18T14:01:11.086418+00:00",
-    "de8a3cb84b84a4d5": "2026-12-18T14:01:11.086418+00:00"
+    "de8a3cb84b84a4d5": "2026-12-18T14:01:11.086418+00:00",
+    "354aa70f8f4db992": "2026-12-18T15:01:21.025530+00:00",
+    "f582366e6a439b12": "2026-12-18T15:01:21.025530+00:00",
+    "fee9cb3c6e8f3ec3": "2026-12-18T15:01:21.025530+00:00",
+    "7a6edcb433b16c98": "2026-12-18T15:01:21.025530+00:00",
+    "c9069a21e80ce58e": "2026-12-18T15:01:21.025530+00:00",
+    "6d7051144baf6388": "2026-12-18T15:01:21.025530+00:00",
+    "48557ab9d48adb08": "2026-12-18T15:01:21.025530+00:00",
+    "991b5c1f7d8d55c6": "2026-12-18T15:01:21.025530+00:00",
+    "c33a7323fdbb188e": "2026-12-18T15:01:21.025530+00:00",
+    "30c23ece9cec25f3": "2026-12-18T15:01:21.025530+00:00",
+    "63ac04e7a59943bb": "2026-12-18T15:01:21.025530+00:00",
+    "747a59772d7e9c6e": "2026-12-18T15:01:21.025530+00:00",
+    "1763ad86dbb9d7dd": "2026-12-18T15:01:21.025530+00:00",
+    "6ca3eed294b422ed": "2026-12-18T15:01:21.025530+00:00",
+    "d2cd03932936e53d": "2026-12-18T15:01:21.025530+00:00",
+    "d7da285d52c4728a": "2026-12-18T15:01:21.025530+00:00",
+    "4764194f7ef33a6c": "2026-12-18T15:01:21.025530+00:00",
+    "e9a69ab903c6506b": "2026-12-18T15:01:21.025530+00:00",
+    "71351178bc218125": "2026-12-18T15:01:21.025530+00:00",
+    "f01d1d2070b3a1cf": "2026-12-18T15:01:21.025530+00:00",
+    "5267795219483dcd": "2026-12-18T15:01:21.025530+00:00",
+    "70c482449aad67a1": "2026-12-18T15:01:21.025530+00:00",
+    "555f450a451f497b": "2026-12-18T15:01:21.025530+00:00",
+    "cebc5ccdcc1b1eb1": "2026-12-18T15:01:21.025530+00:00",
+    "a2d3e35294b82b15": "2026-12-18T15:01:21.025530+00:00",
+    "e8bac2d5af294653": "2026-12-18T15:01:21.025530+00:00",
+    "b31bb0ed3d2462b1": "2026-12-18T15:01:21.025530+00:00",
+    "e2ccf157f297c311": "2026-12-18T15:01:21.025530+00:00",
+    "a964d299fc30d932": "2026-12-18T15:01:21.025530+00:00",
+    "234294418701ea6b": "2026-12-18T15:01:21.025530+00:00",
+    "5f04430cd8b4ef1a": "2026-12-18T15:01:21.025530+00:00",
+    "e8ee7f3b8a07e640": "2026-12-18T15:01:21.025530+00:00",
+    "bfd7819c2ae34261": "2026-12-18T15:01:21.025530+00:00",
+    "2b98b21f988326bb": "2026-12-18T15:01:21.025530+00:00",
+    "33e4bfc847e7e090": "2026-12-18T15:01:21.025530+00:00",
+    "7c25803415a055ec": "2026-12-18T15:01:21.025530+00:00",
+    "a5477999c19df6a2": "2026-12-18T15:01:21.025530+00:00",
+    "fe0a6811801c25df": "2026-12-18T15:01:21.025530+00:00",
+    "f075413878910aee": "2026-12-18T15:01:21.025530+00:00",
+    "9690fe5b3b656140": "2026-12-18T15:01:21.025530+00:00",
+    "c8f8c06979ebe806": "2026-12-18T15:01:21.025530+00:00",
+    "d2998be2b517b340": "2026-12-18T15:01:21.025530+00:00",
+    "ecface114b8dc26f": "2026-12-18T15:01:21.025530+00:00",
+    "3bbb431df6768a53": "2026-12-18T15:01:21.025530+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-12-04T15:00:58.625030+00:00",
-      "headline_az": "Ana beyni hamiləlik dövründə köklü şəkildə dəyişir — Yeni araşdırma",
-      "summary_az": "Elmi araşdırmalar göstərir ki, hamiləlik prosesi ananın beynindəki gri maddəni daha verimli hala gətirir. Unutqanlıq kimi bilinən halın əksinə, beyin bu dövrdə lazımsız sinirsel bağlantıları təmizləyərək uzunmüddətli yenidənqurma həyata keçirir.",
-      "topic_key": "pregnancy-brain-restructuring-study",
-      "sources": [
-        "TRT Haber"
-      ]
-    },
     {
       "published_at": "2026-12-04T16:00:50.669036+00:00",
       "headline_az": "Ərdoğan və Əliyev arasında telefon danışığı olub",
@@ -12550,9 +12545,40 @@
       "sources": [
         "Google News AZ"
       ]
+    },
+    {
+      "published_at": "2026-12-18T15:01:24.521315+00:00",
+      "headline_az": "İngiltərə XİN: İranla müharibə 2027-ci ilin əvvəlində bitməlidir",
+      "summary_az": "Böyük Britaniyanın Xarici İşlər naziri Ed Miliband gərginliyin artırılmasının yolverilməz olduğunu bildirərək, diplomatik həll yoluna çağırıb. O, münaqişənin 2027-ci ilin əvvəlinə qədər yekunlaşmasının vacibliyini vurğulayıb.",
+      "topic_key": "uk-iran-war-diplomacy",
+      "sources": [
+        "TRT Haber"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Türkiyənin axtarışda olan kriminal lideri Yunanıstanda yaxalandı",
+      "summary_az": "İnterpolun qırmızı bülleteni ilə beynəlxalq axtarışda olan mütəşəkkil cinayətkar qruplaşma rəhbəri Fatih Uzunyayla Yunanıstanda ələ keçirilib. Hazırda onun Türkiyəyə təhvil verilməsi prosesi həyata keçirilir.",
+      "category": "Dünya",
+      "region": "tr",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "turkey-criminal-leader-arrest",
+      "source_indices": [
+        3
+      ],
+      "sources": [
+        {
+          "name": "Oxu.az",
+          "url": "https://oxu.az/dunya/turkiyenin-beynelxalq-axtarisa-verdiyi-kriminal-lider-yunanistanda-ele-kecdi"
+        }
+      ],
+      "importance": 8,
+      "image_url": "https://images.oxu.az/2026/12/18/UArpm6I8kzQQcrhFOiER88sXf5nIk7mt39SBbAao:640.webp",
+      "queued_at": "2026-12-18T15:01:21.020968+00:00"
+    },
     {
       "headline_az": "İranda məscidə silahlı hücum: Ölənlər və yaralananlar var",
       "summary_az": "İranın cənub-şərqindəki Hacıabad şəhərində cümə namazı zamanı məscidə edilən silahlı hücum nəticəsində 2 nəfər həlak olub, 10 nəfər isə yaralanıb. Hadisə ilə bağlı araşdırmalar davam edir.",
@@ -12618,50 +12644,6 @@
       "importance": 8,
       "image_url": "",
       "queued_at": "2026-12-18T08:00:48.907775+00:00"
-    },
-    {
-      "headline_az": "Neft bazarında kəskin artım: Azeri Light 98 dollara yaxınlaşdı",
-      "summary_az": "Azərbaycanın ixrac etdiyi \"Azeri Light\" markalı neftin qiyməti 4%-dən çox bahalaşaraq 97,91 dollara çatıb. Dünya bazarında enerji resurslarına olan tələbatın artması fonunda müşahidə olunan bu yüksəliş ölkə iqtisadiyyatı üçün müsbət göstəricidir.",
-      "category": "İqtisadiyyat",
-      "region": "az",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "azeri-light-price-hike",
-      "source_indices": [
-        13
-      ],
-      "sources": [
-        {
-          "name": "AzerNews",
-          "url": "https://www.azernews.az/oil_and_gas/269442.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "https://www.azernews.az/media/2024/02/09/oil_rig_170423.jpg",
-      "queued_at": "2026-12-18T07:00:52.849869+00:00"
-    },
-    {
-      "headline_az": "Yasaq bahisə qarşı genişmiqyaslı əməliyyat: 27 nəfər həbs edildi",
-      "summary_az": "Türkiyədə 14 vilayəti əhatə edən yasaq bahis əməliyyatları nəticəsində 91 şübhəli saxlanılıb, onlardan 27-si barəsində həbs qətimkan tədbiri seçilib. Əməliyyat zamanı 5,5 milyard TL-lik şübhəli dövriyyə aşkarlanıb.",
-      "category": "Türkiyə",
-      "region": "tr",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "turkey-illegal-betting-operation",
-      "source_indices": [
-        24
-      ],
-      "sources": [
-        {
-          "name": "TRT Haber",
-          "url": "https://www.trthaber.com/haber/turkiye/sanliurfa-merkezli-14-ilde-yasa-disi-bahis-operasyonu-27-tutuklama-967030.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-18T07:00:52.849869+00:00"
     }
   ]
 }
