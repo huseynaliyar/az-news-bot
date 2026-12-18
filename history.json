@@ -10520,7 +10520,54 @@
     "113c278945f5e949": "2026-12-18T11:01:01.251672+00:00",
     "0ffb48d9075b22ac": "2026-12-18T11:01:01.251672+00:00",
     "c2432bc755bfe531": "2026-12-18T11:01:01.251672+00:00",
-    "b522a6c7d6739078": "2026-12-18T11:01:01.251672+00:00"
+    "b522a6c7d6739078": "2026-12-18T11:01:01.251672+00:00",
+    "345480c1abcc86ba": "2026-12-18T12:00:42.027563+00:00",
+    "c869388e0762a37a": "2026-12-18T12:00:42.027563+00:00",
+    "523ba57892a543a0": "2026-12-18T12:00:42.027563+00:00",
+    "946b03175f376c19": "2026-12-18T12:00:42.027563+00:00",
+    "c072101459cab0e5": "2026-12-18T12:00:42.027563+00:00",
+    "4ec53c6d2d8a751a": "2026-12-18T12:00:42.027563+00:00",
+    "325bebc767a8b3db": "2026-12-18T12:00:42.027563+00:00",
+    "7807678a5d156388": "2026-12-18T12:00:42.027563+00:00",
+    "d3c348c098a44c18": "2026-12-18T12:00:42.027563+00:00",
+    "15e4bea825be8533": "2026-12-18T12:00:42.027563+00:00",
+    "5576e051de1b84a1": "2026-12-18T12:00:42.027563+00:00",
+    "3abd4f8bc1a7909f": "2026-12-18T12:00:42.027563+00:00",
+    "3ba0783c0879e493": "2026-12-18T12:00:42.027563+00:00",
+    "a190a43ea88c6fa4": "2026-12-18T12:00:42.027563+00:00",
+    "75152a2895f1d613": "2026-12-18T12:00:42.027563+00:00",
+    "55f130264628c202": "2026-12-18T12:00:42.027563+00:00",
+    "3c456653f2f7662b": "2026-12-18T12:00:42.027563+00:00",
+    "3046f685e948a0dd": "2026-12-18T12:00:42.027563+00:00",
+    "f7260cf7c033e3af": "2026-12-18T12:00:42.027563+00:00",
+    "a8fbcba8728a5c27": "2026-12-18T12:00:42.027563+00:00",
+    "5c4cdacad67f1fa4": "2026-12-18T12:00:42.027563+00:00",
+    "5b10a23bea7ff95b": "2026-12-18T12:00:42.027563+00:00",
+    "234ec0b1c78425f0": "2026-12-18T12:00:42.027563+00:00",
+    "f6e88e1e8e1c606e": "2026-12-18T12:00:42.027563+00:00",
+    "5ae7242fb5f45275": "2026-12-18T12:00:42.027563+00:00",
+    "bfb016e13981ccea": "2026-12-18T12:00:42.027563+00:00",
+    "2af24b1de613bfbf": "2026-12-18T12:00:42.027563+00:00",
+    "8e47f4f7ff8d5917": "2026-12-18T12:00:42.027563+00:00",
+    "e64fc4522042311f": "2026-12-18T12:00:42.027563+00:00",
+    "2ba8fb5ef7e900d1": "2026-12-18T12:00:42.027563+00:00",
+    "f04d70d438738ccb": "2026-12-18T12:00:42.027563+00:00",
+    "612939677198b2e8": "2026-12-18T12:00:42.027563+00:00",
+    "2b97c955711c68d4": "2026-12-18T12:00:42.027563+00:00",
+    "95843ef2584d9c08": "2026-12-18T12:00:42.027563+00:00",
+    "020777b737fa3982": "2026-12-18T12:00:42.027563+00:00",
+    "9479f4214851b3c2": "2026-12-18T12:00:42.027563+00:00",
+    "62ef3397828d3e2d": "2026-12-18T12:00:42.027563+00:00",
+    "bf3b9ed0168b8a51": "2026-12-18T12:00:42.027563+00:00",
+    "f75f706fc1855a7d": "2026-12-18T12:00:42.027563+00:00",
+    "5203b955ded3b6ef": "2026-12-18T12:00:42.027563+00:00",
+    "d2c9afa7c3117036": "2026-12-18T12:00:42.027563+00:00",
+    "bdf42758b0014e85": "2026-12-18T12:00:42.027563+00:00",
+    "987894c681b79228": "2026-12-18T12:00:42.027563+00:00",
+    "4cf46ab972047c0b": "2026-12-18T12:00:42.027563+00:00",
+    "1f0ff4400ebc1d53": "2026-12-18T12:00:42.027563+00:00",
+    "3985f3c4aa3d4d30": "2026-12-18T12:00:42.027563+00:00",
+    "a9d866b555b07479": "2026-12-18T12:00:42.027563+00:00"
   },
   "published_stories": [
     {
@@ -12549,9 +12596,40 @@
         "NTV Dünya",
         "CNN Türk"
       ]
+    },
+    {
+      "published_at": "2026-12-18T12:00:43.949347+00:00",
+      "headline_az": "Dövlət satınalmalarında milyardlıq fərq üzə çıxdı",
+      "summary_az": "Hesablama Palatasının açıqladığı məlumata görə, dövlət satınalmalarının həcminin beynəlxalq metodologiya ilə hesablanması zamanı rəsmi göstəricilər arasında təxminən 5.7 milyard manatlıq fərq müəyyən edilib. Bu uyğunsuzluq maliyyə şəffaflığı və hesabatlılıq sahəsində ciddi müzakirələrə səbəb olub.",
+      "topic_key": "state-procurement-audit-discrepancy",
+      "sources": [
+        "Oxu.az"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Kanadanın energetika nəhəngindən Azərbaycana milyonluq sərmayə",
+      "summary_az": "Kanadanın \"Gran Tierra Energy\" şirkəti 2027-ci ildə Azərbaycanın Quba-Xəzər regionunda geoloji kəşfiyyat işlərinə 40-50 milyon dollar sərmayə yatırmağı planlaşdırır. Bu addım ölkənin neft-qaz sektoruna beynəlxalq marağın hələ də yüksək olduğunu göstərir.",
+      "category": "İqtisadiyyat",
+      "region": "az",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "gran-tierra-energy-azerbaijan-investment",
+      "source_indices": [
+        15
+      ],
+      "sources": [
+        {
+          "name": "AzerNews",
+          "url": "https://www.azernews.az/business/269472.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "https://www.azernews.az/media/2026/12/18/9345_a27e9d6e467d404b87a68ed629f02405-750x406.webp",
+      "queued_at": "2026-12-18T12:00:42.022458+00:00"
+    },
     {
       "headline_az": "Türkiyədə futbolunda yasaq bahis dalğası genişlənir: Mərkəzi hakimlər saxlanıldı",
       "summary_az": "Türkiyədə aparılan qanunsuz bahis və maliyyə araşdırmaları çərçivəsində aralarında sabiq Super Liqa hakimi Mustafa Kamil Abitoğlu da olmaqla altı nəfər saxlanılıb. İstintaq idman sahəsindəki çirkli pul əməliyyatlarına qarşı sərt şəkildə davam etdirilir.",
