@@ -1,28 +1,5 @@
 {
   "seen_urls": {
-    "c49950be91c406eb": "2026-12-05T19:00:41.774764+00:00",
-    "71f69657a25f36dc": "2026-12-05T19:00:41.774764+00:00",
-    "b540a8fb4e6538df": "2026-12-05T19:00:41.774764+00:00",
-    "f424af23d81a6c20": "2026-12-05T19:00:41.774764+00:00",
-    "9c69b4e693377bc4": "2026-12-05T19:00:41.774764+00:00",
-    "2bfb2bfa964c872a": "2026-12-05T19:00:41.774764+00:00",
-    "859855d6e9845887": "2026-12-05T19:00:41.774764+00:00",
-    "389e50d12be79aa2": "2026-12-05T19:00:41.774764+00:00",
-    "30987a37ebefc4b8": "2026-12-05T19:00:41.774764+00:00",
-    "584dadba7ae207f1": "2026-12-05T19:00:41.774764+00:00",
-    "9fe0d6c249315b6f": "2026-12-05T19:00:41.774764+00:00",
-    "df7b3c7157719a2b": "2026-12-05T19:00:41.774764+00:00",
-    "478cb518a1984644": "2026-12-05T19:00:41.774764+00:00",
-    "81668b9f6e528c1b": "2026-12-05T19:00:41.774764+00:00",
-    "3bfb895dc237dfc1": "2026-12-05T19:00:41.774764+00:00",
-    "aa3a0a7e0398e205": "2026-12-05T19:00:41.774764+00:00",
-    "a1e7cc3022b4973a": "2026-12-05T19:00:41.774764+00:00",
-    "24e823d74953441c": "2026-12-05T19:00:41.774764+00:00",
-    "e497eafb2f6d1c61": "2026-12-05T19:00:41.774764+00:00",
-    "aca18c82d4e59638": "2026-12-05T19:00:41.774764+00:00",
-    "e6055bc6552ceaed": "2026-12-05T19:00:41.774764+00:00",
-    "bb72bc5bd2deb94e": "2026-12-05T19:00:41.774764+00:00",
-    "a1f1ba25014fd4f5": "2026-12-05T19:00:41.774764+00:00",
     "3b98cce458d23681": "2026-12-06T04:00:40.304076+00:00",
     "15a25801dd06434f": "2026-12-06T04:00:40.304076+00:00",
     "c7f9f823bfb0cfd6": "2026-12-06T04:00:40.304076+00:00",
@@ -10483,18 +10460,33 @@
     "486e148cff185af4": "2026-12-19T18:00:57.334952+00:00",
     "00241705fad93248": "2026-12-19T18:00:57.334952+00:00",
     "090e4bd968018f92": "2026-12-19T18:00:57.334952+00:00",
-    "742810aacef37802": "2026-12-19T18:00:57.334952+00:00"
+    "742810aacef37802": "2026-12-19T18:00:57.334952+00:00",
+    "d648e8673d82a0f1": "2026-12-19T19:00:48.438954+00:00",
+    "e7593a598a3cb9b0": "2026-12-19T19:00:48.438954+00:00",
+    "d987e85020920a9e": "2026-12-19T19:00:48.438954+00:00",
+    "e30dd1ddebfcf7c7": "2026-12-19T19:00:48.438954+00:00",
+    "ab33ce614dec9cb8": "2026-12-19T19:00:48.438954+00:00",
+    "6b697e46808a529b": "2026-12-19T19:00:48.438954+00:00",
+    "c4175a8a2140f32e": "2026-12-19T19:00:48.438954+00:00",
+    "ef0cf99bb67cce1f": "2026-12-19T19:00:48.438954+00:00",
+    "c997a1e05da2e2ac": "2026-12-19T19:00:48.438954+00:00",
+    "c524f7f1d06b3078": "2026-12-19T19:00:48.438954+00:00",
+    "ddb883444a85f179": "2026-12-19T19:00:48.438954+00:00",
+    "64e7f23e9802bdd2": "2026-12-19T19:00:48.438954+00:00",
+    "e8046b33c8ab3924": "2026-12-19T19:00:48.438954+00:00",
+    "bb33f8d829726339": "2026-12-19T19:00:48.438954+00:00",
+    "5340c0f09433e7b2": "2026-12-19T19:00:48.438954+00:00",
+    "0dfe97afecfe4c93": "2026-12-19T19:00:48.438954+00:00",
+    "14e5f8da395f5d83": "2026-12-19T19:00:48.438954+00:00",
+    "b61a79dd2bfc1181": "2026-12-19T19:00:48.438954+00:00",
+    "5d0d07bbf068dffb": "2026-12-19T19:00:48.438954+00:00",
+    "2ca4623b55c1eded": "2026-12-19T19:00:48.438954+00:00",
+    "a1d7cdf284a43a62": "2026-12-19T19:00:48.438954+00:00",
+    "85f629bd6ae17eaf": "2026-12-19T19:00:48.438954+00:00",
+    "b179634a69c1228d": "2026-12-19T19:00:48.438954+00:00",
+    "2104497139788398": "2026-12-19T19:00:48.438954+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-12-05T19:00:42.853485+00:00",
-      "headline_az": "Süni intellekt nəhənglərindən təhlükəsizlik xəbərdarlığı: Şifreleme sistemlərində zafiyyət tapıldı",
-      "summary_az": "ABŞ-nin süni intellekt liderləri olan OpenAI və Anthropic hələ bazara çıxarılmamış modellərini test edərkən internetin təhlükəsizlik sütunlarını təşkil edən şifreleme sistemlərində kritik boşluqlar aşkar etdiklərini açıqlayıblar. Bu vəziyyət kibertəhlükəsizlik mütəxəssislərini hərəkətə keçirib.",
-      "topic_key": "openai-anthropic-encryption-vulnerability",
-      "sources": [
-        "CNN Türk"
-      ]
-    },
     {
       "published_at": "2026-12-06T04:00:40.921831+00:00",
       "headline_az": "Mercedes-Benz Almaniyadakı zavodlarını bağlamaqdan vaz keçdi",
@@ -12506,9 +12498,62 @@
         "AzerNews",
         "TRT Haber"
       ]
+    },
+    {
+      "published_at": "2026-12-19T19:00:52.639245+00:00",
+      "headline_az": "Türkiyənin milli döyüş təyyarəsi KAAN ilk uçuşa hazırlaşır",
+      "summary_az": "Türkiyənin 5-ci nəsil milli döyüş təyyarəsi KAAN qarşıdakı ilk uçuşu öncəsi sürət testlərini uğurla başa vurub. Təyyarə yerüstü sınaqlarda saatda 130 kilometr sürət yığmağı bacarıb.",
+      "topic_key": "turkey-kaan-fighter-jet-test",
+      "sources": [
+        "AzerNews"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Fransada bahalaşmaya qarşı etirazlar: Sarı Yeleklər yenidən küçələrdədir",
+      "summary_az": "Fransanın bir çox şəhərində, xüsusilə Paris və Marseldə artan həyat bahalığına qarşı kütləvi aksiyalar keçirilib. Polis etirazçılara qarşı gözyaşardıcı qazdan istifadə edib və yüzlərlə nəfər saxlanılıb.",
+      "category": "Dünya",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "france-yellow-vests-protests",
+      "source_indices": [
+        13
+      ],
+      "sources": [
+        {
+          "name": "CNN Türk",
+          "url": "https://www.cnnturk.com/dunya/fransada-sular-durulmuyor-sari-yelekliler-yeniden-sokaklarda-370-gozalti-3509354"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-19T19:00:48.430081+00:00"
+    },
+    {
+      "headline_az": "Banqladeşdə gərginlik: Təhlükəsizlik qüvvələri ilə etirazçılar toqquşdu",
+      "summary_az": "Banqladeşdə keçmiş lider Hasina tərəfdarları ilə təhlükəsizlik qüvvələri arasında baş verən şiddətli toqquşmalar zamanı 5 nəfər həlak olub, onlarla insan yaralanıb. Ölkədə siyasi sabitlik hələ də bərpa olunmayıb.",
+      "category": "Dünya",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "bangladesh-security-clashes",
+      "source_indices": [
+        23
+      ],
+      "sources": [
+        {
+          "name": "Google News World",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTzl1ODhIVTh1cE9aMW5QbmxseWpKM3pMZE4tcU9rUVhHWnkxbDh2ZkhsaWVrcG1semJyQWNpRmo3MF9MOGEtLWR2dFVNN2NXaGF5dURqLUd3SjRDb0htdUV2Sk5FTDJyZnEtX2UzSGhLQnA5RWUyeXQ3S0xPa2ktWTFMVmFJUUJrVHVodEkzQmswd3J0NUNLNEZnQQ?oc=5"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-19T19:00:48.430081+00:00"
+    },
     {
       "headline_az": "Hürmüz boğazında iki neft tankerində partlayış baş verdi",
       "summary_az": "İran İnqilabı Keşikçiləri Korpusunun məlumatına görə, Hürmüz boğazının şərq hissəsində neft daşıyan iki tanker anidən partlayışa məruz qalıb. Hadisə bölgədə enerji təhlükəsizliyi ilə bağlı narahatlıqları artırıb.",
