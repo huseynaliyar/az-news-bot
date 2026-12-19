@@ -1,42 +1,5 @@
 {
   "seen_urls": {
-    "ce1921e7e599c1a6": "2026-12-05T10:00:40.413785+00:00",
-    "3be1f5f11f938fe0": "2026-12-05T10:00:40.413785+00:00",
-    "4a483d8736a73ec7": "2026-12-05T10:00:40.413785+00:00",
-    "8f4e454226e9bf7e": "2026-12-05T10:00:40.413785+00:00",
-    "74bc3346a74fa324": "2026-12-05T10:00:40.413785+00:00",
-    "1fb59a54b124f878": "2026-12-05T10:00:40.413785+00:00",
-    "98da7b236538ca97": "2026-12-05T10:00:40.413785+00:00",
-    "7bb54394a16e8c42": "2026-12-05T10:00:40.413785+00:00",
-    "db7478ae5fd8d124": "2026-12-05T10:00:40.413785+00:00",
-    "783f6b0894c6b14f": "2026-12-05T10:00:40.413785+00:00",
-    "e5a66b584122e3f8": "2026-12-05T10:00:40.413785+00:00",
-    "8dac05a7f1e3b8b6": "2026-12-05T10:00:40.413785+00:00",
-    "f27fd3945cf6b9d5": "2026-12-05T10:00:40.413785+00:00",
-    "1c1c9cc868a9d1ae": "2026-12-05T10:00:40.413785+00:00",
-    "f8f3647941338739": "2026-12-05T10:00:40.413785+00:00",
-    "e0f3c968903ca805": "2026-12-05T10:00:40.413785+00:00",
-    "27a9c0b19a3e5a64": "2026-12-05T10:00:40.413785+00:00",
-    "d714eed76a3efc08": "2026-12-05T10:00:40.413785+00:00",
-    "48165785accf9811": "2026-12-05T10:00:40.413785+00:00",
-    "2e819229d4879f92": "2026-12-05T10:00:40.413785+00:00",
-    "6dbc5d4520ba7516": "2026-12-05T10:00:40.413785+00:00",
-    "b9c79c2ef7d108a4": "2026-12-05T10:00:40.413785+00:00",
-    "01f8ae3f8439d3ac": "2026-12-05T10:00:40.413785+00:00",
-    "d26b4886a9db5ee2": "2026-12-05T10:00:40.413785+00:00",
-    "6e51ad5ef132f3f8": "2026-12-05T10:00:40.413785+00:00",
-    "38a367bace8f3a0d": "2026-12-05T10:00:40.413785+00:00",
-    "5f38d0dc926375c7": "2026-12-05T10:00:40.413785+00:00",
-    "1b75866be99bcee6": "2026-12-05T10:00:40.413785+00:00",
-    "ae9e782d05c2b330": "2026-12-05T10:00:40.413785+00:00",
-    "3ca56ee92fcfa29d": "2026-12-05T10:00:40.413785+00:00",
-    "94c4461a7666af6f": "2026-12-05T10:00:40.413785+00:00",
-    "4e520d83c2898f50": "2026-12-05T10:00:40.413785+00:00",
-    "29736c0cc5db0efa": "2026-12-05T10:00:40.413785+00:00",
-    "f0a7745034d912d2": "2026-12-05T10:00:40.413785+00:00",
-    "07cc9f408c22cfad": "2026-12-05T10:00:40.413785+00:00",
-    "4408ea9a04558da2": "2026-12-05T10:00:40.413785+00:00",
-    "9e7dc840ad8d186e": "2026-12-05T10:00:40.413785+00:00",
     "5646dbe8f15b5770": "2026-12-05T11:00:48.748265+00:00",
     "f0a4523004e2c2e8": "2026-12-05T11:00:48.748265+00:00",
     "d7c67ea4b39f8df3": "2026-12-05T11:00:48.748265+00:00",
@@ -10489,18 +10452,49 @@
     "1bfa2b5de9845d3a": "2026-12-19T09:01:00.036523+00:00",
     "2290efeeb918f26f": "2026-12-19T09:01:00.036523+00:00",
     "020026d3e9698b68": "2026-12-19T09:01:00.036523+00:00",
-    "11a0613bf5e72818": "2026-12-19T09:01:00.036523+00:00"
+    "11a0613bf5e72818": "2026-12-19T09:01:00.036523+00:00",
+    "90792bc27659f7fd": "2026-12-19T10:00:52.230823+00:00",
+    "0899111a9a4bda74": "2026-12-19T10:00:52.230823+00:00",
+    "3d564716a37452ff": "2026-12-19T10:00:52.230823+00:00",
+    "9c497a8337c9a413": "2026-12-19T10:00:52.230823+00:00",
+    "9acf99c573f262ac": "2026-12-19T10:00:52.230823+00:00",
+    "7690fb6a621ffa73": "2026-12-19T10:00:52.230823+00:00",
+    "4e2b933c3c765896": "2026-12-19T10:00:52.230823+00:00",
+    "49d566136161a202": "2026-12-19T10:00:52.230823+00:00",
+    "72af73d5d18e3923": "2026-12-19T10:00:52.230823+00:00",
+    "79c513dc17f62ef5": "2026-12-19T10:00:52.230823+00:00",
+    "9be40a788b14caec": "2026-12-19T10:00:52.230823+00:00",
+    "607464b5380c7f49": "2026-12-19T10:00:52.230823+00:00",
+    "705945d3e0178b68": "2026-12-19T10:00:52.230823+00:00",
+    "13888317bf5694a2": "2026-12-19T10:00:52.230823+00:00",
+    "fee8470819460c7d": "2026-12-19T10:00:52.230823+00:00",
+    "0c0dea8005ed19a5": "2026-12-19T10:00:52.230823+00:00",
+    "977f277d8a9b957d": "2026-12-19T10:00:52.230823+00:00",
+    "ad4dbb0aa88b3295": "2026-12-19T10:00:52.230823+00:00",
+    "c871f25a03c0b889": "2026-12-19T10:00:52.230823+00:00",
+    "d750a35b976a973f": "2026-12-19T10:00:52.230823+00:00",
+    "583878a319b24389": "2026-12-19T10:00:52.230823+00:00",
+    "207fcca139e08ab4": "2026-12-19T10:00:52.230823+00:00",
+    "4622bcd5d1a1f7ed": "2026-12-19T10:00:52.230823+00:00",
+    "f1d252fa6bb66258": "2026-12-19T10:00:52.230823+00:00",
+    "df78dac4f5b4f984": "2026-12-19T10:00:52.230823+00:00",
+    "bc560544a4ecaa9c": "2026-12-19T10:00:52.230823+00:00",
+    "5fd61bda39a30601": "2026-12-19T10:00:52.230823+00:00",
+    "ec3969b973a5798b": "2026-12-19T10:00:52.230823+00:00",
+    "ded2115eba9dafa1": "2026-12-19T10:00:52.230823+00:00",
+    "d60890cc89048ba0": "2026-12-19T10:00:52.230823+00:00",
+    "d4a21869ce6b6191": "2026-12-19T10:00:52.230823+00:00",
+    "b622921807e0a2cf": "2026-12-19T10:00:52.230823+00:00",
+    "75ba254befc6e006": "2026-12-19T10:00:52.230823+00:00",
+    "a3c1791a3b21865e": "2026-12-19T10:00:52.230823+00:00",
+    "cbcee669ec10617f": "2026-12-19T10:00:52.230823+00:00",
+    "0ad32b5454c4c53b": "2026-12-19T10:00:52.230823+00:00",
+    "8c2854c47d48aefd": "2026-12-19T10:00:52.230823+00:00",
+    "917f213bace37905": "2026-12-19T10:00:52.230823+00:00",
+    "4051883ca01f69ea": "2026-12-19T10:00:52.230823+00:00",
+    "645015ee05e345cf": "2026-12-19T10:00:52.230823+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-12-05T10:00:41.454277+00:00",
-      "headline_az": "Qlobal bazarlarda şok: Kriptovalyuta birjalarından 3.9 milyard dollar silindi",
-      "summary_az": "Bitkoinin rəhbərlik etdiyi kəskin ucuzlaşma dalğası fonunda qlobal kriptovalyuta birjalarında 530 mindən çox treyderin mövqeyi məcburi şəkildə ləğv edilib. Son 24 saat ərzində bazardan silinən vəsaitin ümumi dəyəri 3.92 milyard dollara çatıb.",
-      "topic_key": "crypto-market-mass-liquidations-december",
-      "sources": [
-        "AzerNews"
-      ]
-    },
     {
       "published_at": "2026-12-05T11:00:49.995889+00:00",
       "headline_az": "Yunan nazirdən etiraf: \"Türkiyənin müdafiə sənayesi heyrətamizdir\"",
@@ -12514,9 +12508,40 @@
       "sources": [
         "Oxu.az"
       ]
+    },
+    {
+      "published_at": "2026-12-19T10:00:53.123670+00:00",
+      "headline_az": "Qara dənizdə gəmilərə PUA hücumu: Azərbaycan vətəndaşları da var",
+      "summary_az": "Rumıniya sahilləri yaxınlığında Qara dənizdə üç ticarət gəmisinə pilotsuz uçuş aparatları ilə hücum edilib. Göyərtədə olan 43 ekipaj üzvündən 11-nin Azərbaycan vətəndaşı olduğu bildirilir.",
+      "topic_key": "romania-black-sea-drone-attack-azeri-crew",
+      "sources": [
+        "AzerNews"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Süni intellekt dünyasında yeni rekord: Daniela Amodei Ən Varlı Qadın oldu",
+      "summary_az": "\"Anthropic\" şirkətinin həmtəsisçisi və prezidenti Daniela Amodei sürətlə böyüyən süni intellekt bazarındakı uğurları fonunda ABŞ-nin ən varlı qadını statusunu qazanıb. Bu addım texnologiya sektorunda qadın liderlərin qlobal iqtisadiyyata təsirini bir daha göz önünə sərib.",
+      "category": "Texnologiya",
+      "region": "world",
+      "verified": false,
+      "verification_note": "Tək mənbə / Yoxlanılmalıdır",
+      "is_update": false,
+      "topic_key": "anthropic-daniela-amodei-richest-woman",
+      "source_indices": [
+        5
+      ],
+      "sources": [
+        {
+          "name": "Oxu.az",
+          "url": "https://oxu.az/dunya/anthropic-prezidenti-daniela-amodei-abs-nin-en-varli-qadini-oldu"
+        }
+      ],
+      "importance": 8,
+      "image_url": "https://images.oxu.az/2026/12/19/FFl4WfbAY1zz1QJqPVi4OqOvDXvAE40cgH8gPpHE:640.jpg",
+      "queued_at": "2026-12-19T10:00:52.226440+00:00"
+    },
     {
       "headline_az": "Satürnün peyki Titanda həyatın izləri tapıldı",
       "summary_az": "Alimlər Satürnün ən böyük peyki olan Titanın atmosferində metanimin molekulunu aşkar ediblər. Bu kəşf amin turşuları və DNT-nin təməl daşlarının formalaşması üçün kritik əhəmiyyət daşıyır və kosmosda həyat axtarışında yeni bir mərhələdir.",
