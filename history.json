@@ -1,35 +1,5 @@
 {
   "seen_urls": {
-    "718a45d683ad6434": "2026-12-05T15:00:42.748007+00:00",
-    "19a81a3b542ee0ce": "2026-12-05T15:00:42.748007+00:00",
-    "f03e34576b4fdb07": "2026-12-05T15:00:42.748007+00:00",
-    "fc178d16c24494e4": "2026-12-05T15:00:42.748007+00:00",
-    "4888e052d93dd041": "2026-12-05T15:00:42.748007+00:00",
-    "5ada2ddf2ab263ef": "2026-12-05T15:00:42.748007+00:00",
-    "1ac741e82994ca76": "2026-12-05T15:00:42.748007+00:00",
-    "e90bbf7c5a97d873": "2026-12-05T15:00:42.748007+00:00",
-    "d68455913a96b96f": "2026-12-05T15:00:42.748007+00:00",
-    "d9578bc58aa9e0e0": "2026-12-05T15:00:42.748007+00:00",
-    "335c88fafdebace8": "2026-12-05T15:00:42.748007+00:00",
-    "3e4dfda8e7ca4eb1": "2026-12-05T15:00:42.748007+00:00",
-    "cd010023d9723585": "2026-12-05T15:00:42.748007+00:00",
-    "3b4ff6a3484fc85b": "2026-12-05T15:00:42.748007+00:00",
-    "19705b775919051d": "2026-12-05T15:00:42.748007+00:00",
-    "43354396ca29fd96": "2026-12-05T15:00:42.748007+00:00",
-    "de909d50d1dc4ab7": "2026-12-05T15:00:42.748007+00:00",
-    "e76dd0d323d33682": "2026-12-05T15:00:42.748007+00:00",
-    "e40cf20f251f90f4": "2026-12-05T15:00:42.748007+00:00",
-    "0e7925b1ef65cadd": "2026-12-05T15:00:42.748007+00:00",
-    "351be02523e0fe42": "2026-12-05T15:00:42.748007+00:00",
-    "2b1e09fd367385b4": "2026-12-05T15:00:42.748007+00:00",
-    "3484b91324a253e7": "2026-12-05T15:00:42.748007+00:00",
-    "4f3b88cd3864cfcb": "2026-12-05T15:00:42.748007+00:00",
-    "51e925431c9e45c6": "2026-12-05T15:00:42.748007+00:00",
-    "fa49c14a06aa8746": "2026-12-05T15:00:42.748007+00:00",
-    "9f4c5b3a363371b3": "2026-12-05T15:00:42.748007+00:00",
-    "3175a0e8935ca673": "2026-12-05T15:00:42.748007+00:00",
-    "005d5a42baa5ed24": "2026-12-05T15:00:42.748007+00:00",
-    "881fff0f8efbb388": "2026-12-05T15:00:42.748007+00:00",
     "66e57bb50261f723": "2026-12-05T16:00:42.909036+00:00",
     "8d1c65bab659d4d8": "2026-12-05T16:00:42.909036+00:00",
     "2a9df5bba7726ebe": "2026-12-05T16:00:42.909036+00:00",
@@ -10483,7 +10453,45 @@
     "1e6ccc0b7a162231": "2026-12-19T14:01:15.540310+00:00",
     "4248e645abfd73da": "2026-12-19T14:01:15.540310+00:00",
     "6beac550fa0925f1": "2026-12-19T14:01:15.540310+00:00",
-    "72cae5b701b2f649": "2026-12-19T14:01:15.540310+00:00"
+    "72cae5b701b2f649": "2026-12-19T14:01:15.540310+00:00",
+    "4043c7aa78362b6d": "2026-12-19T15:00:42.550036+00:00",
+    "c312826c027e1580": "2026-12-19T15:00:42.550036+00:00",
+    "fb465a4b5f9e5e14": "2026-12-19T15:00:42.550036+00:00",
+    "555b53401ba41b6a": "2026-12-19T15:00:42.550036+00:00",
+    "3a7f53c1a2a96910": "2026-12-19T15:00:42.550036+00:00",
+    "08edd1b7fc7cf39a": "2026-12-19T15:00:42.550036+00:00",
+    "9d9f3ada5750e318": "2026-12-19T15:00:42.550036+00:00",
+    "0174ce6d2d25f465": "2026-12-19T15:00:42.550036+00:00",
+    "7269e69176b4b2ae": "2026-12-19T15:00:42.550036+00:00",
+    "eb3ba5929d986cba": "2026-12-19T15:00:42.550036+00:00",
+    "b2c4f121bdf40747": "2026-12-19T15:00:42.550036+00:00",
+    "296b11e066b74091": "2026-12-19T15:00:42.550036+00:00",
+    "edb0f45013b98745": "2026-12-19T15:00:42.550036+00:00",
+    "814ff9e3b34879c7": "2026-12-19T15:00:42.550036+00:00",
+    "e8700bccfeb79881": "2026-12-19T15:00:42.550036+00:00",
+    "82d3fc2646df5d41": "2026-12-19T15:00:42.550036+00:00",
+    "79c0e5be2528f297": "2026-12-19T15:00:42.550036+00:00",
+    "7333259b0f6b3a5a": "2026-12-19T15:00:42.550036+00:00",
+    "b99c50b99a21fdce": "2026-12-19T15:00:42.550036+00:00",
+    "f01033b28d793e43": "2026-12-19T15:00:42.550036+00:00",
+    "138554d0ef2c29d3": "2026-12-19T15:00:42.550036+00:00",
+    "3cf8500cfda177f2": "2026-12-19T15:00:42.550036+00:00",
+    "88f80544448f7b0f": "2026-12-19T15:00:42.550036+00:00",
+    "687cb95829e14ba2": "2026-12-19T15:00:42.550036+00:00",
+    "0d916dfd31dae58d": "2026-12-19T15:00:42.550036+00:00",
+    "952f70672c955bfd": "2026-12-19T15:00:42.550036+00:00",
+    "795274526fb52ec3": "2026-12-19T15:00:42.550036+00:00",
+    "d4d299a5fe2315f5": "2026-12-19T15:00:42.550036+00:00",
+    "a7de8fb3f0fdbacc": "2026-12-19T15:00:42.550036+00:00",
+    "5ef580c3ff15ff33": "2026-12-19T15:00:42.550036+00:00",
+    "9cf7920dc641a820": "2026-12-19T15:00:42.550036+00:00",
+    "f815203ae1957567": "2026-12-19T15:00:42.550036+00:00",
+    "35c1a3f24db3265d": "2026-12-19T15:00:42.550036+00:00",
+    "7d41d6cfe7c30437": "2026-12-19T15:00:42.550036+00:00",
+    "3e77664488122890": "2026-12-19T15:00:42.550036+00:00",
+    "6646cf908f010075": "2026-12-19T15:00:42.550036+00:00",
+    "b17f2fbfd07a386d": "2026-12-19T15:00:42.550036+00:00",
+    "d33c5a1448ac8770": "2026-12-19T15:00:42.550036+00:00"
   },
   "published_stories": [
     {
@@ -12508,9 +12516,62 @@
       "sources": [
         "TRT Haber"
       ]
+    },
+    {
+      "published_at": "2026-12-19T15:00:43.208792+00:00",
+      "headline_az": "Dünya şahmatının yeni kralı özbək qrossmeyster oldu",
+      "summary_az": "İsveçrədə keçirilən dünya şahmat tacı uğrunda gərgin görüşdə 21 yaşlı özbəkistanlı Cəvahir Sindarov rəqibi Dommaracu Qukeşi məğlub edərək zirvəyə yüksəlib. Gənc çempionun bu qələbəsi dünya mətbuatında və şahmat ictimaiyyətində böyük əks-səda doğurub.",
+      "topic_key": "javokhir-sindarov-world-chess-champion",
+      "sources": [
+        "Oxu.az"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "El Nino səbəbindən atmosferdə karbon qazı artımı rekorda imza atdı",
+      "summary_az": "Alimlərin son araşdırmalarına görə, güclü El Nino hava hadisəsi və qlobal iqlim dəyişiklikləri fonunda atmosferdə karbon qazının yığılma sürəti son onilliyin orta göstəricisini təxminən iki dəfə üstələyib. Bu sürətli artım ekoloqlar arasında ciddi narahatlıq doğurur.",
+      "category": "Elm",
+      "region": "tr",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "el-nino-carbon-dioxide-record-increase",
+      "source_indices": [
+        13
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/dunya/el-ninonun-etkisiyle-atmosferdeki-karbondioksit-artis-hizi-rekor-seviyeye-ulasti-967177.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-19T15:00:42.544829+00:00"
+    },
+    {
+      "headline_az": "Qırmızı bültenlə axtarılan cinayətkar Arjantində yaxalandı və Türkiyəyə gətirilir",
+      "summary_az": "Türkiyə Daxili İşlər Nazirliyinin həyata keçirdiyi əməliyyat nəticəsində beynəlxalq səviyyədə axtarışda olan mütəşəkkil cinayətkar dəstənin rəhbəri Lider Camgöz Arjantində yaxalanıb. O, Türkiyəyə ekstradisiya edilir.",
+      "category": "Dünya",
+      "region": "tr",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "lider-camgoz-arrested-argentina",
+      "source_indices": [
+        23
+      ],
+      "sources": [
+        {
+          "name": "Google News TR",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSGVBbFdwd0tOQ1dBM3YtQ1piQzV3djVoS19fUXcxOFhKaGtzWFVNVDUtT1E5eXdHWUFnNjEtYWdVRDV1ZG95eXU0dk95QnNRb1dlTWtjS0ZjVTlaVnFncUtmVV9Kbjd6dUY4ZVpmaDJyNVdHX3YwZHNDblNvQ1J6U2VWckhTTmRw?oc=5"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-19T15:00:42.544829+00:00"
+    },
     {
       "headline_az": "ABŞ-dən İsrailə 7 milyard dollarlıq silah paketi",
       "summary_az": "ABŞ Dışişləri Nazirliyi Konqresdəki etirazlara baxmayaraq, İsrailə 7 milyard dollar dəyərində hücum silahları və hava əməliyyatı avadanlıqlarının satışını təsdiqləyib. Təklif rəsmi olaraq Konqresə göndərilib.",
