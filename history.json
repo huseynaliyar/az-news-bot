@@ -1,36 +1,5 @@
 {
   "seen_urls": {
-    "da4080dea8c6bf1b": "2026-12-05T17:00:42.731505+00:00",
-    "c3b7fdf2c672d490": "2026-12-05T17:00:42.731505+00:00",
-    "2b5857cc014fd193": "2026-12-05T17:00:42.731505+00:00",
-    "2ba26f30c42e2005": "2026-12-05T17:00:42.731505+00:00",
-    "4ee1a727404f71e2": "2026-12-05T17:00:42.731505+00:00",
-    "f10d2ca31625b512": "2026-12-05T17:00:42.731505+00:00",
-    "d8c8102bc562819a": "2026-12-05T17:00:42.731505+00:00",
-    "c3725f8244670766": "2026-12-05T17:00:42.731505+00:00",
-    "1415562a2d9ed9de": "2026-12-05T17:00:42.731505+00:00",
-    "8652de1aa3bf159e": "2026-12-05T17:00:42.731505+00:00",
-    "e64d34472ca54ffc": "2026-12-05T17:00:42.731505+00:00",
-    "0f86299a63801e64": "2026-12-05T17:00:42.731505+00:00",
-    "b0f844d1470226d4": "2026-12-05T17:00:42.731505+00:00",
-    "c21e60b1efa88e5d": "2026-12-05T17:00:42.731505+00:00",
-    "e33ed604e35051c4": "2026-12-05T17:00:42.731505+00:00",
-    "017040c7201db2ca": "2026-12-05T17:00:42.731505+00:00",
-    "a147c320cadbf53b": "2026-12-05T17:00:42.731505+00:00",
-    "ed09262b7f5b316b": "2026-12-05T17:00:42.731505+00:00",
-    "20062d89cd3b8409": "2026-12-05T17:00:42.731505+00:00",
-    "be982decfbb4dc06": "2026-12-05T17:00:42.731505+00:00",
-    "64e67bccd41caac0": "2026-12-05T17:00:42.731505+00:00",
-    "8f12d7214ac4a1fe": "2026-12-05T17:00:42.731505+00:00",
-    "96684ff85bb0f6f0": "2026-12-05T17:00:42.731505+00:00",
-    "9e3056aa8372e04a": "2026-12-05T17:00:42.731505+00:00",
-    "8b6d9500a0e3f170": "2026-12-05T17:00:42.731505+00:00",
-    "88fc26bb4cf1c89b": "2026-12-05T17:00:42.731505+00:00",
-    "5031e81d8d9fc64c": "2026-12-05T17:00:42.731505+00:00",
-    "56730ccaa4d9718f": "2026-12-05T17:00:42.731505+00:00",
-    "6006ed602d69be6e": "2026-12-05T17:00:42.731505+00:00",
-    "79579d81efeecfa5": "2026-12-05T17:00:42.731505+00:00",
-    "8fb17cd24512f8ec": "2026-12-05T17:00:42.731505+00:00",
     "4c08d1fd413d39e7": "2026-12-05T18:00:37.754743+00:00",
     "082feb2418ed9665": "2026-12-05T18:00:37.754743+00:00",
     "3ea1ef615ed52eae": "2026-12-05T18:00:37.754743+00:00",
@@ -10492,16 +10461,6 @@
   },
   "published_stories": [
     {
-      "published_at": "2026-12-05T17:00:43.925383+00:00",
-      "headline_az": "Gəncədə Azərbaycan və Ermənistan nümayəndələri görüşüb",
-      "summary_az": "Azərbaycan Prezidentinin köməkçisi Hikmət Hacıyev Gəncədə Ermənistan Təhlükəsizlik Şurasının katibi Alen Simonyanla işçi görüş keçirib. Tərəflər görüş zamanı iki ölkə arasındakı sülh gündəliyi ətrafında fikir mübadiləsi aparıblar.",
-      "topic_key": "azerbaijan-armenia-ganja-meeting-december",
-      "sources": [
-        "Oxu.az",
-        "AzerNews"
-      ]
-    },
-    {
       "published_at": "2026-12-05T18:00:38.404964+00:00",
       "headline_az": "Hürmüz boğazında gərginlik: İran ABŞ-nin F-16 qırıcı təyyarəsi ilə bağlı iddia irəli sürdü",
       "summary_az": "Hürmüz boğazı yaxınlığında baş verən F-16 qəzasından sonra İran tərəfindən diqqətçəkən açıqlama gəlib. İran Devrim Muhafızları Ordusu qırıcının başqa bir ABŞ savaş uçağından atılan füzeylə vurulduğunu iddia edib.",
@@ -12512,31 +12471,18 @@
       "sources": [
         "TRT Haber"
       ]
+    },
+    {
+      "published_at": "2026-12-19T17:00:59.909128+00:00",
+      "headline_az": "El Nino səbəbindən atmosferdə karbon qazı artımı rekorda imza atdı",
+      "summary_az": "Alimlərin son araşdırmalarına görə, güclü El Nino hava hadisəsi və qlobal iqlim dəyişiklikləri fonunda atmosferdə karbon qazının yığılma sürəti son onilliyin orta göstəricisini təxminən iki dəfə üstələyib. Bu sürətli artım ekoloqlar arasında ciddi narahatlıq doğurur.",
+      "topic_key": "el-nino-carbon-dioxide-record-increase",
+      "sources": [
+        "TRT Haber"
+      ]
     }
   ],
   "pending_queue": [
-    {
-      "headline_az": "El Nino səbəbindən atmosferdə karbon qazı artımı rekorda imza atdı",
-      "summary_az": "Alimlərin son araşdırmalarına görə, güclü El Nino hava hadisəsi və qlobal iqlim dəyişiklikləri fonunda atmosferdə karbon qazının yığılma sürəti son onilliyin orta göstəricisini təxminən iki dəfə üstələyib. Bu sürətli artım ekoloqlar arasında ciddi narahatlıq doğurur.",
-      "category": "Elm",
-      "region": "tr",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "el-nino-carbon-dioxide-record-increase",
-      "source_indices": [
-        13
-      ],
-      "sources": [
-        {
-          "name": "TRT Haber",
-          "url": "https://www.trthaber.com/haber/dunya/el-ninonun-etkisiyle-atmosferdeki-karbondioksit-artis-hizi-rekor-seviyeye-ulasti-967177.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-19T15:00:42.544829+00:00"
-    },
     {
       "headline_az": "Qırmızı bültenlə axtarılan cinayətkar Arjantində yaxalandı və Türkiyəyə gətirilir",
       "summary_az": "Türkiyə Daxili İşlər Nazirliyinin həyata keçirdiyi əməliyyat nəticəsində beynəlxalq səviyyədə axtarışda olan mütəşəkkil cinayətkar dəstənin rəhbəri Lider Camgöz Arjantində yaxalanıb. O, Türkiyəyə ekstradisiya edilir.",
