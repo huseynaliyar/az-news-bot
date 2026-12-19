@@ -1,43 +1,5 @@
 {
   "seen_urls": {
-    "859b649fa7a566ca": "2026-12-05T13:00:39.007832+00:00",
-    "40016b38f2e81674": "2026-12-05T13:00:39.007832+00:00",
-    "63be037eb6bc48b8": "2026-12-05T13:00:39.007832+00:00",
-    "41b43dd73f10070f": "2026-12-05T13:00:39.007832+00:00",
-    "840c9386d46fe7e8": "2026-12-05T13:00:39.007832+00:00",
-    "8d798c6644d5f51d": "2026-12-05T13:00:39.007832+00:00",
-    "6c0c676dab4feed9": "2026-12-05T13:00:39.007832+00:00",
-    "2057092baa30da5a": "2026-12-05T13:00:39.007832+00:00",
-    "bf2d259774c05cca": "2026-12-05T13:00:39.007832+00:00",
-    "bb098af54b89d594": "2026-12-05T13:00:39.007832+00:00",
-    "41eb22bd0a6c5595": "2026-12-05T13:00:39.007832+00:00",
-    "6a98900ee5169f27": "2026-12-05T13:00:39.007832+00:00",
-    "8fb0e56918953468": "2026-12-05T13:00:39.007832+00:00",
-    "41c236ed5875600d": "2026-12-05T13:00:39.007832+00:00",
-    "b207a82d06c8f7ed": "2026-12-05T13:00:39.007832+00:00",
-    "c7f889425995ad38": "2026-12-05T13:00:39.007832+00:00",
-    "0f32c36b0bb329e2": "2026-12-05T13:00:39.007832+00:00",
-    "3c07b0790874fb85": "2026-12-05T13:00:39.007832+00:00",
-    "5007068993c809ab": "2026-12-05T13:00:39.007832+00:00",
-    "bf1b567c2a4e60c6": "2026-12-05T13:00:39.007832+00:00",
-    "d448172974605f69": "2026-12-05T13:00:39.007832+00:00",
-    "322abb51d0cef738": "2026-12-05T13:00:39.007832+00:00",
-    "87192534f91c7272": "2026-12-05T13:00:39.007832+00:00",
-    "e1f76b2ca87eff85": "2026-12-05T13:00:39.007832+00:00",
-    "d6f4890f98358eef": "2026-12-05T13:00:39.007832+00:00",
-    "00040fbf3a4d1ae8": "2026-12-05T13:00:39.007832+00:00",
-    "fda64fe28f973465": "2026-12-05T13:00:39.007832+00:00",
-    "9833f36f897c1180": "2026-12-05T13:00:39.007832+00:00",
-    "6095fd197b821c29": "2026-12-05T13:00:39.007832+00:00",
-    "1e40bf57abd229b1": "2026-12-05T13:00:39.007832+00:00",
-    "a170f99b549c7f63": "2026-12-05T13:00:39.007832+00:00",
-    "3aa9a1eb3e91a2f4": "2026-12-05T13:00:39.007832+00:00",
-    "1eb0a40ad1547f3c": "2026-12-05T13:00:39.007832+00:00",
-    "a4054efe65b5cfda": "2026-12-05T13:00:39.007832+00:00",
-    "a537067b32aaeca8": "2026-12-05T13:00:39.007832+00:00",
-    "d54ce874c3653586": "2026-12-05T13:00:39.007832+00:00",
-    "6fcfe14b18237bfd": "2026-12-05T13:00:39.007832+00:00",
-    "4793d4465241a779": "2026-12-05T13:00:39.007832+00:00",
     "25d74e858abaf64e": "2026-12-05T14:00:39.764433+00:00",
     "66cfc6514a8d23a5": "2026-12-05T14:00:39.764433+00:00",
     "e06721c6b252d5dd": "2026-12-05T14:00:39.764433+00:00",
@@ -10488,19 +10450,49 @@
     "ac7d98b2ad44328e": "2026-12-19T12:01:01.111911+00:00",
     "b5748cb05f92613f": "2026-12-19T12:01:01.111911+00:00",
     "7ccedec4b0f6ef41": "2026-12-19T12:01:01.111911+00:00",
-    "77d8b3e62851aefc": "2026-12-19T12:01:01.111911+00:00"
+    "77d8b3e62851aefc": "2026-12-19T12:01:01.111911+00:00",
+    "e29ab203e61dd63e": "2026-12-19T13:00:47.695656+00:00",
+    "df2269a1fe63fe4b": "2026-12-19T13:00:47.695656+00:00",
+    "c73304c4ba89e612": "2026-12-19T13:00:47.695656+00:00",
+    "8b6876f2e973ce17": "2026-12-19T13:00:47.695656+00:00",
+    "bc394708508f5df4": "2026-12-19T13:00:47.695656+00:00",
+    "e6fe522cffbfe1e8": "2026-12-19T13:00:47.695656+00:00",
+    "2d9451d2f083870f": "2026-12-19T13:00:47.695656+00:00",
+    "e8e849e107e3d58c": "2026-12-19T13:00:47.695656+00:00",
+    "033eec03ba646a83": "2026-12-19T13:00:47.695656+00:00",
+    "02b6271aafb32b55": "2026-12-19T13:00:47.695656+00:00",
+    "f4810128cf6ea33b": "2026-12-19T13:00:47.695656+00:00",
+    "83525ef4ab949858": "2026-12-19T13:00:47.695656+00:00",
+    "dcc5a9c0914dd7e6": "2026-12-19T13:00:47.695656+00:00",
+    "af693a4ed38aaa0a": "2026-12-19T13:00:47.695656+00:00",
+    "86a75daf2574c3d7": "2026-12-19T13:00:47.695656+00:00",
+    "dcfb9a302ecb9fc1": "2026-12-19T13:00:47.695656+00:00",
+    "eddff00eaee5e6de": "2026-12-19T13:00:47.695656+00:00",
+    "1ef1d27524a38189": "2026-12-19T13:00:47.695656+00:00",
+    "d8667b042b7cfea9": "2026-12-19T13:00:47.695656+00:00",
+    "e1cd0cef230c67d2": "2026-12-19T13:00:47.695656+00:00",
+    "df81ca013ee31081": "2026-12-19T13:00:47.695656+00:00",
+    "be6284de678480da": "2026-12-19T13:00:47.695656+00:00",
+    "21b84fdf16c8384b": "2026-12-19T13:00:47.695656+00:00",
+    "0cd588f12db5507c": "2026-12-19T13:00:47.695656+00:00",
+    "52d2b6bce0faa212": "2026-12-19T13:00:47.695656+00:00",
+    "a71c8e8879404ba3": "2026-12-19T13:00:47.695656+00:00",
+    "2cb07ac0a828c318": "2026-12-19T13:00:47.695656+00:00",
+    "2b515579dcdcd886": "2026-12-19T13:00:47.695656+00:00",
+    "93764ebed4bf74c8": "2026-12-19T13:00:47.695656+00:00",
+    "919679bde4c209a7": "2026-12-19T13:00:47.695656+00:00",
+    "d084809a65e1dca1": "2026-12-19T13:00:47.695656+00:00",
+    "bb067c45d519dae7": "2026-12-19T13:00:47.695656+00:00",
+    "43f472abf278f920": "2026-12-19T13:00:47.695656+00:00",
+    "d90583875718e7d2": "2026-12-19T13:00:47.695656+00:00",
+    "8550c9150ad11e31": "2026-12-19T13:00:47.695656+00:00",
+    "5133f2098867b8c4": "2026-12-19T13:00:47.695656+00:00",
+    "eea0b59b12181555": "2026-12-19T13:00:47.695656+00:00",
+    "b90502634573b200": "2026-12-19T13:00:47.695656+00:00",
+    "aabbc240d42b7765": "2026-12-19T13:00:47.695656+00:00",
+    "b77a4644d46ae906": "2026-12-19T13:00:47.695656+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-12-05T13:00:39.826919+00:00",
-      "headline_az": "Bakıdan Tehrana sərt cavab: Fikrələr təhrif olunub",
-      "summary_az": "Azərbaycan tərəfi İran mediasının və rəsmilərinin Prezident İlham Əliyevin Ağ Evdə səsləndirdiyi fikirləri təhrif etməsini qətiyyətlə rədd edib. Xarici İşlər Nazirliyi İran XİN sözçüsünün açıqlamalarının tamamilə yersiz və əsassız olduğunu bəyan edib.",
-      "topic_key": "azerbaijan-rejects-iranian-spokesperson-remarks",
-      "sources": [
-        "Oxu.az",
-        "AzerNews"
-      ]
-    },
     {
       "published_at": "2026-12-05T14:00:44.164048+00:00",
       "headline_az": "BP və XRG-dən Babək yatağı addımı: İngiltərədə yeni şirkətlər təsis edildi",
@@ -12513,9 +12505,63 @@
       "sources": [
         "Oxu.az"
       ]
+    },
+    {
+      "published_at": "2026-12-19T13:00:49.356228+00:00",
+      "headline_az": "Moskvada uşaq restoranında yanğın: Ölən və yaralananlar var",
+      "summary_az": "Moskvanın mərkəzində uşaqların toplaşdığı \"Butler\" restoranında güclü yanğın baş verib. Hadisə nəticəsində bir nəfər həlak olub, xəsarət alanlar var. Yanğın yerində operativ xilasetmə xidmətləri çalışır.",
+      "topic_key": "moscow-butler-restaurant-fire",
+      "sources": [
+        "Oxu.az",
+        "Google News AZ"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Türkiyədə 70 ildə tarixin ən böyük yasaq bahis əməliyyatı: 781 şübhəli tutuldu",
+      "summary_az": "Jandarma tərəfindən 70 ildə həyata keçirilən rekord səviyyəli əməliyyatda minlərlə hüquq-mühafizə əməkdaşı iştirak edib. Yasaq bahis və kumbarla mübarizə çərçivəsində saxlanılanlardan 781 nəfər barəsində həbs qətimkan tədbiri seçilib.",
+      "category": "Türkiyə",
+      "region": "tr",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "turkey-illegal-betting-operation",
+      "source_indices": [
+        11
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/gundem/70-ilde-dev-yasa-disi-bahis-ve-kumar-operasyonu-781-supheli-tutuklandi-967171.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-19T13:00:47.688403+00:00"
+    },
+    {
+      "headline_az": "ABŞ-dən İsrailə 7 milyard dollarlıq silah paketi",
+      "summary_az": "ABŞ Dışişləri Nazirliyi Konqresdəki etirazlara baxmayaraq, İsrailə 7 milyard dollar dəyərində hücum silahları və hava əməliyyatı avadanlıqlarının satışını təsdiqləyib. Təklif rəsmi olaraq Konqresə göndərilib.",
+      "category": "Dünya",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "us-israel-arms-sale-7b",
+      "source_indices": [
+        16
+      ],
+      "sources": [
+        {
+          "name": "NTV Dünya",
+          "url": "https://www.ntv.com.tr/dunya/abdden-israile-7-milyar-dolarlik-silah-satisi-1756308"
+        }
+      ],
+      "importance": 8,
+      "image_url": "https://images.ntv.com.tr/images/2026-12-05T173037Z_1814282584_RC2J1PABWQUF_RTRMADP_3_ISRAEL-SYRIA-SECURITY-573309.jpg",
+      "queued_at": "2026-12-19T13:00:47.688403+00:00"
+    },
     {
       "headline_az": "Fransada 20 milyard avroluq nəhəng telekommunikasiya sazişi",
       "summary_az": "Fransanın aparıcı üç mobil operatoru çətin vəziyyətdə olan rəqibləri SFR şirkətini 20,3 milyard avro qarşılığında satın almaq üçün bağlayıcı sazişə imza atıblar. Bu razılaşma ölkənin telekom bazarında böyük dəyişikliklərə səbəb olacaq.",
