@@ -1,45 +1,5 @@
 {
   "seen_urls": {
-    "c540bcfbaa447ddf": "2026-12-05T12:00:41.776076+00:00",
-    "2d850085585dfca8": "2026-12-05T12:00:41.776076+00:00",
-    "a03da92269b636c0": "2026-12-05T12:00:41.776076+00:00",
-    "665529bbf787e611": "2026-12-05T12:00:41.776076+00:00",
-    "12474776b9788c0a": "2026-12-05T12:00:41.776076+00:00",
-    "7815919f861fcc47": "2026-12-05T12:00:41.776076+00:00",
-    "b5e8d12630c6ac05": "2026-12-05T12:00:41.776076+00:00",
-    "30d2353584cc7206": "2026-12-05T12:00:41.776076+00:00",
-    "c80cbd6e305f8a3a": "2026-12-05T12:00:41.776076+00:00",
-    "75f9fb48f6fac94f": "2026-12-05T12:00:41.776076+00:00",
-    "8f44edf89d6b0148": "2026-12-05T12:00:41.776076+00:00",
-    "0dd83b7b7d3d37be": "2026-12-05T12:00:41.776076+00:00",
-    "9d21bc85887daa37": "2026-12-05T12:00:41.776076+00:00",
-    "89d7f2cb58aaa7d7": "2026-12-05T12:00:41.776076+00:00",
-    "56bd9a8147b66bff": "2026-12-05T12:00:41.776076+00:00",
-    "a14e15b6ff854c43": "2026-12-05T12:00:41.776076+00:00",
-    "1b0fcb74ea78674f": "2026-12-05T12:00:41.776076+00:00",
-    "31aafdd99073d0da": "2026-12-05T12:00:41.776076+00:00",
-    "786e6e9da5723ac3": "2026-12-05T12:00:41.776076+00:00",
-    "1c52f8ae7e9b1111": "2026-12-05T12:00:41.776076+00:00",
-    "227b8c64981551dc": "2026-12-05T12:00:41.776076+00:00",
-    "ef44bf457c5b197c": "2026-12-05T12:00:41.776076+00:00",
-    "ad8599213b9bc8d6": "2026-12-05T12:00:41.776076+00:00",
-    "0262242ac3001159": "2026-12-05T12:00:41.776076+00:00",
-    "b2efff80d4c43f4b": "2026-12-05T12:00:41.776076+00:00",
-    "61f7b29b962567c0": "2026-12-05T12:00:41.776076+00:00",
-    "1573247ddf9e9872": "2026-12-05T12:00:41.776076+00:00",
-    "75b5563df675c2bf": "2026-12-05T12:00:41.776076+00:00",
-    "23e0726beeac7f75": "2026-12-05T12:00:41.776076+00:00",
-    "d467c08e96bd0818": "2026-12-05T12:00:41.776076+00:00",
-    "d6aa11a9a247bda7": "2026-12-05T12:00:41.776076+00:00",
-    "46f34d72664962a4": "2026-12-05T12:00:41.776076+00:00",
-    "4148ddd94ea90e07": "2026-12-05T12:00:41.776076+00:00",
-    "8b3b391cdecb6fd1": "2026-12-05T12:00:41.776076+00:00",
-    "85eb0feb213bab4f": "2026-12-05T12:00:41.776076+00:00",
-    "1b74ec296743ec08": "2026-12-05T12:00:41.776076+00:00",
-    "29eb986efc6ca2cf": "2026-12-05T12:00:41.776076+00:00",
-    "fa9e9d1d15c9ec53": "2026-12-05T12:00:41.776076+00:00",
-    "82b479a8cc7d6ee2": "2026-12-05T12:00:41.776076+00:00",
-    "24a13af66a7f6001": "2026-12-05T12:00:41.776076+00:00",
     "859b649fa7a566ca": "2026-12-05T13:00:39.007832+00:00",
     "40016b38f2e81674": "2026-12-05T13:00:39.007832+00:00",
     "63be037eb6bc48b8": "2026-12-05T13:00:39.007832+00:00",
@@ -10486,18 +10446,51 @@
     "3b7fd407178c1f5b": "2026-12-19T11:00:50.033263+00:00",
     "53e051fa301999b6": "2026-12-19T11:00:50.033263+00:00",
     "ed596ea257e83d28": "2026-12-19T11:00:50.033263+00:00",
-    "0a30f25d6c50db3f": "2026-12-19T11:00:50.033263+00:00"
+    "0a30f25d6c50db3f": "2026-12-19T11:00:50.033263+00:00",
+    "f22a0bc79a317d66": "2026-12-19T12:01:01.111911+00:00",
+    "22a46b3a681bc883": "2026-12-19T12:01:01.111911+00:00",
+    "0aa949b02cf517d6": "2026-12-19T12:01:01.111911+00:00",
+    "3936e660c0f803bb": "2026-12-19T12:01:01.111911+00:00",
+    "5c03c75893dd62cd": "2026-12-19T12:01:01.111911+00:00",
+    "fc9a8016dcff8a1f": "2026-12-19T12:01:01.111911+00:00",
+    "001696a437b4ebb9": "2026-12-19T12:01:01.111911+00:00",
+    "55de357255eac92b": "2026-12-19T12:01:01.111911+00:00",
+    "ea8959eb569adb21": "2026-12-19T12:01:01.111911+00:00",
+    "2b559caece87f715": "2026-12-19T12:01:01.111911+00:00",
+    "bc058894870ca3ea": "2026-12-19T12:01:01.111911+00:00",
+    "78bb47bace71b10a": "2026-12-19T12:01:01.111911+00:00",
+    "6fe7003a2d55362d": "2026-12-19T12:01:01.111911+00:00",
+    "21b7f0aad1f033bc": "2026-12-19T12:01:01.111911+00:00",
+    "0838f0653250325c": "2026-12-19T12:01:01.111911+00:00",
+    "f7edfd8964a37031": "2026-12-19T12:01:01.111911+00:00",
+    "117a1908ebf4f223": "2026-12-19T12:01:01.111911+00:00",
+    "3960572997262cb2": "2026-12-19T12:01:01.111911+00:00",
+    "3c719b637013b84c": "2026-12-19T12:01:01.111911+00:00",
+    "3680e0624ebe9826": "2026-12-19T12:01:01.111911+00:00",
+    "024d352547795ce2": "2026-12-19T12:01:01.111911+00:00",
+    "7ccea759bfc0e7e8": "2026-12-19T12:01:01.111911+00:00",
+    "37b430a2b8c212de": "2026-12-19T12:01:01.111911+00:00",
+    "5bfa98827e18bbd4": "2026-12-19T12:01:01.111911+00:00",
+    "bc9c0bffaeac7c39": "2026-12-19T12:01:01.111911+00:00",
+    "eff0b9ae29869189": "2026-12-19T12:01:01.111911+00:00",
+    "54fb9c5d19771a0d": "2026-12-19T12:01:01.111911+00:00",
+    "5a467e5582c8918c": "2026-12-19T12:01:01.111911+00:00",
+    "85706a05dde74ac5": "2026-12-19T12:01:01.111911+00:00",
+    "d59f22f6198afd62": "2026-12-19T12:01:01.111911+00:00",
+    "f67d5139cc9d1aba": "2026-12-19T12:01:01.111911+00:00",
+    "d976b296e753f164": "2026-12-19T12:01:01.111911+00:00",
+    "cfc12ed82fc17861": "2026-12-19T12:01:01.111911+00:00",
+    "06edddb930441710": "2026-12-19T12:01:01.111911+00:00",
+    "d9abc1d5799ca44a": "2026-12-19T12:01:01.111911+00:00",
+    "9fd7051a11412b79": "2026-12-19T12:01:01.111911+00:00",
+    "1cc934b650c5cfea": "2026-12-19T12:01:01.111911+00:00",
+    "40ddbdf680b7076f": "2026-12-19T12:01:01.111911+00:00",
+    "ac7d98b2ad44328e": "2026-12-19T12:01:01.111911+00:00",
+    "b5748cb05f92613f": "2026-12-19T12:01:01.111911+00:00",
+    "7ccedec4b0f6ef41": "2026-12-19T12:01:01.111911+00:00",
+    "77d8b3e62851aefc": "2026-12-19T12:01:01.111911+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-12-05T12:00:42.868388+00:00",
-      "headline_az": "Binance-dən süni intellekt təhlükələrinə qarşı 10 milyon dollarlıq addım",
-      "summary_az": "Dünyanın nəhəng kriptovalyuta birjası Binance süni intellekt sahəsindəki sürətli irəliləyişlərin şifrələmə sistemlərinə yarada biləcəyi potensial təhdidlərin qarşısını almaq üçün 10 milyon dollar dəyərində xüsusi proqram başladıb. Təşəbbüs rəqəmsal təhlükəsizliyin gücləndirilməsini hədəfləyir.",
-      "topic_key": "binance-ai-security-program",
-      "sources": [
-        "NTV Dünya"
-      ]
-    },
     {
       "published_at": "2026-12-05T13:00:39.826919+00:00",
       "headline_az": "Bakıdan Tehrana sərt cavab: Fikrələr təhrif olunub",
@@ -12511,9 +12504,62 @@
       "sources": [
         "Oxu.az"
       ]
+    },
+    {
+      "published_at": "2026-12-19T12:01:01.742380+00:00",
+      "headline_az": "Volqoqradda hərbi hospitalda dəhşətli yanğın: 7 həlak olan var",
+      "summary_az": "Rusiyanın Volqoqrad şəhərində Müdafiə Nazirliyinin hərbi hospitalının ərazisində güclü yanğın baş verib. Hadisə nəticəsində yeddi nəfər həlak olub, araşdırma aparılır.",
+      "topic_key": "volgograd-military-hospital-fire",
+      "sources": [
+        "Oxu.az"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Fransada 20 milyard avroluq nəhəng telekommunikasiya sazişi",
+      "summary_az": "Fransanın aparıcı üç mobil operatoru çətin vəziyyətdə olan rəqibləri SFR şirkətini 20,3 milyard avro qarşılığında satın almaq üçün bağlayıcı sazişə imza atıblar. Bu razılaşma ölkənin telekom bazarında böyük dəyişikliklərə səbəb olacaq.",
+      "category": "İqtisadiyyat",
+      "region": "tr",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "france-telecom-sfr-acquisition",
+      "source_indices": [
+        23
+      ],
+      "sources": [
+        {
+          "name": "NTV Dünya",
+          "url": "https://www.ntv.com.tr/dunya/fransa-telekomunikasyon-pazarinda-20-milyar-euroluk-dev-anlasma-1756278"
+        }
+      ],
+      "importance": 8,
+      "image_url": "https://images.ntv.com.tr/images/XJCYMSHP45OK5CK5R2WRPJTFOY-353054.jpg",
+      "queued_at": "2026-12-19T12:01:01.106295+00:00"
+    },
+    {
+      "headline_az": "ABŞ hava məkanını süni intellektə etibar edir",
+      "summary_az": "ABŞ Federal Aviasiya İdarəsi hava trafik dispetçerlərinin bəzi mühüm vəzifələrini süni intellektə ötürməyə hazırlaşır. Bu addım uçuş təhlükəsizliyi və idarəetmə sistemində yeni dövrün başlanğıcı ola bilər.",
+      "category": "Texnologiya",
+      "region": "tr",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "usa-faa-ai-air-traffic",
+      "source_indices": [
+        22
+      ],
+      "sources": [
+        {
+          "name": "NTV Dünya",
+          "url": "https://www.ntv.com.tr/dunya/abd-gokyuzunu-yapay-zekaya-teslim-edecek-1756281"
+        }
+      ],
+      "importance": 8,
+      "image_url": "https://images.ntv.com.tr/images/2026-12-15T230132Z_1524663645_RC2N8PA5A8A2_RTRMADP_3_BOEING-SOUTHWEST-MAX7-792003.jpg",
+      "queued_at": "2026-12-19T12:01:01.106295+00:00"
+    },
     {
       "headline_az": "Satürnün peyki Titanda həyatın izləri tapıldı",
       "summary_az": "Alimlər Satürnün ən böyük peyki olan Titanın atmosferində metanimin molekulunu aşkar ediblər. Bu kəşf amin turşuları və DNT-nin təməl daşlarının formalaşması üçün kritik əhəmiyyət daşıyır və kosmosda həyat axtarışında yeni bir mərhələdir.",
@@ -12535,28 +12581,6 @@
       "importance": 8,
       "image_url": "",
       "queued_at": "2026-12-19T09:01:00.030618+00:00"
-    },
-    {
-      "headline_az": "Anthropic-in bazar dəyəri 2 trilyon dolları keçdi",
-      "summary_az": "Süni intellekt sahəsinin nəhənglərindən olan Anthropic şirkəti tarixi uğura imza atıb. Claude modellərinin yaradıcısı olan şirkətin bazar dəyəri səhmlərindəki kəskin artımla ilk dəfə 2 trilyon dollar həddini aşıb.",
-      "category": "Texnologiya",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "anthropic-market-cap",
-      "source_indices": [
-        20
-      ],
-      "sources": [
-        {
-          "name": "TRT Haber",
-          "url": "https://www.trthaber.com/haber/dunya/anthropicin-piyasa-degeri-2-trilyon-dolari-asti-967134.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-19T04:00:52.155909+00:00"
     }
   ]
 }
