@@ -1,35 +1,5 @@
 {
   "seen_urls": {
-    "74346c03c974eefd": "2026-12-06T16:00:39.637413+00:00",
-    "87c2681bdec8aeab": "2026-12-06T16:00:39.637413+00:00",
-    "27deacf0b2db5f12": "2026-12-06T16:00:39.637413+00:00",
-    "ad2f9d00c4056894": "2026-12-06T16:00:39.637413+00:00",
-    "dffa545d72c89483": "2026-12-06T16:00:39.637413+00:00",
-    "06444e5f6b0e6b88": "2026-12-06T16:00:39.637413+00:00",
-    "0f13c100457328ec": "2026-12-06T16:00:39.637413+00:00",
-    "ce74da3045e6852c": "2026-12-06T16:00:39.637413+00:00",
-    "0cde031c23d7edd6": "2026-12-06T16:00:39.637413+00:00",
-    "d1c565a97d0ffdc5": "2026-12-06T16:00:39.637413+00:00",
-    "4b814ac8cca060c8": "2026-12-06T16:00:39.637413+00:00",
-    "5e17eedeeeaa3769": "2026-12-06T16:00:39.637413+00:00",
-    "cace68b9a3a26e7b": "2026-12-06T16:00:39.637413+00:00",
-    "e6d0535d95974268": "2026-12-06T16:00:39.637413+00:00",
-    "c8746b6e4cc82695": "2026-12-06T16:00:39.637413+00:00",
-    "18ee5cc7b6311474": "2026-12-06T16:00:39.637413+00:00",
-    "ecdb966120abc55f": "2026-12-06T16:00:39.637413+00:00",
-    "6045d1c448143f94": "2026-12-06T16:00:39.637413+00:00",
-    "fa6c04ffeb593c67": "2026-12-06T16:00:39.637413+00:00",
-    "5935c9d793ddeb5d": "2026-12-06T16:00:39.637413+00:00",
-    "c6eaca6fadadc01c": "2026-12-06T16:00:39.637413+00:00",
-    "e269f56686956013": "2026-12-06T16:00:39.637413+00:00",
-    "44e6a0743b1b3241": "2026-12-06T16:00:39.637413+00:00",
-    "20307eedb1697c76": "2026-12-06T16:00:39.637413+00:00",
-    "40238924c752ff2b": "2026-12-06T16:00:39.637413+00:00",
-    "486e6b6b1e058e5b": "2026-12-06T16:00:39.637413+00:00",
-    "ec72ecfa92125d36": "2026-12-06T16:00:39.637413+00:00",
-    "3052a53a0396fcf7": "2026-12-06T16:00:39.637413+00:00",
-    "05db621734591391": "2026-12-06T16:00:39.637413+00:00",
-    "f599b8dbba357ee3": "2026-12-06T16:00:39.637413+00:00",
     "fe8aa3fd3e4e7b00": "2026-12-06T17:00:51.348225+00:00",
     "a6c3207a55d4573c": "2026-12-06T17:00:51.348225+00:00",
     "d7b8902d7eccbd50": "2026-12-06T17:00:51.348225+00:00",
@@ -10489,18 +10459,39 @@
     "d578cc1907bebeaf": "2026-12-20T15:00:48.722007+00:00",
     "183b30afae50f16b": "2026-12-20T15:00:48.722007+00:00",
     "d4ecdd7239647f2c": "2026-12-20T15:00:48.722007+00:00",
-    "f6e504a971cc428a": "2026-12-20T15:00:48.722007+00:00"
+    "f6e504a971cc428a": "2026-12-20T15:00:48.722007+00:00",
+    "358934d168e63dc4": "2026-12-20T16:01:14.394960+00:00",
+    "bde7339b8d465ae7": "2026-12-20T16:01:14.394960+00:00",
+    "95d3511dcde2dfda": "2026-12-20T16:01:14.394960+00:00",
+    "ee3d420dca639bcd": "2026-12-20T16:01:14.394960+00:00",
+    "497bef1f453cc605": "2026-12-20T16:01:14.394960+00:00",
+    "5e9105d5516f2119": "2026-12-20T16:01:14.394960+00:00",
+    "92fa46ff33001382": "2026-12-20T16:01:14.394960+00:00",
+    "a44e3f2cde989aaa": "2026-12-20T16:01:14.394960+00:00",
+    "ac0ff83905b999ec": "2026-12-20T16:01:14.394960+00:00",
+    "ad963ceddc1d7d64": "2026-12-20T16:01:14.394960+00:00",
+    "22ed0e987f253f23": "2026-12-20T16:01:14.394960+00:00",
+    "beb576449f3c2ec8": "2026-12-20T16:01:14.394960+00:00",
+    "ae2091153635dfec": "2026-12-20T16:01:14.394960+00:00",
+    "85a01ecb42a7e029": "2026-12-20T16:01:14.394960+00:00",
+    "96062bfa6c607e2b": "2026-12-20T16:01:14.394960+00:00",
+    "3432f96cd0505d53": "2026-12-20T16:01:14.394960+00:00",
+    "1212d9abb42976dd": "2026-12-20T16:01:14.394960+00:00",
+    "256bd62828a03c0f": "2026-12-20T16:01:14.394960+00:00",
+    "28a29b1869d2666c": "2026-12-20T16:01:14.394960+00:00",
+    "31a6c2b145aee1cf": "2026-12-20T16:01:14.394960+00:00",
+    "de7d5ed727cb39cb": "2026-12-20T16:01:14.394960+00:00",
+    "05460197827d0928": "2026-12-20T16:01:14.394960+00:00",
+    "5b5c92882edea8a2": "2026-12-20T16:01:14.394960+00:00",
+    "1f234d6de1a0353f": "2026-12-20T16:01:14.394960+00:00",
+    "a0976539a76d3d21": "2026-12-20T16:01:14.394960+00:00",
+    "3a62eca1726f2819": "2026-12-20T16:01:14.394960+00:00",
+    "dc82c771deec2195": "2026-12-20T16:01:14.394960+00:00",
+    "7b47943428b5cc93": "2026-12-20T16:01:14.394960+00:00",
+    "1c3d4a2771d2fa29": "2026-12-20T16:01:14.394960+00:00",
+    "02ede72713cc2ce4": "2026-12-20T16:01:14.394960+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-12-06T16:00:40.657347+00:00",
-      "headline_az": "Türkiyə və 8 ölkə Berlində sülh üçün toplanır",
-      "summary_az": "Almaniyanın təşəbbüsü ilə ABŞ-İran böhranına diplomatik çıxış yolu tapmaq məqsədilə aralarında Türkiyənin də olduğu 8 ölkənin xarici işlər nazirləri dekabrın 18-də Berlin şəhərində bir araya gələcək. Görüşdə regional gərginliyin azaldılması və sülh danışıqlarının perspektivləri müzakirə olunacaq.",
-      "topic_key": "turkey-8-countries-berlin-peace-meeting",
-      "sources": [
-        "CNN Türk"
-      ]
-    },
     {
       "published_at": "2026-12-06T17:00:52.525469+00:00",
       "headline_az": "İstanbulda qarın fırtınası həyəcanı: Valilikdən xəbərdarlıq gəldi",
@@ -12476,35 +12467,17 @@
         "TRT Haber",
         "Google News World"
       ]
-    }
-  ],
-  "pending_queue": [
+    },
     {
+      "published_at": "2026-12-20T16:01:16.877855+00:00",
       "headline_az": "Behrutda minlərlə insanın qatıldığı kütləvi etiraz aksiyası keçirilib",
       "summary_az": "Livanın paytaxtı Beyrutda hökumət binası yaxınlığında minlərlə tərəfdarın iştirakı ilə nəhəng anti-hökumət aksiyası təşkil olunub. Bu etirazlar son illərdə ölkədə baş verən ən kəskin siyasi qarşıdurmalardan biri olaraq yadda qalır.",
-      "category": "Dünya",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
       "topic_key": "beirut-hezbollah-mass-protest",
-      "source_indices": [
-        19,
-        23
-      ],
       "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Google News World",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVWJIYUZBNDZFWk1rdnlHVmlqSWR3aUdfSXhiRmp5MkNwVy01c2k1Q0JlOHVNLXlidFRPNlVKRFFhYm9Cd2lWcDR5cVpIVTZOUHNRNjRBMC1aV1c2b0lyNk1kUnRGNUp3bkhGc2k0OVlMbGZZb0tUcWJIQ0dHTmJhTXNNUDAzcHc2SFR3NThDdExGMmlrblhNOHR4RkNqNlgzNXZ1Rmd3d3lRbjNUdzhtUm5WamlLTWfSAbwBQVVfeXFMT1RzazluZGxyU0ZZNFhfRlp0RHVuU25HTzVXRmFqaW5OMjl4NjdoTDBPZWw0UEI3dFg3aE1KVWRyaFNmcy1MU0xjcVQ2STk4UlNnSC13NGpjMHRtcFhKUTRTQUdXYW1lRWVKY2UzSFAxeVN4U3hwVEFZUFRYVUxuN2tfV2ZiUFdlZTk4S3pJamF2SDZWMWxYcFR4ME9tYW1PYnR2X0ozZ2R2OXBCc3VqVVlobGROV1pYT2p4dTc?oc=5"
-        }
-      ],
-      "importance": 8,
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg",
-      "queued_at": "2026-12-20T15:00:48.716147+00:00"
+        "BBC World",
+        "Google News World"
+      ]
     }
-  ]
+  ],
+  "pending_queue": []
 }
