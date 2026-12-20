@@ -1,80 +1,5 @@
 {
   "seen_urls": {
-    "3421824edcf923f6": "2026-12-06T14:00:52.648904+00:00",
-    "1df1f35c5c58f3e7": "2026-12-06T14:00:52.648904+00:00",
-    "a75ab4bf1ce7594e": "2026-12-06T14:00:52.648904+00:00",
-    "88b8fa565546d72c": "2026-12-06T14:00:52.648904+00:00",
-    "7da534c5bb917158": "2026-12-06T14:00:52.648904+00:00",
-    "f2b22308604cf7df": "2026-12-06T14:00:52.648904+00:00",
-    "c603e3e3074fb053": "2026-12-06T14:00:52.648904+00:00",
-    "a40bed24a5ec86e0": "2026-12-06T14:00:52.648904+00:00",
-    "f145c26071ac04dc": "2026-12-06T14:00:52.648904+00:00",
-    "aa38d0d61d503dd2": "2026-12-06T14:00:52.648904+00:00",
-    "a351dd56b29babf0": "2026-12-06T14:00:52.648904+00:00",
-    "f6c7f1ef24178713": "2026-12-06T14:00:52.648904+00:00",
-    "3d0225537b49547e": "2026-12-06T14:00:52.648904+00:00",
-    "94e3eb988591572e": "2026-12-06T14:00:52.648904+00:00",
-    "aa85ac8029b0ff43": "2026-12-06T14:00:52.648904+00:00",
-    "d9ff762c5f4c4a54": "2026-12-06T14:00:52.648904+00:00",
-    "1cddc4856a02b6d7": "2026-12-06T14:00:52.648904+00:00",
-    "ee218db6f6d13829": "2026-12-06T14:00:52.648904+00:00",
-    "4cd05aa129c54637": "2026-12-06T14:00:52.648904+00:00",
-    "53ef37c07ebe9fd1": "2026-12-06T14:00:52.648904+00:00",
-    "13a953e22509897f": "2026-12-06T14:00:52.648904+00:00",
-    "8fba14a26594fa43": "2026-12-06T14:00:52.648904+00:00",
-    "1da5fddc0dd0a821": "2026-12-06T14:00:52.648904+00:00",
-    "25038c97f6ee598f": "2026-12-06T14:00:52.648904+00:00",
-    "3a1755b39934fd5f": "2026-12-06T14:00:52.648904+00:00",
-    "5bce11bc9bce128e": "2026-12-06T14:00:52.648904+00:00",
-    "c41353512bb201fe": "2026-12-06T14:00:52.648904+00:00",
-    "df0b4a7b09a51ea8": "2026-12-06T14:00:52.648904+00:00",
-    "cf335e49d32660cb": "2026-12-06T14:00:52.648904+00:00",
-    "1cece234a276147a": "2026-12-06T14:00:52.648904+00:00",
-    "cb5e23bc8b0a7e5e": "2026-12-06T14:00:52.648904+00:00",
-    "0bdc871cf9b530e5": "2026-12-06T14:00:52.648904+00:00",
-    "d577c3d500525d97": "2026-12-06T14:00:52.648904+00:00",
-    "a9e8e154db0889b0": "2026-12-06T14:00:52.648904+00:00",
-    "6fea5fe334c516d3": "2026-12-06T14:00:52.648904+00:00",
-    "ff31d90635da6573": "2026-12-06T14:00:52.648904+00:00",
-    "45f2a5b216eebd08": "2026-12-06T14:00:52.648904+00:00",
-    "64e2d5284e8a82ff": "2026-12-06T14:00:52.648904+00:00",
-    "e7af4ccf59adbc35": "2026-12-06T14:00:52.648904+00:00",
-    "b1e95c059f8c69ce": "2026-12-06T14:00:52.648904+00:00",
-    "0864fbf6f17fe71e": "2026-12-06T15:00:46.659046+00:00",
-    "6ce8dffc06e30d31": "2026-12-06T15:00:46.659046+00:00",
-    "0cd9d0c584e77454": "2026-12-06T15:00:46.659046+00:00",
-    "82e6530b9428ab1c": "2026-12-06T15:00:46.659046+00:00",
-    "9deeada89bad4d01": "2026-12-06T15:00:46.659046+00:00",
-    "02eed4fa74d898db": "2026-12-06T15:00:46.659046+00:00",
-    "3fa1ef507e76458d": "2026-12-06T15:00:46.659046+00:00",
-    "c85bcae8092af2a5": "2026-12-06T15:00:46.659046+00:00",
-    "ea84bd7047ca3a5a": "2026-12-06T15:00:46.659046+00:00",
-    "adc60ff7ec276af9": "2026-12-06T15:00:46.659046+00:00",
-    "cad7a8d9148737d6": "2026-12-06T15:00:46.659046+00:00",
-    "b648509f501ac9fd": "2026-12-06T15:00:46.659046+00:00",
-    "604863a68d1d3fbd": "2026-12-06T15:00:46.659046+00:00",
-    "2ae2724b5bfefc33": "2026-12-06T15:00:46.659046+00:00",
-    "078364761cd40a87": "2026-12-06T15:00:46.659046+00:00",
-    "5f81e34f5b99e4a7": "2026-12-06T15:00:46.659046+00:00",
-    "a1e067933b7e5bd6": "2026-12-06T15:00:46.659046+00:00",
-    "28dc1530e9ef1797": "2026-12-06T15:00:46.659046+00:00",
-    "8d9ed2ef90327866": "2026-12-06T15:00:46.659046+00:00",
-    "defaeecf026b8353": "2026-12-06T15:00:46.659046+00:00",
-    "eda1749cc857cedb": "2026-12-06T15:00:46.659046+00:00",
-    "d027a54c05bcb022": "2026-12-06T15:00:46.659046+00:00",
-    "ed63e1e25c83d38a": "2026-12-06T15:00:46.659046+00:00",
-    "017b12bacaa027f9": "2026-12-06T15:00:46.659046+00:00",
-    "020ad257b11491aa": "2026-12-06T15:00:46.659046+00:00",
-    "73ce2a6de3ebd4d1": "2026-12-06T15:00:46.659046+00:00",
-    "4a206426cffa2206": "2026-12-06T15:00:46.659046+00:00",
-    "30ca5d22efd0eb75": "2026-12-06T15:00:46.659046+00:00",
-    "8c10f64a4fcb1312": "2026-12-06T15:00:46.659046+00:00",
-    "d875a97b45c13f87": "2026-12-06T15:00:46.659046+00:00",
-    "ed82bb04a3421e5e": "2026-12-06T15:00:46.659046+00:00",
-    "2b207e60309ef9cf": "2026-12-06T15:00:46.659046+00:00",
-    "7881df3a60c6f7b6": "2026-12-06T15:00:46.659046+00:00",
-    "b34e101536ea5e45": "2026-12-06T15:00:46.659046+00:00",
-    "f87de6d6dfffbc98": "2026-12-06T15:00:46.659046+00:00",
     "74346c03c974eefd": "2026-12-06T16:00:39.637413+00:00",
     "87c2681bdec8aeab": "2026-12-06T16:00:39.637413+00:00",
     "27deacf0b2db5f12": "2026-12-06T16:00:39.637413+00:00",
@@ -10538,28 +10463,35 @@
     "439455aa732b9dbf": "2026-12-20T14:00:42.955180+00:00",
     "0fd3b57f29a25c4f": "2026-12-20T14:00:42.955180+00:00",
     "a57d2cc766d2aec2": "2026-12-20T14:00:42.955180+00:00",
-    "242d694835994333": "2026-12-20T14:00:42.955180+00:00"
+    "242d694835994333": "2026-12-20T14:00:42.955180+00:00",
+    "be34dcf75b00d265": "2026-12-20T15:00:48.722007+00:00",
+    "fdbb59ea5a114fb7": "2026-12-20T15:00:48.722007+00:00",
+    "367fc7cd7e53eb24": "2026-12-20T15:00:48.722007+00:00",
+    "ddf4674ef4fb348a": "2026-12-20T15:00:48.722007+00:00",
+    "39b659411a9318d7": "2026-12-20T15:00:48.722007+00:00",
+    "0c999dc13e69ccee": "2026-12-20T15:00:48.722007+00:00",
+    "194c5d50d9b5470c": "2026-12-20T15:00:48.722007+00:00",
+    "d46bea48641ae641": "2026-12-20T15:00:48.722007+00:00",
+    "21bfc9628fc6b571": "2026-12-20T15:00:48.722007+00:00",
+    "5a5ce00f94a02908": "2026-12-20T15:00:48.722007+00:00",
+    "8dcdbd88a2e11305": "2026-12-20T15:00:48.722007+00:00",
+    "5d495a6d8b233304": "2026-12-20T15:00:48.722007+00:00",
+    "81c4d0016ce99af7": "2026-12-20T15:00:48.722007+00:00",
+    "8f956afc7ab862d8": "2026-12-20T15:00:48.722007+00:00",
+    "193903a3fa124238": "2026-12-20T15:00:48.722007+00:00",
+    "8ec6406076fb83b5": "2026-12-20T15:00:48.722007+00:00",
+    "a4c5d61ca9408ffd": "2026-12-20T15:00:48.722007+00:00",
+    "b6e1172ecbc5c0a0": "2026-12-20T15:00:48.722007+00:00",
+    "e447a5bfce1f82ae": "2026-12-20T15:00:48.722007+00:00",
+    "399748b67a3cac3a": "2026-12-20T15:00:48.722007+00:00",
+    "c6dcc552771270a9": "2026-12-20T15:00:48.722007+00:00",
+    "0333a0798c54c58f": "2026-12-20T15:00:48.722007+00:00",
+    "d578cc1907bebeaf": "2026-12-20T15:00:48.722007+00:00",
+    "183b30afae50f16b": "2026-12-20T15:00:48.722007+00:00",
+    "d4ecdd7239647f2c": "2026-12-20T15:00:48.722007+00:00",
+    "f6e504a971cc428a": "2026-12-20T15:00:48.722007+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-12-06T14:00:54.112207+00:00",
-      "headline_az": "Kurtlar Vadisi'nin \"Ömer Baba\"sından acı haber: Kalbi durdu",
-      "summary_az": "Türk televiziya tarixinin kult layihələrindən olan \"Kurtlar Vadisi\"ndə Ömer Baba obrazı ilə tanınan məşhur aktyor Emin Olcay evində ürəktutması keçirib. Xəstəxanaya aparılarkən və təcili yardım şöbəsində ürəyi iki dəfə dayanan 80 yaşlı sənətçinin həkimlərin müdaxiləsi ilə həyatı xilas edilməyə çalışılır.",
-      "topic_key": "emin-olcay-heart-attack",
-      "sources": [
-        "NTV Gündem",
-        "CNN Türk"
-      ]
-    },
-    {
-      "published_at": "2026-12-06T15:00:47.833455+00:00",
-      "headline_az": "Fransa, Almaniya və Litva Belarus sərhəddində birgə hərbi təlimlər keçirəcək",
-      "summary_az": "Avropanın üç ölkəsi yaxın həftələrdə Litva-Belarus sərhədi yaxınlığında hərbi hissələrin iştirakı ilə genişmiqyaslı təlimlər təşkil etməyi planlaşdırır. Bu barədə Fransanın xarici işlər naziri məlumat verib.",
-      "topic_key": "france-germany-lithuania-border-exercises",
-      "sources": [
-        "AzerNews"
-      ]
-    },
     {
       "published_at": "2026-12-06T16:00:40.657347+00:00",
       "headline_az": "Türkiyə və 8 ölkə Berlində sülh üçün toplanır",
@@ -12534,7 +12466,45 @@
       "sources": [
         "NTV Dünya"
       ]
+    },
+    {
+      "published_at": "2026-12-20T15:00:49.752103+00:00",
+      "headline_az": "İranda enerji böhranı: Bütün dövlət qurumları tətilə çıxır",
+      "summary_az": "Ölkədə dərinləşən qış və enerji böhranı fonunda İran hökuməti sərt tədbirlərə əl atıb. Təchizatda yaranan problemlər səbəbindən çərşənbə axşamı ölkə üzrə bütün dövlət qurumları və idarələrin fəaliyyəti dayandırılacaq.",
+      "topic_key": "iran-energy-crisis-government-shutdown",
+      "sources": [
+        "TRT Haber",
+        "Google News World"
+      ]
     }
   ],
-  "pending_queue": []
+  "pending_queue": [
+    {
+      "headline_az": "Behrutda minlərlə insanın qatıldığı kütləvi etiraz aksiyası keçirilib",
+      "summary_az": "Livanın paytaxtı Beyrutda hökumət binası yaxınlığında minlərlə tərəfdarın iştirakı ilə nəhəng anti-hökumət aksiyası təşkil olunub. Bu etirazlar son illərdə ölkədə baş verən ən kəskin siyasi qarşıdurmalardan biri olaraq yadda qalır.",
+      "category": "Dünya",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "beirut-hezbollah-mass-protest",
+      "source_indices": [
+        19,
+        23
+      ],
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Google News World",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVWJIYUZBNDZFWk1rdnlHVmlqSWR3aUdfSXhiRmp5MkNwVy01c2k1Q0JlOHVNLXlidFRPNlVKRFFhYm9Cd2lWcDR5cVpIVTZOUHNRNjRBMC1aV1c2b0lyNk1kUnRGNUp3bkhGc2k0OVlMbGZZb0tUcWJIQ0dHTmJhTXNNUDAzcHc2SFR3NThDdExGMmlrblhNOHR4RkNqNlgzNXZ1Rmd3d3lRbjNUdzhtUm5WamlLTWfSAbwBQVVfeXFMT1RzazluZGxyU0ZZNFhfRlp0RHVuU25HTzVXRmFqaW5OMjl4NjdoTDBPZWw0UEI3dFg3aE1KVWRyaFNmcy1MU0xjcVQ2STk4UlNnSC13NGpjMHRtcFhKUTRTQUdXYW1lRWVKY2UzSFAxeVN4U3hwVEFZUFRYVUxuN2tfV2ZiUFdlZTk4S3pJamF2SDZWMWxYcFR4ME9tYW1PYnR2X0ozZ2R2OXBCc3VqVVlobGROV1pYT2p4dTc?oc=5"
+        }
+      ],
+      "importance": 8,
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg",
+      "queued_at": "2026-12-20T15:00:48.716147+00:00"
+    }
+  ]
 }
