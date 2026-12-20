@@ -1,17 +1,5 @@
 {
   "seen_urls": {
-    "d007a31f72f1a1b4": "2026-12-06T05:00:37.990831+00:00",
-    "ffefae131cc93c09": "2026-12-06T05:00:37.990831+00:00",
-    "888ca374aead8fcb": "2026-12-06T05:00:37.990831+00:00",
-    "4551fc6af45f8573": "2026-12-06T05:00:37.990831+00:00",
-    "3d5e538b823695db": "2026-12-06T05:00:37.990831+00:00",
-    "30a2f8181c839bd3": "2026-12-06T05:00:37.990831+00:00",
-    "ff9b4e155ae51db3": "2026-12-06T05:00:37.990831+00:00",
-    "1728342f84105ed9": "2026-12-06T05:00:37.990831+00:00",
-    "08bcd3ad9b30ddc8": "2026-12-06T05:00:37.990831+00:00",
-    "b6e3b3eb3db432ee": "2026-12-06T05:00:37.990831+00:00",
-    "d4f5007dd40d34ac": "2026-12-06T05:00:37.990831+00:00",
-    "0707744466c78328": "2026-12-06T05:00:37.990831+00:00",
     "764a6cb04f12b430": "2026-12-06T06:00:37.896347+00:00",
     "2a61ccd14d3c7fb5": "2026-12-06T06:00:37.896347+00:00",
     "09105dcf995f97a8": "2026-12-06T06:00:37.896347+00:00",
@@ -10489,18 +10477,28 @@
     "68b395adef2e518e": "2026-12-20T04:00:45.948299+00:00",
     "04d83fb1b456935a": "2026-12-20T04:00:45.948299+00:00",
     "ada449c99d70cac0": "2026-12-20T04:00:45.948299+00:00",
-    "f302f248a3020461": "2026-12-20T04:00:45.948299+00:00"
+    "f302f248a3020461": "2026-12-20T04:00:45.948299+00:00",
+    "c8bdca1d904c1367": "2026-12-20T05:00:45.717310+00:00",
+    "af17819431896a9e": "2026-12-20T05:00:45.717310+00:00",
+    "28520fed1d9b9e61": "2026-12-20T05:00:45.717310+00:00",
+    "9b6baafd02380815": "2026-12-20T05:00:45.717310+00:00",
+    "e3532725823bc58c": "2026-12-20T05:00:45.717310+00:00",
+    "2922aeb1c6948551": "2026-12-20T05:00:45.717310+00:00",
+    "d0d4867b89d8b35e": "2026-12-20T05:00:45.717310+00:00",
+    "483f5d0d3b56932f": "2026-12-20T05:00:45.717310+00:00",
+    "b865ee111d8143fa": "2026-12-20T05:00:45.717310+00:00",
+    "12d32bd421e6e97f": "2026-12-20T05:00:45.717310+00:00",
+    "cf9c023adcf2dc87": "2026-12-20T05:00:45.717310+00:00",
+    "3e9e424a26e9e1da": "2026-12-20T05:00:45.717310+00:00",
+    "b0897459b50d50a2": "2026-12-20T05:00:45.717310+00:00",
+    "7a999d1910d1afa2": "2026-12-20T05:00:45.717310+00:00",
+    "aba5a24f65ffe86b": "2026-12-20T05:00:45.717310+00:00",
+    "01a8634ada8325d5": "2026-12-20T05:00:45.717310+00:00",
+    "b65b62cfe072d21f": "2026-12-20T05:00:45.717310+00:00",
+    "fa547dcf49cfe6a2": "2026-12-20T05:00:45.717310+00:00",
+    "c08f2c276444a1e9": "2026-12-20T05:00:45.717310+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-12-06T05:00:38.423932+00:00",
-      "headline_az": "Çin kosmosda növbəti inqilaba imza atdı: Asteroiddən nümunələr toplandı",
-      "summary_az": "Çinin \"Tyanven-2\" kosmik aparatı Yer kürəsinin kvazi-peyki hesab olunan Kamoaleva asteroidindən ilk dəfə nümunələr toplamağı bacarıb. Bu tarixi uğur kosmosun tədqiqində yeni mərhələnin başlanğıcı kimi qiymətləndirilir.",
-      "topic_key": "china-tianwen-2-asteroid-samples",
-      "sources": [
-        "Oxu.az"
-      ]
-    },
     {
       "published_at": "2026-12-06T06:00:38.779149+00:00",
       "headline_az": "Çindən yeni hərbi texnologiya: Robot əsgərlər və mexaniki canavarlar",
@@ -12511,6 +12509,15 @@
       "topic_key": "china-robot-triple-backflip",
       "sources": [
         "Oxu.az"
+      ]
+    },
+    {
+      "published_at": "2026-12-20T05:00:46.296015+00:00",
+      "headline_az": "Avstraliyanın ən güclü dövlət qurumu kiberhücuma məruz qaldı",
+      "summary_az": "Avstraliyanın Daxili İşlər Nazirliyi kiberhücumun hədəfi olub. Ölkənin ən güclü və strateji əhəmiyyətli qurumlarından birinə qarşı təşkil edilən hücumun miqyası və dəyən zərər hələlik araşdırılır.",
+      "topic_key": "australia-home-affairs-cyberattack",
+      "sources": [
+        "Al Jazeera"
       ]
     }
   ],
