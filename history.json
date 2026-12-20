@@ -1,78 +1,5 @@
 {
   "seen_urls": {
-    "3b98cce458d23681": "2026-12-06T04:00:40.304076+00:00",
-    "15a25801dd06434f": "2026-12-06T04:00:40.304076+00:00",
-    "c7f9f823bfb0cfd6": "2026-12-06T04:00:40.304076+00:00",
-    "68a9db0d84bf854b": "2026-12-06T04:00:40.304076+00:00",
-    "482b0ff77904fae1": "2026-12-06T04:00:40.304076+00:00",
-    "8eaf68e290fb3655": "2026-12-06T04:00:40.304076+00:00",
-    "7e70003073f8cf6f": "2026-12-06T04:00:40.304076+00:00",
-    "1665cae8e2269044": "2026-12-06T04:00:40.304076+00:00",
-    "8c917d28d8ee5063": "2026-12-06T04:00:40.304076+00:00",
-    "891fae6d391dd3f1": "2026-12-06T04:00:40.304076+00:00",
-    "187b413c6f14860b": "2026-12-06T04:00:40.304076+00:00",
-    "8630b88ba04e5e07": "2026-12-06T04:00:40.304076+00:00",
-    "3c9d0827cd0c02c6": "2026-12-06T04:00:40.304076+00:00",
-    "4e13f01ef442c6d9": "2026-12-06T04:00:40.304076+00:00",
-    "3f5c8770be26be81": "2026-12-06T04:00:40.304076+00:00",
-    "ccf42258cbc71578": "2026-12-06T04:00:40.304076+00:00",
-    "358d107ac30d2250": "2026-12-06T04:00:40.304076+00:00",
-    "935031856b6a45e1": "2026-12-06T04:00:40.304076+00:00",
-    "e71004aff1e02afa": "2026-12-06T04:00:40.304076+00:00",
-    "4908cd7be2811eb5": "2026-12-06T04:00:40.304076+00:00",
-    "82a0c5638b1fb563": "2026-12-06T04:00:40.304076+00:00",
-    "bb7edc8d8392d67c": "2026-12-06T04:00:40.304076+00:00",
-    "448a783aedd6ddee": "2026-12-06T04:00:40.304076+00:00",
-    "8c93e644ef97a675": "2026-12-06T04:00:40.304076+00:00",
-    "66d45d30ba0721b6": "2026-12-06T04:00:40.304076+00:00",
-    "8134e698fca35389": "2026-12-06T04:00:40.304076+00:00",
-    "1fdbe5399da09417": "2026-12-06T04:00:40.304076+00:00",
-    "a744223ce28356ab": "2026-12-06T04:00:40.304076+00:00",
-    "22f26bbd7ce44084": "2026-12-06T04:00:40.304076+00:00",
-    "67bac1ab11dc6dab": "2026-12-06T04:00:40.304076+00:00",
-    "b5d4ff96e0b82b0c": "2026-12-06T04:00:40.304076+00:00",
-    "13f13a69ce372026": "2026-12-06T04:00:40.304076+00:00",
-    "c19b2e886f6537e4": "2026-12-06T04:00:40.304076+00:00",
-    "5b9c98666fa222bf": "2026-12-06T04:00:40.304076+00:00",
-    "6a072c5c63ecaf20": "2026-12-06T04:00:40.304076+00:00",
-    "1a680f7d84bb9a9a": "2026-12-06T04:00:40.304076+00:00",
-    "28103f6f803d5f6c": "2026-12-06T04:00:40.304076+00:00",
-    "a7115947cab24f11": "2026-12-06T04:00:40.304076+00:00",
-    "9fb80cae2380619c": "2026-12-06T04:00:40.304076+00:00",
-    "1fb5bad2685110a9": "2026-12-06T04:00:40.304076+00:00",
-    "a92a87b1d954e8cf": "2026-12-06T04:00:40.304076+00:00",
-    "b1b1d9723c80945f": "2026-12-06T04:00:40.304076+00:00",
-    "4d05acfb671785d5": "2026-12-06T04:00:40.304076+00:00",
-    "a1e5d62fbde27f34": "2026-12-06T04:00:40.304076+00:00",
-    "9bcbf13b822edecb": "2026-12-06T04:00:40.304076+00:00",
-    "3e979c58adbecb69": "2026-12-06T04:00:40.304076+00:00",
-    "b957c5cd42e58a3e": "2026-12-06T04:00:40.304076+00:00",
-    "2e96244ecf15393b": "2026-12-06T04:00:40.304076+00:00",
-    "1a983070dd1092b7": "2026-12-06T04:00:40.304076+00:00",
-    "cf5f323ff80d2cc8": "2026-12-06T04:00:40.304076+00:00",
-    "6ea9676132902ba4": "2026-12-06T04:00:40.304076+00:00",
-    "939e18f017c5a6c6": "2026-12-06T04:00:40.304076+00:00",
-    "8a75110774186ea5": "2026-12-06T04:00:40.304076+00:00",
-    "772d7615b9a5cfdc": "2026-12-06T04:00:40.304076+00:00",
-    "237ed1a8c016b2df": "2026-12-06T04:00:40.304076+00:00",
-    "716ef35eed680047": "2026-12-06T04:00:40.304076+00:00",
-    "51a8c369ae729781": "2026-12-06T04:00:40.304076+00:00",
-    "002c56cf02297fd1": "2026-12-06T04:00:40.304076+00:00",
-    "322deb2aaa568b87": "2026-12-06T04:00:40.304076+00:00",
-    "0a377c9a0bfac996": "2026-12-06T04:00:40.304076+00:00",
-    "2d12035ed35e3200": "2026-12-06T04:00:40.304076+00:00",
-    "3dda0619ed40d1c9": "2026-12-06T04:00:40.304076+00:00",
-    "df6e0ad8beb86944": "2026-12-06T04:00:40.304076+00:00",
-    "c8965f9fc3a845c3": "2026-12-06T04:00:40.304076+00:00",
-    "ea1ea82aff364a7e": "2026-12-06T04:00:40.304076+00:00",
-    "3579eb256111758c": "2026-12-06T04:00:40.304076+00:00",
-    "46f61d842503b95b": "2026-12-06T04:00:40.304076+00:00",
-    "5eba77a44ffc04eb": "2026-12-06T04:00:40.304076+00:00",
-    "f119202aa2cd3e30": "2026-12-06T04:00:40.304076+00:00",
-    "f7e17d3da6620d48": "2026-12-06T04:00:40.304076+00:00",
-    "2ee064b6d0cd2f98": "2026-12-06T04:00:40.304076+00:00",
-    "ba328ad162d29194": "2026-12-06T04:00:40.304076+00:00",
-    "6dbe94384a0fef01": "2026-12-06T04:00:40.304076+00:00",
     "d007a31f72f1a1b4": "2026-12-06T05:00:37.990831+00:00",
     "ffefae131cc93c09": "2026-12-06T05:00:37.990831+00:00",
     "888ca374aead8fcb": "2026-12-06T05:00:37.990831+00:00",
@@ -10484,18 +10411,87 @@
     "a1d7cdf284a43a62": "2026-12-19T19:00:48.438954+00:00",
     "85f629bd6ae17eaf": "2026-12-19T19:00:48.438954+00:00",
     "b179634a69c1228d": "2026-12-19T19:00:48.438954+00:00",
-    "2104497139788398": "2026-12-19T19:00:48.438954+00:00"
+    "2104497139788398": "2026-12-19T19:00:48.438954+00:00",
+    "ae8a032d336e7ff6": "2026-12-20T04:00:45.948299+00:00",
+    "d8a3d0fb7c498abb": "2026-12-20T04:00:45.948299+00:00",
+    "92978dd8817ed876": "2026-12-20T04:00:45.948299+00:00",
+    "cd7878a57fbdf6a8": "2026-12-20T04:00:45.948299+00:00",
+    "0ca77bd4dd5ca5e1": "2026-12-20T04:00:45.948299+00:00",
+    "65899fdc0c7211cc": "2026-12-20T04:00:45.948299+00:00",
+    "281d9bdf9464024f": "2026-12-20T04:00:45.948299+00:00",
+    "59c861870591462d": "2026-12-20T04:00:45.948299+00:00",
+    "bfb26913ccee91da": "2026-12-20T04:00:45.948299+00:00",
+    "a4c4d7e6a90233cc": "2026-12-20T04:00:45.948299+00:00",
+    "eb98ff709a75bfdb": "2026-12-20T04:00:45.948299+00:00",
+    "23defb8f8f51794c": "2026-12-20T04:00:45.948299+00:00",
+    "e7dcde4623637113": "2026-12-20T04:00:45.948299+00:00",
+    "c6d1b748f96dfa0c": "2026-12-20T04:00:45.948299+00:00",
+    "981ea850f890a6b1": "2026-12-20T04:00:45.948299+00:00",
+    "4d561a82e80cecd6": "2026-12-20T04:00:45.948299+00:00",
+    "919a8065480c013f": "2026-12-20T04:00:45.948299+00:00",
+    "635323183cbd8628": "2026-12-20T04:00:45.948299+00:00",
+    "90a5a6b05cf37191": "2026-12-20T04:00:45.948299+00:00",
+    "cdc95458268c7d82": "2026-12-20T04:00:45.948299+00:00",
+    "1d3b950b265c3f87": "2026-12-20T04:00:45.948299+00:00",
+    "b621545e4a5152a6": "2026-12-20T04:00:45.948299+00:00",
+    "39e2b48a03a6e5f0": "2026-12-20T04:00:45.948299+00:00",
+    "7a3ead33a55cc4e0": "2026-12-20T04:00:45.948299+00:00",
+    "b8bbd9fae9cb1d51": "2026-12-20T04:00:45.948299+00:00",
+    "502e837367d8682b": "2026-12-20T04:00:45.948299+00:00",
+    "b17dd4517e3e23b4": "2026-12-20T04:00:45.948299+00:00",
+    "1fceb8255ae6fd59": "2026-12-20T04:00:45.948299+00:00",
+    "9d80701d8f3d6f44": "2026-12-20T04:00:45.948299+00:00",
+    "6db98db42159ab0a": "2026-12-20T04:00:45.948299+00:00",
+    "d3e0ce7aabecb15d": "2026-12-20T04:00:45.948299+00:00",
+    "48feadbc97704da3": "2026-12-20T04:00:45.948299+00:00",
+    "60331fea96633dc2": "2026-12-20T04:00:45.948299+00:00",
+    "0d35f1ac800844bc": "2026-12-20T04:00:45.948299+00:00",
+    "d44667ce92494ff2": "2026-12-20T04:00:45.948299+00:00",
+    "c6b9993f05db45b0": "2026-12-20T04:00:45.948299+00:00",
+    "85420c29f96e9f83": "2026-12-20T04:00:45.948299+00:00",
+    "17d751ab92aaeec3": "2026-12-20T04:00:45.948299+00:00",
+    "f64f9b298a734378": "2026-12-20T04:00:45.948299+00:00",
+    "a53eedecfcfcca93": "2026-12-20T04:00:45.948299+00:00",
+    "e7b3486d3effd704": "2026-12-20T04:00:45.948299+00:00",
+    "d9d761a8a2201336": "2026-12-20T04:00:45.948299+00:00",
+    "e342942524bc58f8": "2026-12-20T04:00:45.948299+00:00",
+    "87def5aae838b6eb": "2026-12-20T04:00:45.948299+00:00",
+    "d1f90cc04afb89fa": "2026-12-20T04:00:45.948299+00:00",
+    "01d0244e0a0976b9": "2026-12-20T04:00:45.948299+00:00",
+    "773fe2c4fb6c71fb": "2026-12-20T04:00:45.948299+00:00",
+    "d63fbe88344ea576": "2026-12-20T04:00:45.948299+00:00",
+    "78f8b417c5427e83": "2026-12-20T04:00:45.948299+00:00",
+    "6088086f794d088b": "2026-12-20T04:00:45.948299+00:00",
+    "863b5ae581e82e8f": "2026-12-20T04:00:45.948299+00:00",
+    "2e74b245d747babd": "2026-12-20T04:00:45.948299+00:00",
+    "231f0c25082d2626": "2026-12-20T04:00:45.948299+00:00",
+    "407da21725ee429e": "2026-12-20T04:00:45.948299+00:00",
+    "913aab8dd6c79fea": "2026-12-20T04:00:45.948299+00:00",
+    "6cbd28f07d0666d3": "2026-12-20T04:00:45.948299+00:00",
+    "b0d7006e516c0af8": "2026-12-20T04:00:45.948299+00:00",
+    "e6472cbced23e111": "2026-12-20T04:00:45.948299+00:00",
+    "0b29c9963ab1ee08": "2026-12-20T04:00:45.948299+00:00",
+    "d41ee0f096d53a94": "2026-12-20T04:00:45.948299+00:00",
+    "240da5676934a50a": "2026-12-20T04:00:45.948299+00:00",
+    "e3ec6d85a54a79b1": "2026-12-20T04:00:45.948299+00:00",
+    "1be756e5ec764157": "2026-12-20T04:00:45.948299+00:00",
+    "f39eb22ee267da52": "2026-12-20T04:00:45.948299+00:00",
+    "698431dd66e45d02": "2026-12-20T04:00:45.948299+00:00",
+    "0b38ae505b91ce2a": "2026-12-20T04:00:45.948299+00:00",
+    "551178300dd91a13": "2026-12-20T04:00:45.948299+00:00",
+    "1597f496f4566aad": "2026-12-20T04:00:45.948299+00:00",
+    "ab0fb5c294ff6c65": "2026-12-20T04:00:45.948299+00:00",
+    "0a7cb7050698551f": "2026-12-20T04:00:45.948299+00:00",
+    "c08e8400290834fd": "2026-12-20T04:00:45.948299+00:00",
+    "8357ce64bc69e7e2": "2026-12-20T04:00:45.948299+00:00",
+    "4580d52104528a17": "2026-12-20T04:00:45.948299+00:00",
+    "48c509b0190ea961": "2026-12-20T04:00:45.948299+00:00",
+    "68b395adef2e518e": "2026-12-20T04:00:45.948299+00:00",
+    "04d83fb1b456935a": "2026-12-20T04:00:45.948299+00:00",
+    "ada449c99d70cac0": "2026-12-20T04:00:45.948299+00:00",
+    "f302f248a3020461": "2026-12-20T04:00:45.948299+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-12-06T04:00:40.921831+00:00",
-      "headline_az": "Mercedes-Benz Almaniyadakı zavodlarını bağlamaqdan vaz keçdi",
-      "summary_az": "Alman avtomobil nəhəngi \"Mercedes-Benz\" işçilərlə əldə olunan razılaşma və güzəştlər nəticəsində ölkədəki zavodların bağlanması planını ləğv edib. Şirkət yerli müəssisələrə 7 milyard avrodan çox sərmayə yatırmağı hədəfləyir.",
-      "topic_key": "mercedes-benz-germany-plants-investment",
-      "sources": [
-        "Oxu.az"
-      ]
-    },
     {
       "published_at": "2026-12-06T05:00:38.423932+00:00",
       "headline_az": "Çin kosmosda növbəti inqilaba imza atdı: Asteroiddən nümunələr toplandı",
@@ -12507,162 +12503,44 @@
       "sources": [
         "AzerNews"
       ]
+    },
+    {
+      "published_at": "2026-12-20T04:00:47.058941+00:00",
+      "headline_az": "Çində humanoid robot yerindəcə üçqat salto vurdu",
+      "summary_az": "Çinin \"EngineAI\" şirkətinin hazırladığı \"T800\" adlı robot texnologiya tarixində bir ilkə imza ataraq inanılmaz bir bacarıq nümayiş etdirib. Robot yerindəcə üçqat salto icra edərək hər kəsi heyran qoyub.",
+      "topic_key": "china-robot-triple-backflip",
+      "sources": [
+        "Oxu.az"
+      ]
     }
   ],
   "pending_queue": [
     {
-      "headline_az": "Fransada bahalaşmaya qarşı etirazlar: Sarı Yeleklər yenidən küçələrdədir",
-      "summary_az": "Fransanın bir çox şəhərində, xüsusilə Paris və Marseldə artan həyat bahalığına qarşı kütləvi aksiyalar keçirilib. Polis etirazçılara qarşı gözyaşardıcı qazdan istifadə edib və yüzlərlə nəfər saxlanılıb.",
-      "category": "Dünya",
+      "headline_az": "İsraildə gərginlik: Təl-Əviv küçələrində kütləvi etirazlar",
+      "summary_az": "İsrailin baş naziri Gadi Eisenkot hökumətinə qarşı paytaxt Təl-Əvivdə və ölkənin digər bölgələrində kütləvi aksiyalar keçirilib. Etirazlar zamanı baş verən qarşıdurmalarda polislər də daxil olmaqla xeyli sayda xəsarət alanın olduğu bildirilir.",
+      "category": "Siyasət",
       "region": "world",
       "verified": true,
       "verification_note": "Təsdiqlənmiş",
       "is_update": false,
-      "topic_key": "france-yellow-vests-protests",
+      "topic_key": "israel-antigovernment-protests",
       "source_indices": [
-        13
+        15,
+        21
       ],
       "sources": [
         {
-          "name": "CNN Türk",
-          "url": "https://www.cnnturk.com/dunya/fransada-sular-durulmuyor-sari-yelekliler-yeniden-sokaklarda-370-gozalti-3509354"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-19T19:00:48.430081+00:00"
-    },
-    {
-      "headline_az": "Banqladeşdə gərginlik: Təhlükəsizlik qüvvələri ilə etirazçılar toqquşdu",
-      "summary_az": "Banqladeşdə keçmiş lider Hasina tərəfdarları ilə təhlükəsizlik qüvvələri arasında baş verən şiddətli toqquşmalar zamanı 5 nəfər həlak olub, onlarla insan yaralanıb. Ölkədə siyasi sabitlik hələ də bərpa olunmayıb.",
-      "category": "Dünya",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "bangladesh-security-clashes",
-      "source_indices": [
-        23
-      ],
-      "sources": [
-        {
-          "name": "Google News World",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTzl1ODhIVTh1cE9aMW5QbmxseWpKM3pMZE4tcU9rUVhHWnkxbDh2ZkhsaWVrcG1semJyQWNpRmo3MF9MOGEtLWR2dFVNN2NXaGF5dURqLUd3SjRDb0htdUV2Sk5FTDJyZnEtX2UzSGhLQnA5RWUyeXQ3S0xPa2ktWTFMVmFJUUJrVHVodEkzQmswd3J0NUNLNEZnQQ?oc=5"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-19T19:00:48.430081+00:00"
-    },
-    {
-      "headline_az": "Hürmüz boğazında iki neft tankerində partlayış baş verdi",
-      "summary_az": "İran İnqilabı Keşikçiləri Korpusunun məlumatına görə, Hürmüz boğazının şərq hissəsində neft daşıyan iki tanker anidən partlayışa məruz qalıb. Hadisə bölgədə enerji təhlükəsizliyi ilə bağlı narahatlıqları artırıb.",
-      "category": "Dünya",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "hormuz-strait-tanker-explosion",
-      "source_indices": [
-        18
-      ],
-      "sources": [
+          "name": "Google News AZ",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE44UGpNU2hFVVNNcDkyUTlWVDQxNjZFemR3ZFFFbDV4aGJEWjVFTnZhOFhCdzdXQVV1UlJqcTY1TnprUk4wNnFoNWhab0NxRWRxWk5OeF9TdWlvbWxsbFd4MXZWZG9yMndiQnltYXRNdEh2MDRweDIw0gF8QVVfeXFMTUlZRUlUUTUzeGNIb2Rlc01pQ2cxTG5PS09QRnhhRUk3UjBzMHJON1BybHUzMnRjUVFydnZycWtaNHNLU3l3QUJIa3RqUk84WXJBUnFfLWR5ZHVaT3FOWHR4U0lBbnVGU0hfOW5jU09ieG9rVGdzR3MxcUxwTw?oc=5"
+        },
         {
           "name": "TRT Haber",
-          "url": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinin-dogusunda-iki-petrol-tankerinde-patlama-meydana-geldi-967186.html"
+          "url": "https://www.trthaber.com/haber/dunya/eli-kanli-netanyahunun-siyasi-enkazinda-protesto-nobeti-967204.html"
         }
       ],
       "importance": 8,
       "image_url": "",
-      "queued_at": "2026-12-19T18:00:57.330876+00:00"
-    },
-    {
-      "headline_az": "Qırmızı bültenlə axtarılan cinayətkar Arjantində yaxalandı və Türkiyəyə gətirilir",
-      "summary_az": "Türkiyə Daxili İşlər Nazirliyinin həyata keçirdiyi əməliyyat nəticəsində beynəlxalq səviyyədə axtarışda olan mütəşəkkil cinayətkar dəstənin rəhbəri Lider Camgöz Arjantində yaxalanıb. O, Türkiyəyə ekstradisiya edilir.",
-      "category": "Dünya",
-      "region": "tr",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "lider-camgoz-arrested-argentina",
-      "source_indices": [
-        23
-      ],
-      "sources": [
-        {
-          "name": "Google News TR",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSGVBbFdwd0tOQ1dBM3YtQ1piQzV3djVoS19fUXcxOFhKaGtzWFVNVDUtT1E5eXdHWUFnNjEtYWdVRDV1ZG95eXU0dk95QnNRb1dlTWtjS0ZjVTlaVnFncUtmVV9Kbjd6dUY4ZVpmaDJyNVdHX3YwZHNDblNvQ1J6U2VWckhTTmRw?oc=5"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-19T15:00:42.544829+00:00"
-    },
-    {
-      "headline_az": "ABŞ-dən İsrailə 7 milyard dollarlıq silah paketi",
-      "summary_az": "ABŞ Dışişləri Nazirliyi Konqresdəki etirazlara baxmayaraq, İsrailə 7 milyard dollar dəyərində hücum silahları və hava əməliyyatı avadanlıqlarının satışını təsdiqləyib. Təklif rəsmi olaraq Konqresə göndərilib.",
-      "category": "Dünya",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "us-israel-arms-sale-7b",
-      "source_indices": [
-        16
-      ],
-      "sources": [
-        {
-          "name": "NTV Dünya",
-          "url": "https://www.ntv.com.tr/dunya/abdden-israile-7-milyar-dolarlik-silah-satisi-1756308"
-        }
-      ],
-      "importance": 8,
-      "image_url": "https://images.ntv.com.tr/images/2026-12-05T173037Z_1814282584_RC2J1PABWQUF_RTRMADP_3_ISRAEL-SYRIA-SECURITY-573309.jpg",
-      "queued_at": "2026-12-19T13:00:47.688403+00:00"
-    },
-    {
-      "headline_az": "Fransada 20 milyard avroluq nəhəng telekommunikasiya sazişi",
-      "summary_az": "Fransanın aparıcı üç mobil operatoru çətin vəziyyətdə olan rəqibləri SFR şirkətini 20,3 milyard avro qarşılığında satın almaq üçün bağlayıcı sazişə imza atıblar. Bu razılaşma ölkənin telekom bazarında böyük dəyişikliklərə səbəb olacaq.",
-      "category": "İqtisadiyyat",
-      "region": "tr",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "france-telecom-sfr-acquisition",
-      "source_indices": [
-        23
-      ],
-      "sources": [
-        {
-          "name": "NTV Dünya",
-          "url": "https://www.ntv.com.tr/dunya/fransa-telekomunikasyon-pazarinda-20-milyar-euroluk-dev-anlasma-1756278"
-        }
-      ],
-      "importance": 8,
-      "image_url": "https://images.ntv.com.tr/images/XJCYMSHP45OK5CK5R2WRPJTFOY-353054.jpg",
-      "queued_at": "2026-12-19T12:01:01.106295+00:00"
-    },
-    {
-      "headline_az": "ABŞ hava məkanını süni intellektə etibar edir",
-      "summary_az": "ABŞ Federal Aviasiya İdarəsi hava trafik dispetçerlərinin bəzi mühüm vəzifələrini süni intellektə ötürməyə hazırlaşır. Bu addım uçuş təhlükəsizliyi və idarəetmə sistemində yeni dövrün başlanğıcı ola bilər.",
-      "category": "Texnologiya",
-      "region": "tr",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "usa-faa-ai-air-traffic",
-      "source_indices": [
-        22
-      ],
-      "sources": [
-        {
-          "name": "NTV Dünya",
-          "url": "https://www.ntv.com.tr/dunya/abd-gokyuzunu-yapay-zekaya-teslim-edecek-1756281"
-        }
-      ],
-      "importance": 8,
-      "image_url": "https://images.ntv.com.tr/images/2026-12-15T230132Z_1524663645_RC2N8PA5A8A2_RTRMADP_3_BOEING-SOUTHWEST-MAX7-792003.jpg",
-      "queued_at": "2026-12-19T12:01:01.106295+00:00"
+      "queued_at": "2026-12-20T04:00:45.944247+00:00"
     }
   ]
 }
