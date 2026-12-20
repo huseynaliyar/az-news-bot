@@ -1,30 +1,5 @@
 {
   "seen_urls": {
-    "989e702da0688eb9": "2026-12-06T07:00:38.123082+00:00",
-    "81f098663914e866": "2026-12-06T07:00:38.123082+00:00",
-    "124ad38030656570": "2026-12-06T07:00:38.123082+00:00",
-    "06e2d37e3f05e2a9": "2026-12-06T07:00:38.123082+00:00",
-    "1582f5c94bf3f9cf": "2026-12-06T07:00:38.123082+00:00",
-    "0169cb83ae1c57c4": "2026-12-06T07:00:38.123082+00:00",
-    "66d13a877337a4d6": "2026-12-06T07:00:38.123082+00:00",
-    "7732bce31241a392": "2026-12-06T07:00:38.123082+00:00",
-    "e3a7ec5f4def8c9b": "2026-12-06T07:00:38.123082+00:00",
-    "cd1e40955b1973ad": "2026-12-06T07:00:38.123082+00:00",
-    "925b54dfd0bcff2e": "2026-12-06T07:00:38.123082+00:00",
-    "205789672e1b9715": "2026-12-06T07:00:38.123082+00:00",
-    "33598cd77e13808e": "2026-12-06T07:00:38.123082+00:00",
-    "5c174aad4f51900d": "2026-12-06T07:00:38.123082+00:00",
-    "37c0c5f459c3ca25": "2026-12-06T07:00:38.123082+00:00",
-    "f62b6e7a288915cf": "2026-12-06T07:00:38.123082+00:00",
-    "d1e48e1d97a62ecd": "2026-12-06T07:00:38.123082+00:00",
-    "99beae3016d677cf": "2026-12-06T07:00:38.123082+00:00",
-    "47dd32a279ffab47": "2026-12-06T07:00:38.123082+00:00",
-    "dd81f8bc0a20fc20": "2026-12-06T07:00:38.123082+00:00",
-    "a78168c7162c1697": "2026-12-06T07:00:38.123082+00:00",
-    "3427f48dba9d6832": "2026-12-06T07:00:38.123082+00:00",
-    "e067a65ac3a3ddce": "2026-12-06T07:00:38.123082+00:00",
-    "a993ee3fe0593a6f": "2026-12-06T07:00:38.123082+00:00",
-    "0adba4022caf53f2": "2026-12-06T07:00:38.123082+00:00",
     "b44d877d6d247d67": "2026-12-06T08:00:40.651755+00:00",
     "032c38c85fa3d0a8": "2026-12-06T08:00:40.651755+00:00",
     "aff14effaa004a72": "2026-12-06T08:00:40.651755+00:00",
@@ -10489,18 +10464,38 @@
     "778e40f0153db4d9": "2026-12-20T06:00:50.137093+00:00",
     "f4efc6327d3401e2": "2026-12-20T06:00:50.137093+00:00",
     "2f43ebc94550ad9a": "2026-12-20T06:00:50.137093+00:00",
-    "86cef88552ab3051": "2026-12-20T06:00:50.137093+00:00"
+    "86cef88552ab3051": "2026-12-20T06:00:50.137093+00:00",
+    "5dc7f4e81202dd09": "2026-12-20T07:00:46.409720+00:00",
+    "2d29073791d1bb22": "2026-12-20T07:00:46.409720+00:00",
+    "a56a57dcadf96416": "2026-12-20T07:00:46.409720+00:00",
+    "5f27aa369434507f": "2026-12-20T07:00:46.409720+00:00",
+    "452f6f987ba50504": "2026-12-20T07:00:46.409720+00:00",
+    "6273947042c825e0": "2026-12-20T07:00:46.409720+00:00",
+    "1c6e6f75ff917020": "2026-12-20T07:00:46.409720+00:00",
+    "e756597eb1de3c9a": "2026-12-20T07:00:46.409720+00:00",
+    "b0aefc3e3f7a66ba": "2026-12-20T07:00:46.409720+00:00",
+    "b437e732366b490b": "2026-12-20T07:00:46.409720+00:00",
+    "fca31b1ad70d5fa7": "2026-12-20T07:00:46.409720+00:00",
+    "3a8ee039241a69b2": "2026-12-20T07:00:46.409720+00:00",
+    "cad353b95b674bc4": "2026-12-20T07:00:46.409720+00:00",
+    "c82a56574ab8cd64": "2026-12-20T07:00:46.409720+00:00",
+    "b3eab8d414eaafe3": "2026-12-20T07:00:46.409720+00:00",
+    "f52cc7e456b8859e": "2026-12-20T07:00:46.409720+00:00",
+    "2d3e7743f86c1e56": "2026-12-20T07:00:46.409720+00:00",
+    "0fd83a71fc462687": "2026-12-20T07:00:46.409720+00:00",
+    "5f40b2dbaddc8bed": "2026-12-20T07:00:46.409720+00:00",
+    "c1730f8ce961fc51": "2026-12-20T07:00:46.409720+00:00",
+    "ef5585f59847f5fd": "2026-12-20T07:00:46.409720+00:00",
+    "ec68ef08a0de5a86": "2026-12-20T07:00:46.409720+00:00",
+    "5c61b1db07d2f1d9": "2026-12-20T07:00:46.409720+00:00",
+    "6aeb64483c131bd8": "2026-12-20T07:00:46.409720+00:00",
+    "f7fee610d7fc2915": "2026-12-20T07:00:46.409720+00:00",
+    "619ad74faa02ed7d": "2026-12-20T07:00:46.409720+00:00",
+    "155028d39b5eb58f": "2026-12-20T07:00:46.409720+00:00",
+    "d6be11437c417161": "2026-12-20T07:00:46.409720+00:00",
+    "ea788f7a878f6833": "2026-12-20T07:00:46.409720+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-12-06T07:00:39.968322+00:00",
-      "headline_az": "Beyin xərçənginə qarşı ümidverici kəşf: Arı zəhri xərçəng hüceyrələrini məhv edir",
-      "summary_az": "Düzce Universitetində aparılan son elmi araşdırmalar göstərib ki, bal arısı zəhrinin tərkibindəki mellitin maddəsi beyin xərçəngi hüceyrələri üzərində dağıdıcı təsirə malikdir. Laboratoriya şəraitində aparılan testlər bu təbii komponentin sağlam toxumalara zərər vermədən xərçəngli hüceyrələri yox edə biləcəyini üzə çıxarıb.",
-      "topic_key": "honey-bee-venom-brain-cancer-research",
-      "sources": [
-        "CNN Türk"
-      ]
-    },
     {
       "published_at": "2026-12-06T08:00:41.285966+00:00",
       "headline_az": "Ermənistandan Zəngəzur dəhlizi açıqlaması: Hərbi qüvvə olmayacaq",
@@ -12512,35 +12507,17 @@
       "sources": [
         "NTV Gündem"
       ]
-    }
-  ],
-  "pending_queue": [
+    },
     {
+      "published_at": "2026-12-20T07:00:47.591852+00:00",
       "headline_az": "İsraildə gərginlik: Təl-Əviv küçələrində kütləvi etirazlar",
       "summary_az": "İsrailin baş naziri Gadi Eisenkot hökumətinə qarşı paytaxt Təl-Əvivdə və ölkənin digər bölgələrində kütləvi aksiyalar keçirilib. Etirazlar zamanı baş verən qarşıdurmalarda polislər də daxil olmaqla xeyli sayda xəsarət alanın olduğu bildirilir.",
-      "category": "Siyasət",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
       "topic_key": "israel-antigovernment-protests",
-      "source_indices": [
-        15,
-        21
-      ],
       "sources": [
-        {
-          "name": "Google News AZ",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE44UGpNU2hFVVNNcDkyUTlWVDQxNjZFemR3ZFFFbDV4aGJEWjVFTnZhOFhCdzdXQVV1UlJqcTY1TnprUk4wNnFoNWhab0NxRWRxWk5OeF9TdWlvbWxsbFd4MXZWZG9yMndiQnltYXRNdEh2MDRweDIw0gF8QVVfeXFMTUlZRUlUUTUzeGNIb2Rlc01pQ2cxTG5PS09QRnhhRUk3UjBzMHJON1BybHUzMnRjUVFydnZycWtaNHNLU3l3QUJIa3RqUk84WXJBUnFfLWR5ZHVaT3FOWHR4U0lBbnVGU0hfOW5jU09ieG9rVGdzR3MxcUxwTw?oc=5"
-        },
-        {
-          "name": "TRT Haber",
-          "url": "https://www.trthaber.com/haber/dunya/eli-kanli-netanyahunun-siyasi-enkazinda-protesto-nobeti-967204.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-20T04:00:45.944247+00:00"
+        "Google News AZ",
+        "TRT Haber"
+      ]
     }
-  ]
+  ],
+  "pending_queue": []
 }
