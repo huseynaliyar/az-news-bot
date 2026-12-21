@@ -1,32 +1,5 @@
 {
   "seen_urls": {
-    "41e3c3118837c613": "2026-12-07T05:00:47.582922+00:00",
-    "b456aa0a5f4070e2": "2026-12-07T05:00:47.582922+00:00",
-    "8e61e7cba777bd0b": "2026-12-07T05:00:47.582922+00:00",
-    "76a4a06892f445a3": "2026-12-07T05:00:47.582922+00:00",
-    "5173ca879e72066a": "2026-12-07T05:00:47.582922+00:00",
-    "37e7b9b0031145d5": "2026-12-07T05:00:47.582922+00:00",
-    "a4879c9c63b291df": "2026-12-07T05:00:47.582922+00:00",
-    "0d39943f49cc3009": "2026-12-07T05:00:47.582922+00:00",
-    "453d9365eab54560": "2026-12-07T05:00:47.582922+00:00",
-    "cb35eadaf9e6ec9a": "2026-12-07T05:00:47.582922+00:00",
-    "ccce806bd4eb960a": "2026-12-07T05:00:47.582922+00:00",
-    "c5d37eaf888b5057": "2026-12-07T05:00:47.582922+00:00",
-    "41a6a5c13375dbe9": "2026-12-07T05:00:47.582922+00:00",
-    "4bab054989162340": "2026-12-07T05:00:47.582922+00:00",
-    "681b09043d941ea2": "2026-12-07T05:00:47.582922+00:00",
-    "5df3a21d93eb4bc0": "2026-12-07T05:00:47.582922+00:00",
-    "0d9cd5a8eab66c70": "2026-12-07T05:00:47.582922+00:00",
-    "7ca476845fbc1586": "2026-12-07T05:00:47.582922+00:00",
-    "d01942bc1b71a4ff": "2026-12-07T05:00:47.582922+00:00",
-    "ef7ab3297b257b0b": "2026-12-07T05:00:47.582922+00:00",
-    "4ddc08555cce42dd": "2026-12-07T05:00:47.582922+00:00",
-    "149f3fe776d5c2ee": "2026-12-07T05:00:47.582922+00:00",
-    "4f1d4006690b40f5": "2026-12-07T05:00:47.582922+00:00",
-    "da2196167168aa1c": "2026-12-07T05:00:47.582922+00:00",
-    "f2f6e299feae403f": "2026-12-07T05:00:47.582922+00:00",
-    "8c2a7da72871859b": "2026-12-07T05:00:47.582922+00:00",
-    "4e3fc57d7ddc0222": "2026-12-07T05:00:47.582922+00:00",
     "1996d857fe1e1876": "2026-12-07T06:00:47.115536+00:00",
     "fb7d2ac56e346910": "2026-12-07T06:00:47.115536+00:00",
     "4737f8fc55e1db96": "2026-12-07T06:00:47.115536+00:00",
@@ -10491,18 +10464,35 @@
     "21fd01a71cecb287": "2026-12-21T04:00:47.989373+00:00",
     "ab0bc514722c2241": "2026-12-21T04:00:47.989373+00:00",
     "769392e8b60e0241": "2026-12-21T04:00:47.989373+00:00",
-    "0b7c38a9601bd87c": "2026-12-21T04:00:47.989373+00:00"
+    "0b7c38a9601bd87c": "2026-12-21T04:00:47.989373+00:00",
+    "582bfc056d2d1aa9": "2026-12-21T05:00:55.688861+00:00",
+    "b4553fdc8241f2d0": "2026-12-21T05:00:55.688861+00:00",
+    "c60b9f482bb87cf1": "2026-12-21T05:00:55.688861+00:00",
+    "a169ca57e65368da": "2026-12-21T05:00:55.688861+00:00",
+    "2665c9e587e9c598": "2026-12-21T05:00:55.688861+00:00",
+    "891595e0f64d1778": "2026-12-21T05:00:55.688861+00:00",
+    "cc50869f99c8c9dc": "2026-12-21T05:00:55.688861+00:00",
+    "7507afbecee71fa9": "2026-12-21T05:00:55.688861+00:00",
+    "903e17663d060e57": "2026-12-21T05:00:55.688861+00:00",
+    "07432935a564a0f2": "2026-12-21T05:00:55.688861+00:00",
+    "36733666fd10b46f": "2026-12-21T05:00:55.688861+00:00",
+    "e97cd6bb854bc717": "2026-12-21T05:00:55.688861+00:00",
+    "9093d24c40f1881c": "2026-12-21T05:00:55.688861+00:00",
+    "7ebf8338a451926c": "2026-12-21T05:00:55.688861+00:00",
+    "f7a4fb57f8fb4c5b": "2026-12-21T05:00:55.688861+00:00",
+    "34d58540d0b15470": "2026-12-21T05:00:55.688861+00:00",
+    "60bae5be553b0f79": "2026-12-21T05:00:55.688861+00:00",
+    "13ceb3568f1364e1": "2026-12-21T05:00:55.688861+00:00",
+    "c7c2d486f3e4cca9": "2026-12-21T05:00:55.688861+00:00",
+    "51aca9b81278ab6b": "2026-12-21T05:00:55.688861+00:00",
+    "23c94fb1f3649120": "2026-12-21T05:00:55.688861+00:00",
+    "09004a025eef888f": "2026-12-21T05:00:55.688861+00:00",
+    "0078eeb5915358c0": "2026-12-21T05:00:55.688861+00:00",
+    "00631f7f3f2292a9": "2026-12-21T05:00:55.688861+00:00",
+    "cbc354ee10e0244f": "2026-12-21T05:00:55.688861+00:00",
+    "10510ab1d0b5cb0f": "2026-12-21T05:00:55.688861+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-12-07T04:00:49.918251+00:00",
-      "headline_az": "Pakistanın mədən bölgəsində dəhşətli terror aktı: 20-dən çox girov",
-      "summary_az": "Pakistanın Reko Diq mis və qızıl mədəni yaxınlığında 2 ton partlayıcı ilə yüklənmiş avtomobilin vasitəsilə hücum təşkil olunub. Terrorçular 20-dən çox insanı girov götürüblər, təhlükəsizlik qüvvələri bölgədə əməliyyata başlayıb.",
-      "topic_key": "pakistan-reko-dig-mine-attack",
-      "sources": [
-        "AzerNews"
-      ]
-    },
     {
       "published_at": "2026-12-07T06:00:48.067016+00:00",
       "headline_az": "SpaceX-dən növbəti inanılmaz plan: Kosmosa bir milyon uydu yerləşdiriləcək",
@@ -12477,9 +12467,40 @@
       "sources": [
         "Oxu.az"
       ]
+    },
+    {
+      "published_at": "2026-12-21T05:00:56.542510+00:00",
+      "headline_az": "NATO-dan biznesə kritik xəbərdarlıq: Təhlükəsizliyə hazır olun",
+      "summary_az": "NATO potensial hərbi böhran və ya münaqişə ssenarilərinə qarşı ölkələrdəki özəl şirkətləri və texnologiya nəhənglərini hazırlıqlı olmağa çağırıb. Alyans kritik infrastrukturun, xüsusilə də kiberetibarlılığın qorunması istiqamətində tərəfdaşlarla intensiv danışıqlar aparır.",
+      "topic_key": "nato-corporate-war-readiness",
+      "sources": [
+        "CNN Türk"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Kvant təhlükəsi qapıdadır: Rəqəmsal “kilitlər” risk altındadır",
+      "summary_az": "Kvant kompüterlərinin sürətli inkişafı qlobal maliyyə sistemi və rəqəmsal təhlükəsizlik üçün ciddi təhdid yaratmağa başlayıb. Microsoft və JPMorgan Chase kimi nəhənglər gələcəyin kvant hücumlarına qarşı şifrələmə takvimini və keçid planlarını əhəmiyyətli dərəcədə irəli çəkiblər.",
+      "category": "Texnologiya",
+      "region": "tr",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "quantum-threat-digital-security",
+      "source_indices": [
+        18
+      ],
+      "sources": [
+        {
+          "name": "Google News TR",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVmlaajdUQTJyNDl5YmFuYnE5RnVsUzdPQk9HYzdwQTJ2Qi13MW03MGloVkpzQURCQldlSTBiRE9DdFY0TmxRUUVERXRwT0pSeU52RlpvZEMwc1VRSm4xelk2QU9pa25oajdmd0ROUkh0QUFhVV9UOE4wQlZWaDNjdngwZzNUZ1dYTVgydjhaODc2bXJsSnd0VVZ6NEdOeGt5eXlyelZ5RFF4eDNpMGRaRA?oc=5"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-21T05:00:55.683743+00:00"
+    },
     {
       "headline_az": "Türkiyə Qara dəniz üzərində hava məkanını müvəqqəti bağlayacaq",
       "summary_az": "Türkiyə dekabrın 23-dən 29-dək Qara dənizin müəyyən hissəsində hava məkanını qapadacağını elan edib. Buna səbəb təxminən 48.8 kilometr yüksəklikdə həyata keçiriləcək raket buraxılışlarıdır.",
