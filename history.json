@@ -10472,7 +10472,42 @@
     "aa5dddf8528da8d7": "2026-12-21T16:01:11.225137+00:00",
     "6f504773a6fcef86": "2026-12-21T16:01:11.225137+00:00",
     "0f09c722e1f112c8": "2026-12-21T16:01:11.225137+00:00",
-    "9563db2297d84edd": "2026-12-21T16:01:11.225137+00:00"
+    "9563db2297d84edd": "2026-12-21T16:01:11.225137+00:00",
+    "1e45f232a0f234cc": "2026-12-21T17:00:48.817219+00:00",
+    "19e08ec1fc7a3ed6": "2026-12-21T17:00:48.817219+00:00",
+    "987cbac3645dc77a": "2026-12-21T17:00:48.817219+00:00",
+    "4fd5d4b9834e0d0b": "2026-12-21T17:00:48.817219+00:00",
+    "d1257c6125e84120": "2026-12-21T17:00:48.817219+00:00",
+    "ad96d4ac0213fec3": "2026-12-21T17:00:48.817219+00:00",
+    "ff61434a452ef4f8": "2026-12-21T17:00:48.817219+00:00",
+    "52f816ab62aeb6b0": "2026-12-21T17:00:48.817219+00:00",
+    "6e110f833cd47606": "2026-12-21T17:00:48.817219+00:00",
+    "dae5c428782e212c": "2026-12-21T17:00:48.817219+00:00",
+    "2b020a9a8b50b179": "2026-12-21T17:00:48.817219+00:00",
+    "3a7a0bba4297718c": "2026-12-21T17:00:48.817219+00:00",
+    "3c0fe7c0858642b9": "2026-12-21T17:00:48.817219+00:00",
+    "8b90427221eb2de8": "2026-12-21T17:00:48.817219+00:00",
+    "5871d8895a411822": "2026-12-21T17:00:48.817219+00:00",
+    "f8900cd26b041570": "2026-12-21T17:00:48.817219+00:00",
+    "2a1f7b4dd1d0c0d8": "2026-12-21T17:00:48.817219+00:00",
+    "7d944703b872e42c": "2026-12-21T17:00:48.817219+00:00",
+    "b7dd2f25e59e0774": "2026-12-21T17:00:48.817219+00:00",
+    "b6fad1ad005b86af": "2026-12-21T17:00:48.817219+00:00",
+    "7af136a0706f7273": "2026-12-21T17:00:48.817219+00:00",
+    "7c8b7d8e0788d128": "2026-12-21T17:00:48.817219+00:00",
+    "a7c66b8ba7590691": "2026-12-21T17:00:48.817219+00:00",
+    "c528ef271fbc0b7f": "2026-12-21T17:00:48.817219+00:00",
+    "1ee7a3ad851236fb": "2026-12-21T17:00:48.817219+00:00",
+    "d0634969a784b7b7": "2026-12-21T17:00:48.817219+00:00",
+    "776dbdc70809109f": "2026-12-21T17:00:48.817219+00:00",
+    "3f887b16e23783d3": "2026-12-21T17:00:48.817219+00:00",
+    "e10da655270577ca": "2026-12-21T17:00:48.817219+00:00",
+    "aa47daa9dcb696d2": "2026-12-21T17:00:48.817219+00:00",
+    "7487678aa6aae204": "2026-12-21T17:00:48.817219+00:00",
+    "93e5c0ea80e50505": "2026-12-21T17:00:48.817219+00:00",
+    "c71790c06607c37c": "2026-12-21T17:00:48.817219+00:00",
+    "03c0ca85acbc4827": "2026-12-21T17:00:48.817219+00:00",
+    "817078e406db368b": "2026-12-21T17:00:48.817219+00:00"
   },
   "published_stories": [
     {
@@ -12459,9 +12494,89 @@
       "sources": [
         "Oxu.az"
       ]
+    },
+    {
+      "published_at": "2026-12-21T17:00:51.000830+00:00",
+      "headline_az": "İtaliyada ilk SOCAR yanacaqdoldurma məntəqələri açıldı",
+      "summary_az": "Azərbaycanın enerji brendi olan SOCAR xaricdəki şəbəkəsini genişləndirməyə davam edir. İtaliyanın paytaxtı Roma şəhərində brend altında ilk üç yanacaqdoldurma məntəqəsinin təntənəli açılış mərasimi keçirilib.",
+      "topic_key": "socar-italy-gas-stations",
+      "sources": [
+        "Oxu.az"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Türkiyədə qızıl mədənində uçqun: Onlarla işçi həyatını itirdi",
+      "summary_az": "Sudanın şərqindəki Kassala əyalətində yerləşən qızıl mədənində dəhşətli göçük baş verib. Hadisə nəticəsində 35 madenci həyatını itirib, 9 nəfər isə müxtəlif dərəcəli xəsarətlərlə xilas edilib.",
+      "category": "Dünya",
+      "region": "tr",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "sudan-gold-mine-collapse",
+      "source_indices": [
+        13
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/dunya/sudanin-dogusundaki-altin-madeninde-meydana-gelen-gocukte-35-kisi-oldu-967364.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-21T17:00:48.811279+00:00"
+    },
+    {
+      "headline_az": "Türkiyəli liderdən Aİ-nin \"Made in Europe\" qərarına sərt reaksiya",
+      "summary_az": "Türkiyə Prezidenti Rəcəb Tayyib Ərdoğan Avropa İttifaqının tətbiq etdiyi \"Made in Europe\" tənzimləməsinin siyasi xarakter daşıdığını bildirib. O, yanlış siyasətdə davam ediləcəyi təqdirdə ölkəsinin sənaye maraqlarını qorumaq üçün yeni yol xəritəsi çəkəcəklərini vurğulayıb.",
+      "category": "Türkiyə",
+      "region": "tr",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "erdogan-made-in-europe-reaction",
+      "source_indices": [
+        15,
+        16
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-yanlista-israr-edilirse-kendimize-yeni-bir-rota-cizeriz-967360.html"
+        },
+        {
+          "name": "NTV Gündem",
+          "url": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-kabine-toplantisi-sonrasi-aciklamalarda-bulunuyor-1756603"
+        }
+      ],
+      "importance": 8,
+      "image_url": "https://images.ntv.com.tr/images/AA-20260406-41032827-41032823-CUMHURBASKANI_RECEP_TAYYIP_ERDOGAN2.jpg",
+      "queued_at": "2026-12-21T17:00:48.811279+00:00"
+    },
+    {
+      "headline_az": "Qrenlandiyanın baş nazirindən şok açıqlama: ABŞ-nin mümkün əməliyyatına qarşı plan qurulub",
+      "summary_az": "Qrenlandiyanın baş naziri Jens-Frederik Nielsen Venesuela liderinin ABŞ tərəfindən saxlanılmasından sonra ölkəsində təhlükəsizlik tədbirlərinin görüldüyünü açıqlayıb. O, bənzər bir əməliyyatın qarşısını almaq üçün xüsusi plan hazırladıqlarını etiraf edib.",
+      "category": "Dünya",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "greenland-pm-us-seizure-plan",
+      "source_indices": [
+        24
+      ],
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "importance": 8,
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/48b7/live/b1a3fee0-fd4d-11f1-846a-eb263a05727a.jpg",
+      "queued_at": "2026-12-21T17:00:48.811279+00:00"
+    },
     {
       "headline_az": "Sahibkarlara verilən yoxlama güzəşti bir il də uzadıldı",
       "summary_az": "Azərbaycanda sahibkarlıq sahəsində aparılan yoxlamaların dayandırılması müddəti 2028-ci il yanvarın 1-nə qədər artırıldı. Qərar prezident tərəfindən rəsmən təsdiqlanıb.",
