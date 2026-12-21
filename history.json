@@ -1,36 +1,5 @@
 {
   "seen_urls": {
-    "663702d06a7a6617": "2026-12-07T18:01:27.496884+00:00",
-    "103984a4b68dd138": "2026-12-07T18:01:27.496884+00:00",
-    "a1c24277d7a65e65": "2026-12-07T18:01:27.496884+00:00",
-    "f69f1d935c090397": "2026-12-07T18:01:27.496884+00:00",
-    "958c85c82a0d4190": "2026-12-07T18:01:27.496884+00:00",
-    "2893f1ae123b88bc": "2026-12-07T18:01:27.496884+00:00",
-    "910bc7a6678579c5": "2026-12-07T18:01:27.496884+00:00",
-    "1fc793e75f689088": "2026-12-07T18:01:27.496884+00:00",
-    "23d76f54e385ba5f": "2026-12-07T18:01:27.496884+00:00",
-    "2b488fdde4b95ecf": "2026-12-07T18:01:27.496884+00:00",
-    "dbeae6d2f638196b": "2026-12-07T18:01:27.496884+00:00",
-    "eb25247b9032d7a7": "2026-12-07T18:01:27.496884+00:00",
-    "4254ef3f9fdde03d": "2026-12-07T18:01:27.496884+00:00",
-    "01aef4e2396cba47": "2026-12-07T18:01:27.496884+00:00",
-    "8787f46568c8056e": "2026-12-07T18:01:27.496884+00:00",
-    "b85af7f26aa503bd": "2026-12-07T18:01:27.496884+00:00",
-    "8a0b016218ab46cf": "2026-12-07T18:01:27.496884+00:00",
-    "ba93798e5fc92a56": "2026-12-07T18:01:27.496884+00:00",
-    "5ddd62f26005e698": "2026-12-07T18:01:27.496884+00:00",
-    "52f1221a7bab0932": "2026-12-07T18:01:27.496884+00:00",
-    "2693494a266fc299": "2026-12-07T18:01:27.496884+00:00",
-    "f0fa0fb4f8febf8d": "2026-12-07T18:01:27.496884+00:00",
-    "2fc4cb0a6d94b4c8": "2026-12-07T18:01:27.496884+00:00",
-    "93b4a7b8282d967a": "2026-12-07T18:01:27.496884+00:00",
-    "06ca8061f5d2b4c9": "2026-12-07T18:01:27.496884+00:00",
-    "6c62b1097c244274": "2026-12-07T18:01:27.496884+00:00",
-    "eba335dbd4a806d2": "2026-12-07T18:01:27.496884+00:00",
-    "d03ee6d97532b39a": "2026-12-07T18:01:27.496884+00:00",
-    "712812745e4797ab": "2026-12-07T18:01:27.496884+00:00",
-    "ddf462fe22555fab": "2026-12-07T18:01:27.496884+00:00",
-    "95bc7db9337c0db5": "2026-12-07T18:01:27.496884+00:00",
     "65617e57d194267c": "2026-12-07T19:01:11.051741+00:00",
     "f1d910497bef7d71": "2026-12-07T19:01:11.051741+00:00",
     "f9b92db6759d9418": "2026-12-07T19:01:11.051741+00:00",
@@ -10497,18 +10466,38 @@
     "c42b5145e4aac947": "2026-12-21T18:00:49.755286+00:00",
     "50c6f91fefcae684": "2026-12-21T18:00:49.755286+00:00",
     "530a42cbf442559f": "2026-12-21T18:00:49.755286+00:00",
-    "f8807a1890f9dfeb": "2026-12-21T18:00:49.755286+00:00"
+    "f8807a1890f9dfeb": "2026-12-21T18:00:49.755286+00:00",
+    "2c9786dee8ad93c1": "2026-12-21T19:00:49.129361+00:00",
+    "b4d20704cf62034a": "2026-12-21T19:00:49.129361+00:00",
+    "10eeb3ecdeda94ca": "2026-12-21T19:00:49.129361+00:00",
+    "dc356049ddbf0750": "2026-12-21T19:00:49.129361+00:00",
+    "5b7dd6771297927f": "2026-12-21T19:00:49.129361+00:00",
+    "70ad1f48c78c4316": "2026-12-21T19:00:49.129361+00:00",
+    "bb0255397d7806d9": "2026-12-21T19:00:49.129361+00:00",
+    "814a4338fc6e7d15": "2026-12-21T19:00:49.129361+00:00",
+    "1968d92a08c5ecac": "2026-12-21T19:00:49.129361+00:00",
+    "92917afb91b56070": "2026-12-21T19:00:49.129361+00:00",
+    "56a0c20de55be098": "2026-12-21T19:00:49.129361+00:00",
+    "48f02a2ccffe5f79": "2026-12-21T19:00:49.129361+00:00",
+    "ab88340236277a2c": "2026-12-21T19:00:49.129361+00:00",
+    "45004f296072acb2": "2026-12-21T19:00:49.129361+00:00",
+    "a4f3a8cf16867344": "2026-12-21T19:00:49.129361+00:00",
+    "05e1cbbafe08480d": "2026-12-21T19:00:49.129361+00:00",
+    "7f1c58b821cc300c": "2026-12-21T19:00:49.129361+00:00",
+    "3adb12e0aac2bc2f": "2026-12-21T19:00:49.129361+00:00",
+    "678d95cc3d4808dd": "2026-12-21T19:00:49.129361+00:00",
+    "5a5c567da9f4e185": "2026-12-21T19:00:49.129361+00:00",
+    "1763beb9d1999be3": "2026-12-21T19:00:49.129361+00:00",
+    "6200edb8236cf364": "2026-12-21T19:00:49.129361+00:00",
+    "7a57a4fddcb9d714": "2026-12-21T19:00:49.129361+00:00",
+    "2d87df42018dc16f": "2026-12-21T19:00:49.129361+00:00",
+    "0dd9409aceb2715c": "2026-12-21T19:00:49.129361+00:00",
+    "573baa22f4c74270": "2026-12-21T19:00:49.129361+00:00",
+    "0160cfa9012b528e": "2026-12-21T19:00:49.129361+00:00",
+    "48563e6cfd429872": "2026-12-21T19:00:49.129361+00:00",
+    "7daedab02cc08f0a": "2026-12-21T19:00:49.129361+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-12-07T18:01:35.606880+00:00",
-      "headline_az": "Rusiya 291 Azərbaycan vətəndaşını deportasiya etdi",
-      "summary_az": "Rusiya Xantı-Mansiysk Muxtar Dairəsindən 291 Azərbaycan vətəndaşını ölkədən köçürüb, bu addım iki ölkə arasında gərginliyi artırdı.",
-      "topic_key": "rusiya-azerbaycan-deportasiya",
-      "sources": [
-        "Oxu.az"
-      ]
-    },
     {
       "published_at": "2026-12-07T19:01:12.240371+00:00",
       "headline_az": "Qəzzada qış fəlakəti: Xəstəliklər sürətlə yayılır",
@@ -12493,6 +12482,15 @@
       "sources": [
         "CNN Türk"
       ]
+    },
+    {
+      "published_at": "2026-12-21T19:00:49.976133+00:00",
+      "headline_az": "Amazon nüvə enerjisinə sərmayə yatırır: 12 kiçik reaktor tikiləcək",
+      "summary_az": "Texnologiya nəhəngi Amazon təmiz enerji hədəfləri çərçivəsində Pensilvaniyada 12 kiçik modul nüvə reaktorunun tikintisini araşdırmaq üçün Vistra Corp. və X-energy ilə tərəfdaşlıq edib. Bu addım gələcəkdə süni intellekt və server mərkəzlərinin artan enerji tələbatını qarşılamaq üçün mühüm addım hesab olunur.",
+      "topic_key": "amazon-modular-nuclear-reactors",
+      "sources": [
+        "AzerNews"
+      ]
     }
   ],
   "pending_queue": [
@@ -12610,28 +12608,6 @@
       "importance": 8,
       "image_url": "https://images.oxu.az/2026/12/21/pCyh3KCqPh6ZEBvxCZb8wovsVwpWbcpLJsFJ3qit:640.jpg",
       "queued_at": "2026-12-21T11:00:51.587925+00:00"
-    },
-    {
-      "headline_az": "Anthropic-dən təhsil dünyasına xəbərdarlıq: Süni intellekt düşünmə qabiliyyətini zəiflədə bilər",
-      "summary_az": "Süni intellekt nəhəngi \"Anthropic\" məktəblərdə qiymətləndirmə sistemlərinin dəyişdirilməsini təklif edib. Şirkət, İİ alətlərinin şagirdlərin və yeni mütəxəssislərin tənqidi düşünmə bacarıqlarını zəiflədə biləcəyindən narahatdır.",
-      "category": "Texnologiya",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "anthropic-ai-education-warning",
-      "source_indices": [
-        19
-      ],
-      "sources": [
-        {
-          "name": "TRT Haber",
-          "url": "https://www.trthaber.com/haber/dunya/anthropic-yapay-zekanin-dusunmeyi-zayiflatma-riskine-karsi-okullarda-degerlendirme-yonteminin-degistirilmesini-onerdi-967328.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-21T10:01:07.104221+00:00"
     }
   ]
 }
