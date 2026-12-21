@@ -1,44 +1,5 @@
 {
   "seen_urls": {
-    "1996d857fe1e1876": "2026-12-07T06:00:47.115536+00:00",
-    "fb7d2ac56e346910": "2026-12-07T06:00:47.115536+00:00",
-    "4737f8fc55e1db96": "2026-12-07T06:00:47.115536+00:00",
-    "27d20a9a2bd498ea": "2026-12-07T06:00:47.115536+00:00",
-    "a6fa2cc909edc03a": "2026-12-07T06:00:47.115536+00:00",
-    "f58040b029433663": "2026-12-07T06:00:47.115536+00:00",
-    "c25b7ff437ab7f37": "2026-12-07T06:00:47.115536+00:00",
-    "50489ff77adc44dc": "2026-12-07T06:00:47.115536+00:00",
-    "690727d0a5948782": "2026-12-07T06:00:47.115536+00:00",
-    "7a7b0af45c6246f6": "2026-12-07T06:00:47.115536+00:00",
-    "8c7e7db9df6839da": "2026-12-07T06:00:47.115536+00:00",
-    "6bfc6f50a26617fa": "2026-12-07T06:00:47.115536+00:00",
-    "5c7979d5300b25e9": "2026-12-07T06:00:47.115536+00:00",
-    "823882daf8ecbad6": "2026-12-07T06:00:47.115536+00:00",
-    "695480b40123fe93": "2026-12-07T06:00:47.115536+00:00",
-    "27edf9cf9fc6d800": "2026-12-07T06:00:47.115536+00:00",
-    "abbe3ea12a14a230": "2026-12-07T06:00:47.115536+00:00",
-    "4c0ce7806086ee64": "2026-12-07T06:00:47.115536+00:00",
-    "3e01d0d1d72865bd": "2026-12-07T06:00:47.115536+00:00",
-    "d65ab49c6c237fe9": "2026-12-07T06:00:47.115536+00:00",
-    "2f6936296725ae67": "2026-12-07T06:00:47.115536+00:00",
-    "00d53eb5398b54ae": "2026-12-07T06:00:47.115536+00:00",
-    "85f333dd5a450665": "2026-12-07T06:00:47.115536+00:00",
-    "6a725b65989b575b": "2026-12-07T06:00:47.115536+00:00",
-    "3458a1c4f850c54a": "2026-12-07T06:00:47.115536+00:00",
-    "84f78b5598701312": "2026-12-07T06:00:47.115536+00:00",
-    "4b60823d49a3ae5c": "2026-12-07T06:00:47.115536+00:00",
-    "3e0735968a6b8cab": "2026-12-07T06:00:47.115536+00:00",
-    "a5df092e46fcc8ca": "2026-12-07T06:00:47.115536+00:00",
-    "bb331d1f5a789b90": "2026-12-07T06:00:47.115536+00:00",
-    "2826678011ad05c7": "2026-12-07T06:00:47.115536+00:00",
-    "5a269b1d9b430266": "2026-12-07T06:00:47.115536+00:00",
-    "964985acea68b4ad": "2026-12-07T06:00:47.115536+00:00",
-    "f0dace4156cf68f4": "2026-12-07T06:00:47.115536+00:00",
-    "de67c0f01ddbf1a1": "2026-12-07T06:00:47.115536+00:00",
-    "a33669752ca157f0": "2026-12-07T06:00:47.115536+00:00",
-    "6885f6a01ef4d491": "2026-12-07T06:00:47.115536+00:00",
-    "a9bd9b108c67ebcc": "2026-12-07T06:00:47.115536+00:00",
-    "2c91cd0bb39823e3": "2026-12-07T06:00:47.115536+00:00",
     "4e15435814f3f42d": "2026-12-07T07:00:37.030449+00:00",
     "bab0d87eed4dbee4": "2026-12-07T07:00:37.030449+00:00",
     "40fa1154ebcc1317": "2026-12-07T07:00:37.030449+00:00",
@@ -10490,18 +10451,43 @@
     "0078eeb5915358c0": "2026-12-21T05:00:55.688861+00:00",
     "00631f7f3f2292a9": "2026-12-21T05:00:55.688861+00:00",
     "cbc354ee10e0244f": "2026-12-21T05:00:55.688861+00:00",
-    "10510ab1d0b5cb0f": "2026-12-21T05:00:55.688861+00:00"
+    "10510ab1d0b5cb0f": "2026-12-21T05:00:55.688861+00:00",
+    "0a069bd54d846ea2": "2026-12-21T06:00:51.259956+00:00",
+    "7f898ea79f2ba371": "2026-12-21T06:00:51.259956+00:00",
+    "05572ef6dc28b745": "2026-12-21T06:00:51.259956+00:00",
+    "69ce80fff93681c8": "2026-12-21T06:00:51.259956+00:00",
+    "6946949199ec5272": "2026-12-21T06:00:51.259956+00:00",
+    "da7a0a4bea3eb53b": "2026-12-21T06:00:51.259956+00:00",
+    "f13dc3d02ad6cd40": "2026-12-21T06:00:51.259956+00:00",
+    "4ee9dc2daeab3e01": "2026-12-21T06:00:51.259956+00:00",
+    "79b0409a8a7503b7": "2026-12-21T06:00:51.259956+00:00",
+    "32d4bb41a03f10c6": "2026-12-21T06:00:51.259956+00:00",
+    "3138823980946c22": "2026-12-21T06:00:51.259956+00:00",
+    "087418be653ac1a0": "2026-12-21T06:00:51.259956+00:00",
+    "7b523d0d28a36d3e": "2026-12-21T06:00:51.259956+00:00",
+    "3b3fb1726e1c32ed": "2026-12-21T06:00:51.259956+00:00",
+    "c66da3e6eb40d253": "2026-12-21T06:00:51.259956+00:00",
+    "08f34c3866f44978": "2026-12-21T06:00:51.259956+00:00",
+    "15edbab333799bb5": "2026-12-21T06:00:51.259956+00:00",
+    "cd0e1c8869d1f2eb": "2026-12-21T06:00:51.259956+00:00",
+    "db090d9084f47dfd": "2026-12-21T06:00:51.259956+00:00",
+    "8d53dfc971fc2d8b": "2026-12-21T06:00:51.259956+00:00",
+    "7b0ff8e76e6f749a": "2026-12-21T06:00:51.259956+00:00",
+    "c96b04502c44f9dc": "2026-12-21T06:00:51.259956+00:00",
+    "92b39e94073cb722": "2026-12-21T06:00:51.259956+00:00",
+    "46f1d87df7165a14": "2026-12-21T06:00:51.259956+00:00",
+    "3efc53c98c2170e7": "2026-12-21T06:00:51.259956+00:00",
+    "4e3a8d2c0db59fef": "2026-12-21T06:00:51.259956+00:00",
+    "a1e2924150e2e020": "2026-12-21T06:00:51.259956+00:00",
+    "d04f4d5c20fcb87b": "2026-12-21T06:00:51.259956+00:00",
+    "5f6e88a2d9efca8a": "2026-12-21T06:00:51.259956+00:00",
+    "bb8f54dc91a8877c": "2026-12-21T06:00:51.259956+00:00",
+    "82ea22e7cfa17bc2": "2026-12-21T06:00:51.259956+00:00",
+    "815d0a1d404b1afb": "2026-12-21T06:00:51.259956+00:00",
+    "233ce43ab2ebe1df": "2026-12-21T06:00:51.259956+00:00",
+    "82b93e26de0c1fbb": "2026-12-21T06:00:51.259956+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-12-07T06:00:48.067016+00:00",
-      "headline_az": "SpaceX-dən növbəti inanılmaz plan: Kosmosa bir milyon uydu yerləşdiriləcək",
-      "summary_az": "Şirkətin alçaq Yer orbitinə bir milyon uydu veri mərkəzi yerləşdirmə təşəbbüsü elmi aləmdə ciddi müzakirələrə səbəb olub. Mütəxəssislər uyduların yarada biləcəyi kosmik zibil və təhlükələrə qarşı xəbərdarlıq edirlər.",
-      "topic_key": "spacex-million-satellite-datacenter",
-      "sources": [
-        "TRT Haber"
-      ]
-    },
     {
       "published_at": "2026-12-07T07:00:38.439297+00:00",
       "headline_az": "Nəsli kəsilən heyvanlar geri qayıdır: ABŞ şirkətindən inqilabi addım",
@@ -12476,9 +12462,40 @@
       "sources": [
         "CNN Türk"
       ]
+    },
+    {
+      "published_at": "2026-12-21T06:00:53.096498+00:00",
+      "headline_az": "Zəngəranı Ağbəndlə birləşdirən strateji magistralın inşası yekunlaşmaq üzrədir",
+      "summary_az": "Horadiz-Cəbrayıl-Zəngilan-Ağbənd avtomobil yolunun tikinti işlərinin 97 faizi artıq başa çatdırılıb. Azərbaycan Avtomobil Yolları Dövlət Agentliyi layihənin qısa müddətdə tam tamamlanacağını bildirib.",
+      "topic_key": "azerbaijan-zangilan-aghband-highway",
+      "sources": [
+        "AzerNews"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Çində illər sonra ilk MERS virusu qeydə alındı: Bir nəfər həyatını itirdi",
+      "summary_az": "Çinin şimal-qərbində yerləşən Sincan bölgəsində 2015-ci ildən bəri ilk dəfə MERS (Orta Doğu Solunum Sendromu) faktları təsdiqlənib. Virusə yoluxan yaşlı qadın həyatını itirib, səlahiyyətlər tədbirləri gücləndirib.",
+      "category": "Dünya",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "china-mers-outbreak",
+      "source_indices": [
+        13
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/dunya/cin-2015ten-bu-yana-ilk-mers-vakalarini-dogruladi-bir-kisi-hayatini-kaybetti-967280.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-21T06:00:51.255918+00:00"
+    },
     {
       "headline_az": "Kvant təhlükəsi qapıdadır: Rəqəmsal “kilitlər” risk altındadır",
       "summary_az": "Kvant kompüterlərinin sürətli inkişafı qlobal maliyyə sistemi və rəqəmsal təhlükəsizlik üçün ciddi təhdid yaratmağa başlayıb. Microsoft və JPMorgan Chase kimi nəhənglər gələcəyin kvant hücumlarına qarşı şifrələmə takvimini və keçid planlarını əhəmiyyətli dərəcədə irəli çəkiblər.",
