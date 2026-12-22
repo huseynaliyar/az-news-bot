@@ -1,47 +1,5 @@
 {
   "seen_urls": {
-    "b9da796cb2854cd4": "2026-12-08T16:01:27.846506+00:00",
-    "f5c5d5ed2ca21ef8": "2026-12-08T16:01:27.846506+00:00",
-    "764bf82037ea2964": "2026-12-08T16:01:27.846506+00:00",
-    "d44a52544db4c3fc": "2026-12-08T16:01:27.846506+00:00",
-    "2e6072bd061e95c7": "2026-12-08T16:01:27.846506+00:00",
-    "30626cc2d4d2b66c": "2026-12-08T16:01:27.846506+00:00",
-    "c093850a28030a3d": "2026-12-08T16:01:27.846506+00:00",
-    "862a71ec5172cf34": "2026-12-08T16:01:27.846506+00:00",
-    "8f6cee981bd1957f": "2026-12-08T16:01:27.846506+00:00",
-    "6ac7714da62daad0": "2026-12-08T16:01:27.846506+00:00",
-    "cede6165ada76ffa": "2026-12-08T16:01:27.846506+00:00",
-    "4ba1f4560051c56c": "2026-12-08T16:01:27.846506+00:00",
-    "11c8947c21afc094": "2026-12-08T16:01:27.846506+00:00",
-    "9213eb03c67d8778": "2026-12-08T16:01:27.846506+00:00",
-    "06b653fa8230cf35": "2026-12-08T16:01:27.846506+00:00",
-    "7f2c51c5dde57038": "2026-12-08T16:01:27.846506+00:00",
-    "8a0427e3d5c088f2": "2026-12-08T16:01:27.846506+00:00",
-    "992764218cecf62a": "2026-12-08T16:01:27.846506+00:00",
-    "2466a39e3cd20b31": "2026-12-08T16:01:27.846506+00:00",
-    "751d4c284a11988b": "2026-12-08T16:01:27.846506+00:00",
-    "2869c0f7aa019e82": "2026-12-08T16:01:27.846506+00:00",
-    "7665cdb7ce4ea258": "2026-12-08T16:01:27.846506+00:00",
-    "4c5ec5d405072e87": "2026-12-08T16:01:27.846506+00:00",
-    "25220d821077284d": "2026-12-08T16:01:27.846506+00:00",
-    "8ea3993fa58be739": "2026-12-08T16:01:27.846506+00:00",
-    "1cf214df6a51cc60": "2026-12-08T16:01:27.846506+00:00",
-    "e98a869fd14d1cdf": "2026-12-08T16:01:27.846506+00:00",
-    "18dc51f3f9389482": "2026-12-08T16:01:27.846506+00:00",
-    "4265ba35289f5fc9": "2026-12-08T16:01:27.846506+00:00",
-    "15519ec2dcabf25b": "2026-12-08T16:01:27.846506+00:00",
-    "b530765b8f44b7d7": "2026-12-08T16:01:27.846506+00:00",
-    "b6feb30d6750951f": "2026-12-08T16:01:27.846506+00:00",
-    "2159d1f1e549173c": "2026-12-08T16:01:27.846506+00:00",
-    "b43fb420ec66d8dc": "2026-12-08T16:01:27.846506+00:00",
-    "6d3812e6f20536f9": "2026-12-08T16:01:27.846506+00:00",
-    "0704e5254e752157": "2026-12-08T16:01:27.846506+00:00",
-    "1fe9f17f84b2db69": "2026-12-08T16:01:27.846506+00:00",
-    "7291451a83b38309": "2026-12-08T16:01:27.846506+00:00",
-    "6ed8cb6042ba8e31": "2026-12-08T16:01:27.846506+00:00",
-    "a80bc6c7fcfcdcd3": "2026-12-08T16:01:27.846506+00:00",
-    "0b54ef26a739d21f": "2026-12-08T16:01:27.846506+00:00",
-    "535e448a0ee0579b": "2026-12-08T16:01:27.846506+00:00",
     "e66507486c4fd1d8": "2026-12-08T17:01:20.348832+00:00",
     "9b41786e4b704664": "2026-12-08T17:01:20.348832+00:00",
     "c0ff2c4455e75d5a": "2026-12-08T17:01:20.348832+00:00",
@@ -10530,18 +10488,45 @@
     "ad018972f856fc0f": "2026-12-22T16:01:04.883389+00:00",
     "f316d3724cb3de03": "2026-12-22T16:01:04.883389+00:00",
     "6853ee54f0fb1fb7": "2026-12-22T16:01:04.883389+00:00",
-    "58603d72521299f0": "2026-12-22T16:01:04.883389+00:00"
+    "58603d72521299f0": "2026-12-22T16:01:04.883389+00:00",
+    "e1ac611e3f669c7a": "2026-12-22T17:01:01.982958+00:00",
+    "707122bfcc482daf": "2026-12-22T17:01:01.982958+00:00",
+    "07bda4696277b302": "2026-12-22T17:01:01.982958+00:00",
+    "f8db6e97af01c05c": "2026-12-22T17:01:01.982958+00:00",
+    "da490cf6b0747fef": "2026-12-22T17:01:01.982958+00:00",
+    "6573e78ddb496789": "2026-12-22T17:01:01.982958+00:00",
+    "75cdc1f785de63a5": "2026-12-22T17:01:01.982958+00:00",
+    "7e72072d91dcd3a5": "2026-12-22T17:01:01.982958+00:00",
+    "a7e578f3be0837d9": "2026-12-22T17:01:01.982958+00:00",
+    "80e590048295167c": "2026-12-22T17:01:01.982958+00:00",
+    "c561a084b38d211d": "2026-12-22T17:01:01.982958+00:00",
+    "a28b29965ee2ae85": "2026-12-22T17:01:01.982958+00:00",
+    "e5ca6f6ceecba165": "2026-12-22T17:01:01.982958+00:00",
+    "7eade608c854a68d": "2026-12-22T17:01:01.982958+00:00",
+    "473fd9cdc55f939d": "2026-12-22T17:01:01.982958+00:00",
+    "ea4b5c42a2790c1d": "2026-12-22T17:01:01.982958+00:00",
+    "5ccab7f93de70700": "2026-12-22T17:01:01.982958+00:00",
+    "37d00e515edcafec": "2026-12-22T17:01:01.982958+00:00",
+    "d655e94ddf5b743b": "2026-12-22T17:01:01.982958+00:00",
+    "8e57635b35b3e1d5": "2026-12-22T17:01:01.982958+00:00",
+    "a312c8db368c2130": "2026-12-22T17:01:01.982958+00:00",
+    "15e5ba47c0e01264": "2026-12-22T17:01:01.982958+00:00",
+    "544466926119b680": "2026-12-22T17:01:01.982958+00:00",
+    "1ee0be7013ec3515": "2026-12-22T17:01:01.982958+00:00",
+    "ac14da252cc9bd2e": "2026-12-22T17:01:01.982958+00:00",
+    "1446072b6cec9ad7": "2026-12-22T17:01:01.982958+00:00",
+    "d9813eaead533c3f": "2026-12-22T17:01:01.982958+00:00",
+    "a6a98356d7e405ef": "2026-12-22T17:01:01.982958+00:00",
+    "99026772f5dff9c0": "2026-12-22T17:01:01.982958+00:00",
+    "e4e816593d7f9a55": "2026-12-22T17:01:01.982958+00:00",
+    "8cc072dc29afc531": "2026-12-22T17:01:01.982958+00:00",
+    "a63b275097adf31e": "2026-12-22T17:01:01.982958+00:00",
+    "e54038a9e38cb41c": "2026-12-22T17:01:01.982958+00:00",
+    "fe5c30f30227b2e6": "2026-12-22T17:01:01.982958+00:00",
+    "9767a819e45b92b6": "2026-12-22T17:01:01.982958+00:00",
+    "447c9017d088cd3e": "2026-12-22T17:01:01.982958+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-12-08T16:01:28.767400+00:00",
-      "headline_az": "Microsoft rəhbəri süni intellektin nəzarətdən çıxma riskini xəbərdar etdi",
-      "summary_az": "Brad Smith, Microsoftun idarə heyətinin vitse prezidenti, süni intellektin sürətlə nəzarətdən çıxmasının mümkünlüyünü və bu riskin qarşısını almaq üçün qanuni tədbirlərin vacibliyini vurğuladı.",
-      "topic_key": "microsoft-ai-warning",
-      "sources": [
-        "TRT Haber"
-      ]
-    },
     {
       "published_at": "2026-12-08T17:01:21.426218+00:00",
       "headline_az": "ADPU-da kütləvi zəhərlənmə: Tədris onlayn davam edəcək",
@@ -12538,9 +12523,40 @@
         "Oxu.az",
         "Google News AZ"
       ]
+    },
+    {
+      "published_at": "2026-12-22T17:01:03.257588+00:00",
+      "headline_az": "ABŞ-dan \"Roblox\"a uşaqların təhlükəsizliyi iddiası ilə şok dava",
+      "summary_az": "ABŞ Federal Ticaret Komissiyası məşhur oyun platforması \"Roblox\" və şirkətin rəhbərliyinə qarşı rəsmi iddia qaldırıb. Qurum platformanın uşaqların təhlükəsizliyini riskə atdığını və onların şəxsi məxfiliyini pozduğunu iddia edir.",
+      "topic_key": "roblox-ftc-lawsuit-child-safety",
+      "sources": [
+        "TRT Haber"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Mehmet Şimşəkdən \"Made In Europe\" açıqlaması: Türkiyənin B planı hazırdır",
+      "summary_az": "Türkiyənin xəzinə və maliyyə naziri Mehmet Şimşək Aİ-nin \"Made In Europe\" tənzimləməsini sərt tənqid edib. O, Türkiyənin bu prosesdən kənarda qalacağı təqdirdə alternativ B planını dərhal işə salacaqlarını bildirib.",
+      "category": "İqtisadiyyat",
+      "region": "tr",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "turkey-made-in-europe-simsek-plan",
+      "source_indices": [
+        20
+      ],
+      "sources": [
+        {
+          "name": "CNN Türk",
+          "url": "https://www.cnnturk.com/video/ekonomi/simsekten-made-in-europe-aciklamasi-turkiye-dislanirsa-b-planimiz-devreye-girecek-3510843"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-22T17:01:01.979103+00:00"
+    },
     {
       "headline_az": "İsrail və Hollandiya şirkətindən 778 milyon dollarlıq süni intellekt sazişi",
       "summary_az": "İsrail hökuməti süni intellekt modellərinin təlimi və bulud infrastrukturu üçün Hollandiyanın 'Nebius' şirkəti ilə 778 milyon dollarlıq nəhəng müqavilə imzalayıb. Bu addım İsrailin texnoloji sahədəki hesablamalar gücünü artırmaq məqsədi daşıyır.",
@@ -12606,28 +12622,6 @@
       "importance": 8,
       "image_url": "https://images.oxu.az/2026/12/22/evnp3YLQHhzPExHvVQcsMwDpLIwgYStvKFgVRqYH:640.jpg",
       "queued_at": "2026-12-22T10:00:57.027044+00:00"
-    },
-    {
-      "headline_az": "Qrenlandiyanın baş nazirindən ABŞ ilə bağlı şoke edən iddia",
-      "summary_az": "Qrenlandiyanın baş naziri Jens-Frederik Nilsen ABŞ-ın Venesuelanın sabiq prezidenti Maduronun saxlanılmasına bənzər əməliyyatla onu qaçıra biləcəyi qorxusu ilə təcili tədbirlər planı hazırladıqlarını açıqlayıb. Bu açıqlama Vaşinqtonla Arktika bölgəsindəki gərginliyi yenidən gündəmə gətirib.",
-      "category": "Dünya",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "greenland-pm-fears-us-capture",
-      "source_indices": [
-        10
-      ],
-      "sources": [
-        {
-          "name": "AzerNews",
-          "url": "https://www.azernews.az/region/269668.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "https://www.azernews.az/media/2026/12/22/image.webp",
-      "queued_at": "2026-12-22T09:00:55.817568+00:00"
     }
   ]
 }
