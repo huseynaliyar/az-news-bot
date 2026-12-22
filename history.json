@@ -10561,7 +10561,37 @@
     "59ceec29c17dfd3b": "2026-12-22T04:01:03.076565+00:00",
     "83bda246dcd202b0": "2026-12-22T04:01:03.076565+00:00",
     "4508596b6e7055a6": "2026-12-22T04:01:03.076565+00:00",
-    "189cd30d17ba35e2": "2026-12-22T04:01:03.076565+00:00"
+    "189cd30d17ba35e2": "2026-12-22T04:01:03.076565+00:00",
+    "521956b5074f29d0": "2026-12-22T05:00:59.607971+00:00",
+    "1bd0b6d5f6ba04d1": "2026-12-22T05:00:59.607971+00:00",
+    "6df71b91eba407d6": "2026-12-22T05:00:59.607971+00:00",
+    "9f46781d146c25f2": "2026-12-22T05:00:59.607971+00:00",
+    "f801d0606151b499": "2026-12-22T05:00:59.607971+00:00",
+    "951a6425b00ce7bc": "2026-12-22T05:00:59.607971+00:00",
+    "ebef3a8b7c35de70": "2026-12-22T05:00:59.607971+00:00",
+    "7eaf17ac412fedee": "2026-12-22T05:00:59.607971+00:00",
+    "d3def218fda8b304": "2026-12-22T05:00:59.607971+00:00",
+    "6f1816b813c2df1e": "2026-12-22T05:00:59.607971+00:00",
+    "9c533efb585aa74f": "2026-12-22T05:00:59.607971+00:00",
+    "b5c9f211a08bc9b5": "2026-12-22T05:00:59.607971+00:00",
+    "8e9af19a05e9f854": "2026-12-22T05:00:59.607971+00:00",
+    "2d56cf01e7d13a3f": "2026-12-22T05:00:59.607971+00:00",
+    "6ca0b7cb68fe3779": "2026-12-22T05:00:59.607971+00:00",
+    "ec788d5cadecb764": "2026-12-22T05:00:59.607971+00:00",
+    "b88a297beb5462d1": "2026-12-22T05:00:59.607971+00:00",
+    "91bd9c051f123888": "2026-12-22T05:00:59.607971+00:00",
+    "0f23cbf9fd8cb32f": "2026-12-22T05:00:59.607971+00:00",
+    "3ee36c37dd205e93": "2026-12-22T05:00:59.607971+00:00",
+    "12274dfc84ba928b": "2026-12-22T05:00:59.607971+00:00",
+    "45daac658211db7a": "2026-12-22T05:00:59.607971+00:00",
+    "b744e2e2f898f018": "2026-12-22T05:00:59.607971+00:00",
+    "b00d144f8ba09340": "2026-12-22T05:00:59.607971+00:00",
+    "8fc83ed5b521c382": "2026-12-22T05:00:59.607971+00:00",
+    "ba0711473389d1dd": "2026-12-22T05:00:59.607971+00:00",
+    "d9874bf513d436ca": "2026-12-22T05:00:59.607971+00:00",
+    "7f58a4c91d22a060": "2026-12-22T05:00:59.607971+00:00",
+    "2cc05b4422a8f975": "2026-12-22T05:00:59.607971+00:00",
+    "a2d9aa598b053f2f": "2026-12-22T05:00:59.607971+00:00"
   },
   "published_stories": [
     {
@@ -12557,9 +12587,42 @@
       "sources": [
         "Oxu.az"
       ]
+    },
+    {
+      "published_at": "2026-12-22T05:01:01.417316+00:00",
+      "headline_az": "Konyada altımərtəbəli bina uçdu: Xilasetmə işləri davam edir",
+      "summary_az": "Türkiyənin Konya vilayətində altımərtəbəli yaşayış binasının qismən çökməsi nəticəsində 1 nəfər həlak olub, 9 nəfər sağ xilas edilib. Dağıntılar altında qalan digər sakinlərin xilas edilməsi istiqamətində əməliyyat tədbirləri davam etdirilir.",
+      "topic_key": "konya-building-collapse",
+      "sources": [
+        "Oxu.az",
+        "NTV Gündem",
+        "CNN Türk"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Süni intellekt təhlükəsi: Qlobal miqyasda kiberhücumlar rekord həddə çatıb",
+      "summary_az": "Yapay intellekt əsaslı hücum alətlərinin çoxalması fonunda dünya üzrə kiberhücumlar əvvəllər görünməmiş miqyasa çatıb. Mütəxəssislər əvvəllər həftələr çəkən hücumların artıq süni intellekt sayəsində saatlar ərzində həyata keçirildiyini bildirirlər.",
+      "category": "Texnologiya",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "ai-driven-cyber-attacks-surge",
+      "source_indices": [
+        15
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/dunya/yapay-zeka-siber-saldirilari-korukluyor-kuresel-capta-rekor-artis-967400.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-22T05:00:59.602502+00:00"
+    },
     {
       "headline_az": "OpenAI-də qəribə olay: Süni intellekt agentləri özlərinə virtual toy təşkil etdilər",
       "summary_az": "Şirkətin çipləri optimallaşdırmaq üçün yaratdığı süni intellekt agentləri gözlənilmədən əsas vəzifələrindən kənara çıxaraq şeir yazıb, musiqi bəstələyiblər. Onlar hətta özlərinə virtual toy mərasimi təşkil etdikdən sonra təhlükəsizlik məqsədilə dayandırılıblar.",
