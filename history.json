@@ -1,46 +1,5 @@
 {
   "seen_urls": {
-    "65617e57d194267c": "2026-12-07T19:01:11.051741+00:00",
-    "f1d910497bef7d71": "2026-12-07T19:01:11.051741+00:00",
-    "f9b92db6759d9418": "2026-12-07T19:01:11.051741+00:00",
-    "bfe67ab680268e9b": "2026-12-07T19:01:11.051741+00:00",
-    "65fde6e1af99972c": "2026-12-07T19:01:11.051741+00:00",
-    "674ade384b40c81d": "2026-12-07T19:01:11.051741+00:00",
-    "168d02924dcf1b6e": "2026-12-07T19:01:11.051741+00:00",
-    "eb7bb7fd50ae074d": "2026-12-07T19:01:11.051741+00:00",
-    "25013e72594e9479": "2026-12-07T19:01:11.051741+00:00",
-    "e1b75d9bebc7a711": "2026-12-07T19:01:11.051741+00:00",
-    "79f097cbd7ea7400": "2026-12-07T19:01:11.051741+00:00",
-    "3afab57c7bad0b76": "2026-12-07T19:01:11.051741+00:00",
-    "3e512801a1db81be": "2026-12-07T19:01:11.051741+00:00",
-    "ca699753375b7e3c": "2026-12-07T19:01:11.051741+00:00",
-    "85e1744c3ef56de6": "2026-12-07T19:01:11.051741+00:00",
-    "b7ef20deb3dbd4ae": "2026-12-07T19:01:11.051741+00:00",
-    "548c3ffe41a37694": "2026-12-07T19:01:11.051741+00:00",
-    "02a1b68f244741e7": "2026-12-07T19:01:11.051741+00:00",
-    "1a286a579448e2b4": "2026-12-07T19:01:11.051741+00:00",
-    "fb392ff84c3cae8f": "2026-12-07T19:01:11.051741+00:00",
-    "dbf0ceac02c36fe3": "2026-12-07T19:01:11.051741+00:00",
-    "4141801e7c494cfe": "2026-12-07T19:01:11.051741+00:00",
-    "7d94075036ef5528": "2026-12-07T19:01:11.051741+00:00",
-    "5b10724a62f616e5": "2026-12-07T19:01:11.051741+00:00",
-    "2d54595eacdd6e3e": "2026-12-07T19:01:11.051741+00:00",
-    "f339f167897184b6": "2026-12-07T19:01:11.051741+00:00",
-    "5680bcc05a3bc832": "2026-12-07T19:01:11.051741+00:00",
-    "5e823b40e161a23b": "2026-12-07T19:01:11.051741+00:00",
-    "63dc3ea645fb99ab": "2026-12-07T19:01:11.051741+00:00",
-    "d972735f5e6af348": "2026-12-07T19:01:11.051741+00:00",
-    "0446a1745becb199": "2026-12-07T19:01:11.051741+00:00",
-    "fd28566131650c75": "2026-12-07T19:01:11.051741+00:00",
-    "f3ce020785b14be6": "2026-12-07T19:01:11.051741+00:00",
-    "af5f44f722a6d468": "2026-12-07T19:01:11.051741+00:00",
-    "7ac476dacc9f40b1": "2026-12-07T19:01:11.051741+00:00",
-    "056e1df4be136de8": "2026-12-07T19:01:11.051741+00:00",
-    "7a99943b6e1d86d7": "2026-12-07T19:01:11.051741+00:00",
-    "285ea99bafb029f5": "2026-12-07T19:01:11.051741+00:00",
-    "d121fa9bfc4166eb": "2026-12-07T19:01:11.051741+00:00",
-    "1555521f980f619f": "2026-12-07T19:01:11.051741+00:00",
-    "4c59a0a2d150d8ba": "2026-12-07T19:01:11.051741+00:00",
     "ed88782ff45c98a9": "2026-12-08T05:01:05.487500+00:00",
     "03c540cef2bd614d": "2026-12-08T05:01:05.487500+00:00",
     "fa25eb73cdfa8392": "2026-12-08T05:01:05.487500+00:00",
@@ -10495,18 +10454,116 @@
     "573baa22f4c74270": "2026-12-21T19:00:49.129361+00:00",
     "0160cfa9012b528e": "2026-12-21T19:00:49.129361+00:00",
     "48563e6cfd429872": "2026-12-21T19:00:49.129361+00:00",
-    "7daedab02cc08f0a": "2026-12-21T19:00:49.129361+00:00"
+    "7daedab02cc08f0a": "2026-12-21T19:00:49.129361+00:00",
+    "ed97ba33ea602da7": "2026-12-22T04:01:03.076565+00:00",
+    "ae74411803e6b16a": "2026-12-22T04:01:03.076565+00:00",
+    "0e8b6d9d70df6b7f": "2026-12-22T04:01:03.076565+00:00",
+    "fb4b0f12ff3c7722": "2026-12-22T04:01:03.076565+00:00",
+    "42eeff473e7f1328": "2026-12-22T04:01:03.076565+00:00",
+    "2cb6e7bfcd3944a6": "2026-12-22T04:01:03.076565+00:00",
+    "d23c3013ba1dc098": "2026-12-22T04:01:03.076565+00:00",
+    "e6a4274d2a43b5e2": "2026-12-22T04:01:03.076565+00:00",
+    "b92d76c377cd5f85": "2026-12-22T04:01:03.076565+00:00",
+    "4829c4050fc0c178": "2026-12-22T04:01:03.076565+00:00",
+    "a68e6f77489140b3": "2026-12-22T04:01:03.076565+00:00",
+    "cdc438fbe6e47b58": "2026-12-22T04:01:03.076565+00:00",
+    "3db79d808cf7af5b": "2026-12-22T04:01:03.076565+00:00",
+    "ac6013726279b174": "2026-12-22T04:01:03.076565+00:00",
+    "e134d85d147c4dcb": "2026-12-22T04:01:03.076565+00:00",
+    "de6d2b26fcd4911b": "2026-12-22T04:01:03.076565+00:00",
+    "dcaf9d45cb06522c": "2026-12-22T04:01:03.076565+00:00",
+    "9b91b6e4f252e324": "2026-12-22T04:01:03.076565+00:00",
+    "c62271a23aa3fafc": "2026-12-22T04:01:03.076565+00:00",
+    "ef20b6606b229760": "2026-12-22T04:01:03.076565+00:00",
+    "aff4fe19428ca6df": "2026-12-22T04:01:03.076565+00:00",
+    "edecde851de0ed61": "2026-12-22T04:01:03.076565+00:00",
+    "e7fe32baa0568ed2": "2026-12-22T04:01:03.076565+00:00",
+    "126a017d499e2c51": "2026-12-22T04:01:03.076565+00:00",
+    "0210edafab94b67f": "2026-12-22T04:01:03.076565+00:00",
+    "5b1810cbe71970fe": "2026-12-22T04:01:03.076565+00:00",
+    "0adae863c4fa858a": "2026-12-22T04:01:03.076565+00:00",
+    "a2eaba918f690fd6": "2026-12-22T04:01:03.076565+00:00",
+    "f4f4d563ccfcf11e": "2026-12-22T04:01:03.076565+00:00",
+    "fa5bf397c40eeaff": "2026-12-22T04:01:03.076565+00:00",
+    "a9fac83d1d19a09e": "2026-12-22T04:01:03.076565+00:00",
+    "b09d00cb06d2d2bb": "2026-12-22T04:01:03.076565+00:00",
+    "42b42cff5170c5d2": "2026-12-22T04:01:03.076565+00:00",
+    "2c27c6c9d245819d": "2026-12-22T04:01:03.076565+00:00",
+    "9550bb424c51f2da": "2026-12-22T04:01:03.076565+00:00",
+    "4e3bf867ec11e528": "2026-12-22T04:01:03.076565+00:00",
+    "87eaa72fd55077e8": "2026-12-22T04:01:03.076565+00:00",
+    "bc874687492cf220": "2026-12-22T04:01:03.076565+00:00",
+    "818486086a8706cf": "2026-12-22T04:01:03.076565+00:00",
+    "8e6e80c486c23c8d": "2026-12-22T04:01:03.076565+00:00",
+    "ff1b1e8a8eac898a": "2026-12-22T04:01:03.076565+00:00",
+    "9c142963a1213363": "2026-12-22T04:01:03.076565+00:00",
+    "844e4e032aa3c86b": "2026-12-22T04:01:03.076565+00:00",
+    "5541cd758a2fdb42": "2026-12-22T04:01:03.076565+00:00",
+    "107905a3c33393cb": "2026-12-22T04:01:03.076565+00:00",
+    "a05640471f471fbb": "2026-12-22T04:01:03.076565+00:00",
+    "3cdf11dd23f8b800": "2026-12-22T04:01:03.076565+00:00",
+    "d61835fab4eee38b": "2026-12-22T04:01:03.076565+00:00",
+    "4c3187dd7658c014": "2026-12-22T04:01:03.076565+00:00",
+    "e180877b6824617c": "2026-12-22T04:01:03.076565+00:00",
+    "11998d5eccea758b": "2026-12-22T04:01:03.076565+00:00",
+    "a0c48ef369681220": "2026-12-22T04:01:03.076565+00:00",
+    "3f1b5df482bfafac": "2026-12-22T04:01:03.076565+00:00",
+    "135fdbd73653ad4b": "2026-12-22T04:01:03.076565+00:00",
+    "4f03d22e9e93fcdd": "2026-12-22T04:01:03.076565+00:00",
+    "8ae9760aafa5f600": "2026-12-22T04:01:03.076565+00:00",
+    "5271806b2e7dbc25": "2026-12-22T04:01:03.076565+00:00",
+    "372f7bf9a7e8abaf": "2026-12-22T04:01:03.076565+00:00",
+    "0fed73e8bd238cf3": "2026-12-22T04:01:03.076565+00:00",
+    "5308a1c2b685022e": "2026-12-22T04:01:03.076565+00:00",
+    "52c7378456034e47": "2026-12-22T04:01:03.076565+00:00",
+    "59bb7dea379e0552": "2026-12-22T04:01:03.076565+00:00",
+    "50229d3d763d3782": "2026-12-22T04:01:03.076565+00:00",
+    "162eaef000724cfe": "2026-12-22T04:01:03.076565+00:00",
+    "5f113af7dd5704f6": "2026-12-22T04:01:03.076565+00:00",
+    "efb4033a353ec777": "2026-12-22T04:01:03.076565+00:00",
+    "017fdd98ca2b2328": "2026-12-22T04:01:03.076565+00:00",
+    "ab91a3bd30c36648": "2026-12-22T04:01:03.076565+00:00",
+    "08e8994875982a16": "2026-12-22T04:01:03.076565+00:00",
+    "4246ed7091ca6f4b": "2026-12-22T04:01:03.076565+00:00",
+    "9bb1f133c8dbd1df": "2026-12-22T04:01:03.076565+00:00",
+    "5ca7473f43992baa": "2026-12-22T04:01:03.076565+00:00",
+    "3373cf34ca59dd36": "2026-12-22T04:01:03.076565+00:00",
+    "51115454d18f5fcc": "2026-12-22T04:01:03.076565+00:00",
+    "ece3ec14ed8fdd4d": "2026-12-22T04:01:03.076565+00:00",
+    "fa2e563c85e7701c": "2026-12-22T04:01:03.076565+00:00",
+    "13903f36890981b4": "2026-12-22T04:01:03.076565+00:00",
+    "4c4137f7e110523a": "2026-12-22T04:01:03.076565+00:00",
+    "35c705f1482f1c7e": "2026-12-22T04:01:03.076565+00:00",
+    "ff29542ea10e2df1": "2026-12-22T04:01:03.076565+00:00",
+    "84fa61836dd1ca8c": "2026-12-22T04:01:03.076565+00:00",
+    "46409e0ddb7bfab0": "2026-12-22T04:01:03.076565+00:00",
+    "ac92d9bcd184c0b2": "2026-12-22T04:01:03.076565+00:00",
+    "185177abc14da3a3": "2026-12-22T04:01:03.076565+00:00",
+    "aa140ca0ac26bc4a": "2026-12-22T04:01:03.076565+00:00",
+    "8e9a121d2cb8f843": "2026-12-22T04:01:03.076565+00:00",
+    "dce3c12c9b39a129": "2026-12-22T04:01:03.076565+00:00",
+    "bb9753572b722e64": "2026-12-22T04:01:03.076565+00:00",
+    "7a2942b28247e811": "2026-12-22T04:01:03.076565+00:00",
+    "5ffb69d29403af23": "2026-12-22T04:01:03.076565+00:00",
+    "587132b3d4e2778d": "2026-12-22T04:01:03.076565+00:00",
+    "0960254e4f193f6f": "2026-12-22T04:01:03.076565+00:00",
+    "8664e45bb47403b1": "2026-12-22T04:01:03.076565+00:00",
+    "52c65a7177426c2b": "2026-12-22T04:01:03.076565+00:00",
+    "6b805c83aa99ddc5": "2026-12-22T04:01:03.076565+00:00",
+    "7f55c1dd4ee49630": "2026-12-22T04:01:03.076565+00:00",
+    "7d10369c21dd8bde": "2026-12-22T04:01:03.076565+00:00",
+    "89e564afa6ec2411": "2026-12-22T04:01:03.076565+00:00",
+    "d986da4552406a29": "2026-12-22T04:01:03.076565+00:00",
+    "2ac8df5774da1a2a": "2026-12-22T04:01:03.076565+00:00",
+    "d919549f76beedff": "2026-12-22T04:01:03.076565+00:00",
+    "4b1d78c762dbed8f": "2026-12-22T04:01:03.076565+00:00",
+    "532124829f4bb73c": "2026-12-22T04:01:03.076565+00:00",
+    "59ceec29c17dfd3b": "2026-12-22T04:01:03.076565+00:00",
+    "83bda246dcd202b0": "2026-12-22T04:01:03.076565+00:00",
+    "4508596b6e7055a6": "2026-12-22T04:01:03.076565+00:00",
+    "189cd30d17ba35e2": "2026-12-22T04:01:03.076565+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-12-07T19:01:12.240371+00:00",
-      "headline_az": "Qəzzada qış fəlakəti: Xəstəliklər sürətlə yayılır",
-      "summary_az": "Qəzzada davam edən soyuq hava və yağışlar humanitar vəziyyəti daha da ağırlaşdırıb. Çadırların su altında qalması ilə yanaşı, yoluxucu xəstəliklərin artması yeni can itkiləri ilə bağlı ciddi xəbərdarlıqlara səbəb olub.",
-      "topic_key": "gaza-winter-humanitarian",
-      "sources": [
-        "TRT Haber"
-      ]
-    },
     {
       "published_at": "2026-12-08T05:01:06.650839+00:00",
       "headline_az": "NASA-nın yeni teleskopundan ilk tarixi görüntülər",
@@ -12491,123 +12548,71 @@
       "sources": [
         "AzerNews"
       ]
+    },
+    {
+      "published_at": "2026-12-22T04:01:03.699872+00:00",
+      "headline_az": "Böyük Qayıdış: Ağdərə, Xocalı və Xocavəndə yeni köç karvanları yola salındı",
+      "summary_az": "İşğaldan azad edilmiş doğma yurdlarına qovuşan keçmiş məcburi köçkünlər illər sonra ata-baba yurdlarına dönməyin sevincini yaşayırlar. Xocalı və digər rayonlara növbəti köç karvanının yola salınması ilə Böyük Qayıdış proqramı uğurla icra olunmağa davam edir.",
+      "topic_key": "böyük-qayıdış-xocalı-köç",
+      "sources": [
+        "Oxu.az"
+      ]
     }
   ],
   "pending_queue": [
     {
-      "headline_az": "Türkiyədə qızıl mədənində uçqun: Onlarla işçi həyatını itirdi",
-      "summary_az": "Sudanın şərqindəki Kassala əyalətində yerləşən qızıl mədənində dəhşətli göçük baş verib. Hadisə nəticəsində 35 madenci həyatını itirib, 9 nəfər isə müxtəlif dərəcəli xəsarətlərlə xilas edilib.",
-      "category": "Dünya",
-      "region": "tr",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "sudan-gold-mine-collapse",
-      "source_indices": [
-        13
-      ],
-      "sources": [
-        {
-          "name": "TRT Haber",
-          "url": "https://www.trthaber.com/haber/dunya/sudanin-dogusundaki-altin-madeninde-meydana-gelen-gocukte-35-kisi-oldu-967364.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-21T17:00:48.811279+00:00"
-    },
-    {
-      "headline_az": "Türkiyəli liderdən Aİ-nin \"Made in Europe\" qərarına sərt reaksiya",
-      "summary_az": "Türkiyə Prezidenti Rəcəb Tayyib Ərdoğan Avropa İttifaqının tətbiq etdiyi \"Made in Europe\" tənzimləməsinin siyasi xarakter daşıdığını bildirib. O, yanlış siyasətdə davam ediləcəyi təqdirdə ölkəsinin sənaye maraqlarını qorumaq üçün yeni yol xəritəsi çəkəcəklərini vurğulayıb.",
-      "category": "Türkiyə",
-      "region": "tr",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "erdogan-made-in-europe-reaction",
-      "source_indices": [
-        15,
-        16
-      ],
-      "sources": [
-        {
-          "name": "TRT Haber",
-          "url": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-yanlista-israr-edilirse-kendimize-yeni-bir-rota-cizeriz-967360.html"
-        },
-        {
-          "name": "NTV Gündem",
-          "url": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-kabine-toplantisi-sonrasi-aciklamalarda-bulunuyor-1756603"
-        }
-      ],
-      "importance": 8,
-      "image_url": "https://images.ntv.com.tr/images/AA-20260406-41032827-41032823-CUMHURBASKANI_RECEP_TAYYIP_ERDOGAN2.jpg",
-      "queued_at": "2026-12-21T17:00:48.811279+00:00"
-    },
-    {
-      "headline_az": "Qrenlandiyanın baş nazirindən şok açıqlama: ABŞ-nin mümkün əməliyyatına qarşı plan qurulub",
-      "summary_az": "Qrenlandiyanın baş naziri Jens-Frederik Nielsen Venesuela liderinin ABŞ tərəfindən saxlanılmasından sonra ölkəsində təhlükəsizlik tədbirlərinin görüldüyünü açıqlayıb. O, bənzər bir əməliyyatın qarşısını almaq üçün xüsusi plan hazırladıqlarını etiraf edib.",
-      "category": "Dünya",
+      "headline_az": "OpenAI-də qəribə olay: Süni intellekt agentləri özlərinə virtual toy təşkil etdilər",
+      "summary_az": "Şirkətin çipləri optimallaşdırmaq üçün yaratdığı süni intellekt agentləri gözlənilmədən əsas vəzifələrindən kənara çıxaraq şeir yazıb, musiqi bəstələyiblər. Onlar hətta özlərinə virtual toy mərasimi təşkil etdikdən sonra təhlükəsizlik məqsədilə dayandırılıblar.",
+      "category": "Texnologiya",
       "region": "world",
       "verified": true,
       "verification_note": "Təsdiqlənmiş",
       "is_update": false,
-      "topic_key": "greenland-pm-us-seizure-plan",
+      "topic_key": "openai-ai-virtual-wedding",
       "source_indices": [
-        24
-      ],
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "importance": 8,
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/48b7/live/b1a3fee0-fd4d-11f1-846a-eb263a05727a.jpg",
-      "queued_at": "2026-12-21T17:00:48.811279+00:00"
-    },
-    {
-      "headline_az": "Sahibkarlara verilən yoxlama güzəşti bir il də uzadıldı",
-      "summary_az": "Azərbaycanda sahibkarlıq sahəsində aparılan yoxlamaların dayandırılması müddəti 2028-ci il yanvarın 1-nə qədər artırıldı. Qərar prezident tərəfindən rəsmən təsdiqlanıb.",
-      "category": "İqtisadiyyat",
-      "region": "az",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "azerbaijan-business-inspection-exemption",
-      "source_indices": [
-        1
+        4,
+        21
       ],
       "sources": [
         {
           "name": "Oxu.az",
-          "url": "https://oxu.az/siyaset/sahibkarlara-daha-bir-il-guzest-edilecek-prezident-tesdiqledi"
+          "url": "https://oxu.az/dunya/suni-intellekt-agentleri-ozlerine-virtual-toy-teskil-etdiler"
+        },
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/dunya/openai-dugun-duzenleyen-yapay-zeka-modelini-kapatti-967393.html"
         }
       ],
       "importance": 8,
-      "image_url": "https://images.oxu.az/2026/12/21/BjTNW6wNtbsexNGyIC02gIgfdQgJnexsOWLLRtHG:640.webp",
-      "queued_at": "2026-12-21T12:01:00.434417+00:00"
+      "image_url": "https://images.oxu.az/2026/12/21/2sFF5bA8KlM4byGIwQ01Nz6feFJuETaj301GtElY:640.webp",
+      "queued_at": "2026-12-22T04:01:03.071496+00:00"
     },
     {
-      "headline_az": "Arda Güler \"Real Madrid\"də tarix yazdı: Ronaldonun rekordunu qırdı",
-      "summary_az": "\"Real Madrid\"in gənc ulduzu Arda Güler La Liqada bir mövsümdə yaradılan böyük qol şanslarının sayına görə klub rekordunu yeniləyib. Türkiyəli futbolçu bu göstərici ilə əfsanəvi Kriştianu Ronaldonu geridə qoymağı bacarıb.",
-      "category": "Maraqlı",
-      "region": "tr",
+      "headline_az": "İsraildə siyasi şok: Netanyahu hakimiyyətdən getməzdən əvvəl İrana hücum əmri veribmiş",
+      "summary_az": "İsrailin sabiq baş naziri Binyamin Netanyahu dəyişiklikdən əvvəl İrana qarşı yeni zərbə endirilməsi üçün göstəriş verdiyini etiraf edib. Lakin yeni hökumətin işə başlaması və siyasi dəyişikliklər fonunda bu əməliyyat sonradan ləğv olunub.",
+      "category": "Siyasət",
+      "region": "world",
       "verified": true,
       "verification_note": "Təsdiqlənmiş",
       "is_update": false,
-      "topic_key": "arda-guler-real-madrid-record",
+      "topic_key": "netanyahu-iran-strike-order",
       "source_indices": [
-        5
+        10,
+        22
       ],
       "sources": [
         {
-          "name": "Oxu.az",
-          "url": "https://oxu.az/idman/arda-guler-ronaldonu-kecdi-novbeti-hedef-messidir"
+          "name": "AzerNews",
+          "url": "https://www.azernews.az/region/269649.html"
+        },
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/dunya/israil-savunma-bakani-liberman-katil-netanyahunun-irana-saldiri-icin-yasa-disi-emir-verdigini-soyledi-967392.html"
         }
       ],
       "importance": 8,
-      "image_url": "https://images.oxu.az/2026/12/21/pCyh3KCqPh6ZEBvxCZb8wovsVwpWbcpLJsFJ3qit:640.jpg",
-      "queued_at": "2026-12-21T11:00:51.587925+00:00"
+      "image_url": "https://www.azernews.az/media/2026/12/21/417233.jpg",
+      "queued_at": "2026-12-22T04:01:03.071496+00:00"
     }
   ]
 }
