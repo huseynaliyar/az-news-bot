@@ -1,65 +1,5 @@
 {
   "seen_urls": {
-    "60f2b7030e791b0d": "2026-12-08T07:00:47.006244+00:00",
-    "5bc1219207dbaa16": "2026-12-08T07:00:47.006244+00:00",
-    "1ef99e32a5e714a8": "2026-12-08T07:00:47.006244+00:00",
-    "19e3f8752c268542": "2026-12-08T07:00:47.006244+00:00",
-    "4875e1b6f9738a1b": "2026-12-08T07:00:47.006244+00:00",
-    "918649953b51c87f": "2026-12-08T07:00:47.006244+00:00",
-    "90e783decfdaf2b6": "2026-12-08T07:00:47.006244+00:00",
-    "abfe5af283cffffb": "2026-12-08T07:00:47.006244+00:00",
-    "4b01960f68525aa2": "2026-12-08T07:00:47.006244+00:00",
-    "89d4525fdfc79492": "2026-12-08T07:00:47.006244+00:00",
-    "ff36088296c0b866": "2026-12-08T07:00:47.006244+00:00",
-    "555989fbd134cab3": "2026-12-08T07:00:47.006244+00:00",
-    "a501a78aafc39945": "2026-12-08T07:00:47.006244+00:00",
-    "4307c5f0677efe9f": "2026-12-08T07:00:47.006244+00:00",
-    "dd2086ee9a78c952": "2026-12-08T07:00:47.006244+00:00",
-    "bb3f17645cbb9265": "2026-12-08T07:00:47.006244+00:00",
-    "c35a2687aae7b455": "2026-12-08T07:00:47.006244+00:00",
-    "a74e293a735a8d85": "2026-12-08T07:00:47.006244+00:00",
-    "c8ac7170b7ecf49d": "2026-12-08T07:00:47.006244+00:00",
-    "6128ca6d0f926894": "2026-12-08T07:00:47.006244+00:00",
-    "5fa4cf0fc375bccb": "2026-12-08T07:00:47.006244+00:00",
-    "61a5b4f9de2ea204": "2026-12-08T07:00:47.006244+00:00",
-    "cfe7d4d4cd9fd9f9": "2026-12-08T07:00:47.006244+00:00",
-    "2cb51a5694265d72": "2026-12-08T07:00:47.006244+00:00",
-    "4198fd6fac040c64": "2026-12-08T07:00:47.006244+00:00",
-    "667480d32c7323ef": "2026-12-08T07:00:47.006244+00:00",
-    "e3829c6526f5081f": "2026-12-08T07:00:47.006244+00:00",
-    "0d2851a92a18fb88": "2026-12-08T07:00:47.006244+00:00",
-    "34e669ec36327cdb": "2026-12-08T07:00:47.006244+00:00",
-    "0639e3c08b6def37": "2026-12-08T07:00:47.006244+00:00",
-    "9b2009d57296a5ba": "2026-12-08T07:00:47.006244+00:00",
-    "8c250572907b1889": "2026-12-08T07:00:47.006244+00:00",
-    "39dba8f489c589d8": "2026-12-08T07:00:47.006244+00:00",
-    "28ad520a21011cc9": "2026-12-08T07:00:47.006244+00:00",
-    "c2d55852a901b7fe": "2026-12-08T07:00:47.006244+00:00",
-    "eb4a6e4f8730ce09": "2026-12-08T07:00:47.006244+00:00",
-    "92f7377e65675977": "2026-12-08T07:00:47.006244+00:00",
-    "e4a2114a3daf8dbe": "2026-12-08T07:00:47.006244+00:00",
-    "bb186ecf5570d2a5": "2026-12-08T07:00:47.006244+00:00",
-    "435656c9383ac1cc": "2026-12-08T07:00:47.006244+00:00",
-    "55f616ae3d8a5a87": "2026-12-08T07:00:47.006244+00:00",
-    "36a4a83cae9736e7": "2026-12-08T07:00:47.006244+00:00",
-    "59547df2873a359a": "2026-12-08T07:00:47.006244+00:00",
-    "e744dd5d1e61c8ff": "2026-12-08T07:00:47.006244+00:00",
-    "e8f316c681636bdd": "2026-12-08T07:00:47.006244+00:00",
-    "14a4bb4993b921f2": "2026-12-08T07:00:47.006244+00:00",
-    "5cda1bc3904021a1": "2026-12-08T07:00:47.006244+00:00",
-    "2d3b8508da5aec7b": "2026-12-08T07:00:47.006244+00:00",
-    "cc014b198b2cabad": "2026-12-08T07:00:47.006244+00:00",
-    "1454dfc4228d1b0b": "2026-12-08T07:00:47.006244+00:00",
-    "a02694a2cf602976": "2026-12-08T07:00:47.006244+00:00",
-    "726e676cdf557f71": "2026-12-08T07:00:47.006244+00:00",
-    "4fd8d7821095700a": "2026-12-08T07:00:47.006244+00:00",
-    "8a1caccc1092b1e3": "2026-12-08T07:00:47.006244+00:00",
-    "7201e12ed66affad": "2026-12-08T07:00:47.006244+00:00",
-    "5c10180bf16f8109": "2026-12-08T07:00:47.006244+00:00",
-    "46fef6d4a3e10246": "2026-12-08T07:00:47.006244+00:00",
-    "08ea7a7fc84512ec": "2026-12-08T07:00:47.006244+00:00",
-    "58e64ab03d889aa5": "2026-12-08T07:00:47.006244+00:00",
-    "599ad4ecbc4af0ed": "2026-12-08T07:00:47.006244+00:00",
     "bf29963d94fedcde": "2026-12-08T08:00:37.960144+00:00",
     "f4593066efe83697": "2026-12-08T08:00:37.960144+00:00",
     "24023506f1f710c4": "2026-12-08T08:00:37.960144+00:00",
@@ -10497,28 +10437,52 @@
     "3d0bbc03040d39a4": "2026-12-22T06:00:49.953062+00:00",
     "99985317ca70c872": "2026-12-22T06:00:49.953062+00:00",
     "b2feae96a1c3d55d": "2026-12-22T06:00:49.953062+00:00",
-    "181f089928a9d6d1": "2026-12-22T06:00:49.953062+00:00"
+    "181f089928a9d6d1": "2026-12-22T06:00:49.953062+00:00",
+    "a4fe6f1efcc3e580": "2026-12-22T07:00:59.167260+00:00",
+    "dc6d8ad06c46ca75": "2026-12-22T07:00:59.167260+00:00",
+    "47ce76870237eeff": "2026-12-22T07:00:59.167260+00:00",
+    "580819e7bd43f12a": "2026-12-22T07:00:59.167260+00:00",
+    "2c4ca81fa1686495": "2026-12-22T07:00:59.167260+00:00",
+    "da0f1d7264db47d0": "2026-12-22T07:00:59.167260+00:00",
+    "a2195dce44f864ea": "2026-12-22T07:00:59.167260+00:00",
+    "38944cc9630b5284": "2026-12-22T07:00:59.167260+00:00",
+    "17790473153b6867": "2026-12-22T07:00:59.167260+00:00",
+    "a4dce45d862b7774": "2026-12-22T07:00:59.167260+00:00",
+    "c5505b34c750b42e": "2026-12-22T07:00:59.167260+00:00",
+    "04b6433f116a3ac0": "2026-12-22T07:00:59.167260+00:00",
+    "2d54e8f8f3f08f7b": "2026-12-22T07:00:59.167260+00:00",
+    "8274f20689f2bf2c": "2026-12-22T07:00:59.167260+00:00",
+    "17924b6c2b53cb4d": "2026-12-22T07:00:59.167260+00:00",
+    "581926870aa213aa": "2026-12-22T07:00:59.167260+00:00",
+    "9590010825502825": "2026-12-22T07:00:59.167260+00:00",
+    "39608e1b4357e7d3": "2026-12-22T07:00:59.167260+00:00",
+    "0964e29fe9147af1": "2026-12-22T07:00:59.167260+00:00",
+    "2108aeb3eb4ed7c2": "2026-12-22T07:00:59.167260+00:00",
+    "990bd9f66137357c": "2026-12-22T07:00:59.167260+00:00",
+    "9425d581d98118c2": "2026-12-22T07:00:59.167260+00:00",
+    "a42e8edc40dc4500": "2026-12-22T07:00:59.167260+00:00",
+    "3d132c4ab3315223": "2026-12-22T07:00:59.167260+00:00",
+    "33269369cbf0c76a": "2026-12-22T07:00:59.167260+00:00",
+    "1c3e355ce0e1ba0f": "2026-12-22T07:00:59.167260+00:00",
+    "bf514cb8b71a6441": "2026-12-22T07:00:59.167260+00:00",
+    "93a207f722c9cd2a": "2026-12-22T07:00:59.167260+00:00",
+    "3da63ed66f6d9ded": "2026-12-22T07:00:59.167260+00:00",
+    "3c0d0a902a1b4342": "2026-12-22T07:00:59.167260+00:00",
+    "da3a9a83ffde3882": "2026-12-22T07:00:59.167260+00:00",
+    "dc4773b88cb7655f": "2026-12-22T07:00:59.167260+00:00",
+    "7f0c9fa0968fb88d": "2026-12-22T07:00:59.167260+00:00",
+    "820c3ee776f89d0d": "2026-12-22T07:00:59.167260+00:00",
+    "85a962d9edc74dbb": "2026-12-22T07:00:59.167260+00:00",
+    "a9d2f129e51edcea": "2026-12-22T07:00:59.167260+00:00",
+    "f3d2b75f6fee7026": "2026-12-22T07:00:59.167260+00:00",
+    "0142060aea76b134": "2026-12-22T07:00:59.167260+00:00",
+    "6a12e7696552df1e": "2026-12-22T07:00:59.167260+00:00",
+    "5ea20865d418991b": "2026-12-22T07:00:59.167260+00:00",
+    "a1019a108e6c0a64": "2026-12-22T07:00:59.167260+00:00",
+    "c5a868b4281efb81": "2026-12-22T07:00:59.167260+00:00",
+    "41f365da9340f77b": "2026-12-22T07:00:59.167260+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-12-08T06:00:51.227920+00:00",
-      "headline_az": "Azərbaycan və Çin hərbi sahədə əməkdaşlığı müzakirə edir",
-      "summary_az": "Azərbaycanın Müdafiə nazirinin müavini, Hərbi Hava Qüvvələrinin komandanı Namiq İslamzadənin rəhbərlik etdiyi nümayəndə heyəti Çində keçirilən 16-cı Beynəlxalq Aviasiya və Aerokosmik Sərgisində iştirak edir. Səfər çərçivəsində hərbi və aviasiya sahəsində əməkdaşlıq imkanları müzakirə olunub.",
-      "topic_key": "azerbaijan-china-military-cooperation",
-      "sources": [
-        "Oxu.az",
-        "AzerNews"
-      ]
-    },
-    {
-      "published_at": "2026-12-08T07:00:49.227354+00:00",
-      "headline_az": "Cəbrayıl və Zəngilana Böyük Qayıdış: Daha 218 soydaşımız doğma yurduna qovuşdu",
-      "summary_az": "İşğaldan azad edilmiş ərazilərin bərpası və keçmiş məcburi köçkünlərin qayıdışı prosesi uğurla davam edir. Növbəti köç karvanı Cəbrayıl və Zəngilan rayonlarına yola salınıb, ümumilikdə 218 nəfər doğma ocağına yerləşdirilib.",
-      "topic_key": "azərbaycan-böyük-qayıdış-cəbrayıl-zəngilan",
-      "sources": [
-        "AzerNews"
-      ]
-    },
     {
       "published_at": "2026-12-08T08:00:39.129740+00:00",
       "headline_az": "WhatsApp-dan dələduzluğa qarşı yeni \"Qoruma\" özəlliyi",
@@ -12504,9 +12468,46 @@
       "sources": [
         "TRT Haber"
       ]
+    },
+    {
+      "published_at": "2026-12-22T07:01:00.179038+00:00",
+      "headline_az": "İlon Maskdan qlobal addım: Milyonlarla uşağa \"SpaceX\" səhmləri paylandı",
+      "summary_az": "Amerikalı milyarder İlon Mask və rəhbərlik etdiyi \"SpaceX\" şirkəti tərəfindən uşaqlara səhm paylanılmasına start verilib. İlk mərhələdə ABŞ-da 9 milyondan çox uşaq hər biri iki ədəd olmaqla şirkət səhmlərinin sahibi olub.",
+      "topic_key": "elon-musk-spacex-shares-kids",
+      "sources": [
+        "Oxu.az"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "İmamoğlu istintaqında şok detallar: Kriptovalyuta əməliyyatları ilə 26 nəfər saxlanıldı",
+      "summary_az": "İstanbulun sabiq meri Əkrəm İmamoğlu barəsində aparılan cinayət işi çərçivəsində əməliyyatlar genişləndirilib. İstintaqla əlaqədar cinayət yolu ilə əldə edilən vəsaitlərin kriptovalyuta platformaları vasitəsilə xaricə köçürüldüyü müəyyən edilib və daha 26 şübhəli saxlanılıb.",
+      "category": "Türkiyə",
+      "region": "tr",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "imamoglu-crypto-investigation-arrests",
+      "source_indices": [
+        0,
+        17,
+        21
+      ],
+      "sources": [
+        {
+          "name": "Oxu.az",
+          "url": "https://oxu.az/dunya/imamoglu-isi-cercivesinde-daha-26-nefer-saxlanildi"
+        },
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/gundem/imamoglu-davasinin-mutalaasinda-orgut-yoneticilerine-iliskin-degerlendirmeler-yer-aldi-967420.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "https://images.oxu.az/2026/12/22/2eLCghAR6aFg5vgj9wGPJpjydUbvxMahCQTb2oaR:640.jpg",
+      "queued_at": "2026-12-22T07:00:59.161444+00:00"
+    },
     {
       "headline_az": "Microsoft CEO-sundan süni intellekt xəbərdarlığı: Açıqlar hədəfdədir",
       "summary_az": "Microsoft-un baş direktoru Satya Nadella süni intellekt vasitəsilə güclənən kiberhücumların miqyasından narahatlıq ifadə edib. O, hücumçuların rəsmi müdafiə sistemləri reaksiya verməzdən əvvəl texnoloji boşluqlardan sürətlə istifadə etdiyini bildirib.",
