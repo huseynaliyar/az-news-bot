@@ -1,48 +1,5 @@
 {
   "seen_urls": {
-    "80d674775115ca50": "2026-12-09T09:00:39.090530+00:00",
-    "a0d2e44c33188dda": "2026-12-09T09:00:39.090530+00:00",
-    "c5fc79004ff92388": "2026-12-09T09:00:39.090530+00:00",
-    "ad7955f08bf1f13c": "2026-12-09T09:00:39.090530+00:00",
-    "b84c271945ceecce": "2026-12-09T09:00:39.090530+00:00",
-    "1d6191ee5b4074fe": "2026-12-09T09:00:39.090530+00:00",
-    "fcef6816311c7291": "2026-12-09T09:00:39.090530+00:00",
-    "2f64114c45b18924": "2026-12-09T09:00:39.090530+00:00",
-    "91f91ba6201d2180": "2026-12-09T09:00:39.090530+00:00",
-    "5a38b08b7c279c3f": "2026-12-09T09:00:39.090530+00:00",
-    "f0eb28733e8e7cb6": "2026-12-09T09:00:39.090530+00:00",
-    "4bef05b86beacfe0": "2026-12-09T09:00:39.090530+00:00",
-    "5e7097001dd2dec6": "2026-12-09T09:00:39.090530+00:00",
-    "687e7c3a23d4a5b1": "2026-12-09T09:00:39.090530+00:00",
-    "8f42672854061b64": "2026-12-09T09:00:39.090530+00:00",
-    "5697ec473ba72e8c": "2026-12-09T09:00:39.090530+00:00",
-    "327f03b757555e81": "2026-12-09T09:00:39.090530+00:00",
-    "879ed80167c12ed9": "2026-12-09T09:00:39.090530+00:00",
-    "2f60a97b0ca0edb9": "2026-12-09T09:00:39.090530+00:00",
-    "6c5799f8022bc391": "2026-12-09T09:00:39.090530+00:00",
-    "21cabdff108e931f": "2026-12-09T09:00:39.090530+00:00",
-    "23850eb50677eeb8": "2026-12-09T09:00:39.090530+00:00",
-    "66a23e56701ee380": "2026-12-09T09:00:39.090530+00:00",
-    "6ad940f8b09d803b": "2026-12-09T09:00:39.090530+00:00",
-    "44d8a90c39b3c6e1": "2026-12-09T09:00:39.090530+00:00",
-    "b6dadaa14d404fbb": "2026-12-09T09:00:39.090530+00:00",
-    "8695efafb9e0c3db": "2026-12-09T09:00:39.090530+00:00",
-    "491dece6e480873f": "2026-12-09T09:00:39.090530+00:00",
-    "4264986c8b7d189f": "2026-12-09T09:00:39.090530+00:00",
-    "584799693d08be11": "2026-12-09T09:00:39.090530+00:00",
-    "bf0a547166e622c7": "2026-12-09T09:00:39.090530+00:00",
-    "ef919d789ebdd972": "2026-12-09T09:00:39.090530+00:00",
-    "52b8e385069d1baa": "2026-12-09T09:00:39.090530+00:00",
-    "701273bf64c1c6a0": "2026-12-09T09:00:39.090530+00:00",
-    "2d73e7adb437505c": "2026-12-09T09:00:39.090530+00:00",
-    "b873b4d393107c98": "2026-12-09T09:00:39.090530+00:00",
-    "12d06ecf9f7c5e93": "2026-12-09T09:00:39.090530+00:00",
-    "52a25ccdf1b7059c": "2026-12-09T09:00:39.090530+00:00",
-    "ecd9914437e9ad3c": "2026-12-09T09:00:39.090530+00:00",
-    "6e9426a565e1089a": "2026-12-09T09:00:39.090530+00:00",
-    "f2dab0046927f999": "2026-12-09T09:00:39.090530+00:00",
-    "dc1aed879587535c": "2026-12-09T09:00:39.090530+00:00",
-    "5a2aa71556fe98c5": "2026-12-09T09:00:39.090530+00:00",
     "fc373843d931d7f5": "2026-12-09T10:00:55.969227+00:00",
     "8407ad1a68726627": "2026-12-09T10:00:55.969227+00:00",
     "ee863db0987bb8ba": "2026-12-09T10:00:55.969227+00:00",
@@ -10441,18 +10398,59 @@
     "bb879b86343a3097": "2026-12-23T08:01:00.594173+00:00",
     "5d020d35e569795d": "2026-12-23T08:01:00.594173+00:00",
     "c9f9e8a5c43cd5bf": "2026-12-23T08:01:00.594173+00:00",
-    "bfcd493838df3a1f": "2026-12-23T08:01:00.594173+00:00"
+    "bfcd493838df3a1f": "2026-12-23T08:01:00.594173+00:00",
+    "915d40a198de984c": "2026-12-23T09:00:57.501588+00:00",
+    "2dbb383751ff1521": "2026-12-23T09:00:57.501588+00:00",
+    "67da358f03b67dd6": "2026-12-23T09:00:57.501588+00:00",
+    "34172aafef9719ad": "2026-12-23T09:00:57.501588+00:00",
+    "fb2bc0442d8f4032": "2026-12-23T09:00:57.501588+00:00",
+    "db1b3dbda9e6f51c": "2026-12-23T09:00:57.501588+00:00",
+    "cd2df23c9ac32101": "2026-12-23T09:00:57.501588+00:00",
+    "935592bba10f6563": "2026-12-23T09:00:57.501588+00:00",
+    "8a9457fbdbd5c648": "2026-12-23T09:00:57.501588+00:00",
+    "265343cc5970ac8f": "2026-12-23T09:00:57.501588+00:00",
+    "e867195d87202bd0": "2026-12-23T09:00:57.501588+00:00",
+    "e9a1bb826f08897e": "2026-12-23T09:00:57.501588+00:00",
+    "266f23cb3d8914a1": "2026-12-23T09:00:57.501588+00:00",
+    "910bea4d89806f4d": "2026-12-23T09:00:57.501588+00:00",
+    "9481c6c8f19ef587": "2026-12-23T09:00:57.501588+00:00",
+    "d8785e19dbf7c333": "2026-12-23T09:00:57.501588+00:00",
+    "6ee9bcc1021be6b2": "2026-12-23T09:00:57.501588+00:00",
+    "4b305a46588c6f21": "2026-12-23T09:00:57.501588+00:00",
+    "29e5bbf5adbde8ad": "2026-12-23T09:00:57.501588+00:00",
+    "d0f2e8330fea2680": "2026-12-23T09:00:57.501588+00:00",
+    "5679a4b7f5bfaa74": "2026-12-23T09:00:57.501588+00:00",
+    "2830fe259491ca98": "2026-12-23T09:00:57.501588+00:00",
+    "bb4a9b7925f483eb": "2026-12-23T09:00:57.501588+00:00",
+    "2eda4c38c11e633e": "2026-12-23T09:00:57.501588+00:00",
+    "96cd1480d162993b": "2026-12-23T09:00:57.501588+00:00",
+    "d7386fdd70d5a8da": "2026-12-23T09:00:57.501588+00:00",
+    "b15157ea167e9c9d": "2026-12-23T09:00:57.501588+00:00",
+    "210b38f492fb6e0f": "2026-12-23T09:00:57.501588+00:00",
+    "84f1d5d82d8c6002": "2026-12-23T09:00:57.501588+00:00",
+    "ae4a4726d20caef3": "2026-12-23T09:00:57.501588+00:00",
+    "f56132e89336f1e3": "2026-12-23T09:00:57.501588+00:00",
+    "06af914bfcc33ffe": "2026-12-23T09:00:57.501588+00:00",
+    "882d296a49787434": "2026-12-23T09:00:57.501588+00:00",
+    "e3488a727f26eaca": "2026-12-23T09:00:57.501588+00:00",
+    "004dabb9585baa59": "2026-12-23T09:00:57.501588+00:00",
+    "6b37e3c8a9a2e247": "2026-12-23T09:00:57.501588+00:00",
+    "9930ad4fde6646a5": "2026-12-23T09:00:57.501588+00:00",
+    "43b3467c2fded7a8": "2026-12-23T09:00:57.501588+00:00",
+    "ad637ada8418c1e4": "2026-12-23T09:00:57.501588+00:00",
+    "34fd251002e37c5e": "2026-12-23T09:00:57.501588+00:00",
+    "4d7d86088e3005be": "2026-12-23T09:00:57.501588+00:00",
+    "9a243c9cf5ce87aa": "2026-12-23T09:00:57.501588+00:00",
+    "068ece5e5f0875ea": "2026-12-23T09:00:57.501588+00:00",
+    "49400a0956edb3d3": "2026-12-23T09:00:57.501588+00:00",
+    "c636b9f17dceda05": "2026-12-23T09:00:57.501588+00:00",
+    "1b513ef7bb7b763b": "2026-12-23T09:00:57.501588+00:00",
+    "3c05674500476bcf": "2026-12-23T09:00:57.501588+00:00",
+    "f44247eaa224d87f": "2026-12-23T09:00:57.501588+00:00",
+    "df182080b402abc7": "2026-12-23T09:00:57.501588+00:00",
+    "c1ae078843a66322": "2026-12-23T09:00:57.501588+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-12-09T09:00:40.195894+00:00",
-      "headline_az": "Böyük Qayıdış sürətlənir: Xocalı və Ağdərədə yeni köç karvanı yola düşdü",
-      "summary_az": "Azərbaycan işğaldan azad edilən ərazilərin bərpası istiqamətində növbəti uğurlu addımı atıb. Noyabr ayı ərzində Xocalı və Ağdərə rayonlarının kəndlərinə ümumilikdə 170 nəfərdən ibarət 49 ailə doğma yurduna qovuşub.",
-      "topic_key": "khojaly-aghdara-resettlement",
-      "sources": [
-        "AzerNews"
-      ]
-    },
     {
       "published_at": "2026-12-09T10:00:56.430400+00:00",
       "headline_az": "SOCAR və Almaniyanın \"Uniper\" şirkəti əməkdaşlığı gücləndirir",
@@ -12447,9 +12445,62 @@
       "sources": [
         "Oxu.az"
       ]
+    },
+    {
+      "published_at": "2026-12-23T09:00:58.405550+00:00",
+      "headline_az": "Azərbaycan Mərkəzi Bankı 2027-ci il üçün inflyasiya proqnozuna yenidənbaxış edə bilər",
+      "summary_az": "Mərkəzi Bank tənzimləyicinin son monetar siyasət hesabatında daxili qiymət təzyiqlərinin nisbətən zəifləməsi fonunda gələn ilin inflyasiya proqnozunu aşağıya doğru yenidən nəzərdən keçirə biləcəyinə işarə vurub. Bu addım ölkədə makroiqtisadi sabitliyin qorunmasına xidmət edir.",
+      "topic_key": "azerbaijan-central-bank-inflation-forecast-2027",
+      "sources": [
+        "AzerNews"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "El Nino qlobal miqyasda ərzaq qiymətlərini bahalaşdırır",
+      "summary_az": "Sakit okeanda suyun temperaturunun artması ilə güclənən El Nino fenomeni dünyanın əsas kənd təsərrüfatı bölgələrində hava şəraitini pozub. Nəticədə düyü, palm yağı və kakao başda olmaqla bir çox strateji ərzaq məhsullarının qiymətində artım müşahidə olunur.",
+      "category": "Dünya",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "el-nino-global-food-prices-increase",
+      "source_indices": [
+        22
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/dunya/el-nino-alarmi-dunya-genelinde-gida-fiyatlarini-yukseltiyor-967604.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-23T09:00:57.493120+00:00"
+    },
+    {
+      "headline_az": "Türkiyənin müdafiə texnologiyaları səhiyyə sektorunda tətbiq olunmağa başlayıb",
+      "summary_az": "Müdafiə sənayesində əldə olunan nailiyyətlər tibb sahəsinə də uğurla inteqrasiya edilir. ASELSAN-ın qəlbciyər aparatından tutmuş ODTÜ-də hazırlanan beyin çipinə qədər bir çox yerli texnologiya xəstələrin müalicəsində istifadə olunur.",
+      "category": "Elm",
+      "region": "tr",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "turkey-defense-tech-in-healthcare",
+      "source_indices": [
+        19
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/savunma/turkiyenin-savunma-teknolojileri-saglik-alaninda-da-kullaniliyor-967608.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-23T09:00:57.493120+00:00"
+    },
     {
       "headline_az": "Elmdən inanılmaz kəşf: Ana bətninin içi heç də zənn edildiyi kimi qaranlıq deyil",
       "summary_az": "Yeni Zelandiya alimlərinin apardığı son araşdırma göstərib ki, xarici işıq ana bətninə qədər gedib çıxa bilir. Bu kəşf dölün inkişaf prosesinə dair təsəvvürləri tamamilə dəyişir.",
