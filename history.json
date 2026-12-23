@@ -1,89 +1,5 @@
 {
   "seen_urls": {
-    "a00b92b714c696d2": "2026-12-09T16:00:59.565169+00:00",
-    "73be63fe02cccdda": "2026-12-09T16:00:59.565169+00:00",
-    "c604a1859d402ad7": "2026-12-09T16:00:59.565169+00:00",
-    "c0f0a454073cc204": "2026-12-09T16:00:59.565169+00:00",
-    "82b94ad1d6cf32ca": "2026-12-09T16:00:59.565169+00:00",
-    "3e1d1879ed16ea79": "2026-12-09T16:00:59.565169+00:00",
-    "1bde4ade65f02ca4": "2026-12-09T16:00:59.565169+00:00",
-    "afea0b92be3133da": "2026-12-09T16:00:59.565169+00:00",
-    "80b1b71388fca867": "2026-12-09T16:00:59.565169+00:00",
-    "5905ff6434b7ba25": "2026-12-09T16:00:59.565169+00:00",
-    "8d91712d7e9f1c6b": "2026-12-09T16:00:59.565169+00:00",
-    "75e3ed74b6c4db88": "2026-12-09T16:00:59.565169+00:00",
-    "fbfa5adc4474f79f": "2026-12-09T16:00:59.565169+00:00",
-    "39c1959cc4e16b83": "2026-12-09T16:00:59.565169+00:00",
-    "cda226e5a5b9ea0d": "2026-12-09T16:00:59.565169+00:00",
-    "60931079aa470826": "2026-12-09T16:00:59.565169+00:00",
-    "0d0e90b12a07b012": "2026-12-09T16:00:59.565169+00:00",
-    "dde7f8c52c2b50d7": "2026-12-09T16:00:59.565169+00:00",
-    "88f33c3be8d93004": "2026-12-09T16:00:59.565169+00:00",
-    "54439c881194992f": "2026-12-09T16:00:59.565169+00:00",
-    "1ea430a504b02bb3": "2026-12-09T16:00:59.565169+00:00",
-    "d8d5bb10535542fe": "2026-12-09T16:00:59.565169+00:00",
-    "d4d86edacb360db2": "2026-12-09T16:00:59.565169+00:00",
-    "65896e5cac3a46d5": "2026-12-09T16:00:59.565169+00:00",
-    "cc853348132ef0f1": "2026-12-09T16:00:59.565169+00:00",
-    "956a130c3bbfbe3b": "2026-12-09T16:00:59.565169+00:00",
-    "e83dea14541ccacd": "2026-12-09T16:00:59.565169+00:00",
-    "e161c5c2565b6088": "2026-12-09T16:00:59.565169+00:00",
-    "42c418bb568d7155": "2026-12-09T16:00:59.565169+00:00",
-    "77e74c3341c6b1eb": "2026-12-09T16:00:59.565169+00:00",
-    "fd92c5cbc19cd985": "2026-12-09T16:00:59.565169+00:00",
-    "27effc56dbe5387d": "2026-12-09T16:00:59.565169+00:00",
-    "69015f34ab990681": "2026-12-09T16:00:59.565169+00:00",
-    "372a2816380c3423": "2026-12-09T16:00:59.565169+00:00",
-    "4c12f39bd0c321eb": "2026-12-09T16:00:59.565169+00:00",
-    "cd028b2e39869387": "2026-12-09T16:00:59.565169+00:00",
-    "d7372f0aa68a146c": "2026-12-09T16:00:59.565169+00:00",
-    "dbc68b0d03fd1534": "2026-12-09T16:00:59.565169+00:00",
-    "6d848ba73092a7ab": "2026-12-09T16:00:59.565169+00:00",
-    "016dc3e92efd01b9": "2026-12-09T16:00:59.565169+00:00",
-    "6dc73a7cd1d06c87": "2026-12-09T16:00:59.565169+00:00",
-    "541c5288b25d25af": "2026-12-09T17:00:58.623050+00:00",
-    "3aa97fe661849807": "2026-12-09T17:00:58.623050+00:00",
-    "06e3cfc24432838e": "2026-12-09T17:00:58.623050+00:00",
-    "7a0018da8a4268cf": "2026-12-09T17:00:58.623050+00:00",
-    "3574bbbcb31ee586": "2026-12-09T17:00:58.623050+00:00",
-    "ebe6dc1fc63473ff": "2026-12-09T17:00:58.623050+00:00",
-    "e115ba294a824f45": "2026-12-09T17:00:58.623050+00:00",
-    "74ce08ae9b6ebfac": "2026-12-09T17:00:58.623050+00:00",
-    "6af2fbbd4921a5ff": "2026-12-09T17:00:58.623050+00:00",
-    "2af362cd0af34c77": "2026-12-09T17:00:58.623050+00:00",
-    "82828cdf1b49b98d": "2026-12-09T17:00:58.623050+00:00",
-    "357dfcccb14e5f9e": "2026-12-09T17:00:58.623050+00:00",
-    "7dcc140a05589076": "2026-12-09T17:00:58.623050+00:00",
-    "e81a683393c5ab7d": "2026-12-09T17:00:58.623050+00:00",
-    "807e98d32a485d81": "2026-12-09T17:00:58.623050+00:00",
-    "de51893d57b4ca31": "2026-12-09T17:00:58.623050+00:00",
-    "6356ed90b4afef7b": "2026-12-09T17:00:58.623050+00:00",
-    "f0635f6ee3dfc460": "2026-12-09T17:00:58.623050+00:00",
-    "245c981f48d89547": "2026-12-09T17:00:58.623050+00:00",
-    "851121738f0e9837": "2026-12-09T17:00:58.623050+00:00",
-    "ae08dfeba98ac9ee": "2026-12-09T17:00:58.623050+00:00",
-    "9b55b5564e30fa44": "2026-12-09T17:00:58.623050+00:00",
-    "b30eebe34bed2ee0": "2026-12-09T17:00:58.623050+00:00",
-    "adf050fb04caffe9": "2026-12-09T17:00:58.623050+00:00",
-    "6eb0aa70fce0f184": "2026-12-09T17:00:58.623050+00:00",
-    "51b09aa52f2b38ee": "2026-12-09T17:00:58.623050+00:00",
-    "c061b1e6acb68ebf": "2026-12-09T17:00:58.623050+00:00",
-    "3fe53f6228711b8b": "2026-12-09T17:00:58.623050+00:00",
-    "f7f304ddc43b4d55": "2026-12-09T17:00:58.623050+00:00",
-    "883a34156f94da0b": "2026-12-09T17:00:58.623050+00:00",
-    "1e4a21e67384cafb": "2026-12-09T17:00:58.623050+00:00",
-    "4d8ca50eba4dd04e": "2026-12-09T17:00:58.623050+00:00",
-    "35e2be686a30fd7e": "2026-12-09T17:00:58.623050+00:00",
-    "8d0f0ba70b5da31b": "2026-12-09T17:00:58.623050+00:00",
-    "2d9ae0596baaa2fb": "2026-12-09T17:00:58.623050+00:00",
-    "0cdc7fddc5992699": "2026-12-09T17:00:58.623050+00:00",
-    "2489ae3851fb594d": "2026-12-09T17:00:58.623050+00:00",
-    "8f96c1cd2875e842": "2026-12-09T17:00:58.623050+00:00",
-    "77b7c4ee268beda9": "2026-12-09T17:00:58.623050+00:00",
-    "99c6d4b1abef125c": "2026-12-09T17:00:58.623050+00:00",
-    "2857967cd6ca14cc": "2026-12-09T17:00:58.623050+00:00",
-    "1ac05841cfc398d0": "2026-12-09T17:00:58.623050+00:00",
-    "858d06e3700cbd3e": "2026-12-09T17:00:58.623050+00:00",
     "fb2b3eca5c264a20": "2026-12-09T18:00:57.024516+00:00",
     "db3ccb7de7a379fe": "2026-12-09T18:00:57.024516+00:00",
     "c8026d32b7c40b67": "2026-12-09T18:00:57.024516+00:00",
@@ -10446,27 +10362,60 @@
     "fb673f746c5e2e4b": "2026-12-23T16:00:58.651250+00:00",
     "0bfecf256617c246": "2026-12-23T16:00:58.651250+00:00",
     "54cb7f4e6a2ff2f9": "2026-12-23T16:00:58.651250+00:00",
-    "47bfa067c6c851ca": "2026-12-23T16:00:58.651250+00:00"
+    "47bfa067c6c851ca": "2026-12-23T16:00:58.651250+00:00",
+    "5402d473fd1eb4ad": "2026-12-23T17:01:22.054572+00:00",
+    "143fb77e27c9d004": "2026-12-23T17:01:22.054572+00:00",
+    "205af48555dc38f1": "2026-12-23T17:01:22.054572+00:00",
+    "578da8662ee4f03b": "2026-12-23T17:01:22.054572+00:00",
+    "1babc54bfae0aa4f": "2026-12-23T17:01:22.054572+00:00",
+    "bf29a781fdbd13ff": "2026-12-23T17:01:22.054572+00:00",
+    "111ea54b9abfe5bb": "2026-12-23T17:01:22.054572+00:00",
+    "7b8176f58bd24dd0": "2026-12-23T17:01:22.054572+00:00",
+    "3aeb1ea379dc9585": "2026-12-23T17:01:22.054572+00:00",
+    "99d75c0f5820291c": "2026-12-23T17:01:22.054572+00:00",
+    "0fdc3e91dd40f9f8": "2026-12-23T17:01:22.054572+00:00",
+    "9ea42e8dfedb9829": "2026-12-23T17:01:22.054572+00:00",
+    "c754358c012544d4": "2026-12-23T17:01:22.054572+00:00",
+    "d04797959ed6e152": "2026-12-23T17:01:22.054572+00:00",
+    "d028f2d05f6f8702": "2026-12-23T17:01:22.054572+00:00",
+    "3e4a03052c9ea76c": "2026-12-23T17:01:22.054572+00:00",
+    "398cc2aa335ba20a": "2026-12-23T17:01:22.054572+00:00",
+    "b2779c28680111c0": "2026-12-23T17:01:22.054572+00:00",
+    "1e7da94272c2aa8c": "2026-12-23T17:01:22.054572+00:00",
+    "454b709e1b78b9ca": "2026-12-23T17:01:22.054572+00:00",
+    "37159c1e3314ae36": "2026-12-23T17:01:22.054572+00:00",
+    "22466a18c742becf": "2026-12-23T17:01:22.054572+00:00",
+    "06d3bb5683c4d0b2": "2026-12-23T17:01:22.054572+00:00",
+    "75cb8080b3afff7f": "2026-12-23T17:01:22.054572+00:00",
+    "0a9100a0e1f41887": "2026-12-23T17:01:22.054572+00:00",
+    "9292f6472979f2d6": "2026-12-23T17:01:22.054572+00:00",
+    "4ee1d4b27b1a02d3": "2026-12-23T17:01:22.054572+00:00",
+    "9aa8d4e521fede56": "2026-12-23T17:01:22.054572+00:00",
+    "ebb6474c204d43b5": "2026-12-23T17:01:22.054572+00:00",
+    "c8f7f4e9a56b2516": "2026-12-23T17:01:22.054572+00:00",
+    "cc327745768dd8e7": "2026-12-23T17:01:22.054572+00:00",
+    "892826fea6a7e3aa": "2026-12-23T17:01:22.054572+00:00",
+    "7b21cade0894fd3f": "2026-12-23T17:01:22.054572+00:00",
+    "fbac4be74e0f173d": "2026-12-23T17:01:22.054572+00:00",
+    "0e9c801060626995": "2026-12-23T17:01:22.054572+00:00",
+    "dbac6274d5106008": "2026-12-23T17:01:22.054572+00:00",
+    "6b240eb626ab3e82": "2026-12-23T17:01:22.054572+00:00",
+    "eb8f489f23cb4035": "2026-12-23T17:01:22.054572+00:00",
+    "1b8983c5447236ff": "2026-12-23T17:01:22.054572+00:00",
+    "db22e005b0555bbd": "2026-12-23T17:01:22.054572+00:00",
+    "208aef7a332faa93": "2026-12-23T17:01:22.054572+00:00",
+    "6a6763d36c90f7bd": "2026-12-23T17:01:22.054572+00:00",
+    "80a48f888933360d": "2026-12-23T17:01:22.054572+00:00",
+    "192d36d8408cbe5d": "2026-12-23T17:01:22.054572+00:00",
+    "e0c68bdb4ac31ad2": "2026-12-23T17:01:22.054572+00:00",
+    "aa0ef6b0b7c8acba": "2026-12-23T17:01:22.054572+00:00",
+    "776374b1eb14a4e3": "2026-12-23T17:01:22.054572+00:00",
+    "696f64259d9627f0": "2026-12-23T17:01:22.054572+00:00",
+    "71e4e727354425bf": "2026-12-23T17:01:22.054572+00:00",
+    "c1c3c5912b51370e": "2026-12-23T17:01:22.054572+00:00",
+    "102e3efd881662cb": "2026-12-23T17:01:22.054572+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-12-09T16:01:00.045627+00:00",
-      "headline_az": "Azərbaycanlı müəllim dünyanın ən yaxşı 50 pedaqoqu sırasında",
-      "summary_az": "Astara şəhər 1 nömrəli tam orta məktəbin ingilis dili müəllimi Babək Rzazadə 1 milyon dollarlıq \"Global Teacher Prize 2027\" mükafatının finalçıları arasına düşüb. O, bu nüfuzlu siyahıya daxil olan ilk azərbaycanlı müəllimlərdən biridir.",
-      "topic_key": "azerbaijani-teacher-global-prize",
-      "sources": [
-        "Oxu.az"
-      ]
-    },
-    {
-      "published_at": "2026-12-09T17:00:59.370286+00:00",
-      "headline_az": "Baykar-ın yeni pilotsuz uçuş aparatı: K2 GÖZÜKARA",
-      "summary_az": "Baykar şirkətinin hazırladığı K2 GÖZÜKARA PUA-sı çətin şəraitlərdə və hazırlıqsız yollardan otonom qalxış edərək hədəfləri yüksək dəqiqliklə məhv edib. Yeni texnologiya hərbi əməliyyat meydanında çevikliyi ilə diqqət çəkir.",
-      "topic_key": "baykar-k2-gozukara",
-      "sources": [
-        "TRT Haber"
-      ]
-    },
     {
       "published_at": "2026-12-09T18:00:57.558267+00:00",
       "headline_az": "Bartında mədən faciəsi: Can itkisi artır",
@@ -12451,6 +12400,16 @@
       "sources": [
         "Oxu.az"
       ]
+    },
+    {
+      "published_at": "2026-12-23T17:01:25.905451+00:00",
+      "headline_az": "Türkiyədə sərt qərar: CHP-nin İstanbul qərargahının müsadirəsi tələb olunur",
+      "summary_az": "İstanbulun sabiq meri Əkrəm İmamoğlunun işi üzrə məhkəmə prosesində prokuror Cümhuriyyət Xalq Partiyasının (CHP) İstanbul vilayət təşkilatının binasının müsadirə olunmasını tələb edib. İş üzrə məhkəmə araşdırmaları və gərgin müzakirələr davam edir.",
+      "topic_key": "imamoglu-chp-headquarters-confiscation",
+      "sources": [
+        "Oxu.az",
+        "TRT Haber"
+      ]
     }
   ],
   "pending_queue": [
@@ -12563,72 +12522,6 @@
       "importance": 8,
       "image_url": "https://images.oxu.az/2026/12/23/Hpc6xGM2oJiEvPnwdt10s5yMi4OvX7DhY9UCF69K:640.jpg",
       "queued_at": "2026-12-23T12:00:58.649918+00:00"
-    },
-    {
-      "headline_az": "El Nino qlobal miqyasda ərzaq qiymətlərini bahalaşdırır",
-      "summary_az": "Sakit okeanda suyun temperaturunun artması ilə güclənən El Nino fenomeni dünyanın əsas kənd təsərrüfatı bölgələrində hava şəraitini pozub. Nəticədə düyü, palm yağı və kakao başda olmaqla bir çox strateji ərzaq məhsullarının qiymətində artım müşahidə olunur.",
-      "category": "Dünya",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "el-nino-global-food-prices-increase",
-      "source_indices": [
-        22
-      ],
-      "sources": [
-        {
-          "name": "TRT Haber",
-          "url": "https://www.trthaber.com/haber/dunya/el-nino-alarmi-dunya-genelinde-gida-fiyatlarini-yukseltiyor-967604.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-23T09:00:57.493120+00:00"
-    },
-    {
-      "headline_az": "Türkiyənin müdafiə texnologiyaları səhiyyə sektorunda tətbiq olunmağa başlayıb",
-      "summary_az": "Müdafiə sənayesində əldə olunan nailiyyətlər tibb sahəsinə də uğurla inteqrasiya edilir. ASELSAN-ın qəlbciyər aparatından tutmuş ODTÜ-də hazırlanan beyin çipinə qədər bir çox yerli texnologiya xəstələrin müalicəsində istifadə olunur.",
-      "category": "Elm",
-      "region": "tr",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "turkey-defense-tech-in-healthcare",
-      "source_indices": [
-        19
-      ],
-      "sources": [
-        {
-          "name": "TRT Haber",
-          "url": "https://www.trthaber.com/haber/savunma/turkiyenin-savunma-teknolojileri-saglik-alaninda-da-kullaniliyor-967608.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-23T09:00:57.493120+00:00"
-    },
-    {
-      "headline_az": "Elmdən inanılmaz kəşf: Ana bətninin içi heç də zənn edildiyi kimi qaranlıq deyil",
-      "summary_az": "Yeni Zelandiya alimlərinin apardığı son araşdırma göstərib ki, xarici işıq ana bətninə qədər gedib çıxa bilir. Bu kəşf dölün inkişaf prosesinə dair təsəvvürləri tamamilə dəyişir.",
-      "category": "Elm",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "womb-light-research-nz",
-      "source_indices": [
-        24
-      ],
-      "sources": [
-        {
-          "name": "TRT Haber",
-          "url": "https://www.trthaber.com/haber/dunya/anne-karni-sanildigi-gibi-karanlik-degil-967590.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-23T08:01:00.589488+00:00"
     }
   ]
 }
