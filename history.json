@@ -10356,7 +10356,52 @@
     "4f054f4466d6eb77": "2026-12-24T12:00:57.362627+00:00",
     "389db5252e492ac8": "2026-12-24T12:00:57.362627+00:00",
     "84741cb529567be3": "2026-12-24T12:00:57.362627+00:00",
-    "bf00b03df40b7d7a": "2026-12-24T12:00:57.362627+00:00"
+    "bf00b03df40b7d7a": "2026-12-24T12:00:57.362627+00:00",
+    "f0db51a66e5f31a2": "2026-12-24T13:00:53.531254+00:00",
+    "1af105d5ddbdd21c": "2026-12-24T13:00:53.531254+00:00",
+    "afa441dbfd8708fe": "2026-12-24T13:00:53.531254+00:00",
+    "617d671a4553f50e": "2026-12-24T13:00:53.531254+00:00",
+    "25b606a0e2a717e4": "2026-12-24T13:00:53.531254+00:00",
+    "8ba3168e5417def9": "2026-12-24T13:00:53.531254+00:00",
+    "c63e58e354a9b533": "2026-12-24T13:00:53.531254+00:00",
+    "a90250d2f914b2aa": "2026-12-24T13:00:53.531254+00:00",
+    "7b63780351583534": "2026-12-24T13:00:53.531254+00:00",
+    "0ca62dfbb0e970f5": "2026-12-24T13:00:53.531254+00:00",
+    "ea91cbbd5ff6ae55": "2026-12-24T13:00:53.531254+00:00",
+    "ac5cd6de618cb69d": "2026-12-24T13:00:53.531254+00:00",
+    "baf0969f0582af2d": "2026-12-24T13:00:53.531254+00:00",
+    "30cb7a5f4f4e5f14": "2026-12-24T13:00:53.531254+00:00",
+    "c7906fb324c3a2fd": "2026-12-24T13:00:53.531254+00:00",
+    "0f92b321bc890a77": "2026-12-24T13:00:53.531254+00:00",
+    "0f8ba248e7f7f618": "2026-12-24T13:00:53.531254+00:00",
+    "72d992148d12aaf5": "2026-12-24T13:00:53.531254+00:00",
+    "2b638c2f6b876804": "2026-12-24T13:00:53.531254+00:00",
+    "59dd92439c8d70cf": "2026-12-24T13:00:53.531254+00:00",
+    "a098a9bebe0bd932": "2026-12-24T13:00:53.531254+00:00",
+    "e330cfac337925f8": "2026-12-24T13:00:53.531254+00:00",
+    "90812c8efe4b9ec1": "2026-12-24T13:00:53.531254+00:00",
+    "bdab160dc811a7ab": "2026-12-24T13:00:53.531254+00:00",
+    "d6d64a2e74f01ac8": "2026-12-24T13:00:53.531254+00:00",
+    "910289c522aa15c9": "2026-12-24T13:00:53.531254+00:00",
+    "5336a943d2b22619": "2026-12-24T13:00:53.531254+00:00",
+    "65c059e86e03b5b9": "2026-12-24T13:00:53.531254+00:00",
+    "9f444b2dd0e54e6b": "2026-12-24T13:00:53.531254+00:00",
+    "3ef30e08aa092764": "2026-12-24T13:00:53.531254+00:00",
+    "a06dd629449ecbd2": "2026-12-24T13:00:53.531254+00:00",
+    "9580c5582b2c773b": "2026-12-24T13:00:53.531254+00:00",
+    "179264a65f0a5518": "2026-12-24T13:00:53.531254+00:00",
+    "09232b569f121daf": "2026-12-24T13:00:53.531254+00:00",
+    "e235a4cc0599c11a": "2026-12-24T13:00:53.531254+00:00",
+    "9fa1d022a46da9f4": "2026-12-24T13:00:53.531254+00:00",
+    "c7bc05f201eed843": "2026-12-24T13:00:53.531254+00:00",
+    "e27dca1367a77838": "2026-12-24T13:00:53.531254+00:00",
+    "92b3caad2a0dadb2": "2026-12-24T13:00:53.531254+00:00",
+    "3a7ea81ba6ea5870": "2026-12-24T13:00:53.531254+00:00",
+    "7479c4ba100814c8": "2026-12-24T13:00:53.531254+00:00",
+    "113c9e0952367058": "2026-12-24T13:00:53.531254+00:00",
+    "f316dda5f9c36a5e": "2026-12-24T13:00:53.531254+00:00",
+    "34700f698502ae96": "2026-12-24T13:00:53.531254+00:00",
+    "5c774b8745ce39fc": "2026-12-24T13:00:53.531254+00:00"
   },
   "published_stories": [
     {
@@ -12347,9 +12392,62 @@
         "Oxu.az",
         "AzerNews"
       ]
+    },
+    {
+      "published_at": "2026-12-24T13:00:56.606058+00:00",
+      "headline_az": "Akkuyu AES-də tarixi addım: İlk ünitədə başlanğıc mərhələsi gəlir",
+      "summary_az": "Rosatom-un baş direktoru Aleksey Lixaçov Akkuyu Nükleer Güç Santrali-nin ilk ünitesində yaxın günlərdə fiziksel başlatma mərhələsinə keçiləcəyini açıqlayıb. Bu mühüm addım Türkiyənin nüvə enerjisi sahəsində müstəqilliyə doğru atdığı ən böyük addımlardan biri kimi qiymətləndirilir.",
+      "topic_key": "akkuyu-ngs-first-unit-launch",
+      "sources": [
+        "NTV Dünya"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Hollandiyadan Meta-nın ağıllı gözlüklərinə ağır qadağa",
+      "summary_az": "Hollandiya məhkəməsi gizli çəkiliş imkanı yaratdığı və vətəndaşların şəxsi həyatına təhlükə töratdığı üçün Meta-nın ağıllı gözlüklərinin satışını dərhal dayandırıb. Qərara əməl edilməzsə, şirkəti gündəlik 100 min avro məbləğində cəza gözləyir.",
+      "category": "Texnologiya",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "meta-smart-glasses-ban-netherlands",
+      "source_indices": [
+        24
+      ],
+      "sources": [
+        {
+          "name": "NTV Dünya",
+          "url": "https://www.ntv.com.tr/dunya/hollandadan-metanin-akilli-gozluklerine-yasak-gunluk-100-bin-euro-ceza-uyarisi-1757088"
+        }
+      ],
+      "importance": 8,
+      "image_url": "https://images.ntv.com.tr/images/2026-12-23T134935Z_1899753326_RC2CPNAX1AEK_RTRMADP_3_NETHERLANDS-META-SMART-GLASSES-165385.JPG",
+      "queued_at": "2026-12-24T13:00:53.522211+00:00"
+    },
+    {
+      "headline_az": "Azərbaycanda genişmiqyaslı sosial paket: 3,2 milyon vətəndaş əhatə olunacaq",
+      "summary_az": "Azərbaycanda həyata keçirilən yeni sosial islahat paketi ölkə əhalisinin əhəmiyyətli bir hissəsinin rifahının yaxşılaşdırılmasına hədəflənib. 820 milyon dollarlıq bu dəstək proqramı dövlətin sosial yönümlü siyasətinin növbəti bariz nümunəsidir.",
+      "category": "İqtisadiyyat",
+      "region": "az",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "azerbaijan-social-reform-package-2026",
+      "source_indices": [
+        11
+      ],
+      "sources": [
+        {
+          "name": "AzerNews",
+          "url": "https://www.azernews.az/analysis/269822.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "https://www.azernews.az/media/2026/12/24/1705325675385.jpg",
+      "queued_at": "2026-12-24T13:00:53.522211+00:00"
+    },
     {
       "headline_az": "Pakistanın şimalında qanlı terror: Cənazə mərasiminə hücum",
       "summary_az": "Pakistanın müxtəlif bölgələrində baş verən gərginlik fonunda, cənazə namazı zamanı törədilən bombalı hücum nəticəsində azı 15 nəfər həlak olub, 23 nəfər yaralanıb. Bölgədə təhlükəsizlik tədbirləri gücləndirilib.",
