@@ -1,62 +1,5 @@
 {
   "seen_urls": {
-    "5f49012f0b3cd811": "2026-12-10T10:00:53.009544+00:00",
-    "a4aa83c7efd6bc81": "2026-12-10T10:00:53.009544+00:00",
-    "dce21013e1e36b2a": "2026-12-10T10:00:53.009544+00:00",
-    "09311cb858949766": "2026-12-10T10:00:53.009544+00:00",
-    "7c97a6dea605b5d8": "2026-12-10T10:00:53.009544+00:00",
-    "cabad95cb28100a5": "2026-12-10T10:00:53.009544+00:00",
-    "bb1c24b8ddd7cfcd": "2026-12-10T10:00:53.009544+00:00",
-    "4bfa9c7aa416feed": "2026-12-10T10:00:53.009544+00:00",
-    "537a393191d4c0cb": "2026-12-10T10:00:53.009544+00:00",
-    "9603ef4b6f8c84a7": "2026-12-10T10:00:53.009544+00:00",
-    "e053c362a8300c14": "2026-12-10T10:00:53.009544+00:00",
-    "5d0707223d189231": "2026-12-10T10:00:53.009544+00:00",
-    "99f27ed06292460a": "2026-12-10T10:00:53.009544+00:00",
-    "4c8139c7e764bda5": "2026-12-10T10:00:53.009544+00:00",
-    "45703bcc18b49169": "2026-12-10T10:00:53.009544+00:00",
-    "d38769f7f80c2827": "2026-12-10T10:00:53.009544+00:00",
-    "37a3eafee5b19fcb": "2026-12-10T10:00:53.009544+00:00",
-    "00845a5b84b458b1": "2026-12-10T10:00:53.009544+00:00",
-    "1b848839925b4bd6": "2026-12-10T10:00:53.009544+00:00",
-    "dabb38901aba7a85": "2026-12-10T10:00:53.009544+00:00",
-    "16c04b09442e4bdb": "2026-12-10T10:00:53.009544+00:00",
-    "ca509554488bce09": "2026-12-10T10:00:53.009544+00:00",
-    "ee37c8ead56a37f2": "2026-12-10T10:00:53.009544+00:00",
-    "cc4c2b1e745135b0": "2026-12-10T10:00:53.009544+00:00",
-    "e30db7f92bc4dcb3": "2026-12-10T10:00:53.009544+00:00",
-    "c418d75e8f0588cd": "2026-12-10T10:00:53.009544+00:00",
-    "469947d10aecf50c": "2026-12-10T10:00:53.009544+00:00",
-    "491a08988de4bef0": "2026-12-10T10:00:53.009544+00:00",
-    "f88b2cca0f9c99a3": "2026-12-10T10:00:53.009544+00:00",
-    "bac5a1f142b7337c": "2026-12-10T10:00:53.009544+00:00",
-    "399713a48aea51c0": "2026-12-10T10:00:53.009544+00:00",
-    "2b3934d27bb5f5f5": "2026-12-10T10:00:53.009544+00:00",
-    "b7f60f16754a6740": "2026-12-10T10:00:53.009544+00:00",
-    "9d8a3239369c5589": "2026-12-10T10:00:53.009544+00:00",
-    "900ab68676514f0b": "2026-12-10T10:00:53.009544+00:00",
-    "92fdc1cf526d0dd2": "2026-12-10T10:00:53.009544+00:00",
-    "2aed985d17c3028c": "2026-12-10T10:00:53.009544+00:00",
-    "f574ba83da6c430f": "2026-12-10T10:00:53.009544+00:00",
-    "92dea66429677e6b": "2026-12-10T10:00:53.009544+00:00",
-    "d724c71da9c1dc5b": "2026-12-10T10:00:53.009544+00:00",
-    "2b44ad7c34c0114d": "2026-12-10T10:00:53.009544+00:00",
-    "6e147209b9d169f0": "2026-12-10T10:00:53.009544+00:00",
-    "d5cd887083b8f0ca": "2026-12-10T10:00:53.009544+00:00",
-    "89ba0c7d66e479ea": "2026-12-10T10:00:53.009544+00:00",
-    "4e3bbebebea012ba": "2026-12-10T10:00:53.009544+00:00",
-    "6b9c5df4f794632c": "2026-12-10T10:00:53.009544+00:00",
-    "3b33402536474715": "2026-12-10T10:00:53.009544+00:00",
-    "5578e68cbf435eb7": "2026-12-10T10:00:53.009544+00:00",
-    "30168ee06bd83285": "2026-12-10T10:00:53.009544+00:00",
-    "e866c8ffffdc900e": "2026-12-10T10:00:53.009544+00:00",
-    "3aba8bef355f7fd4": "2026-12-10T10:00:53.009544+00:00",
-    "ae2bc0ded7c99a14": "2026-12-10T10:00:53.009544+00:00",
-    "de42f5e6bf97a1c2": "2026-12-10T10:00:53.009544+00:00",
-    "893a6042fec815be": "2026-12-10T10:00:53.009544+00:00",
-    "e74b54e79f59e68e": "2026-12-10T10:00:53.009544+00:00",
-    "bf02b9c78a42ce13": "2026-12-10T10:00:53.009544+00:00",
-    "706b9f876541027f": "2026-12-10T10:00:53.009544+00:00",
     "90a3a62f8c2c6995": "2026-12-10T11:00:53.427909+00:00",
     "014b0cfc9e663e2b": "2026-12-10T11:00:53.427909+00:00",
     "cb7a2f66578b4021": "2026-12-10T11:00:53.427909+00:00",
@@ -10380,18 +10323,53 @@
     "81b1442497cc44a6": "2026-12-24T09:00:51.569827+00:00",
     "27fabaecbba15903": "2026-12-24T09:00:51.569827+00:00",
     "b6e558bd8f454e7f": "2026-12-24T09:00:51.569827+00:00",
-    "866830f762fcf4e6": "2026-12-24T09:00:51.569827+00:00"
+    "866830f762fcf4e6": "2026-12-24T09:00:51.569827+00:00",
+    "995fb32b07e8ae94": "2026-12-24T10:00:55.124401+00:00",
+    "86bff977613ea23d": "2026-12-24T10:00:55.124401+00:00",
+    "7861c25acbc4f6e9": "2026-12-24T10:00:55.124401+00:00",
+    "8c771166be4558dd": "2026-12-24T10:00:55.124401+00:00",
+    "9480ae524ba5992d": "2026-12-24T10:00:55.124401+00:00",
+    "3e93b72c5609a7b4": "2026-12-24T10:00:55.124401+00:00",
+    "14cc46df7a91d8db": "2026-12-24T10:00:55.124401+00:00",
+    "1bc7e40d5216b696": "2026-12-24T10:00:55.124401+00:00",
+    "72377c73dc3690bf": "2026-12-24T10:00:55.124401+00:00",
+    "b243d3ff27ff5fb0": "2026-12-24T10:00:55.124401+00:00",
+    "445f6aa04fabd280": "2026-12-24T10:00:55.124401+00:00",
+    "52ed0b07d076a150": "2026-12-24T10:00:55.124401+00:00",
+    "8b8132bfbd85d4b3": "2026-12-24T10:00:55.124401+00:00",
+    "c9c434245023494a": "2026-12-24T10:00:55.124401+00:00",
+    "5a9c08dc1457d7e8": "2026-12-24T10:00:55.124401+00:00",
+    "6889dce316d2baa2": "2026-12-24T10:00:55.124401+00:00",
+    "7db1d9cab3ff147c": "2026-12-24T10:00:55.124401+00:00",
+    "605de7cdf7ea0ea3": "2026-12-24T10:00:55.124401+00:00",
+    "9ba4523e87bafc6d": "2026-12-24T10:00:55.124401+00:00",
+    "28264ebd84f0b380": "2026-12-24T10:00:55.124401+00:00",
+    "df133f7a5be303ae": "2026-12-24T10:00:55.124401+00:00",
+    "27edb26ea2735d10": "2026-12-24T10:00:55.124401+00:00",
+    "75da0e4761222748": "2026-12-24T10:00:55.124401+00:00",
+    "7168c833dd936b92": "2026-12-24T10:00:55.124401+00:00",
+    "9f035191d8c0f9f7": "2026-12-24T10:00:55.124401+00:00",
+    "7525241706ab0b8e": "2026-12-24T10:00:55.124401+00:00",
+    "fa1970a9d636d3c6": "2026-12-24T10:00:55.124401+00:00",
+    "afb1d542fdca27a9": "2026-12-24T10:00:55.124401+00:00",
+    "b06e18bfcda9d64a": "2026-12-24T10:00:55.124401+00:00",
+    "995b511e7db4181d": "2026-12-24T10:00:55.124401+00:00",
+    "fbf4451afd86dee5": "2026-12-24T10:00:55.124401+00:00",
+    "32467ae0a395f78f": "2026-12-24T10:00:55.124401+00:00",
+    "f8c9deb9832a1245": "2026-12-24T10:00:55.124401+00:00",
+    "1154b05450d7bd55": "2026-12-24T10:00:55.124401+00:00",
+    "616726f2611eb657": "2026-12-24T10:00:55.124401+00:00",
+    "19f4ee10f1f5e55c": "2026-12-24T10:00:55.124401+00:00",
+    "77ec175fb4478a68": "2026-12-24T10:00:55.124401+00:00",
+    "1abdc1c154822121": "2026-12-24T10:00:55.124401+00:00",
+    "cd6423eff0f58825": "2026-12-24T10:00:55.124401+00:00",
+    "72f3f149d298f33d": "2026-12-24T10:00:55.124401+00:00",
+    "e3a8332744b81c4f": "2026-12-24T10:00:55.124401+00:00",
+    "5d3ecbcfe390b884": "2026-12-24T10:00:55.124401+00:00",
+    "a8c1e2225eec1977": "2026-12-24T10:00:55.124401+00:00",
+    "d9064d2993dd5bb9": "2026-12-24T10:00:55.124401+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-12-10T10:00:56.668475+00:00",
-      "headline_az": "Azərbaycanda kazino qaydaları: Asılılığı olanlar buraxılmayacaq",
-      "summary_az": "Ölkədə kazino oyunlarına riskli asılılığı aşkarlanan şəxslərin oyun hüququnun məhdudlaşdırılması və xüsusi siyahıya daxil edilməsi nəzərdə tutulur. Həmçinin reklamların təhsil müəssisələrindən azı 100 metr aralı yerləşdirilməsi tələb olunacaq.",
-      "topic_key": "azerbaijan-casino-regulations",
-      "sources": [
-        "Oxu.az"
-      ]
-    },
     {
       "published_at": "2026-12-10T11:00:54.049518+00:00",
       "headline_az": "Azərbaycanın səfiri Rusiya XİN-ə çağırılıb",
@@ -12368,9 +12346,68 @@
         "Oxu.az",
         "AzerNews"
       ]
+    },
+    {
+      "published_at": "2026-12-24T10:00:57.213942+00:00",
+      "headline_az": "Türkiyə və ABŞ arasında hərbi əməkdaşlıq: Savaş gəmiləri Türk tərsanələrində inşa edilə bilər",
+      "summary_az": "Milli Savunma Nazirliyi ABŞ-ın ehtiyac duyduğu savaş gəmilərinin Türkiyə tərsanələrində tikilməsi ilə bağlı danışıqların aparıldığını təsdiqləyib. Eyni zamanda, S-400 sistemlərindən çıxış və F-35 proqramına qayıdış prosesinin paralel şəkildə başladığı bildirilir.",
+      "topic_key": "turkey-usa-naval-cooperation",
+      "sources": [
+        "TRT Haber",
+        "NTV Gündem"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Ermənistanda referendum tarixi bəlli oldu: Aİ və Konstitusiya məsələsi",
+      "summary_az": "Ermənistanın baş naziri Nikol Paşinyan Konstitusiya və Avropa İttifaqına üzvlük məsələləri ilə bağlı referendumun 2027-ci ilin payızında keçiriləcəyini açıqlayıb. Bu addım ölkənin gələcək xarici siyasət kursunu müəyyən edəcək mühüm mərhələ hesab olunur.",
+      "category": "Siyasət",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "armenia-referendum-2027",
+      "source_indices": [
+        5,
+        11
+      ],
+      "sources": [
+        {
+          "name": "Oxu.az",
+          "url": "https://oxu.az/dunya/pasinyan-konstitusiya-ve-ai-ye-uzvlukle-bagli-referendum-2027-ci-ilin-payizinda-kecirilecek"
+        },
+        {
+          "name": "AzerNews",
+          "url": "https://www.azernews.az/region/269833.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "https://images.oxu.az/2026/12/24/rn85B4T4bRhzzgOpXPnQRBdKhisAMVNAF1wCRqdr:640.jpg",
+      "queued_at": "2026-12-24T10:00:55.114098+00:00"
+    },
+    {
+      "headline_az": "Pakistanın şimalında qanlı terror: Cənazə mərasiminə hücum",
+      "summary_az": "Pakistanın müxtəlif bölgələrində baş verən gərginlik fonunda, cənazə namazı zamanı törədilən bombalı hücum nəticəsində azı 15 nəfər həlak olub, 23 nəfər yaralanıb. Bölgədə təhlükəsizlik tədbirləri gücləndirilib.",
+      "category": "Dünya",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "pakistan-bomb-attack",
+      "source_indices": [
+        23
+      ],
+      "sources": [
+        {
+          "name": "NTV Dünya",
+          "url": "https://www.ntv.com.tr/dunya/pakistanda-cenaze-namazina-bombali-saldiri-15-olu-23-yarali-1757060"
+        }
+      ],
+      "importance": 8,
+      "image_url": "https://images.ntv.com.tr/images/AFP__20261224__E3CG9NR__v1__MidRes__PakistanConflictBlast-431670.jpg",
+      "queued_at": "2026-12-24T10:00:55.114098+00:00"
+    },
     {
       "headline_az": "ABŞ və Çin ticarət sazişini uzatdı",
       "summary_az": "Dünyanın iki nəhəng iqtisadiyyatı yarımkeçirici sahəsindəki gərginliklər fonunda ticarət atəşkəsini daha altı ay uzatmaq barədə razılığa gəliblər. Bu addım bazarlardakı qısamüddətli narahatlıqları səngidib.",
