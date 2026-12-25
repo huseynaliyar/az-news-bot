@@ -10145,7 +10145,37 @@
     "8bf22d8e938c89fb": "2026-12-25T15:01:46.098585+00:00",
     "a168e9623f4752a8": "2026-12-25T15:01:46.098585+00:00",
     "d6f59414e2677c5d": "2026-12-25T15:01:46.098585+00:00",
-    "237fab1c5784ec37": "2026-12-25T15:01:46.098585+00:00"
+    "237fab1c5784ec37": "2026-12-25T15:01:46.098585+00:00",
+    "c0248ac9307fd64f": "2026-12-25T16:00:54.454594+00:00",
+    "2ac2bbadca9263a3": "2026-12-25T16:00:54.454594+00:00",
+    "45f09c1ff35f83f1": "2026-12-25T16:00:54.454594+00:00",
+    "09d75603cba67129": "2026-12-25T16:00:54.454594+00:00",
+    "eddca447aefda561": "2026-12-25T16:00:54.454594+00:00",
+    "59220f05ccebe015": "2026-12-25T16:00:54.454594+00:00",
+    "b25ff727a4a9b832": "2026-12-25T16:00:54.454594+00:00",
+    "34a84893a4b33f8c": "2026-12-25T16:00:54.454594+00:00",
+    "a37ede8ef5415480": "2026-12-25T16:00:54.454594+00:00",
+    "f5bf92a62a961442": "2026-12-25T16:00:54.454594+00:00",
+    "c29fd968b42ae06b": "2026-12-25T16:00:54.454594+00:00",
+    "74ccc8dc3837aad1": "2026-12-25T16:00:54.454594+00:00",
+    "6e7a4fb9b639d593": "2026-12-25T16:00:54.454594+00:00",
+    "16fa0b3016c30df9": "2026-12-25T16:00:54.454594+00:00",
+    "cde28be7d572ddd1": "2026-12-25T16:00:54.454594+00:00",
+    "2326d56678b128cd": "2026-12-25T16:00:54.454594+00:00",
+    "d96a1e89006bde3c": "2026-12-25T16:00:54.454594+00:00",
+    "1779903b22a74f68": "2026-12-25T16:00:54.454594+00:00",
+    "51a65b7093c9d65a": "2026-12-25T16:00:54.454594+00:00",
+    "f753de2abc13c584": "2026-12-25T16:00:54.454594+00:00",
+    "4d7adbc5985ddc63": "2026-12-25T16:00:54.454594+00:00",
+    "b5c40aae8813fe15": "2026-12-25T16:00:54.454594+00:00",
+    "7d93555dfb3daddf": "2026-12-25T16:00:54.454594+00:00",
+    "b197ecb487e2fada": "2026-12-25T16:00:54.454594+00:00",
+    "e5f8ba8ac83949d5": "2026-12-25T16:00:54.454594+00:00",
+    "0848c9aeded4facf": "2026-12-25T16:00:54.454594+00:00",
+    "9ed66a8501b8d11e": "2026-12-25T16:00:54.454594+00:00",
+    "4c7bf42a5452c0b8": "2026-12-25T16:00:54.454594+00:00",
+    "a20ba6d64991c4a6": "2026-12-25T16:00:54.454594+00:00",
+    "d382dc67f3f53b94": "2026-12-25T16:00:54.454594+00:00"
   },
   "published_stories": [
     {
@@ -12126,31 +12156,18 @@
       "sources": [
         "TRT Haber"
       ]
+    },
+    {
+      "published_at": "2026-12-25T16:00:55.735970+00:00",
+      "headline_az": "İran və Avstraliya arasında 'terror' qalmaqalı: Hərbi qüvvələr qarşılıqlı siyahıya salındı",
+      "summary_az": "İran, Avstraliyanın İslam İnqilabı Keşikçiləri Korpusunu 'terror təşkilatı' elan etməsinə cavab olaraq, Avstraliya Hərbi Dəniz Qüvvələrini eyni siyahıya daxil edib. Bu addım iki ölkə arasında diplomatik münasibətləri daha da gərginləşdirib.",
+      "topic_key": "iran-australia-terror-designation",
+      "sources": [
+        "NTV Dünya"
+      ]
     }
   ],
   "pending_queue": [
-    {
-      "headline_az": "İran və Avstraliya arasında 'terror' qalmaqalı: Hərbi qüvvələr qarşılıqlı siyahıya salındı",
-      "summary_az": "İran, Avstraliyanın İslam İnqilabı Keşikçiləri Korpusunu 'terror təşkilatı' elan etməsinə cavab olaraq, Avstraliya Hərbi Dəniz Qüvvələrini eyni siyahıya daxil edib. Bu addım iki ölkə arasında diplomatik münasibətləri daha da gərginləşdirib.",
-      "category": "Dünya",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "iran-australia-terror-designation",
-      "source_indices": [
-        13
-      ],
-      "sources": [
-        {
-          "name": "NTV Dünya",
-          "url": "https://www.ntv.com.tr/dunya/irandan-misilleme-avustralya-deniz-kuvvetlerini-teror-orgutu-ilan-etti-1757240"
-        }
-      ],
-      "importance": 8,
-      "image_url": "https://images.ntv.com.tr/images/iran-357922.jpg",
-      "queued_at": "2026-12-25T15:01:46.095009+00:00"
-    },
     {
       "headline_az": "Alman mətbuatı: Türkiyə \"KIZILELMA\" ilə NATO-da liderdir",
       "summary_az": "Tanınmış Almaniya aviasiya və müdafiə jurnalı \"Flug Revue\" Türkiyənin ilk insansız döyüş təyyarəsi olan \"KIZILELMA\"nın texnoloji imkanlarını tərifləyib. Nəşr bildirib ki, bu uğur Türkiyəni alyansda öncü mövqeyə çıxarır.",
