@@ -10109,7 +10109,38 @@
     "133392b9d0b4e85b": "2026-12-25T17:00:50.582723+00:00",
     "835f178ef15e5429": "2026-12-25T17:00:50.582723+00:00",
     "83f86b6f522bd32a": "2026-12-25T17:00:50.582723+00:00",
-    "65b1fbced85d750f": "2026-12-25T17:00:50.582723+00:00"
+    "65b1fbced85d750f": "2026-12-25T17:00:50.582723+00:00",
+    "cb1c007cce0d515a": "2026-12-25T18:00:43.703630+00:00",
+    "972a6230d134f257": "2026-12-25T18:00:43.703630+00:00",
+    "f3f9c9511dcaf864": "2026-12-25T18:00:43.703630+00:00",
+    "323bb79377a903d8": "2026-12-25T18:00:43.703630+00:00",
+    "fa579667a7a5fac5": "2026-12-25T18:00:43.703630+00:00",
+    "a24f73b7b6fd66d3": "2026-12-25T18:00:43.703630+00:00",
+    "189e6ae62055b12c": "2026-12-25T18:00:43.703630+00:00",
+    "305e2595950bc90b": "2026-12-25T18:00:43.703630+00:00",
+    "a9b283f8037cb659": "2026-12-25T18:00:43.703630+00:00",
+    "9f83d6cbf973a81c": "2026-12-25T18:00:43.703630+00:00",
+    "835691e6c7b61dce": "2026-12-25T18:00:43.703630+00:00",
+    "9294844bdf49e7a9": "2026-12-25T18:00:43.703630+00:00",
+    "db45c91129877cac": "2026-12-25T18:00:43.703630+00:00",
+    "87364bd33e7c7386": "2026-12-25T18:00:43.703630+00:00",
+    "89c21d0d2d7c3a5c": "2026-12-25T18:00:43.703630+00:00",
+    "fccc226477a27a25": "2026-12-25T18:00:43.703630+00:00",
+    "da064e5c297dafb6": "2026-12-25T18:00:43.703630+00:00",
+    "9a16f5321422bb76": "2026-12-25T18:00:43.703630+00:00",
+    "1f89775265d4e3cf": "2026-12-25T18:00:43.703630+00:00",
+    "07e1925cd0be4426": "2026-12-25T18:00:43.703630+00:00",
+    "834635160416a1e8": "2026-12-25T18:00:43.703630+00:00",
+    "c42c7fe903573902": "2026-12-25T18:00:43.703630+00:00",
+    "a5a2170bf522b332": "2026-12-25T18:00:43.703630+00:00",
+    "aa32805ea51142f4": "2026-12-25T18:00:43.703630+00:00",
+    "d6b7075d2bb15b52": "2026-12-25T18:00:43.703630+00:00",
+    "16c2aca600b10c30": "2026-12-25T18:00:43.703630+00:00",
+    "75e52bf72b46c732": "2026-12-25T18:00:43.703630+00:00",
+    "1308a766c1e48d0e": "2026-12-25T18:00:43.703630+00:00",
+    "848ecde45a0ea768": "2026-12-25T18:00:43.703630+00:00",
+    "3941de4484d222a0": "2026-12-25T18:00:43.703630+00:00",
+    "5c4308e0ded83648": "2026-12-25T18:00:43.703630+00:00"
   },
   "published_stories": [
     {
@@ -12090,9 +12121,50 @@
       "sources": [
         "CNN Türk"
       ]
+    },
+    {
+      "published_at": "2026-12-25T18:00:45.233807+00:00",
+      "headline_az": "Xəzərin səviyyəsinin aşağı düşməsi xüsusi komissiya tərəfindən müzakirə olunacaq",
+      "summary_az": "Azərbaycanda Xəzər dənizinin su səviyyəsinin azalması probleminin həllinə həsr olunmuş xüsusi komissiyanın ilk iclası 2027-ci ilin birinci rübündə keçiriləcək. Məsələ ölkə gündəmində xüsusi diqqət mərkəzindədir.",
+      "topic_key": "caspian-sea-water-levels-azerbaijan",
+      "sources": [
+        "AzerNews"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Ərdoğan və Quterres bölgədəki son vəziyyəti müzakirə ediblər",
+      "summary_az": "Türkiyə Prezidenti Recep Tayyip Erdoğan ilə BMT Baş katibi Antonio Guterres arasında telefon danışığı olub. Tərəflər Qəzza və Sudan başda olmaqla qlobal və regional böhranları müzakirə ediblər.",
+      "category": "Siyasət",
+      "region": "tr",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "erdogan-guterres-phone-call",
+      "source_indices": [
+        13,
+        15,
+        17
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-bm-genel-sekreteri-guterres-ile-gorustu-967911.html"
+        },
+        {
+          "name": "NTV Gündem",
+          "url": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-bm-genel-sekreteri-guterres-ile-gorustu-1757246"
+        },
+        {
+          "name": "CNN Türk",
+          "url": "https://www.cnnturk.com/turkiye/cumhurbaskani-erdogan-bm-genel-sekreteri-antonio-guterres-ile-gorustu-3513385"
+        }
+      ],
+      "importance": 8,
+      "image_url": "https://images.ntv.com.tr/images/thumbs_b_c_6649f4777adad9ddb2c2d3dda4e924d9-353146.jpg",
+      "queued_at": "2026-12-25T18:00:43.699412+00:00"
+    },
     {
       "headline_az": "Alman mətbuatı: Türkiyə \"KIZILELMA\" ilə NATO-da liderdir",
       "summary_az": "Tanınmış Almaniya aviasiya və müdafiə jurnalı \"Flug Revue\" Türkiyənin ilk insansız döyüş təyyarəsi olan \"KIZILELMA\"nın texnoloji imkanlarını tərifləyib. Nəşr bildirib ki, bu uğur Türkiyəni alyansda öncü mövqeyə çıxarır.",
