@@ -1,106 +1,5 @@
 {
   "seen_urls": {
-    "6e7ac09532ce2b1d": "2026-12-11T14:00:59.829022+00:00",
-    "f4fa8953910fed5d": "2026-12-11T14:00:59.829022+00:00",
-    "2bf3fac5f5f365ef": "2026-12-11T14:00:59.829022+00:00",
-    "6fbb286edf5a2851": "2026-12-11T14:00:59.829022+00:00",
-    "a7abf770ce661d9d": "2026-12-11T14:00:59.829022+00:00",
-    "41768437b495c70f": "2026-12-11T14:00:59.829022+00:00",
-    "c71e016fa90dfd1a": "2026-12-11T14:00:59.829022+00:00",
-    "0109fc2a60548f26": "2026-12-11T14:00:59.829022+00:00",
-    "2969219d28ba2c67": "2026-12-11T14:00:59.829022+00:00",
-    "92fb5c238a0fd83c": "2026-12-11T14:00:59.829022+00:00",
-    "9ad061e16651d843": "2026-12-11T14:00:59.829022+00:00",
-    "4e75aadd1dc133d3": "2026-12-11T14:00:59.829022+00:00",
-    "4c6b4296a786e1ba": "2026-12-11T14:00:59.829022+00:00",
-    "836c0b64649763b2": "2026-12-11T14:00:59.829022+00:00",
-    "69676b3e8a9abd2e": "2026-12-11T14:00:59.829022+00:00",
-    "4f04a7765e4b52ce": "2026-12-11T14:00:59.829022+00:00",
-    "556d1f1be82f4f35": "2026-12-11T14:00:59.829022+00:00",
-    "889b0fe3ef87f744": "2026-12-11T14:00:59.829022+00:00",
-    "0dfcc9fce8abfa17": "2026-12-11T14:00:59.829022+00:00",
-    "daf557dc5e93771a": "2026-12-11T14:00:59.829022+00:00",
-    "ec60ad79575a9b34": "2026-12-11T14:00:59.829022+00:00",
-    "734b0a90591a5157": "2026-12-11T14:00:59.829022+00:00",
-    "716395c05ed7714d": "2026-12-11T14:00:59.829022+00:00",
-    "98be8be9c796f7f4": "2026-12-11T14:00:59.829022+00:00",
-    "dd605ec5a1c3d61b": "2026-12-11T14:00:59.829022+00:00",
-    "a32d3c02e640e0cc": "2026-12-11T14:00:59.829022+00:00",
-    "2eeea2ac94e8b737": "2026-12-11T14:00:59.829022+00:00",
-    "e2370a9c504fccdd": "2026-12-11T14:00:59.829022+00:00",
-    "d90d941dff5813a3": "2026-12-11T14:00:59.829022+00:00",
-    "ea1ce03cce9c62e3": "2026-12-11T14:00:59.829022+00:00",
-    "6ceb42c7561582df": "2026-12-11T14:00:59.829022+00:00",
-    "d73cbbc777cb5a64": "2026-12-11T14:00:59.829022+00:00",
-    "b1813999869eb2fe": "2026-12-11T14:00:59.829022+00:00",
-    "e75db161d6a42f35": "2026-12-11T14:00:59.829022+00:00",
-    "c6116d027f2a56bf": "2026-12-11T14:00:59.829022+00:00",
-    "9edeaee58b295c31": "2026-12-11T14:00:59.829022+00:00",
-    "35ec2d2069785e91": "2026-12-11T14:00:59.829022+00:00",
-    "e12b3038c4019a60": "2026-12-11T14:00:59.829022+00:00",
-    "f9bff2831e242bf8": "2026-12-11T14:00:59.829022+00:00",
-    "da336cd5c90edd45": "2026-12-11T14:00:59.829022+00:00",
-    "bfc856d725b53f94": "2026-12-11T14:00:59.829022+00:00",
-    "f9730a5cc1363510": "2026-12-11T14:00:59.829022+00:00",
-    "45d91f5c0a8bd33d": "2026-12-11T14:00:59.829022+00:00",
-    "b62ff25ddf42694f": "2026-12-11T14:00:59.829022+00:00",
-    "add86fb9321e6b15": "2026-12-11T14:00:59.829022+00:00",
-    "61f10ca4640c3d4c": "2026-12-11T14:00:59.829022+00:00",
-    "4c654ed3f3d436c6": "2026-12-11T14:00:59.829022+00:00",
-    "10ad59d9239c6162": "2026-12-11T14:00:59.829022+00:00",
-    "0731f1c95a5addea": "2026-12-11T14:00:59.829022+00:00",
-    "8b36a005a6b11cdb": "2026-12-11T14:00:59.829022+00:00",
-    "0d00d4d816497a52": "2026-12-11T14:00:59.829022+00:00",
-    "49e7a23e3bd998d7": "2026-12-11T15:01:10.818516+00:00",
-    "482a4a9c366970f1": "2026-12-11T15:01:10.818516+00:00",
-    "08cba384d5a8d417": "2026-12-11T15:01:10.818516+00:00",
-    "b7295d279720233c": "2026-12-11T15:01:10.818516+00:00",
-    "c5d5c50f65756c02": "2026-12-11T15:01:10.818516+00:00",
-    "b7ff30fcf1114a7d": "2026-12-11T15:01:10.818516+00:00",
-    "fea878ed6d259336": "2026-12-11T15:01:10.818516+00:00",
-    "a0defcc50cd8bf83": "2026-12-11T15:01:10.818516+00:00",
-    "dcd8c4e37e4639ca": "2026-12-11T15:01:10.818516+00:00",
-    "66b00294a82a4179": "2026-12-11T15:01:10.818516+00:00",
-    "0aab2a1be4dcaef9": "2026-12-11T15:01:10.818516+00:00",
-    "e11a7f59e3f1821a": "2026-12-11T15:01:10.818516+00:00",
-    "c9c47a00565ddadc": "2026-12-11T15:01:10.818516+00:00",
-    "6aed8d8848b7c993": "2026-12-11T15:01:10.818516+00:00",
-    "b95ae37c56d03493": "2026-12-11T15:01:10.818516+00:00",
-    "720ad80ae9005d84": "2026-12-11T15:01:10.818516+00:00",
-    "f574d8fe5cfbfc60": "2026-12-11T15:01:10.818516+00:00",
-    "d9cfaee55c72c032": "2026-12-11T15:01:10.818516+00:00",
-    "0c31880ce468a374": "2026-12-11T15:01:10.818516+00:00",
-    "6034320481cde64e": "2026-12-11T15:01:10.818516+00:00",
-    "4bf00467b0f395ed": "2026-12-11T15:01:10.818516+00:00",
-    "70d4d954b305fd16": "2026-12-11T15:01:10.818516+00:00",
-    "99bd79cc2a33c6a4": "2026-12-11T15:01:10.818516+00:00",
-    "7c11a7ea5eb51aa2": "2026-12-11T15:01:10.818516+00:00",
-    "112309233a85cdbd": "2026-12-11T15:01:10.818516+00:00",
-    "cddba2cd4766bbb9": "2026-12-11T15:01:10.818516+00:00",
-    "f232402fa3270256": "2026-12-11T15:01:10.818516+00:00",
-    "9f0b27a5e61700fe": "2026-12-11T15:01:10.818516+00:00",
-    "7b3f895e35efad52": "2026-12-11T15:01:10.818516+00:00",
-    "434b419bdeb9c9e2": "2026-12-11T15:01:10.818516+00:00",
-    "ad4f35636ea8a2ef": "2026-12-11T15:01:10.818516+00:00",
-    "9df066bf25b4854e": "2026-12-11T15:01:10.818516+00:00",
-    "b238d9e9a05d6aab": "2026-12-11T15:01:10.818516+00:00",
-    "e26ff0d41a5ec710": "2026-12-11T15:01:10.818516+00:00",
-    "978c0f7fb70d0f3b": "2026-12-11T15:01:10.818516+00:00",
-    "2ef14228743a88d9": "2026-12-11T15:01:10.818516+00:00",
-    "02182cb5954b7f06": "2026-12-11T15:01:10.818516+00:00",
-    "f25380d347ae5ef9": "2026-12-11T15:01:10.818516+00:00",
-    "1ad0f357b9c65e3c": "2026-12-11T15:01:10.818516+00:00",
-    "345c12aa1934b942": "2026-12-11T15:01:10.818516+00:00",
-    "a67f7876b3074846": "2026-12-11T15:01:10.818516+00:00",
-    "2192d886286342d2": "2026-12-11T15:01:10.818516+00:00",
-    "b3cba180a81f7dd0": "2026-12-11T15:01:10.818516+00:00",
-    "03e06e0b7597e044": "2026-12-11T15:01:10.818516+00:00",
-    "7efc3fa94c619a90": "2026-12-11T15:01:10.818516+00:00",
-    "12cfc2143b2e15e1": "2026-12-11T15:01:10.818516+00:00",
-    "5cbae39146b9da62": "2026-12-11T15:01:10.818516+00:00",
-    "66d50811218064a3": "2026-12-11T15:01:10.818516+00:00",
-    "7c1221f77f4bf0dc": "2026-12-11T15:01:10.818516+00:00",
-    "cce71ca507c4bd09": "2026-12-11T15:01:10.818516+00:00",
     "2a019d6cf39d59e5": "2026-12-11T16:01:05.741011+00:00",
     "7d9974ccad6e3b46": "2026-12-11T16:01:05.741011+00:00",
     "60b2f3dec544409a": "2026-12-11T16:01:05.741011+00:00",
@@ -10218,27 +10117,37 @@
     "384094a9cb4bbc41": "2026-12-25T14:00:49.332075+00:00",
     "77d727cfe6cbcd10": "2026-12-25T14:00:49.332075+00:00",
     "5fbe4310af7ce24f": "2026-12-25T14:00:49.332075+00:00",
-    "8ae9d19bb01e63ea": "2026-12-25T14:00:49.332075+00:00"
+    "8ae9d19bb01e63ea": "2026-12-25T14:00:49.332075+00:00",
+    "797bcd421bd2d00d": "2026-12-25T15:01:46.098585+00:00",
+    "ccee37320a243956": "2026-12-25T15:01:46.098585+00:00",
+    "ccec372b8b9cce4e": "2026-12-25T15:01:46.098585+00:00",
+    "34f359e117b51588": "2026-12-25T15:01:46.098585+00:00",
+    "edbb1f4d11645523": "2026-12-25T15:01:46.098585+00:00",
+    "704edf76bd64cd5b": "2026-12-25T15:01:46.098585+00:00",
+    "4665db0f2f852d95": "2026-12-25T15:01:46.098585+00:00",
+    "0c429bd75b85bcb5": "2026-12-25T15:01:46.098585+00:00",
+    "55769c316233e8b8": "2026-12-25T15:01:46.098585+00:00",
+    "4c20cc3a8e22ad4d": "2026-12-25T15:01:46.098585+00:00",
+    "cbfe6136aedfd265": "2026-12-25T15:01:46.098585+00:00",
+    "fd98e4a293588d7b": "2026-12-25T15:01:46.098585+00:00",
+    "04a61ae8f25e5c08": "2026-12-25T15:01:46.098585+00:00",
+    "dee4f6070b7be9c0": "2026-12-25T15:01:46.098585+00:00",
+    "f3aa3063cbbfd30c": "2026-12-25T15:01:46.098585+00:00",
+    "5adbbc257bd8aed0": "2026-12-25T15:01:46.098585+00:00",
+    "910bd1023bae7d31": "2026-12-25T15:01:46.098585+00:00",
+    "b4e28cf9fc38f978": "2026-12-25T15:01:46.098585+00:00",
+    "e0c92f8ffb30bc49": "2026-12-25T15:01:46.098585+00:00",
+    "6e48c1f1e40fa634": "2026-12-25T15:01:46.098585+00:00",
+    "1c664f2b5312d482": "2026-12-25T15:01:46.098585+00:00",
+    "4a82aaca3c8351bd": "2026-12-25T15:01:46.098585+00:00",
+    "a61313e75d2246b9": "2026-12-25T15:01:46.098585+00:00",
+    "61d1dfb10b17ee66": "2026-12-25T15:01:46.098585+00:00",
+    "8bf22d8e938c89fb": "2026-12-25T15:01:46.098585+00:00",
+    "a168e9623f4752a8": "2026-12-25T15:01:46.098585+00:00",
+    "d6f59414e2677c5d": "2026-12-25T15:01:46.098585+00:00",
+    "237fab1c5784ec37": "2026-12-25T15:01:46.098585+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-12-11T14:01:02.325776+00:00",
-      "headline_az": "Paşinyandan sülh açıqlaması: \"Azərbaycanla sənəd yeni dövr açır\"",
-      "summary_az": "Ermənistanın Baş naziri Nikol Paşinyan Azərbaycanla sülhün Cənubi Qafqazın tarixində tamamilə yeni səhifə açdığını bildirib. Tərəflər arasında münasibətlərin normallaşması istiqamətindəki bəyanatlar bölgədə yeni geosiyasi reallıqlar yaradır.",
-      "topic_key": "armenia-azerbaijan-peace-new-chapter",
-      "sources": [
-        "AzerNews"
-      ]
-    },
-    {
-      "published_at": "2026-12-11T15:01:11.813166+00:00",
-      "headline_az": "Kiyevdə partlayış: Aralarında generalın da olduğu 4 nəfər həlak olub",
-      "summary_az": "Ukraynanın paytaxtı Kiyevin mərkəzində avtomobilin partladılması nəticəsində 4 nəfər dünyasını dəyişib. Həlak olanlar arasında bir tuğgeneralın da olduğu bildirilir.",
-      "topic_key": "kiev-car-explosion",
-      "sources": [
-        "CNN Türk"
-      ]
-    },
     {
       "published_at": "2026-12-11T16:01:06.637345+00:00",
       "headline_az": "Zaporojyedə dəhşətli hücum: 20 nəfər həlak oldu",
@@ -12208,9 +12117,40 @@
       "sources": [
         "TRT Haber"
       ]
+    },
+    {
+      "published_at": "2026-12-25T15:01:47.247813+00:00",
+      "headline_az": "Finlandiya hava məkanını pozan obyektin Rusiyaya məxsus olduğunu açıqlayıb",
+      "summary_az": "Finlandiya Prezidenti Alexander Stubb, dekabrın 23-də ölkənin hava məkanını pozaraq vurulan hava cisminin Rusiya istehsalı olan seyir raketi olduğunu təsdiqləyib. Hadisə regionda gərginliyi artırıb.",
+      "topic_key": "finland-russia-missile-incident",
+      "sources": [
+        "TRT Haber"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "İran və Avstraliya arasında 'terror' qalmaqalı: Hərbi qüvvələr qarşılıqlı siyahıya salındı",
+      "summary_az": "İran, Avstraliyanın İslam İnqilabı Keşikçiləri Korpusunu 'terror təşkilatı' elan etməsinə cavab olaraq, Avstraliya Hərbi Dəniz Qüvvələrini eyni siyahıya daxil edib. Bu addım iki ölkə arasında diplomatik münasibətləri daha da gərginləşdirib.",
+      "category": "Dünya",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "iran-australia-terror-designation",
+      "source_indices": [
+        13
+      ],
+      "sources": [
+        {
+          "name": "NTV Dünya",
+          "url": "https://www.ntv.com.tr/dunya/irandan-misilleme-avustralya-deniz-kuvvetlerini-teror-orgutu-ilan-etti-1757240"
+        }
+      ],
+      "importance": 8,
+      "image_url": "https://images.ntv.com.tr/images/iran-357922.jpg",
+      "queued_at": "2026-12-25T15:01:46.095009+00:00"
+    },
     {
       "headline_az": "Alman mətbuatı: Türkiyə \"KIZILELMA\" ilə NATO-da liderdir",
       "summary_az": "Tanınmış Almaniya aviasiya və müdafiə jurnalı \"Flug Revue\" Türkiyənin ilk insansız döyüş təyyarəsi olan \"KIZILELMA\"nın texnoloji imkanlarını tərifləyib. Nəşr bildirib ki, bu uğur Türkiyəni alyansda öncü mövqeyə çıxarır.",
@@ -12232,56 +12172,6 @@
       "importance": 8,
       "image_url": "",
       "queued_at": "2026-12-25T13:01:00.929097+00:00"
-    },
-    {
-      "headline_az": "AZAL qəzasının ildönümü: Qurbanların xatirəsi yad edildi",
-      "summary_az": "Azərbaycan Hava Yollarına məxsus təyyarənin Aktau yaxınlığında qəzaya uğramasından iki il ötür. II Fəxri xiyabanda keçirilən anım mərasimində qurbanların xatirəsi ehtiramla yad olunub, həlak olanların ailələri hüquqi ədalətin bərpa olunmasını gözlədiklərini bildiriblər.",
-      "category": "Azərbaycan",
-      "region": "az",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "azal-aktau-tragedy-anniversary",
-      "source_indices": [
-        4,
-        6,
-        12
-      ],
-      "sources": [
-        {
-          "name": "Oxu.az",
-          "url": "https://oxu.az/hadise/hokume-eliyevanin-atasi-arzumuz-budur-ki-gunahkarlar-layiqli-ceza-alsin"
-        },
-        {
-          "name": "AzerNews",
-          "url": "https://www.azernews.az/nation/269868.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "https://images.oxu.az/2026/12/25/cFauAC7IOt8CEGrXBFra4Efpm6dEGT9bLTj9D6W0:640.webp",
-      "queued_at": "2026-12-25T07:00:44.680710+00:00"
-    },
-    {
-      "headline_az": "Böyük köç davam edir: Ağdam, Xocalı və Zəngilana yeni ailələr yola salındı",
-      "summary_az": "İşğaldan azad edilmiş ərazilərə qayıdış prosesi sürətlə davam edir. Növbəti mərhələdə Ağdam, Xocalı və Zəngilan rayonlarına ümumilikdə 240 ailə (692 nəfər) daimi yaşayış üçün yola salınıb.",
-      "category": "Azərbaycan",
-      "region": "az",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "azerbaijan-resettlement-liberated-territories",
-      "source_indices": [
-        13
-      ],
-      "sources": [
-        {
-          "name": "AzerNews",
-          "url": "https://www.azernews.az/nation/269867.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "https://www.azernews.az/media/2026/12/25/images.jpg",
-      "queued_at": "2026-12-25T07:00:44.680710+00:00"
     }
   ]
 }
