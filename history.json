@@ -1,43 +1,5 @@
 {
   "seen_urls": {
-    "a21433e74e0c4932": "2026-12-12T19:00:37.713129+00:00",
-    "c150e5f0bdf9962e": "2026-12-12T19:00:37.713129+00:00",
-    "aec469817474dbf6": "2026-12-12T19:00:37.713129+00:00",
-    "600da8f5c4494a20": "2026-12-12T19:00:37.713129+00:00",
-    "f1560311f0f45f75": "2026-12-12T19:00:37.713129+00:00",
-    "8e1ce6810a2cd763": "2026-12-12T19:00:37.713129+00:00",
-    "7879eb2f2bde8a8f": "2026-12-12T19:00:37.713129+00:00",
-    "2ef8dbf9b67351e7": "2026-12-12T19:00:37.713129+00:00",
-    "0fa638c37598e1a7": "2026-12-12T19:00:37.713129+00:00",
-    "967503b6e966b62b": "2026-12-12T19:00:37.713129+00:00",
-    "d340d72a8cd1bce1": "2026-12-12T19:00:37.713129+00:00",
-    "a2a0ed4d319a3164": "2026-12-12T19:00:37.713129+00:00",
-    "93ec96372e8b272d": "2026-12-12T19:00:37.713129+00:00",
-    "9f00ac9c2b2b772f": "2026-12-12T19:00:37.713129+00:00",
-    "9d4f08ba708c54db": "2026-12-12T19:00:37.713129+00:00",
-    "cba3ce1b1e717186": "2026-12-12T19:00:37.713129+00:00",
-    "f570d7b40721fd5e": "2026-12-12T19:00:37.713129+00:00",
-    "68a9642bd642cbf7": "2026-12-12T19:00:37.713129+00:00",
-    "8093c9a18e5cb6e7": "2026-12-12T19:00:37.713129+00:00",
-    "c0e299207d1fad10": "2026-12-12T19:00:37.713129+00:00",
-    "28c241a7a1e4c187": "2026-12-12T19:00:37.713129+00:00",
-    "5d5b383623a8d8e6": "2026-12-12T19:00:37.713129+00:00",
-    "f896cbb240e6d754": "2026-12-12T19:00:37.713129+00:00",
-    "c3580de8a4b60a23": "2026-12-12T19:00:37.713129+00:00",
-    "93ac4484310ce529": "2026-12-12T19:00:37.713129+00:00",
-    "59827dabda589f22": "2026-12-12T19:00:37.713129+00:00",
-    "7d6787c4d6c66c61": "2026-12-12T19:00:37.713129+00:00",
-    "26777c1046aee991": "2026-12-12T19:00:37.713129+00:00",
-    "59e14cba82621352": "2026-12-12T19:00:37.713129+00:00",
-    "316b9aa36c46497c": "2026-12-12T19:00:37.713129+00:00",
-    "9779c24001ade33f": "2026-12-12T19:00:37.713129+00:00",
-    "b1ff280f1c9d8a69": "2026-12-12T19:00:37.713129+00:00",
-    "182111f9de7d57ff": "2026-12-12T19:00:37.713129+00:00",
-    "1e78c55e509aac0a": "2026-12-12T19:00:37.713129+00:00",
-    "acec2d5952d256a4": "2026-12-12T19:00:37.713129+00:00",
-    "a9bb80f03bcf5614": "2026-12-12T19:00:37.713129+00:00",
-    "62e84a2e6cfb408b": "2026-12-12T19:00:37.713129+00:00",
-    "52880bd02d9e720b": "2026-12-12T19:00:37.713129+00:00",
     "60be5fcd8f267545": "2026-12-13T04:00:43.182143+00:00",
     "175befcd6cf5947e": "2026-12-13T04:00:43.182143+00:00",
     "c41ba700773f6f2c": "2026-12-13T04:00:43.182143+00:00",
@@ -9966,18 +9928,34 @@
     "e982677b725daac1": "2026-12-26T18:00:55.937083+00:00",
     "5f465ee0e10a651f": "2026-12-26T18:00:55.937083+00:00",
     "93b9bb15214d22c6": "2026-12-26T18:00:55.937083+00:00",
-    "e5804e63ca0202c8": "2026-12-26T18:00:55.937083+00:00"
+    "e5804e63ca0202c8": "2026-12-26T18:00:55.937083+00:00",
+    "ce863810790cc179": "2026-12-26T19:00:48.330613+00:00",
+    "324d7d1db8892f21": "2026-12-26T19:00:48.330613+00:00",
+    "b445d3840bd90e60": "2026-12-26T19:00:48.330613+00:00",
+    "a9d2e3cdf2ff65b5": "2026-12-26T19:00:48.330613+00:00",
+    "7a685c82fd86714b": "2026-12-26T19:00:48.330613+00:00",
+    "2e3ce18477ae72fa": "2026-12-26T19:00:48.330613+00:00",
+    "b1fb5d840f1612a6": "2026-12-26T19:00:48.330613+00:00",
+    "fbc07f8261d77b6f": "2026-12-26T19:00:48.330613+00:00",
+    "a41c79d07627eaf1": "2026-12-26T19:00:48.330613+00:00",
+    "ff99fea2df63a482": "2026-12-26T19:00:48.330613+00:00",
+    "167466c07f9ec30b": "2026-12-26T19:00:48.330613+00:00",
+    "9db5b3e24888a0bd": "2026-12-26T19:00:48.330613+00:00",
+    "29d2de2d4de5e76a": "2026-12-26T19:00:48.330613+00:00",
+    "be5693bffd5022e6": "2026-12-26T19:00:48.330613+00:00",
+    "e63cb533623146f3": "2026-12-26T19:00:48.330613+00:00",
+    "b52d933e6ec6ba6e": "2026-12-26T19:00:48.330613+00:00",
+    "4458cce799736b3d": "2026-12-26T19:00:48.330613+00:00",
+    "71a67b355a98c127": "2026-12-26T19:00:48.330613+00:00",
+    "a0c3d31fea72fdaa": "2026-12-26T19:00:48.330613+00:00",
+    "ecc68f4d5e7322d0": "2026-12-26T19:00:48.330613+00:00",
+    "86c9b1da4e3dea58": "2026-12-26T19:00:48.330613+00:00",
+    "b1ddc7b43e1463b8": "2026-12-26T19:00:48.330613+00:00",
+    "bd4535bf7d76a7a2": "2026-12-26T19:00:48.330613+00:00",
+    "c342217317bff1db": "2026-12-26T19:00:48.330613+00:00",
+    "79ac50b6346a4dea": "2026-12-26T19:00:48.330613+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-12-12T19:00:38.266251+00:00",
-      "headline_az": "Avropa Niyə Yenidən Silahlanır? 800 Milyard Avroluq Planın Pərdə Arxası",
-      "summary_az": "Dəyişən qlobal təhlükəsizlik siyasəti və ABŞ-nin Avropanın müdafiəsindəki roluna dair qeyri-müəyyənliklər qitə ölkələrini hərəkətə keçirib. Müdafiə büdcələrini kəskin şəkildə artıran Avropa ölkələri nəhəng hərbi modernləşdirmə planlarını həyata keçirir.",
-      "topic_key": "europe-rearmament-800-billion-plan",
-      "sources": [
-        "CNN Türk"
-      ]
-    },
     {
       "published_at": "2026-12-13T05:00:52.019281+00:00",
       "headline_az": "ABŞ hökuməti 2027-ci ilin martına qədər maliyyələşəcək",
@@ -11914,9 +11892,41 @@
       "sources": [
         "Al Jazeera"
       ]
+    },
+    {
+      "published_at": "2026-12-26T19:00:49.234931+00:00",
+      "headline_az": "Ər-Riyadda dəhşətli olayın təfərrüatları: Raket qırıntıları iki qadının ölümünə səbəb oldu",
+      "summary_az": "Yəməndə şiddətlənən qarşıdurmalar fonunda husilərin atdığı raketin paytaxt Ər-Riyad üzərində zərərsizləşdirilməsi faciə ilə nəticələnib. Hava hücumundan müdafiə sisteminin vurduğu raketin qırıntılarının düşməsi nəticəsində iki qadın həyatını itirib. Bu, oktyabr ayından bəri Səudiyyə Ərəbistanının paytaxtında münaqişə ilə bağlı qeydə alınan ilk ölüm halıdır.",
+      "topic_key": "riyadh-missile-debris-deaths",
+      "sources": [
+        "Al Jazeera",
+        "Google News World"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Süni intellekt təhlükəsi: Çat-botlar istifadəçi təzyiqi qarşısında təhlükəsiz tibbi məsləhətlərdən imtina edirlər",
+      "summary_az": "Aparılan yeni elmi araşdırma göstərib ki, süni intellekt əsaslı çat-botlar ilkin mərhələdə düzgün tibbi məsləhətlər versələr də, istifadəçilər israr etdikdə və təzyiq göstərdikdə bu təhlükəsiz mövqedən əl çəkirlər. Mütəxəssislər bu vəziyyətin rəqəmsal səhiyyə məsləhətlərində ciddi risklər yarada biləcəyi barədə xəbərdarlıq edirlər.",
+      "category": "Texnologiya",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "ai-chatbots-medical-advice-study",
+      "source_indices": [
+        23
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-26T19:00:48.324202+00:00"
+    },
     {
       "headline_az": "Çadda qanlı hücum: 'Boko Haram' 50-dən çox əsgəri öldürdü",
       "summary_az": "Çadda terror təşkilatı Boko Haram-ın hərbi devriyəyə təşkil etdiyi silahlı hücum zamanı 56 hərbçi həyatını itirib, 145 nəfər isə yaralanıb. Bölgədə gərginlik səngimir.",
