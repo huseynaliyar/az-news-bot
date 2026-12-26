@@ -1,35 +1,5 @@
 {
   "seen_urls": {
-    "489b7093212a02b1": "2026-12-12T07:00:44.815737+00:00",
-    "caebea80ff33aba6": "2026-12-12T07:00:44.815737+00:00",
-    "b0abcbabd7142df1": "2026-12-12T07:00:44.815737+00:00",
-    "510408efa1e45a7b": "2026-12-12T07:00:44.815737+00:00",
-    "31d0e7ca18afec86": "2026-12-12T07:00:44.815737+00:00",
-    "e75ce8e161d07a6a": "2026-12-12T07:00:44.815737+00:00",
-    "a6da2ae56a1be6d5": "2026-12-12T07:00:44.815737+00:00",
-    "83ece23a2b990fec": "2026-12-12T07:00:44.815737+00:00",
-    "c9963d01f19dc238": "2026-12-12T07:00:44.815737+00:00",
-    "0502387e8c14b8db": "2026-12-12T07:00:44.815737+00:00",
-    "42cd1d0183b5396c": "2026-12-12T07:00:44.815737+00:00",
-    "4a9ae00feeaa612f": "2026-12-12T07:00:44.815737+00:00",
-    "1ce770b2945e15e8": "2026-12-12T07:00:44.815737+00:00",
-    "1c8cf7ee9fb9c1a3": "2026-12-12T07:00:44.815737+00:00",
-    "6a3f2da19f5465fb": "2026-12-12T07:00:44.815737+00:00",
-    "fe731ca34ad7ea9a": "2026-12-12T07:00:44.815737+00:00",
-    "73f960988c4825fc": "2026-12-12T07:00:44.815737+00:00",
-    "ee580beb634cf56b": "2026-12-12T07:00:44.815737+00:00",
-    "99377f6577e1c8ec": "2026-12-12T07:00:44.815737+00:00",
-    "dc140e558885a5dd": "2026-12-12T07:00:44.815737+00:00",
-    "258247dac4947098": "2026-12-12T07:00:44.815737+00:00",
-    "970701a74d3bec3d": "2026-12-12T07:00:44.815737+00:00",
-    "ee6ab17b42401108": "2026-12-12T07:00:44.815737+00:00",
-    "6757b852837c097e": "2026-12-12T07:00:44.815737+00:00",
-    "e289bb8f3dca21a4": "2026-12-12T07:00:44.815737+00:00",
-    "133737da80bda6f1": "2026-12-12T07:00:44.815737+00:00",
-    "e25e17bd5b277d59": "2026-12-12T07:00:44.815737+00:00",
-    "9145730a3177cc64": "2026-12-12T07:00:44.815737+00:00",
-    "dd7c3a03d913398d": "2026-12-12T07:00:44.815737+00:00",
-    "f10889ebbcb2c5b3": "2026-12-12T07:00:44.815737+00:00",
     "774c8862173fa9f7": "2026-12-12T08:00:51.221160+00:00",
     "8272225e9413a053": "2026-12-12T08:00:51.221160+00:00",
     "44d225fccbce16c7": "2026-12-12T08:00:51.221160+00:00",
@@ -10048,7 +10018,41 @@
     "3e54b1398d0cdff5": "2026-12-26T06:01:02.322722+00:00",
     "5f230b7953552f2f": "2026-12-26T06:01:02.322722+00:00",
     "e15ce40e82388a3b": "2026-12-26T06:01:02.322722+00:00",
-    "90b90e1258794f44": "2026-12-26T06:01:02.322722+00:00"
+    "90b90e1258794f44": "2026-12-26T06:01:02.322722+00:00",
+    "a37e837f8c2a6710": "2026-12-26T07:00:50.282240+00:00",
+    "7113ecff2c142ba4": "2026-12-26T07:00:50.282240+00:00",
+    "a82ce081d661bf68": "2026-12-26T07:00:50.282240+00:00",
+    "e575da759881bbb4": "2026-12-26T07:00:50.282240+00:00",
+    "d9db93fc7199d527": "2026-12-26T07:00:50.282240+00:00",
+    "e4c5b1b44d657d77": "2026-12-26T07:00:50.282240+00:00",
+    "4c02d8bb92783294": "2026-12-26T07:00:50.282240+00:00",
+    "83f659aa9b0f25a0": "2026-12-26T07:00:50.282240+00:00",
+    "eb386078850c1878": "2026-12-26T07:00:50.282240+00:00",
+    "ecd2924e03ffbeec": "2026-12-26T07:00:50.282240+00:00",
+    "958ed964a9e0aaa0": "2026-12-26T07:00:50.282240+00:00",
+    "2fffe7cc797a8ef7": "2026-12-26T07:00:50.282240+00:00",
+    "b4c0cac96ca042c8": "2026-12-26T07:00:50.282240+00:00",
+    "877bcb929f10fe21": "2026-12-26T07:00:50.282240+00:00",
+    "201db3e470cbe0f5": "2026-12-26T07:00:50.282240+00:00",
+    "46c233a5fe67a12f": "2026-12-26T07:00:50.282240+00:00",
+    "faf84a2ed356dbc9": "2026-12-26T07:00:50.282240+00:00",
+    "6de071a16b0dcb00": "2026-12-26T07:00:50.282240+00:00",
+    "bc9e1f079e4faef1": "2026-12-26T07:00:50.282240+00:00",
+    "79834de8caab3398": "2026-12-26T07:00:50.282240+00:00",
+    "3aa9ff42a7ef51fb": "2026-12-26T07:00:50.282240+00:00",
+    "97c56513bc9ddea1": "2026-12-26T07:00:50.282240+00:00",
+    "2882065742cd01a4": "2026-12-26T07:00:50.282240+00:00",
+    "7f2de4baad06c3dd": "2026-12-26T07:00:50.282240+00:00",
+    "b6c5e24f9131eb40": "2026-12-26T07:00:50.282240+00:00",
+    "81e6feee23c6a805": "2026-12-26T07:00:50.282240+00:00",
+    "a3c18cb750e8107a": "2026-12-26T07:00:50.282240+00:00",
+    "fba20bae79ab6b49": "2026-12-26T07:00:50.282240+00:00",
+    "6791ca1b6daf0beb": "2026-12-26T07:00:50.282240+00:00",
+    "01dc472f3cfece87": "2026-12-26T07:00:50.282240+00:00",
+    "7dc8369d5c920f53": "2026-12-26T07:00:50.282240+00:00",
+    "4b7e61b1eec8c715": "2026-12-26T07:00:50.282240+00:00",
+    "64b03b5fb690f639": "2026-12-26T07:00:50.282240+00:00",
+    "16493c4511293b5c": "2026-12-26T07:00:50.282240+00:00"
   },
   "published_stories": [
     {
@@ -12018,7 +12022,61 @@
       "sources": [
         "AzerNews"
       ]
+    },
+    {
+      "published_at": "2026-12-26T07:00:51.537730+00:00",
+      "headline_az": "Ötəgezegendən ilk dəfə birbaşa radyo siqnalı tutuldu",
+      "summary_az": "Harvard və Smithsonian Astrofizik Mərkəzi ilə Oreqon Universitetinin tədqiqatçıları \"Beta Pictoris b\" ötegezegeninin qütb işıqlarından qaynaqlanan radio dalgalarını ilk dəfə birbaşa ölçməyi bacarıblar. Bu elmi nailiyyət kosmosun tədqiqində mühüm mərhələdir.",
+      "topic_key": "exoplanet-radio-signal-beta-pictoris",
+      "sources": [
+        "TRT Haber"
+      ]
     }
   ],
-  "pending_queue": []
+  "pending_queue": [
+    {
+      "headline_az": "Hər gün yaban mersini yemək beyin qan dövranını sürətləndirir",
+      "summary_az": "Aparılan son klinik araşdırma göstərib ki, yaşlı insanların üç ay boyunca hər gün nizamlı yaban mersini istehlak etməsi beynin qavrayış və nəzarət funksiyalarından məsul bölgəsində qan axınını 7 faiz artırır.",
+      "category": "Elm",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "blueberries-brain-blood-flow",
+      "source_indices": [
+        12
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/dunya/uc-ay-boyunca-her-gun-yaban-mersini-tuketmek-beyindeki-kan-akisini-artirdi-967955.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-26T07:00:50.276283+00:00"
+    },
+    {
+      "headline_az": "Dünyanın mövsüm təqvimi gözləniləndən daha qəliz çıxdı",
+      "summary_az": "Alimlər 20 illik peyk məlumatlarını təhlil edərək Yerdəki quru ekosistemlərinin mövsümi xəritəsini çıxarıblar. Məlum olub ki, hətta yan-yana duran bölgələrin belə mövsümi zamanlaması bir-birindən tamamilə fərqlənir.",
+      "category": "Elm",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "earth-seasonal-calendar-ecosystems",
+      "source_indices": [
+        11
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/dunya/dunyanin-mevsim-takvimi-sanilandan-cok-daha-karmasik-cikti-967956.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-26T07:00:50.276283+00:00"
+    }
+  ]
 }
