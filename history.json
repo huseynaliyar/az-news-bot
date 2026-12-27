@@ -1,38 +1,5 @@
 {
   "seen_urls": {
-    "cce65a41efd5dc42": "2026-12-13T18:00:42.966848+00:00",
-    "6e4a704e6e4e3b18": "2026-12-13T18:00:42.966848+00:00",
-    "c0e874f7b7427eb3": "2026-12-13T18:00:42.966848+00:00",
-    "f5a242423d2cd229": "2026-12-13T18:00:42.966848+00:00",
-    "9b0ed11ba9ea9618": "2026-12-13T18:00:42.966848+00:00",
-    "5ec823646c2fc544": "2026-12-13T18:00:42.966848+00:00",
-    "3148f8c196b1a8c5": "2026-12-13T18:00:42.966848+00:00",
-    "4439287ed442f2fd": "2026-12-13T18:00:42.966848+00:00",
-    "821fca7c20407b76": "2026-12-13T18:00:42.966848+00:00",
-    "5c9497e68e11da46": "2026-12-13T18:00:42.966848+00:00",
-    "f2fbfb291daf898d": "2026-12-13T18:00:42.966848+00:00",
-    "cd86f668f2199f5d": "2026-12-13T18:00:42.966848+00:00",
-    "c6329122157f0efa": "2026-12-13T18:00:42.966848+00:00",
-    "e77023dca2419563": "2026-12-13T18:00:42.966848+00:00",
-    "ee27032751612015": "2026-12-13T18:00:42.966848+00:00",
-    "b00ee236aefe70f8": "2026-12-13T18:00:42.966848+00:00",
-    "0dc40b686dd80ddd": "2026-12-13T18:00:42.966848+00:00",
-    "3d68d90fc5e873d1": "2026-12-13T18:00:42.966848+00:00",
-    "7b72f1a5e134edba": "2026-12-13T18:00:42.966848+00:00",
-    "14c0f1e37bd3ffa0": "2026-12-13T18:00:42.966848+00:00",
-    "c3a117e1ba4c477f": "2026-12-13T18:00:42.966848+00:00",
-    "32c9a0796bfd2392": "2026-12-13T18:00:42.966848+00:00",
-    "4f28d2c845e198f8": "2026-12-13T18:00:42.966848+00:00",
-    "1a7dd013a36f5d0c": "2026-12-13T18:00:42.966848+00:00",
-    "e395adb48d4ff69a": "2026-12-13T18:00:42.966848+00:00",
-    "56fa55015b8bcd5e": "2026-12-13T18:00:42.966848+00:00",
-    "b19faf7f7d5bb390": "2026-12-13T18:00:42.966848+00:00",
-    "daec85e25688fa34": "2026-12-13T18:00:42.966848+00:00",
-    "af63d00698c480fb": "2026-12-13T18:00:42.966848+00:00",
-    "4ed7244c4b900b3b": "2026-12-13T18:00:42.966848+00:00",
-    "3dd06345d36e44fb": "2026-12-13T18:00:42.966848+00:00",
-    "3e628578bad98c42": "2026-12-13T18:00:42.966848+00:00",
-    "5216e4db3e27d822": "2026-12-13T18:00:42.966848+00:00",
     "d1f056373a1f5408": "2026-12-13T19:00:47.800014+00:00",
     "84b478b88f758acd": "2026-12-13T19:00:47.800014+00:00",
     "bcebb9c80386b3c1": "2026-12-13T19:00:47.800014+00:00",
@@ -9929,18 +9896,38 @@
     "495ad17fd4e8e5e8": "2026-12-27T17:00:52.246229+00:00",
     "0e27c2e55ea7a35e": "2026-12-27T17:00:52.246229+00:00",
     "c35754e170ee6053": "2026-12-27T17:00:52.246229+00:00",
-    "ad4b2a0c6d4d8117": "2026-12-27T17:00:52.246229+00:00"
+    "ad4b2a0c6d4d8117": "2026-12-27T17:00:52.246229+00:00",
+    "ce3a3496d6a3949a": "2026-12-27T18:00:46.447565+00:00",
+    "03d4cbd00194f048": "2026-12-27T18:00:46.447565+00:00",
+    "7ec90258f670aea1": "2026-12-27T18:00:46.447565+00:00",
+    "c6808ae4c2796570": "2026-12-27T18:00:46.447565+00:00",
+    "cf7b8cadf7ddee8d": "2026-12-27T18:00:46.447565+00:00",
+    "d671e882d1df7f69": "2026-12-27T18:00:46.447565+00:00",
+    "20888f1af3cbe4f4": "2026-12-27T18:00:46.447565+00:00",
+    "30e4b506705b97ad": "2026-12-27T18:00:46.447565+00:00",
+    "83edaf12a82a0059": "2026-12-27T18:00:46.447565+00:00",
+    "26d77fe2246db397": "2026-12-27T18:00:46.447565+00:00",
+    "7d880f369901485b": "2026-12-27T18:00:46.447565+00:00",
+    "2532bf781c850850": "2026-12-27T18:00:46.447565+00:00",
+    "a65deca31bd8648f": "2026-12-27T18:00:46.447565+00:00",
+    "3ff746c8f034e013": "2026-12-27T18:00:46.447565+00:00",
+    "2a22186a1e5ac3ee": "2026-12-27T18:00:46.447565+00:00",
+    "cb4c729126715481": "2026-12-27T18:00:46.447565+00:00",
+    "3c17f97827b3be1d": "2026-12-27T18:00:46.447565+00:00",
+    "223d7fec4ffb2370": "2026-12-27T18:00:46.447565+00:00",
+    "695e2624afbcb1f8": "2026-12-27T18:00:46.447565+00:00",
+    "2f8632f2163b3aa0": "2026-12-27T18:00:46.447565+00:00",
+    "d55cce2a9e271863": "2026-12-27T18:00:46.447565+00:00",
+    "3ca604ec8c6fba62": "2026-12-27T18:00:46.447565+00:00",
+    "fcdc319d16f6d74a": "2026-12-27T18:00:46.447565+00:00",
+    "13e30780b9a65061": "2026-12-27T18:00:46.447565+00:00",
+    "540db449d8a63b81": "2026-12-27T18:00:46.447565+00:00",
+    "24463a72fe4fbd34": "2026-12-27T18:00:46.447565+00:00",
+    "1c4078447627ea46": "2026-12-27T18:00:46.447565+00:00",
+    "1f68b41f57cb6b32": "2026-12-27T18:00:46.447565+00:00",
+    "acb1203b68e31b1c": "2026-12-27T18:00:46.447565+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-12-13T18:00:43.567709+00:00",
-      "headline_az": "Azərbaycanda 2027-ci ildən ödənişsiz dərman təminatı mexanizmi işə düşür",
-      "summary_az": "Gələn ildən etibarən ölkəmizdə ambulator şəraitdə müalicə alan vətəndaşların müəyyən qrupu üçün vacib dərman vasitələri icbari tibbi sığorta zərfi çərçivəsində ödənişsiz təmin ediləcək. Bu yenilik vətəndaşların müalicə xərclərini əhəmiyyətli dərəcədə azaldacaq.",
-      "topic_key": "azerbaijan-free-medication-2027",
-      "sources": [
-        "Oxu.az"
-      ]
-    },
     {
       "published_at": "2026-12-13T19:00:48.805324+00:00",
       "headline_az": "Türkiyə daxil 8 ölkədən İsrailə sərt qınaq",
@@ -11852,31 +11839,18 @@
       "sources": [
         "CNN Türk"
       ]
+    },
+    {
+      "published_at": "2026-12-27T18:00:47.103400+00:00",
+      "headline_az": "İsrail Suriyada su təchizatı stansiyasını hədəf aldı",
+      "summary_az": "İsrail qüvvələrinin Suriyanın cənubuna endirdiyi topçu zərbələri nəticəsində 15 min insana içməli su verən tesis sıradan çıxıb. Hücum səbəbindən yaxınlıqdakı yaşayış məntəqələri susuz və işıqsız qalıb.",
+      "topic_key": "israel-syria-water-facility-strike",
+      "sources": [
+        "NTV Dünya"
+      ]
     }
   ],
   "pending_queue": [
-    {
-      "headline_az": "İsrail Suriyada su təchizatı stansiyasını hədəf aldı",
-      "summary_az": "İsrail qüvvələrinin Suriyanın cənubuna endirdiyi topçu zərbələri nəticəsində 15 min insana içməli su verən tesis sıradan çıxıb. Hücum səbəbindən yaxınlıqdakı yaşayış məntəqələri susuz və işıqsız qalıb.",
-      "category": "Dünya",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "israel-syria-water-facility-strike",
-      "source_indices": [
-        14
-      ],
-      "sources": [
-        {
-          "name": "NTV Dünya",
-          "url": "https://www.ntv.com.tr/dunya/israil-suriyede-su-tesisini-vurdu-15-bin-kisiye-su-saglayan-tesis-hizmet-disi-kaldi-1757522"
-        }
-      ],
-      "importance": 8,
-      "image_url": "https://images.ntv.com.tr/images/thumbs_b_c_59b82949a231fcbaeb7ab9d8a587e109-384746.jpg",
-      "queued_at": "2026-12-27T17:00:52.241285+00:00"
-    },
     {
       "headline_az": "Xocavənddə mina partlayışı: Bir nəfər yaralanıb",
       "summary_az": "Xocavənd rayonunun Tağaverd kəndində baş verən mina partlayışı nəticəsində bir nəfər xəsarət alıb. Hadisə ilə bağlı aidiyyəti qurumlar tərəfindən araşdırma aparılır.",
