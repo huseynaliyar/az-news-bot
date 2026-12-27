@@ -1,41 +1,5 @@
 {
   "seen_urls": {
-    "d1f056373a1f5408": "2026-12-13T19:00:47.800014+00:00",
-    "84b478b88f758acd": "2026-12-13T19:00:47.800014+00:00",
-    "bcebb9c80386b3c1": "2026-12-13T19:00:47.800014+00:00",
-    "94b28fe313e9876b": "2026-12-13T19:00:47.800014+00:00",
-    "e88227c7edeeaa91": "2026-12-13T19:00:47.800014+00:00",
-    "0ded8edbfb29c9e4": "2026-12-13T19:00:47.800014+00:00",
-    "9b7dacb04035c44e": "2026-12-13T19:00:47.800014+00:00",
-    "530c14ed7ba44b13": "2026-12-13T19:00:47.800014+00:00",
-    "280da2796500118b": "2026-12-13T19:00:47.800014+00:00",
-    "141275be3002d1f3": "2026-12-13T19:00:47.800014+00:00",
-    "cd957644f0c793cf": "2026-12-13T19:00:47.800014+00:00",
-    "85fa58b6a1ae450a": "2026-12-13T19:00:47.800014+00:00",
-    "ca39247ef0cc2b79": "2026-12-13T19:00:47.800014+00:00",
-    "0344f210909185aa": "2026-12-13T19:00:47.800014+00:00",
-    "9bcfc83f9a8ccca1": "2026-12-13T19:00:47.800014+00:00",
-    "ef6e70fb29ae49b5": "2026-12-13T19:00:47.800014+00:00",
-    "9e902ea13ca48e85": "2026-12-13T19:00:47.800014+00:00",
-    "e38ff217d1ab1afe": "2026-12-13T19:00:47.800014+00:00",
-    "b722b54a6aadd214": "2026-12-13T19:00:47.800014+00:00",
-    "a9a7d53159e1e4ad": "2026-12-13T19:00:47.800014+00:00",
-    "1c23dcbe38d644a5": "2026-12-13T19:00:47.800014+00:00",
-    "833cbfaba4bee6ae": "2026-12-13T19:00:47.800014+00:00",
-    "7cc556299b1af6f4": "2026-12-13T19:00:47.800014+00:00",
-    "615078e7cde63e1c": "2026-12-13T19:00:47.800014+00:00",
-    "60c790922a38b34a": "2026-12-13T19:00:47.800014+00:00",
-    "455967c67a965cfa": "2026-12-13T19:00:47.800014+00:00",
-    "3578330dc75fb78d": "2026-12-13T19:00:47.800014+00:00",
-    "7e9d61435b22446f": "2026-12-13T19:00:47.800014+00:00",
-    "f4396000dcc96370": "2026-12-13T19:00:47.800014+00:00",
-    "88dc7942b371ad67": "2026-12-13T19:00:47.800014+00:00",
-    "5160fb510916a615": "2026-12-13T19:00:47.800014+00:00",
-    "4d19989af0ec9602": "2026-12-13T19:00:47.800014+00:00",
-    "70b94cfe4108bab8": "2026-12-13T19:00:47.800014+00:00",
-    "2040f34a103c665f": "2026-12-13T19:00:47.800014+00:00",
-    "3f242bd1a4c2a7e1": "2026-12-13T19:00:47.800014+00:00",
-    "ed97e6f820029829": "2026-12-13T19:00:47.800014+00:00",
     "4ae3f9cc6b6a16bb": "2026-12-14T04:00:52.431152+00:00",
     "e2ae72aac2755abd": "2026-12-14T04:00:52.431152+00:00",
     "3c1ff3df9e634ad7": "2026-12-14T04:00:52.431152+00:00",
@@ -9925,19 +9889,36 @@
     "24463a72fe4fbd34": "2026-12-27T18:00:46.447565+00:00",
     "1c4078447627ea46": "2026-12-27T18:00:46.447565+00:00",
     "1f68b41f57cb6b32": "2026-12-27T18:00:46.447565+00:00",
-    "acb1203b68e31b1c": "2026-12-27T18:00:46.447565+00:00"
+    "acb1203b68e31b1c": "2026-12-27T18:00:46.447565+00:00",
+    "e63dacfa4504a3f8": "2026-12-27T19:00:48.529289+00:00",
+    "e6f4e55bbfca2487": "2026-12-27T19:00:48.529289+00:00",
+    "bccf832c5d9a8589": "2026-12-27T19:00:48.529289+00:00",
+    "223f7cf199cdc87f": "2026-12-27T19:00:48.529289+00:00",
+    "7205adcd979f8a84": "2026-12-27T19:00:48.529289+00:00",
+    "676587236d158cfa": "2026-12-27T19:00:48.529289+00:00",
+    "b9a766d357a35bd2": "2026-12-27T19:00:48.529289+00:00",
+    "4cb5ce0a3eca3296": "2026-12-27T19:00:48.529289+00:00",
+    "6ffbfe7b0f244fa1": "2026-12-27T19:00:48.529289+00:00",
+    "f7cfc71247feb95a": "2026-12-27T19:00:48.529289+00:00",
+    "38f689caab2d41f6": "2026-12-27T19:00:48.529289+00:00",
+    "e04611bc8f25ea12": "2026-12-27T19:00:48.529289+00:00",
+    "ce8739c262e455cb": "2026-12-27T19:00:48.529289+00:00",
+    "a2c871947492849a": "2026-12-27T19:00:48.529289+00:00",
+    "04acd21928d5d5cd": "2026-12-27T19:00:48.529289+00:00",
+    "e5d2bfcf4bf4f6a0": "2026-12-27T19:00:48.529289+00:00",
+    "ede3e7c685484bf7": "2026-12-27T19:00:48.529289+00:00",
+    "c4f81b2771189a5f": "2026-12-27T19:00:48.529289+00:00",
+    "a47379f3e90b0b33": "2026-12-27T19:00:48.529289+00:00",
+    "c7c764f49291ade6": "2026-12-27T19:00:48.529289+00:00",
+    "d50bd238a0af05cd": "2026-12-27T19:00:48.529289+00:00",
+    "cfd9a3dd6e106b10": "2026-12-27T19:00:48.529289+00:00",
+    "7ccfed19b660fca0": "2026-12-27T19:00:48.529289+00:00",
+    "694b2beca342327e": "2026-12-27T19:00:48.529289+00:00",
+    "259668e1eb4788d2": "2026-12-27T19:00:48.529289+00:00",
+    "1187fb874d0a4b06": "2026-12-27T19:00:48.529289+00:00",
+    "03461fc0342658bd": "2026-12-27T19:00:48.529289+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-12-13T19:00:48.805324+00:00",
-      "headline_az": "Türkiyə daxil 8 ölkədən İsrailə sərt qınaq",
-      "summary_az": "Türkiyə, Səudiyyə Ərəbistanı, Qətər və digər 5 regional ölkənin xarici işlər nazirlikləri birgə bəyanat yayaraq İsrailin son hərbi hücumlarını ən sərt şəkildə qınayıblar. Bəyanatda bölgədə gərginliyin dərhal dayandırılması və humanitar böhranın qarşısının alınması üçün təcili addımlar atılması tələb olunub.",
-      "topic_key": "turkey-8-countries-israel-condemn",
-      "sources": [
-        "NTV Dünya",
-        "Google News TR"
-      ]
-    },
     {
       "published_at": "2026-12-14T04:00:53.367321+00:00",
       "headline_az": "Azərbaycan və Özbəkistan Zəngəzur dəhlizi üçün əməkdaşlıq əmrini imzaladı",
@@ -11848,6 +11829,17 @@
       "sources": [
         "NTV Dünya"
       ]
+    },
+    {
+      "published_at": "2026-12-27T19:00:49.854642+00:00",
+      "headline_az": "Sudan və Etiyopiya arasında gərginlik pik həddə: 'Saldırgan dövlət' elanı",
+      "summary_az": "Sudanın Təhlükəsizlik və Müdafiə Şurası sərhəddəki hücumlara görə Etiyopiyanı 'saldırgan dövlət' elan edib. Etiyopiya tərəfi isə ittihamları rədd edərək qüvvələrin onların ərazisindən hücum etmədiyini bəyan edib.",
+      "topic_key": "sudan-ethiopia-aggressor-tension",
+      "sources": [
+        "AzerNews",
+        "CNN Türk",
+        "Al Jazeera"
+      ]
     }
   ],
   "pending_queue": [
@@ -11899,28 +11891,6 @@
       "importance": 8,
       "image_url": "https://images.ntv.com.tr/images/2026-12-14T185937Z_869128227_RC2Z0PATCBBE_RTRMADP_3_IRAN-CRISIS-VATICAN-904259.JPG",
       "queued_at": "2026-12-27T12:00:56.203677+00:00"
-    },
-    {
-      "headline_az": "İsrail hökumətinə qarşı etirazlar sərt qarşıdurma ilə nəticələndi",
-      "summary_az": "İsraildə Baş nazir Benyamin Netanyahunun siyasətinə etiraz edən nümayişçilərlə polis arasında küçə qarşıdurmaları yaşanıb. Gərginlik zamanı onlarla hüquq-mühafizə əməkdaşı yaralanıb, çoxlu sayda etirazçı isə saxlanılıb.",
-      "category": "Dünya",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "israel-netanyahu-protests-clashes",
-      "source_indices": [
-        21
-      ],
-      "sources": [
-        {
-          "name": "Google News TR",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQV9tWHF5U2g1dTk5LUlvUm85aWl1SWQwVDVWSHpEa3RJbUduc3J6M2JPbkFVN0dPWHN2Y3NwZVotdnppb1hfeU8wUkJaTHd1bWU5dTNuazJtSXM4Z0hpOXhZeWVnUUtSNFIzeDBjdDJMLXBlbHZ2RVFybnBnemF5U1pKYWkxblk3RGc?oc=5"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-27T11:00:47.677012+00:00"
     }
   ]
 }
