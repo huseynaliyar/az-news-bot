@@ -1,43 +1,5 @@
 {
   "seen_urls": {
-    "1d5934df3d26ced0": "2026-12-13T12:00:40.523832+00:00",
-    "9d451dc222346db0": "2026-12-13T12:00:40.523832+00:00",
-    "6269f59c74f47605": "2026-12-13T12:00:40.523832+00:00",
-    "0d82fe6db534da07": "2026-12-13T12:00:40.523832+00:00",
-    "ddfb3f910e6450dc": "2026-12-13T12:00:40.523832+00:00",
-    "6f33019a20ead646": "2026-12-13T12:00:40.523832+00:00",
-    "705f2287fa8dd0c1": "2026-12-13T12:00:40.523832+00:00",
-    "825c96d2a0c2929e": "2026-12-13T12:00:40.523832+00:00",
-    "93585eaf3273999a": "2026-12-13T12:00:40.523832+00:00",
-    "430dd366bb4e263a": "2026-12-13T12:00:40.523832+00:00",
-    "59d8df8e0d246e62": "2026-12-13T12:00:40.523832+00:00",
-    "52379947434e7dff": "2026-12-13T12:00:40.523832+00:00",
-    "1503528923161a28": "2026-12-13T12:00:40.523832+00:00",
-    "8dd1b1dbe523e36d": "2026-12-13T12:00:40.523832+00:00",
-    "f0440d934b0bd0ef": "2026-12-13T12:00:40.523832+00:00",
-    "2e210c40b51b143e": "2026-12-13T12:00:40.523832+00:00",
-    "fa1adc84c5630d4d": "2026-12-13T12:00:40.523832+00:00",
-    "8d844d2032308f5d": "2026-12-13T12:00:40.523832+00:00",
-    "f600cc39abd03e67": "2026-12-13T12:00:40.523832+00:00",
-    "0929a949410ab181": "2026-12-13T12:00:40.523832+00:00",
-    "561d007190f40375": "2026-12-13T12:00:40.523832+00:00",
-    "560f531c77aacd92": "2026-12-13T12:00:40.523832+00:00",
-    "333dbfdc95bfba32": "2026-12-13T12:00:40.523832+00:00",
-    "7b6576f032615f29": "2026-12-13T12:00:40.523832+00:00",
-    "1ffc8d6f836cb2ae": "2026-12-13T12:00:40.523832+00:00",
-    "18864aec3dfa60fe": "2026-12-13T12:00:40.523832+00:00",
-    "9663aa82de5f542b": "2026-12-13T12:00:40.523832+00:00",
-    "54258d4c48f70581": "2026-12-13T12:00:40.523832+00:00",
-    "c685178f06ad32a7": "2026-12-13T12:00:40.523832+00:00",
-    "f0fead9a4919ede1": "2026-12-13T12:00:40.523832+00:00",
-    "c17578fe773d07e5": "2026-12-13T12:00:40.523832+00:00",
-    "23bd54bc3ca71cd1": "2026-12-13T12:00:40.523832+00:00",
-    "38fbe20c5917b4c1": "2026-12-13T12:00:40.523832+00:00",
-    "854566d146b42003": "2026-12-13T12:00:40.523832+00:00",
-    "f9884ee7c775223f": "2026-12-13T12:00:40.523832+00:00",
-    "f6f9635f5a9cea8b": "2026-12-13T12:00:40.523832+00:00",
-    "efdad362db32c111": "2026-12-13T12:00:40.523832+00:00",
-    "60ed4f7b2d347d62": "2026-12-13T12:00:40.523832+00:00",
     "abc591c152870011": "2026-12-13T13:00:45.744949+00:00",
     "a63aa864e61bc897": "2026-12-13T13:00:45.744949+00:00",
     "b68a19924c6611bb": "2026-12-13T13:00:45.744949+00:00",
@@ -9950,18 +9912,45 @@
     "30a54d345d8e680e": "2026-12-27T11:00:47.680740+00:00",
     "c58fa12dd8121b1b": "2026-12-27T11:00:47.680740+00:00",
     "577f288b0110bc91": "2026-12-27T11:00:47.680740+00:00",
-    "7abf481320eee356": "2026-12-27T11:00:47.680740+00:00"
+    "7abf481320eee356": "2026-12-27T11:00:47.680740+00:00",
+    "24d1799044313708": "2026-12-27T12:00:56.207535+00:00",
+    "083cc04e153d367c": "2026-12-27T12:00:56.207535+00:00",
+    "ec2ac488020a8738": "2026-12-27T12:00:56.207535+00:00",
+    "8fa9e0e839362a3f": "2026-12-27T12:00:56.207535+00:00",
+    "3181185a072aba6e": "2026-12-27T12:00:56.207535+00:00",
+    "aece6a5aa80f1d86": "2026-12-27T12:00:56.207535+00:00",
+    "d5ede8019684674b": "2026-12-27T12:00:56.207535+00:00",
+    "4d55b719d4ce9e5d": "2026-12-27T12:00:56.207535+00:00",
+    "84bf7f32ab888d12": "2026-12-27T12:00:56.207535+00:00",
+    "0800e877c669eedc": "2026-12-27T12:00:56.207535+00:00",
+    "e3fad5ca26692ad4": "2026-12-27T12:00:56.207535+00:00",
+    "c6fd97bf64747086": "2026-12-27T12:00:56.207535+00:00",
+    "55063097e87fab3a": "2026-12-27T12:00:56.207535+00:00",
+    "7436a3d8eed1226e": "2026-12-27T12:00:56.207535+00:00",
+    "adf5d5586cf8e42a": "2026-12-27T12:00:56.207535+00:00",
+    "3ff78ebc5ffff773": "2026-12-27T12:00:56.207535+00:00",
+    "5fcb39b3bae51267": "2026-12-27T12:00:56.207535+00:00",
+    "c47a7b144d0e2322": "2026-12-27T12:00:56.207535+00:00",
+    "e9227cb8793fdfc2": "2026-12-27T12:00:56.207535+00:00",
+    "7273640ff94daa9b": "2026-12-27T12:00:56.207535+00:00",
+    "59c8a39cff186de7": "2026-12-27T12:00:56.207535+00:00",
+    "fb08c4d3918fbe8a": "2026-12-27T12:00:56.207535+00:00",
+    "88d06de5face6f8f": "2026-12-27T12:00:56.207535+00:00",
+    "90a87418f48cdfc7": "2026-12-27T12:00:56.207535+00:00",
+    "0b8b08dcabeee852": "2026-12-27T12:00:56.207535+00:00",
+    "52a9708aaac4e286": "2026-12-27T12:00:56.207535+00:00",
+    "63ecd9839a089cd2": "2026-12-27T12:00:56.207535+00:00",
+    "2bc4bf029ab684de": "2026-12-27T12:00:56.207535+00:00",
+    "3fa79fb59bc1a10a": "2026-12-27T12:00:56.207535+00:00",
+    "301231868918768d": "2026-12-27T12:00:56.207535+00:00",
+    "c45a728226ec4d2d": "2026-12-27T12:00:56.207535+00:00",
+    "442c7c0fd5432307": "2026-12-27T12:00:56.207535+00:00",
+    "52d8ed619e9c4197": "2026-12-27T12:00:56.207535+00:00",
+    "e6fdaff6c063a8a4": "2026-12-27T12:00:56.207535+00:00",
+    "bf1c8fcd4213aaaa": "2026-12-27T12:00:56.207535+00:00",
+    "8f6a8caeaae5522c": "2026-12-27T12:00:56.207535+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-12-13T12:00:41.862837+00:00",
-      "headline_az": "Serbiyadakı hərbi zavodda partlayış: Ölənlərin sayı artdı",
-      "summary_az": "Belqrad yaxınlığındakı hərbi sənaye müəssisəsində baş verən güclü partlayışdan sonra ölənlərin sayı 13 nəfərə çatıb. Bölgədə xilasetmə və təhlükəsizlik tədbirləri davam etdirilir.",
-      "topic_key": "serbia-factory-explosion",
-      "sources": [
-        "Oxu.az"
-      ]
-    },
     {
       "published_at": "2026-12-13T13:00:46.622054+00:00",
       "headline_az": "13 yaşlı türk məktəbli riyaziyyat üzrə dünya birincisi oldu!",
@@ -11873,9 +11862,67 @@
         "AzerNews",
         "Google News TR"
       ]
+    },
+    {
+      "published_at": "2026-12-27T12:00:57.067332+00:00",
+      "headline_az": "İsrailin Beyrut zərbəsi: Hizbullahın yüksək rütbəli komandiri öldürüldü",
+      "summary_az": "Orta Şərqdə gərginlik yenidən pik həddə çatıb. İsrail ordusunun Beyrutun cənubuna endirdiyi hava zərbəsi nəticəsində Hizbullahın ən üst düzey hərbi komandiri Bilal Əbu İsa məhv edilib.",
+      "topic_key": "israel-hezbollah-commander-strike",
+      "sources": [
+        "CNN Türk"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Xocavənddə mina partlayışı: Bir nəfər yaralanıb",
+      "summary_az": "Xocavənd rayonunun Tağaverd kəndində baş verən mina partlayışı nəticəsində bir nəfər xəsarət alıb. Hadisə ilə bağlı aidiyyəti qurumlar tərəfindən araşdırma aparılır.",
+      "category": "Azərbaycan",
+      "region": "az",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "khojavend-landmine-explosion",
+      "source_indices": [
+        2
+      ],
+      "sources": [
+        {
+          "name": "AzerNews",
+          "url": "https://www.azernews.az/events/269985.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "https://www.azernews.az/media/2026/12/27/1798367299468813663_1200x630.jpg",
+      "queued_at": "2026-12-27T12:00:56.203677+00:00"
+    },
+    {
+      "headline_az": "İranın nüvə və hərbi ambisiyaları: İstehsal dayanmayacaq",
+      "summary_az": "İran rəhbərliyi raket və PUA istehsalının 2027-ci il büdcə planına uyğun olaraq fasiləsiz davam edəcəyini bəyan edib. Eyni zamanda, Tehran nüvə fəaliyyətlərini daha da gücləndirəcəyini açıqlayıb.",
+      "category": "Dünya",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "iran-military-nuclear-production",
+      "source_indices": [
+        10,
+        14
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/dunya/iran-nukleer-calismalarini-eskisinden-daha-guclu-surdurme-mesaji-verdi-968039.html"
+        },
+        {
+          "name": "NTV Dünya",
+          "url": "https://www.ntv.com.tr/dunya/pezeskiyandan-fuze-ve-iha-uretimi-kesintisiz-surecek-mesaji-1757498"
+        }
+      ],
+      "importance": 8,
+      "image_url": "https://images.ntv.com.tr/images/2026-12-14T185937Z_869128227_RC2Z0PATCBBE_RTRMADP_3_IRAN-CRISIS-VATICAN-904259.JPG",
+      "queued_at": "2026-12-27T12:00:56.203677+00:00"
+    },
     {
       "headline_az": "İsrail hökumətinə qarşı etirazlar sərt qarşıdurma ilə nəticələndi",
       "summary_az": "İsraildə Baş nazir Benyamin Netanyahunun siyasətinə etiraz edən nümayişçilərlə polis arasında küçə qarşıdurmaları yaşanıb. Gərginlik zamanı onlarla hüquq-mühafizə əməkdaşı yaralanıb, çoxlu sayda etirazçı isə saxlanılıb.",
