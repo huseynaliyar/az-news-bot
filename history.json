@@ -1,37 +1,5 @@
 {
   "seen_urls": {
-    "1b7048a2c77361d9": "2026-12-13T11:00:38.315440+00:00",
-    "e0d9afa767a99671": "2026-12-13T11:00:38.315440+00:00",
-    "431454c78bcc3a4b": "2026-12-13T11:00:38.315440+00:00",
-    "08f9cc0083cb1f87": "2026-12-13T11:00:38.315440+00:00",
-    "fd0bf781861ce320": "2026-12-13T11:00:38.315440+00:00",
-    "3209e3a1dc96889a": "2026-12-13T11:00:38.315440+00:00",
-    "15e574d8b9611592": "2026-12-13T11:00:38.315440+00:00",
-    "d76c77e0e8e0799d": "2026-12-13T11:00:38.315440+00:00",
-    "3e7fbbb6c9ec3ea7": "2026-12-13T11:00:38.315440+00:00",
-    "1e6c8728a27e6efb": "2026-12-13T11:00:38.315440+00:00",
-    "5bc762607d3ba47e": "2026-12-13T11:00:38.315440+00:00",
-    "2ee4bb30517b58a1": "2026-12-13T11:00:38.315440+00:00",
-    "c9357e1e0961baea": "2026-12-13T11:00:38.315440+00:00",
-    "342c2ddab139631a": "2026-12-13T11:00:38.315440+00:00",
-    "a0ce65eb56fc990d": "2026-12-13T11:00:38.315440+00:00",
-    "736909bccace156e": "2026-12-13T11:00:38.315440+00:00",
-    "096f3e8ec7887f9c": "2026-12-13T11:00:38.315440+00:00",
-    "1f026a15b8089bbe": "2026-12-13T11:00:38.315440+00:00",
-    "f92ece471f4208ab": "2026-12-13T11:00:38.315440+00:00",
-    "ee9f5af92f76927b": "2026-12-13T11:00:38.315440+00:00",
-    "bbac296bbee99d07": "2026-12-13T11:00:38.315440+00:00",
-    "2de932581ac2d70e": "2026-12-13T11:00:38.315440+00:00",
-    "f27a4956c167a94f": "2026-12-13T11:00:38.315440+00:00",
-    "f8d4a15620189699": "2026-12-13T11:00:38.315440+00:00",
-    "021c48f3b4e3b802": "2026-12-13T11:00:38.315440+00:00",
-    "b62e05609267576e": "2026-12-13T11:00:38.315440+00:00",
-    "a514afaa1d4d529d": "2026-12-13T11:00:38.315440+00:00",
-    "a2d78d74c76e6fa1": "2026-12-13T11:00:38.315440+00:00",
-    "fa5377ad6f283a64": "2026-12-13T11:00:38.315440+00:00",
-    "cbc426201d222fff": "2026-12-13T11:00:38.315440+00:00",
-    "058522fb6c3e95fb": "2026-12-13T11:00:38.315440+00:00",
-    "bb98c4b26c110959": "2026-12-13T11:00:38.315440+00:00",
     "1d5934df3d26ced0": "2026-12-13T12:00:40.523832+00:00",
     "9d451dc222346db0": "2026-12-13T12:00:40.523832+00:00",
     "6269f59c74f47605": "2026-12-13T12:00:40.523832+00:00",
@@ -9955,18 +9923,36 @@
     "e42f86dd5550dcca": "2026-12-27T10:01:06.202489+00:00",
     "7f6eff09ff4ffa3e": "2026-12-27T10:01:06.202489+00:00",
     "e92500aa9c9c92be": "2026-12-27T10:01:06.202489+00:00",
-    "cb61422e79684f9a": "2026-12-27T10:01:06.202489+00:00"
+    "cb61422e79684f9a": "2026-12-27T10:01:06.202489+00:00",
+    "c772abc8acb0e1bc": "2026-12-27T11:00:47.680740+00:00",
+    "e8a551c3fd112312": "2026-12-27T11:00:47.680740+00:00",
+    "d36c23007eb9a9a3": "2026-12-27T11:00:47.680740+00:00",
+    "e59c5e1510eed6e7": "2026-12-27T11:00:47.680740+00:00",
+    "ab2c4203d54642b9": "2026-12-27T11:00:47.680740+00:00",
+    "cf5447bb9b670f87": "2026-12-27T11:00:47.680740+00:00",
+    "5a0105ee2f11afad": "2026-12-27T11:00:47.680740+00:00",
+    "a9d47032aaa2c91f": "2026-12-27T11:00:47.680740+00:00",
+    "e52185569248db9f": "2026-12-27T11:00:47.680740+00:00",
+    "dc4f1987c3c19d82": "2026-12-27T11:00:47.680740+00:00",
+    "46f8acbec653ca63": "2026-12-27T11:00:47.680740+00:00",
+    "fa5a75b0182464a9": "2026-12-27T11:00:47.680740+00:00",
+    "bbf28f194dc4ca68": "2026-12-27T11:00:47.680740+00:00",
+    "57da67e23cad6967": "2026-12-27T11:00:47.680740+00:00",
+    "7020a5f0d143295f": "2026-12-27T11:00:47.680740+00:00",
+    "506c1b1742631d3f": "2026-12-27T11:00:47.680740+00:00",
+    "047dfac45b0203f0": "2026-12-27T11:00:47.680740+00:00",
+    "1b890bea9b2b8f4b": "2026-12-27T11:00:47.680740+00:00",
+    "32a7e30a90726636": "2026-12-27T11:00:47.680740+00:00",
+    "435778baf5f4e1a7": "2026-12-27T11:00:47.680740+00:00",
+    "c0f6d6599386e3cb": "2026-12-27T11:00:47.680740+00:00",
+    "583e2b8c913e2242": "2026-12-27T11:00:47.680740+00:00",
+    "a5b3114319daac8f": "2026-12-27T11:00:47.680740+00:00",
+    "30a54d345d8e680e": "2026-12-27T11:00:47.680740+00:00",
+    "c58fa12dd8121b1b": "2026-12-27T11:00:47.680740+00:00",
+    "577f288b0110bc91": "2026-12-27T11:00:47.680740+00:00",
+    "7abf481320eee356": "2026-12-27T11:00:47.680740+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-12-13T11:00:39.071480+00:00",
-      "headline_az": "Erkən kainatda sirli kosmik cütlük: Supermassiv qara dəliklər aşkarlandı",
-      "summary_az": "Astronomlar erkən kainatda bir-birinə olduqca yaxın yerləşən iki supermassiv qara dəlik müəyyən ediblər. Bu kəşf həmin kosmik obyektlərin gələcəkdə nəhəng birləşmə yaşaya biləcəyini göstərir.",
-      "topic_key": "early-universe-supermassive-black-holes",
-      "sources": [
-        "AzerNews"
-      ]
-    },
     {
       "published_at": "2026-12-13T12:00:41.862837+00:00",
       "headline_az": "Serbiyadakı hərbi zavodda partlayış: Ölənlərin sayı artdı",
@@ -11877,7 +11863,40 @@
       "sources": [
         "AzerNews"
       ]
+    },
+    {
+      "published_at": "2026-12-27T11:00:48.308244+00:00",
+      "headline_az": "Türkiyənin S-400 sistemlərini İndoneziyaya ötürəcəyi iddia edilib",
+      "summary_az": "Mətbuatda Türkiyənin Mürtəd Hava Bazasında yerləşən Rusiya istehsalı olan S-400 hava hücumundan müdafiə sistemlərini İndoneziyaya köçürməyə başladığına dair məlumatlar yayılıb. Lakin bəzi mənbələr və rəsmi açıqlamalar bu prosesin hələlik müzakirə mərhələsində olduğunu bildirir.",
+      "topic_key": "turkey-s400-indonesia-transfer",
+      "sources": [
+        "AzerNews",
+        "Google News TR"
+      ]
     }
   ],
-  "pending_queue": []
+  "pending_queue": [
+    {
+      "headline_az": "İsrail hökumətinə qarşı etirazlar sərt qarşıdurma ilə nəticələndi",
+      "summary_az": "İsraildə Baş nazir Benyamin Netanyahunun siyasətinə etiraz edən nümayişçilərlə polis arasında küçə qarşıdurmaları yaşanıb. Gərginlik zamanı onlarla hüquq-mühafizə əməkdaşı yaralanıb, çoxlu sayda etirazçı isə saxlanılıb.",
+      "category": "Dünya",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "israel-netanyahu-protests-clashes",
+      "source_indices": [
+        21
+      ],
+      "sources": [
+        {
+          "name": "Google News TR",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQV9tWHF5U2g1dTk5LUlvUm85aWl1SWQwVDVWSHpEa3RJbUduc3J6M2JPbkFVN0dPWHN2Y3NwZVotdnppb1hfeU8wUkJaTHd1bWU5dTNuazJtSXM4Z0hpOXhZeWVnUUtSNFIzeDBjdDJMLXBlbHZ2RVFybnBnemF5U1pKYWkxblk3RGc?oc=5"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-27T11:00:47.677012+00:00"
+    }
+  ]
 }
