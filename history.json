@@ -1,41 +1,5 @@
 {
   "seen_urls": {
-    "5b348dd791aecc1c": "2026-12-14T19:00:46.620524+00:00",
-    "656d0164344e9545": "2026-12-14T19:00:46.620524+00:00",
-    "097fe3949e237b33": "2026-12-14T19:00:46.620524+00:00",
-    "8fbd142a4bcd7a1d": "2026-12-14T19:00:46.620524+00:00",
-    "579ae5889e907267": "2026-12-14T19:00:46.620524+00:00",
-    "19687c02f805ca96": "2026-12-14T19:00:46.620524+00:00",
-    "71c88560effddfd4": "2026-12-14T19:00:46.620524+00:00",
-    "046f8d2a02363374": "2026-12-14T19:00:46.620524+00:00",
-    "838cf0d3e871df89": "2026-12-14T19:00:46.620524+00:00",
-    "b96b5e4bfa4fe516": "2026-12-14T19:00:46.620524+00:00",
-    "ea2f24e96756d7db": "2026-12-14T19:00:46.620524+00:00",
-    "21b9f7ff8b2436e2": "2026-12-14T19:00:46.620524+00:00",
-    "0b0beea59544f6ce": "2026-12-14T19:00:46.620524+00:00",
-    "4a7dab6b11ae5bf7": "2026-12-14T19:00:46.620524+00:00",
-    "0999bfdc684b9785": "2026-12-14T19:00:46.620524+00:00",
-    "49ed9ee0e853027a": "2026-12-14T19:00:46.620524+00:00",
-    "a56e20a676134f51": "2026-12-14T19:00:46.620524+00:00",
-    "ee0429e84e860163": "2026-12-14T19:00:46.620524+00:00",
-    "05d230e0a09635e5": "2026-12-14T19:00:46.620524+00:00",
-    "661000f2e3a52112": "2026-12-14T19:00:46.620524+00:00",
-    "8fb91060d7af638d": "2026-12-14T19:00:46.620524+00:00",
-    "d71c706bc87e7f70": "2026-12-14T19:00:46.620524+00:00",
-    "d020d52ff5071d0e": "2026-12-14T19:00:46.620524+00:00",
-    "6ad678b4b0acdc6f": "2026-12-14T19:00:46.620524+00:00",
-    "27fad67d01e9543a": "2026-12-14T19:00:46.620524+00:00",
-    "29af788cd2ea3f59": "2026-12-14T19:00:46.620524+00:00",
-    "b51abb30b89b27d7": "2026-12-14T19:00:46.620524+00:00",
-    "a80f1d8b3653494c": "2026-12-14T19:00:46.620524+00:00",
-    "341d3d008424672a": "2026-12-14T19:00:46.620524+00:00",
-    "ebfe9cc9b6ad52c7": "2026-12-14T19:00:46.620524+00:00",
-    "0cc297c39095d035": "2026-12-14T19:00:46.620524+00:00",
-    "126c9562a559e496": "2026-12-14T19:00:46.620524+00:00",
-    "f42ca0b5ccefb10f": "2026-12-14T19:00:46.620524+00:00",
-    "29d1a5015365f69f": "2026-12-14T19:00:46.620524+00:00",
-    "1270d26cc34d660f": "2026-12-14T19:00:46.620524+00:00",
-    "5bf8d4198d886c33": "2026-12-14T19:00:46.620524+00:00",
     "32d3430a170ac1e2": "2026-12-15T04:00:44.548067+00:00",
     "7bcfd71cf6ec5eb7": "2026-12-15T04:00:44.548067+00:00",
     "70e3c80d725b4939": "2026-12-15T04:00:44.548067+00:00",
@@ -9881,18 +9845,37 @@
     "029b24c5c22c1e1d": "2026-12-28T18:01:03.705467+00:00",
     "8d633bdd5a9e8741": "2026-12-28T18:01:03.705467+00:00",
     "0ec4d2049650b450": "2026-12-28T18:01:03.705467+00:00",
-    "1af7c6b82776e783": "2026-12-28T18:01:03.705467+00:00"
+    "1af7c6b82776e783": "2026-12-28T18:01:03.705467+00:00",
+    "1d0968cbdfed4092": "2026-12-28T19:00:54.516842+00:00",
+    "44d0143198b15c64": "2026-12-28T19:00:54.516842+00:00",
+    "d73d53d3d44995a5": "2026-12-28T19:00:54.516842+00:00",
+    "127459cd2575bb97": "2026-12-28T19:00:54.516842+00:00",
+    "5591d45436d7487b": "2026-12-28T19:00:54.516842+00:00",
+    "97fa62ee127307c0": "2026-12-28T19:00:54.516842+00:00",
+    "858194fe1e22581c": "2026-12-28T19:00:54.516842+00:00",
+    "86adafb5440237f8": "2026-12-28T19:00:54.516842+00:00",
+    "b264f63f9accf996": "2026-12-28T19:00:54.516842+00:00",
+    "67e77964b63be360": "2026-12-28T19:00:54.516842+00:00",
+    "2d798c9bbc78e1b5": "2026-12-28T19:00:54.516842+00:00",
+    "0baed1f81ac3b760": "2026-12-28T19:00:54.516842+00:00",
+    "3792b2a9c5546a2c": "2026-12-28T19:00:54.516842+00:00",
+    "bc7011ae6070c92b": "2026-12-28T19:00:54.516842+00:00",
+    "659512a07ad3e7f8": "2026-12-28T19:00:54.516842+00:00",
+    "ab87487310a5bcb7": "2026-12-28T19:00:54.516842+00:00",
+    "4af7744c177ccd99": "2026-12-28T19:00:54.516842+00:00",
+    "8d28fbd3392140ed": "2026-12-28T19:00:54.516842+00:00",
+    "6e5ea128c64c02f0": "2026-12-28T19:00:54.516842+00:00",
+    "5396debd4ff1714d": "2026-12-28T19:00:54.516842+00:00",
+    "1ae08076128c1b52": "2026-12-28T19:00:54.516842+00:00",
+    "36da4a50feda7793": "2026-12-28T19:00:54.516842+00:00",
+    "d3a9a050d120f46b": "2026-12-28T19:00:54.516842+00:00",
+    "2ec5d01f31e1c6ad": "2026-12-28T19:00:54.516842+00:00",
+    "7784be18e368812e": "2026-12-28T19:00:54.516842+00:00",
+    "e642c42156b96ea1": "2026-12-28T19:00:54.516842+00:00",
+    "3fe95163d20cdf2f": "2026-12-28T19:00:54.516842+00:00",
+    "ce8eb2771382d2b3": "2026-12-28T19:00:54.516842+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-12-14T19:00:50.015120+00:00",
-      "headline_az": "Kriptovalyuta bazarında şok: Bitcoin 36 faiz ucuzlaşdı",
-      "summary_az": "Noyabrın sonundan dekabrın əvvəlinə kimi dəyərinin 36 faizini itirən Bitcoin daha ciddi itkilər riski ilə üz-üzədir. Ekspertlər rəqəmsal aktivlərdə eniş tendensiyasının davam edə biləcəyini proqnozlaşdırırlar.",
-      "topic_key": "bitcoin-price-decline-2026",
-      "sources": [
-        "AzerNews"
-      ]
-    },
     {
       "published_at": "2026-12-15T05:00:55.992340+00:00",
       "headline_az": "Trampdan Azərbaycana rəğbət: \"Xoşum gəlir\"",
@@ -11814,36 +11797,19 @@
         "TRT Haber",
         "CNN Türk"
       ]
+    },
+    {
+      "published_at": "2026-12-28T19:00:55.159697+00:00",
+      "headline_az": "Rusiya təyyarəsi Finlandiya hava məkanını pozub",
+      "summary_az": "Rusiya Prezidenti Vladimir Putin ölkəsinə məxsus An-124 təyyarəsinin Finlandiya hava məkanına daxil olduğunu təsdiqləyib. Hadisə ilə bağlı rəsmi açıqlamalar gərginliyi artırıb.",
+      "topic_key": "russia-finland-airspace-violation",
+      "sources": [
+        "Oxu.az",
+        "Google News AZ"
+      ]
     }
   ],
   "pending_queue": [
-    {
-      "headline_az": "Rusiya təyyarəsi Finlandiya hava məkanını pozub",
-      "summary_az": "Rusiya Prezidenti Vladimir Putin ölkəsinə məxsus An-124 təyyarəsinin Finlandiya hava məkanına daxil olduğunu təsdiqləyib. Hadisə ilə bağlı rəsmi açıqlamalar gərginliyi artırıb.",
-      "category": "Dünya",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "russia-finland-airspace-violation",
-      "source_indices": [
-        2,
-        9
-      ],
-      "sources": [
-        {
-          "name": "Oxu.az",
-          "url": "https://oxu.az/dunya/rusiya-polsaya-hucum-edib-putin-aciqladi-video"
-        },
-        {
-          "name": "Google News AZ",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBhZlhWOHpQaGNhYUFTbVhrVnpCSEpGM0tfWm11Ti1TZno3UHRVSnRJZW4yU1ppVFFWNHpiSXRPX18yQ0JMeU5V?oc=5"
-        }
-      ],
-      "importance": 8,
-      "image_url": "https://images.oxu.az/2026/12/28/VtbNHJNRtsyjnjc7IGCXluU5SbZ6toCM6SCaFKzc:640.jpg",
-      "queued_at": "2026-12-28T18:01:03.699031+00:00"
-    },
     {
       "headline_az": "Ukraynadan Rusiyadakı hərbi zavoda zərbə",
       "summary_az": "Ukrayna Silahlı Qüvvələri Rusiyanın Smolensk şəhərində yerləşən aviasiya zavoduna hücum təşkil etdiyini açıqlayıb. Tərəflər arasında hərbi qarşıdurmalar davam edir.",
