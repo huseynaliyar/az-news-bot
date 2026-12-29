@@ -9878,18 +9878,56 @@
     "51e42cd15f4fca66": "2026-12-29T10:00:51.074440+00:00",
     "5c8d82a4856658ff": "2026-12-29T10:00:51.074440+00:00",
     "52d5c508978c949d": "2026-12-29T10:00:51.074440+00:00",
-    "943a2b2e686e5b34": "2026-12-29T10:00:51.074440+00:00"
+    "943a2b2e686e5b34": "2026-12-29T10:00:51.074440+00:00",
+    "1fb3a3d11e468ee2": "2026-12-29T11:00:57.590863+00:00",
+    "4268e0ef3a2792fb": "2026-12-29T11:00:57.590863+00:00",
+    "7d6575c0021539c7": "2026-12-29T11:00:57.590863+00:00",
+    "03c1afd59b2a88d6": "2026-12-29T11:00:57.590863+00:00",
+    "3a6e7e0cb8df1990": "2026-12-29T11:00:57.590863+00:00",
+    "209b456d0466e133": "2026-12-29T11:00:57.590863+00:00",
+    "b57a26cb7eef5600": "2026-12-29T11:00:57.590863+00:00",
+    "6ec1da07088439fa": "2026-12-29T11:00:57.590863+00:00",
+    "83c8714d19d59355": "2026-12-29T11:00:57.590863+00:00",
+    "2147890c88af5d8c": "2026-12-29T11:00:57.590863+00:00",
+    "311acee6ea929025": "2026-12-29T11:00:57.590863+00:00",
+    "024ad6b4c14f617c": "2026-12-29T11:00:57.590863+00:00",
+    "9c60f9fa3e0cae12": "2026-12-29T11:00:57.590863+00:00",
+    "ce7fe4f527c25eca": "2026-12-29T11:00:57.590863+00:00",
+    "ab403ec34733294f": "2026-12-29T11:00:57.590863+00:00",
+    "e4dfe1b20c8388a5": "2026-12-29T11:00:57.590863+00:00",
+    "e8d6076e6b83243b": "2026-12-29T11:00:57.590863+00:00",
+    "5272ff8b3c1d8077": "2026-12-29T11:00:57.590863+00:00",
+    "b438a3b6642209a0": "2026-12-29T11:00:57.590863+00:00",
+    "1cf4377f15c24dba": "2026-12-29T11:00:57.590863+00:00",
+    "7f0ed6ca7beb40dd": "2026-12-29T11:00:57.590863+00:00",
+    "c4dcfa2cb35b5e28": "2026-12-29T11:00:57.590863+00:00",
+    "c53dfee70cfccedf": "2026-12-29T11:00:57.590863+00:00",
+    "d95dd95f98cd4de6": "2026-12-29T11:00:57.590863+00:00",
+    "3b534ae58cac24f1": "2026-12-29T11:00:57.590863+00:00",
+    "d09f3ba9d8bcc4d9": "2026-12-29T11:00:57.590863+00:00",
+    "e1de880e85d4c6f8": "2026-12-29T11:00:57.590863+00:00",
+    "765caf324a0713b3": "2026-12-29T11:00:57.590863+00:00",
+    "1c1446bceb8ae445": "2026-12-29T11:00:57.590863+00:00",
+    "2926e8444bb12f71": "2026-12-29T11:00:57.590863+00:00",
+    "73ff13f33dba1a00": "2026-12-29T11:00:57.590863+00:00",
+    "cd06593bd299087e": "2026-12-29T11:00:57.590863+00:00",
+    "8ee208a8cb1db9e7": "2026-12-29T11:00:57.590863+00:00",
+    "4756a4730923db8f": "2026-12-29T11:00:57.590863+00:00",
+    "cd635a1a5769c5ee": "2026-12-29T11:00:57.590863+00:00",
+    "a8a9f2a11b5bb062": "2026-12-29T11:00:57.590863+00:00",
+    "6e2061e7d3773e57": "2026-12-29T11:00:57.590863+00:00",
+    "96198ddcddc1ad74": "2026-12-29T11:00:57.590863+00:00",
+    "a83d809857a80d51": "2026-12-29T11:00:57.590863+00:00",
+    "94bd5120ab19115d": "2026-12-29T11:00:57.590863+00:00",
+    "8d04ae77a274599d": "2026-12-29T11:00:57.590863+00:00",
+    "0c252de34d223c73": "2026-12-29T11:00:57.590863+00:00",
+    "f38db2033aad870a": "2026-12-29T11:00:57.590863+00:00",
+    "a0cca751289d7d79": "2026-12-29T11:00:57.590863+00:00",
+    "092a54ea5ad54f2f": "2026-12-29T11:00:57.590863+00:00",
+    "e01ad8535f2181b6": "2026-12-29T11:00:57.590863+00:00",
+    "ad201ce9a0229927": "2026-12-29T11:00:57.590863+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-12-15T10:00:54.148717+00:00",
-      "headline_az": "Azərbaycanda kriptoaktivlər bazarı rəsmiləşir: Yeni qanun qəbul edildi",
-      "summary_az": "Milli Məclis kriptoaktivlər bazarı haqqında qanun layihəsini birinci oxunuşda təsdiqləyib. Yeni qaydalar P2P əməliyyatlarında fırıldaqçılıq risklərini azaltmağa, həmçinin bu sahədə fəaliyyət göstərənlər üçün dövlət rüsumları və cərimə mexanizmlərini müəyyənləşdirməyə xidmət edir.",
-      "topic_key": "azerbaijan-crypto-law-2026",
-      "sources": [
-        "Oxu.az"
-      ]
-    },
     {
       "published_at": "2026-12-15T11:01:08.976186+00:00",
       "headline_az": "Avropada qaz qiymətləri kəskin ucuzlaşdı",
@@ -11832,9 +11870,40 @@
       "sources": [
         "AzerNews"
       ]
+    },
+    {
+      "published_at": "2026-12-29T11:00:58.244591+00:00",
+      "headline_az": "Azərbaycanda əhalinin kredit borcu 21 milyard manatı keçdi",
+      "summary_az": "Dekabr ayının 1-nə olan məlumata əsasən, Azərbaycanda ev təsərrüfatlarına verilən kreditlərin ümumi həcmi 21 milyard 560.5 milyon manat təşkil edib. Bu rəqəm ölkədə istehlak kreditləşməsinin artmaqda davam etdiyini göstərir.",
+      "topic_key": "azerbaijan-household-credit-debt",
+      "sources": [
+        "Oxu.az"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Türkiyə ordusunun inventarına yeni milli balistik raket verilib",
+      "summary_az": "Türkiyənin Müdafiə Sənayesi Təşkilatı \"TAYFUN Blok3\" milli balistik raketinin Türk Silahlı Qüvvələrinin istifadəsinə verildiyini açıqlayıb. Bu addım ölkənin müdafiə qabiliyyətini və çəkindirici gücünü əhəmiyyətli dərəcədə artırır.",
+      "category": "Türkiyə",
+      "region": "tr",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "turkey-tayfun-block3-missile",
+      "source_indices": [
+        19
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/savunma/ssb-baskani-gorgun-tayfun-blok-3u-turk-silahli-kuvvetlerimizin-envanterine-kazandirdik-968279.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-29T11:00:57.585525+00:00"
+    },
     {
       "headline_az": "Aİ Kubaya dair vahid mövqe sərgiləyə bilmədi: 15 saatlıq danışıqlar nəticəsiz qaldı",
       "summary_az": "Avropa İttifaqı ABŞ-nin Kubaya endirdiyi zərbələrdən sonra ümumi bəyanat qəbul etmək üçün təxminən 15 saat müzakirə aparıb. Lakin Slovakiyanın etirazları səbəbindən qurum daxilində vahid mövqe əldə etmək mümkün olmayıb.",
