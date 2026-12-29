@@ -9863,7 +9863,34 @@
     "63939dbf0d19f782": "2026-12-29T04:00:51.244926+00:00",
     "b67836449414ed38": "2026-12-29T04:00:51.244926+00:00",
     "996df95035f93c84": "2026-12-29T04:00:51.244926+00:00",
-    "e3530314edb311f6": "2026-12-29T04:00:51.244926+00:00"
+    "e3530314edb311f6": "2026-12-29T04:00:51.244926+00:00",
+    "2174a05fb29999e9": "2026-12-29T05:00:53.278025+00:00",
+    "df3fd86eee30f1e5": "2026-12-29T05:00:53.278025+00:00",
+    "f83a410e6d380a4b": "2026-12-29T05:00:53.278025+00:00",
+    "6b9629fdd9d1a618": "2026-12-29T05:00:53.278025+00:00",
+    "3503a6a5b0ea934d": "2026-12-29T05:00:53.278025+00:00",
+    "8e2f8cab16505e89": "2026-12-29T05:00:53.278025+00:00",
+    "6b03a2ff0d741a09": "2026-12-29T05:00:53.278025+00:00",
+    "345bc3a05ef1f9a1": "2026-12-29T05:00:53.278025+00:00",
+    "221d580c2447f74a": "2026-12-29T05:00:53.278025+00:00",
+    "d08bab53121d4108": "2026-12-29T05:00:53.278025+00:00",
+    "6351cf9549f175f3": "2026-12-29T05:00:53.278025+00:00",
+    "37d00edb47e759a3": "2026-12-29T05:00:53.278025+00:00",
+    "5b4602027e402249": "2026-12-29T05:00:53.278025+00:00",
+    "47ff3df0755b29ce": "2026-12-29T05:00:53.278025+00:00",
+    "d306ac7bbea25986": "2026-12-29T05:00:53.278025+00:00",
+    "f9405b5ea340993f": "2026-12-29T05:00:53.278025+00:00",
+    "945d4737972ac577": "2026-12-29T05:00:53.278025+00:00",
+    "d87558148e7e57c0": "2026-12-29T05:00:53.278025+00:00",
+    "ad869766d3201118": "2026-12-29T05:00:53.278025+00:00",
+    "915fd510bc9544b5": "2026-12-29T05:00:53.278025+00:00",
+    "e45f00dec0fb7ca0": "2026-12-29T05:00:53.278025+00:00",
+    "1e95546462e31381": "2026-12-29T05:00:53.278025+00:00",
+    "eac04c8346c1342d": "2026-12-29T05:00:53.278025+00:00",
+    "c04feb00fcdc4289": "2026-12-29T05:00:53.278025+00:00",
+    "65177ea22bc9aa7c": "2026-12-29T05:00:53.278025+00:00",
+    "fd35cfffc7051a36": "2026-12-29T05:00:53.278025+00:00",
+    "8257b6ce91628041": "2026-12-29T05:00:53.278025+00:00"
   },
   "published_stories": [
     {
@@ -11807,9 +11834,40 @@
         "AzerNews",
         "TRT Haber"
       ]
+    },
+    {
+      "published_at": "2026-12-29T05:00:54.639786+00:00",
+      "headline_az": "Hindistan məhkəmələrində 300 illik yükə süni intellekt əlacı",
+      "summary_az": "Hindistanda nəticəsini gözləyən 50 milyondan artıq davanın normal templə təxminən 3 səsrə bitəcəyi hesablanırdı. Hakimiyyət bu nəhəng iş yükünü azaltmaq üçün məhkəmə sisteminə süni intellekt tətbiqlərini inteqrasiya etməyə başlayıb.",
+      "topic_key": "india-ai-court-workload",
+      "sources": [
+        "TRT Haber"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Arıqlama dərmanları qocalmanı ləngidə bilər: Alimlərdən sensasion kəşf",
+      "summary_az": "Obezite və diabet müalicəsində istifadə edilən GLP-1 tipli dərmanların sadəcə çəki atmaqla qalmadığı, həm də hüceyrə səviyyəsində qocalmanı yavaşıtdığı ortaya çıxıb. ABŞ-də siçanlar üzərində aparılan araşdırmalar bu preparatların ömrü uzada biləcəyini göstərir.",
+      "category": "Elm",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "weight-loss-drugs-anti-aging",
+      "source_indices": [
+        10
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/dunya/zayiflama-ilaclari-yaslanmayi-yavaslatabilir-968192.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-29T05:00:53.272924+00:00"
+    },
     {
       "headline_az": "Süni intellektin banisindən qorxulu proqnoz: Yeni \"Çernobıl\" ola bilər",
       "summary_az": "Süni intellekt texnologiyasının əsas yaradıcılarından biri olan Ceffri Hinton 2027-ci ilə qədər bəşəriyyəti gözləyən təhlükələr barədə xəbərdarlıq edib. O, nəzarətdən çıxan sistemlərin yeni qlobal fəlakətlərə yol aça biləcəyini vurğulayıb.",
