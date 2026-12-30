@@ -1,51 +1,5 @@
 {
   "seen_urls": {
-    "89a52f42e8497683": "2026-12-16T09:00:44.564599+00:00",
-    "31d213adeabb512c": "2026-12-16T09:00:44.564599+00:00",
-    "75fd6229aea1f6a1": "2026-12-16T09:00:44.564599+00:00",
-    "c935ed291aeaabb9": "2026-12-16T09:00:44.564599+00:00",
-    "8512b09322ac7c32": "2026-12-16T09:00:44.564599+00:00",
-    "cce65818b541371b": "2026-12-16T09:00:44.564599+00:00",
-    "7e6ee29b48ffd620": "2026-12-16T09:00:44.564599+00:00",
-    "86598171fb6a62ea": "2026-12-16T09:00:44.564599+00:00",
-    "4dc5b507b3b3eef1": "2026-12-16T09:00:44.564599+00:00",
-    "aedfcc0f02d7988e": "2026-12-16T09:00:44.564599+00:00",
-    "835ca1286e00e888": "2026-12-16T09:00:44.564599+00:00",
-    "6abc6187a150ae05": "2026-12-16T09:00:44.564599+00:00",
-    "e97073ac20f87df2": "2026-12-16T09:00:44.564599+00:00",
-    "301f97c009bf30d6": "2026-12-16T09:00:44.564599+00:00",
-    "8df75e2595e3c45a": "2026-12-16T09:00:44.564599+00:00",
-    "27fa8465952c3660": "2026-12-16T09:00:44.564599+00:00",
-    "2471340a6ddb95f6": "2026-12-16T09:00:44.564599+00:00",
-    "9cbae6b5afc80f72": "2026-12-16T09:00:44.564599+00:00",
-    "85832624fd581bb0": "2026-12-16T09:00:44.564599+00:00",
-    "095595b29ae240a2": "2026-12-16T09:00:44.564599+00:00",
-    "a214f580ea80cbd5": "2026-12-16T09:00:44.564599+00:00",
-    "a3cb0c4d901f8efa": "2026-12-16T09:00:44.564599+00:00",
-    "231f688c00489c60": "2026-12-16T09:00:44.564599+00:00",
-    "60b54eea998a354c": "2026-12-16T09:00:44.564599+00:00",
-    "e70cd8bb3b73944a": "2026-12-16T09:00:44.564599+00:00",
-    "5664e8743729e41f": "2026-12-16T09:00:44.564599+00:00",
-    "4261142201bcbd5e": "2026-12-16T09:00:44.564599+00:00",
-    "e41a32fb71a8ea22": "2026-12-16T09:00:44.564599+00:00",
-    "3baeb8dd2d1c0bba": "2026-12-16T09:00:44.564599+00:00",
-    "18a207a1101ead13": "2026-12-16T09:00:44.564599+00:00",
-    "4552768597ae8f53": "2026-12-16T09:00:44.564599+00:00",
-    "55ab9a4f4ebd9dea": "2026-12-16T09:00:44.564599+00:00",
-    "a6c0b2580ac7ed5a": "2026-12-16T09:00:44.564599+00:00",
-    "5c95f8bdcac1d581": "2026-12-16T09:00:44.564599+00:00",
-    "99035c2d3425d05a": "2026-12-16T09:00:44.564599+00:00",
-    "06ed37b4876c5ce7": "2026-12-16T09:00:44.564599+00:00",
-    "058d0ce5673597f3": "2026-12-16T09:00:44.564599+00:00",
-    "a70bf4d6012b141b": "2026-12-16T09:00:44.564599+00:00",
-    "2d7689a4766575c7": "2026-12-16T09:00:44.564599+00:00",
-    "292b4994d42d049c": "2026-12-16T09:00:44.564599+00:00",
-    "fc131ef787a13248": "2026-12-16T09:00:44.564599+00:00",
-    "ba20ccca8140841a": "2026-12-16T09:00:44.564599+00:00",
-    "ff93e26c24a6ab59": "2026-12-16T09:00:44.564599+00:00",
-    "1dacc201847e549b": "2026-12-16T09:00:44.564599+00:00",
-    "a36c5c818e794128": "2026-12-16T09:00:44.564599+00:00",
-    "e726ea486207bead": "2026-12-16T09:00:44.564599+00:00",
     "3f77318ff36416e3": "2026-12-16T10:00:49.886714+00:00",
     "1f69b127e6991492": "2026-12-16T10:00:49.886714+00:00",
     "76ed4a879bb6e4f6": "2026-12-16T10:00:49.886714+00:00",
@@ -9821,18 +9775,63 @@
     "0eef4b848b76ed5d": "2026-12-30T08:00:48.472186+00:00",
     "d409c95154961c08": "2026-12-30T08:00:48.472186+00:00",
     "97b5ab0bf56d9a15": "2026-12-30T08:00:48.472186+00:00",
-    "676ec3ff518e7fe4": "2026-12-30T08:00:48.472186+00:00"
+    "676ec3ff518e7fe4": "2026-12-30T08:00:48.472186+00:00",
+    "c7f3391b6a7cbe36": "2026-12-30T09:00:57.515205+00:00",
+    "d9a49cc7ea984543": "2026-12-30T09:00:57.515205+00:00",
+    "c9de955f0891a6a3": "2026-12-30T09:00:57.515205+00:00",
+    "0f26cdbef3799a8a": "2026-12-30T09:00:57.515205+00:00",
+    "e23f2fe46b3606b4": "2026-12-30T09:00:57.515205+00:00",
+    "8164c662f3a79e06": "2026-12-30T09:00:57.515205+00:00",
+    "57236ee0e5bf19b0": "2026-12-30T09:00:57.515205+00:00",
+    "5f95f7487f4df522": "2026-12-30T09:00:57.515205+00:00",
+    "4a56d4fe6f0039c5": "2026-12-30T09:00:57.515205+00:00",
+    "fdeaa7f76d484290": "2026-12-30T09:00:57.515205+00:00",
+    "c0a7794ed2c14eee": "2026-12-30T09:00:57.515205+00:00",
+    "1ae6c97f65ba497e": "2026-12-30T09:00:57.515205+00:00",
+    "ba1c15ae5c4a8901": "2026-12-30T09:00:57.515205+00:00",
+    "08484e9cb6a413b8": "2026-12-30T09:00:57.515205+00:00",
+    "f6a8841867f8f82b": "2026-12-30T09:00:57.515205+00:00",
+    "a70bd4323631c178": "2026-12-30T09:00:57.515205+00:00",
+    "4e69aaaae2e8620f": "2026-12-30T09:00:57.515205+00:00",
+    "e490594cdefc30bd": "2026-12-30T09:00:57.515205+00:00",
+    "850af669424cb0e9": "2026-12-30T09:00:57.515205+00:00",
+    "9a41016eee1bfc95": "2026-12-30T09:00:57.515205+00:00",
+    "9ad7bd9613359cfd": "2026-12-30T09:00:57.515205+00:00",
+    "9f6bf634ca5be87f": "2026-12-30T09:00:57.515205+00:00",
+    "b8c64a002cd60461": "2026-12-30T09:00:57.515205+00:00",
+    "691dcbc38d0162c8": "2026-12-30T09:00:57.515205+00:00",
+    "526093ebcedc1fc3": "2026-12-30T09:00:57.515205+00:00",
+    "5d138351481c0230": "2026-12-30T09:00:57.515205+00:00",
+    "2e1e2e8ec053d94c": "2026-12-30T09:00:57.515205+00:00",
+    "6b7cd67b1c8cba4e": "2026-12-30T09:00:57.515205+00:00",
+    "dcb3f394c329631c": "2026-12-30T09:00:57.515205+00:00",
+    "a427900be319d26f": "2026-12-30T09:00:57.515205+00:00",
+    "0821d25b5d6fd094": "2026-12-30T09:00:57.515205+00:00",
+    "582b087fbbccdfe2": "2026-12-30T09:00:57.515205+00:00",
+    "9f1260d1b6d7440c": "2026-12-30T09:00:57.515205+00:00",
+    "b6fa4d67bc78184e": "2026-12-30T09:00:57.515205+00:00",
+    "18f2436c4ec708f1": "2026-12-30T09:00:57.515205+00:00",
+    "935ce2ee076e01d7": "2026-12-30T09:00:57.515205+00:00",
+    "f33e1e294a8501bc": "2026-12-30T09:00:57.515205+00:00",
+    "f4b89704d6fd358c": "2026-12-30T09:00:57.515205+00:00",
+    "effeca6732b5b178": "2026-12-30T09:00:57.515205+00:00",
+    "1354e784a86d39d3": "2026-12-30T09:00:57.515205+00:00",
+    "dd17f3b948989695": "2026-12-30T09:00:57.515205+00:00",
+    "af692b35b9ccbfc8": "2026-12-30T09:00:57.515205+00:00",
+    "95304e1696065d37": "2026-12-30T09:00:57.515205+00:00",
+    "916a7b3b80996a54": "2026-12-30T09:00:57.515205+00:00",
+    "63b7859b0218f8c1": "2026-12-30T09:00:57.515205+00:00",
+    "6cc44bfcea6df295": "2026-12-30T09:00:57.515205+00:00",
+    "2a123c92a29d0ea8": "2026-12-30T09:00:57.515205+00:00",
+    "2f17212c70ab4f94": "2026-12-30T09:00:57.515205+00:00",
+    "b7922248557d1bed": "2026-12-30T09:00:57.515205+00:00",
+    "177232aed4654748": "2026-12-30T09:00:57.515205+00:00",
+    "0de264bc2215cd57": "2026-12-30T09:00:57.515205+00:00",
+    "0f6f72ad53f2d6e4": "2026-12-30T09:00:57.515205+00:00",
+    "d626f0c2f3e9bb2e": "2026-12-30T09:00:57.515205+00:00",
+    "4407ae9c53b28e99": "2026-12-30T09:00:57.515205+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-12-16T09:00:45.640687+00:00",
-      "headline_az": "JPMorgan-dan S&P 500 proqnozu: Süni intellekt investisiyaları risk yaradır",
-      "summary_az": "JPMorgan strategistləri Federal Ehtiyatlar Sisteminin siyasəti və süni intellekt sahəsindəki investisiya qeyri-müəyyənlikləri fonunda S&P 500 indeksinin 2027-ci il üzrə hədəfini aşağı salıblar. Ekspertlər bazar iştirakçılarını texnologiya sektorundakı maliyyə riski ilə bağlı ehtiyatlı olmağa çağırırlar.",
-      "topic_key": "jpmorgan-sp500-ai-target",
-      "sources": [
-        "AzerNews"
-      ]
-    },
     {
       "published_at": "2026-12-16T10:00:50.938221+00:00",
       "headline_az": "Azərbaycanın qeyri-neft sektorunda güclü artım: Özəl investisiyalar 20 faizdən çox artıb",
@@ -11769,9 +11768,62 @@
       "sources": [
         "Oxu.az"
       ]
+    },
+    {
+      "published_at": "2026-12-30T09:00:58.347554+00:00",
+      "headline_az": "Meta-dan milyardlıq süny i̇ntellekt addımı: Kitablar rəqəmsallaşır",
+      "summary_az": "Texnologiya nəhəngi Meta süni intellekt modellərini təkmilləşdirmək üçün 20 milyona yaxın basılı kitabı alıb rəqəmsallaşdırmağa qərar verib. Bu layihəyə təxminən 1 milyard dollar xərclənməsi planlaşdırılır.",
+      "topic_key": "meta-ai-books-investment",
+      "sources": [
+        "TRT Haber"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Orta Dəhlizdə Azərbaycan rekordu: Daşımaların 92 faizi ölkəmizin payına düşür",
+      "summary_az": "Trans-Xəzər Beynəlxalq Nəqliyyat Marşrutu üzrə konteyner daşımaları sürətlə artaraq mühüm göstəricilərə çatıb. Statistikaya görə, bu həcmin təxminən 92 faizi birbaşa Azərbaycanın logistik imkanları vasitəsilə həyata keçirilib.",
+      "category": "İqtisadiyyat",
+      "region": "az",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "azerbaijan-middle-corridor-share",
+      "source_indices": [
+        14
+      ],
+      "sources": [
+        {
+          "name": "AzerNews",
+          "url": "https://www.azernews.az/business/270153.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "https://www.azernews.az/media/2025/12/02/container_train_24062023.jpg",
+      "queued_at": "2026-12-30T09:00:57.506512+00:00"
+    },
+    {
+      "headline_az": "TÜBİTAK-dan fantastik layihə: Əsl \"Görünmezlik pelerini\" hazırlanır",
+      "summary_az": "TÜBİTAK hərbi qulluqçuları termal kameralardan gizlədə biləcək xüsusi pelerin və ya ponçoların istehsalı üçün \"GÖLGE\" layihəsinə start verib. Yerli imkanlarla reallaşdırılacaq bu təşəbbüs müdafiə sənayesində diqqət çəkir.",
+      "category": "Elm",
+      "region": "tr",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "tubitak-invisible-cloak-project",
+      "source_indices": [
+        23
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/bilim-teknoloji/tubitaktan-gorunmezlik-pelerini-icin-cagri-golge-projesi-basliyor-968425.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-30T09:00:57.506512+00:00"
+    },
     {
       "headline_az": "Hürmüz boğazında şok partlayış: İki neft tankeri alovlandı",
       "summary_az": "İran Devrim Muhafızları Ordusu Hürmüz Boğazının şərq və qərb hissələrində iki neft tankerində partlayış baş verdiyini və ardınca güclü yanğın çıktığını açıqladı. Hadisə bölgədə enerji təhlükəsizliyi ilə bağlı narahatlıqları daha da artırıb.",
