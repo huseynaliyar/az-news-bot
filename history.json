@@ -1,43 +1,5 @@
 {
   "seen_urls": {
-    "47ee30631e6b8a96": "2026-12-16T05:00:42.027675+00:00",
-    "8e6f032c96dae7a2": "2026-12-16T05:00:42.027675+00:00",
-    "9b14ba64c5e14dbc": "2026-12-16T05:00:42.027675+00:00",
-    "9ee7ae0638ac7786": "2026-12-16T05:00:42.027675+00:00",
-    "9f0836c0c9b0a055": "2026-12-16T05:00:42.027675+00:00",
-    "37061b9843d35495": "2026-12-16T05:00:42.027675+00:00",
-    "90c633c62a5fe05f": "2026-12-16T05:00:42.027675+00:00",
-    "e798bd409547b2a5": "2026-12-16T05:00:42.027675+00:00",
-    "912dadc63b2c8f4f": "2026-12-16T05:00:42.027675+00:00",
-    "8170e07b840e9d8c": "2026-12-16T05:00:42.027675+00:00",
-    "46feeb2c367da77d": "2026-12-16T05:00:42.027675+00:00",
-    "256a9e3fd891b6a0": "2026-12-16T05:00:42.027675+00:00",
-    "b09c1adec8aba99e": "2026-12-16T05:00:42.027675+00:00",
-    "a14721757aa94643": "2026-12-16T05:00:42.027675+00:00",
-    "f42a28ec205fa713": "2026-12-16T05:00:42.027675+00:00",
-    "5065009b50348e8b": "2026-12-16T05:00:42.027675+00:00",
-    "7316b0caf57c0225": "2026-12-16T05:00:42.027675+00:00",
-    "02b6f555d450122c": "2026-12-16T05:00:42.027675+00:00",
-    "7e19998bd4e7dfd4": "2026-12-16T05:00:42.027675+00:00",
-    "f0742b353cd4fa6e": "2026-12-16T05:00:42.027675+00:00",
-    "73b1bf31f9c461ce": "2026-12-16T05:00:42.027675+00:00",
-    "32694e6583c852f1": "2026-12-16T05:00:42.027675+00:00",
-    "2aeced6ee347f38a": "2026-12-16T05:00:42.027675+00:00",
-    "32cfbe520545ca9c": "2026-12-16T05:00:42.027675+00:00",
-    "bac391bace8cad10": "2026-12-16T05:00:42.027675+00:00",
-    "00d907d3c5f94f25": "2026-12-16T05:00:42.027675+00:00",
-    "c02022c19950244c": "2026-12-16T05:00:42.027675+00:00",
-    "abf9106642993a86": "2026-12-16T05:00:42.027675+00:00",
-    "74a0960d111080a8": "2026-12-16T05:00:42.027675+00:00",
-    "980971eb1f5c6ec5": "2026-12-16T05:00:42.027675+00:00",
-    "0ef8ab56a49df252": "2026-12-16T05:00:42.027675+00:00",
-    "2736f60136ccee2c": "2026-12-16T05:00:42.027675+00:00",
-    "987ea09dd700622b": "2026-12-16T05:00:42.027675+00:00",
-    "17eaf884db4c46ef": "2026-12-16T05:00:42.027675+00:00",
-    "21e63eac6c1789d2": "2026-12-16T05:00:42.027675+00:00",
-    "64a90bbcefa50628": "2026-12-16T05:00:42.027675+00:00",
-    "1ee85655a971a706": "2026-12-16T05:00:42.027675+00:00",
-    "7746410a4d6d3613": "2026-12-16T05:00:42.027675+00:00",
     "5d7634d11f52062b": "2026-12-16T06:00:41.254175+00:00",
     "b35fb118b86c3127": "2026-12-16T06:00:41.254175+00:00",
     "596336eb7b460b6b": "2026-12-16T06:00:41.254175+00:00",
@@ -9801,18 +9763,39 @@
     "c39175bfd5e6c88a": "2026-12-30T04:01:05.725019+00:00",
     "3e3d268b51fdac5f": "2026-12-30T04:01:05.725019+00:00",
     "fe9ea5175717a657": "2026-12-30T04:01:05.725019+00:00",
-    "f848460c66dd95f8": "2026-12-30T04:01:05.725019+00:00"
+    "f848460c66dd95f8": "2026-12-30T04:01:05.725019+00:00",
+    "b3dd5216a2b94eb0": "2026-12-30T05:00:53.440429+00:00",
+    "d6bb37424b9d1672": "2026-12-30T05:00:53.440429+00:00",
+    "e49dcef77baae5a2": "2026-12-30T05:00:53.440429+00:00",
+    "969f51e08fc4e32a": "2026-12-30T05:00:53.440429+00:00",
+    "20b09a30c3e8423d": "2026-12-30T05:00:53.440429+00:00",
+    "224effeacae11293": "2026-12-30T05:00:53.440429+00:00",
+    "46a5ed18cfd48280": "2026-12-30T05:00:53.440429+00:00",
+    "2110880b11fb210f": "2026-12-30T05:00:53.440429+00:00",
+    "5b42784be4abfe5d": "2026-12-30T05:00:53.440429+00:00",
+    "a2520ae54bdeb8a0": "2026-12-30T05:00:53.440429+00:00",
+    "162eb27ee24bf08c": "2026-12-30T05:00:53.440429+00:00",
+    "7b203c2444348bf0": "2026-12-30T05:00:53.440429+00:00",
+    "04354ed446b5bd7d": "2026-12-30T05:00:53.440429+00:00",
+    "df0f66e139af9d86": "2026-12-30T05:00:53.440429+00:00",
+    "071fbb94fe26c017": "2026-12-30T05:00:53.440429+00:00",
+    "9f71df64a20a2108": "2026-12-30T05:00:53.440429+00:00",
+    "a417ee7d4c65f2dd": "2026-12-30T05:00:53.440429+00:00",
+    "f6c7cbc716999ea5": "2026-12-30T05:00:53.440429+00:00",
+    "c5ee55600ec96acb": "2026-12-30T05:00:53.440429+00:00",
+    "0f677f4fded24243": "2026-12-30T05:00:53.440429+00:00",
+    "e6ac2b289750f2ce": "2026-12-30T05:00:53.440429+00:00",
+    "a8d0733be4e7e3f3": "2026-12-30T05:00:53.440429+00:00",
+    "5077fcf75b3095ce": "2026-12-30T05:00:53.440429+00:00",
+    "60c6819c351d3275": "2026-12-30T05:00:53.440429+00:00",
+    "bf99a92f44048879": "2026-12-30T05:00:53.440429+00:00",
+    "c8c5fa0dc364533b": "2026-12-30T05:00:53.440429+00:00",
+    "e642d477c3e3b3e8": "2026-12-30T05:00:53.440429+00:00",
+    "816edc1d1aa03f51": "2026-12-30T05:00:53.440429+00:00",
+    "2c4a7a5a5ab653fc": "2026-12-30T05:00:53.440429+00:00",
+    "244e51d7f05ed8c6": "2026-12-30T05:00:53.440429+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-12-16T05:00:43.056253+00:00",
-      "headline_az": "ABŞ-də tək qan testi ilə onlarla xərçəng növü aşkarlanacaq",
-      "summary_az": "ABŞ səhiyyə rəsmiləri 50 yaş və üzəri şəxslərdə bir çox şiş növünü hələ ilkin mərhələdə erkən aşkar edən yeni qan testinə rəsmi icazə veriblər. Bu inqilabi tibbi yenilik xərçənglə mübarizədə və vaxtında diaqnoz qoyulmasında mühüm mərhələ hesab olunur.",
-      "topic_key": "us-cancer-blood-test-approved",
-      "sources": [
-        "TRT Haber"
-      ]
-    },
     {
       "published_at": "2026-12-16T06:00:42.922787+00:00",
       "headline_az": "Tramp və Si Cinpinin Mayami görüşü 2.5 saatdan çox davam etdi",
@@ -11748,9 +11731,40 @@
       "sources": [
         "Oxu.az"
       ]
+    },
+    {
+      "published_at": "2026-12-30T05:01:00.170248+00:00",
+      "headline_az": "Beynəlxalq kosmik stansiyada təcili təmir: Açıq kosmosda uğurlu missiya",
+      "summary_az": "Astronotlar Beynəlxalq Kosmik Stansiyanın sıradan çıxan soyutma sistemini bərpa etmək üçün altı yarım saat davam edən çətin uzay yürüşü həyata keçiriblər. ABŞ və Kanadadan olan kosmik mütəxəssislər problemin öhdəsindən uğurla gəliblər.",
+      "topic_key": "iss-cooling-system-repair",
+      "sources": [
+        "TRT Haber"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Səhiyyə Nazirliyindən böyük kadr addımı: 29 mindən çox şəxs işə götürüləcək",
+      "summary_az": "Türkiyə Səhiyyə Nazirliyi mərkəzi və bölgə təşkilatlarında çalışmaq üzrə 29 min 61 nəfərlik geniş miqyaslı sözləşməli personal alımı elan edib. Namizədlər üçün müraciət prosesi start götürüb.",
+      "category": "Türkiyə",
+      "region": "tr",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "turkey-health-ministry-recruitment",
+      "source_indices": [
+        18
+      ],
+      "sources": [
+        {
+          "name": "CNN Türk",
+          "url": "https://www.cnnturk.com/turkiye/saglik-bakanligi-29-bin-61-personel-alacak-tercihler-basladi-son-gun-7-ocak-3517071"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-30T05:00:53.435235+00:00"
+    },
     {
       "headline_az": "\"Z nəsli\"nin yeni rekordu: Süni intellekt startapının 23 yaşlı təsisçiləri milyarder oldu",
       "summary_az": "ABŞ-də süni intellekt sahəsində fəaliyyət göstərən \"Mercor\" startapının 23 yaşlı üç gənc təsisçisi öz gücləri ilə sərvət qazanaraq \"Z nəsli\"nin ən varlı milyarderləri siyahısına başçılıq edirlər. Onların bu uğuru qlobal texnologiya bazarında gənc sahibkarların rolunun sürətlə artdığını bir daha sübut edir.",
