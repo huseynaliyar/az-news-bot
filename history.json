@@ -1,54 +1,5 @@
 {
   "seen_urls": {
-    "a54268f38ed1cd22": "2026-12-17T16:00:58.809255+00:00",
-    "8c9a446715f22f39": "2026-12-17T16:00:58.809255+00:00",
-    "17d378624ef80353": "2026-12-17T16:00:58.809255+00:00",
-    "81d5e0482abca2de": "2026-12-17T16:00:58.809255+00:00",
-    "00c081153eabff84": "2026-12-17T16:00:58.809255+00:00",
-    "8ef1804671ec9c35": "2026-12-17T16:00:58.809255+00:00",
-    "2dd6ae64b82aff37": "2026-12-17T16:00:58.809255+00:00",
-    "741f5cb7b12605df": "2026-12-17T16:00:58.809255+00:00",
-    "fc83f2e68c47327b": "2026-12-17T16:00:58.809255+00:00",
-    "6887f79bb0510e3d": "2026-12-17T16:00:58.809255+00:00",
-    "ea9899de086c585e": "2026-12-17T16:00:58.809255+00:00",
-    "c7957f9aaa83e112": "2026-12-17T16:00:58.809255+00:00",
-    "6e7506491bcab6e0": "2026-12-17T16:00:58.809255+00:00",
-    "a7d91084e49af601": "2026-12-17T16:00:58.809255+00:00",
-    "d3a02923e83cf04a": "2026-12-17T16:00:58.809255+00:00",
-    "297c5e613c9c2f9e": "2026-12-17T16:00:58.809255+00:00",
-    "7acfdc6d2d5027fc": "2026-12-17T16:00:58.809255+00:00",
-    "57bea58b82379584": "2026-12-17T16:00:58.809255+00:00",
-    "62a484c6c2c8c6a6": "2026-12-17T16:00:58.809255+00:00",
-    "5ece7651f31d4b72": "2026-12-17T16:00:58.809255+00:00",
-    "891904332048c302": "2026-12-17T16:00:58.809255+00:00",
-    "0d4fb4a114195bf3": "2026-12-17T16:00:58.809255+00:00",
-    "355211a20f8f8ec8": "2026-12-17T16:00:58.809255+00:00",
-    "5837101142aaaa6a": "2026-12-17T16:00:58.809255+00:00",
-    "a713b430bc3ae9ca": "2026-12-17T16:00:58.809255+00:00",
-    "99d2647314de6ef6": "2026-12-17T16:00:58.809255+00:00",
-    "d5df6ca6b327d1a8": "2026-12-17T16:00:58.809255+00:00",
-    "6531d5dc024048df": "2026-12-17T16:00:58.809255+00:00",
-    "7d4010f32fcda154": "2026-12-17T16:00:58.809255+00:00",
-    "8dcfa0cc6d8f6cc4": "2026-12-17T16:00:58.809255+00:00",
-    "6825099842a7e99a": "2026-12-17T16:00:58.809255+00:00",
-    "af4aa77fbf5bb913": "2026-12-17T16:00:58.809255+00:00",
-    "dc68086a12ce8cd1": "2026-12-17T16:00:58.809255+00:00",
-    "2989908a102a623c": "2026-12-17T16:00:58.809255+00:00",
-    "7cf19459dc33e07f": "2026-12-17T16:00:58.809255+00:00",
-    "c0edce07187341a7": "2026-12-17T16:00:58.809255+00:00",
-    "0ace76f71f66a2f6": "2026-12-17T16:00:58.809255+00:00",
-    "895668495c3eaf0f": "2026-12-17T16:00:58.809255+00:00",
-    "ddc8408ab836a472": "2026-12-17T16:00:58.809255+00:00",
-    "2f3838455ff439fa": "2026-12-17T16:00:58.809255+00:00",
-    "947c758159591889": "2026-12-17T16:00:58.809255+00:00",
-    "f40b8a92cea8724c": "2026-12-17T16:00:58.809255+00:00",
-    "9be357683fc896dd": "2026-12-17T16:00:58.809255+00:00",
-    "ead8386f294cbad6": "2026-12-17T16:00:58.809255+00:00",
-    "2d21d3e1d2fe4fe4": "2026-12-17T16:00:58.809255+00:00",
-    "04cd57f90deb5754": "2026-12-17T16:00:58.809255+00:00",
-    "75055540e865a150": "2026-12-17T16:00:58.809255+00:00",
-    "e28e9a0c2a91e08b": "2026-12-17T16:00:58.809255+00:00",
-    "b7138bcd6c112ed5": "2026-12-17T16:00:58.809255+00:00",
     "b73046aa28b8ae90": "2026-12-17T17:00:52.020758+00:00",
     "ab78a2eca2afbf20": "2026-12-17T17:00:52.020758+00:00",
     "422576516c8d6b7c": "2026-12-17T17:00:52.020758+00:00",
@@ -9726,19 +9677,48 @@
     "1818922452ca0c33": "2026-12-31T16:00:50.444074+00:00",
     "13395fed0410d07f": "2026-12-31T16:00:50.444074+00:00",
     "dff3dab105f1bc8e": "2026-12-31T16:00:50.444074+00:00",
-    "923f5b4167306dcc": "2026-12-31T16:00:50.444074+00:00"
+    "923f5b4167306dcc": "2026-12-31T16:00:50.444074+00:00",
+    "e40df2cd71e88b3b": "2026-12-31T17:00:50.963813+00:00",
+    "541df1e7328061ba": "2026-12-31T17:00:50.963813+00:00",
+    "c0d6cb9b3b5ea720": "2026-12-31T17:00:50.963813+00:00",
+    "4c3e83e694edad13": "2026-12-31T17:00:50.963813+00:00",
+    "e75410e68bfb0243": "2026-12-31T17:00:50.963813+00:00",
+    "13dbc13d638fe78d": "2026-12-31T17:00:50.963813+00:00",
+    "d018fc97d27256ee": "2026-12-31T17:00:50.963813+00:00",
+    "fd3e1f2ef19eb7a7": "2026-12-31T17:00:50.963813+00:00",
+    "2c0994df8dde7db8": "2026-12-31T17:00:50.963813+00:00",
+    "34465193a27d179c": "2026-12-31T17:00:50.963813+00:00",
+    "cfc07134406809d5": "2026-12-31T17:00:50.963813+00:00",
+    "dc82d960b2c47f2f": "2026-12-31T17:00:50.963813+00:00",
+    "c89975647977b14a": "2026-12-31T17:00:50.963813+00:00",
+    "343792a9c97b18d2": "2026-12-31T17:00:50.963813+00:00",
+    "cdc54d7d276e586e": "2026-12-31T17:00:50.963813+00:00",
+    "9ceae6ef7d8ba855": "2026-12-31T17:00:50.963813+00:00",
+    "48b66b66a130ab3d": "2026-12-31T17:00:50.963813+00:00",
+    "c8087d2e6d60b8d3": "2026-12-31T17:00:50.963813+00:00",
+    "8a539e2b6a3e7ee5": "2026-12-31T17:00:50.963813+00:00",
+    "4c3fff25668271fc": "2026-12-31T17:00:50.963813+00:00",
+    "ec2f7da1c096f660": "2026-12-31T17:00:50.963813+00:00",
+    "ac955b8bb02e7fe1": "2026-12-31T17:00:50.963813+00:00",
+    "df98ad79a06c188d": "2026-12-31T17:00:50.963813+00:00",
+    "9d4811fead0f82aa": "2026-12-31T17:00:50.963813+00:00",
+    "7a0add3fc19529cc": "2026-12-31T17:00:50.963813+00:00",
+    "384ba762505a7c4b": "2026-12-31T17:00:50.963813+00:00",
+    "f942323a4bd1e9d8": "2026-12-31T17:00:50.963813+00:00",
+    "8dd8bebdb5b00aa7": "2026-12-31T17:00:50.963813+00:00",
+    "660050c6e35893da": "2026-12-31T17:00:50.963813+00:00",
+    "56d05e817aafb808": "2026-12-31T17:00:50.963813+00:00",
+    "4178cc9732851834": "2026-12-31T17:00:50.963813+00:00",
+    "9f76e976b846c688": "2026-12-31T17:00:50.963813+00:00",
+    "5c449ffa24ec9c62": "2026-12-31T17:00:50.963813+00:00",
+    "6dbeace4fd83ddef": "2026-12-31T17:00:50.963813+00:00",
+    "8d27ab363d58d524": "2026-12-31T17:00:50.963813+00:00",
+    "7d0fb372985af705": "2026-12-31T17:00:50.963813+00:00",
+    "56f065f570ab9606": "2026-12-31T17:00:50.963813+00:00",
+    "f6cbd15ca35f112e": "2026-12-31T17:00:50.963813+00:00",
+    "54b9c2a60a606667": "2026-12-31T17:00:50.963813+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-12-17T16:01:00.333215+00:00",
-      "headline_az": "BMT-də 75 ölkədən İsrailə sərt çağırış: Suriyanın güneyindəki sazişə əməl edin",
-      "summary_az": "BMT-yə üzv 75 ölkə və beynəlxalq təşkilat İsrailə Suriyanın cənubundakı işgala son qoyulmasını tələb edən 1974 tarixli Kuvvetlərin Ayrışdırılması Sazişinə tam riayət etməyə çağırıb. Bu addım bölgədə gərginliyin azaldılması istiqamətində vacib çağırış kimi qiymətləndirilir.",
-      "topic_key": "un-75-countries-israel-syria-call",
-      "sources": [
-        "TRT Haber",
-        "CNN Türk"
-      ]
-    },
     {
       "published_at": "2026-12-17T17:00:52.929660+00:00",
       "headline_az": "Trampın Epstein dosyası ilə bağlı veto təhdidi",
@@ -11684,9 +11664,62 @@
       "sources": [
         "Oxu.az"
       ]
+    },
+    {
+      "published_at": "2026-12-31T17:00:51.472787+00:00",
+      "headline_az": "Azərbaycanın 2028-ci ildə ATƏT-ə sədrliyi təsdiqləndi",
+      "summary_az": "Avropada Təhlükəsizlik və Əməkdaşlıq Təşkilatının Nazirlər Şurasının qərarı ilə Azərbaycanın 2028-ci ildə quruma sədrliyi məsələsində konsensus əldə olunub. Bu mühüm diplomatik addım ölkəmizin beynəlxalq müstəvidə artan rolunu bir daha nümayiş etdirir.",
+      "topic_key": "azerbaijan-osce-presidency-2028",
+      "sources": [
+        "Oxu.az"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Türkiyənin \"Çelik Kubbe\" layihəsinə güclü SİPER dəstəyi",
+      "summary_az": "Türkiyənin milli hava və raketdən müdafiə sistemi SİPER 1 seriyalı istehsal qəbul sınaqlarını uğurla başa vurub. Yeni batareyanın hərbi inventara daxil edilməsi ölkənin səma təhlükəsizliyini daha da möhkəmləndirib.",
+      "category": "Türkiyə",
+      "region": "tr",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "turkey-siper-air-defense-inventory",
+      "source_indices": [
+        22
+      ],
+      "sources": [
+        {
+          "name": "CNN Türk",
+          "url": "https://www.cnnturk.com/turkiye/savunma-sanayii-baskani-gordun-duyurdu-celik-kubbeye-siper-takviyesi-3518065"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-31T17:00:50.954511+00:00"
+    },
+    {
+      "headline_az": "Gəbər yatağında gündəlik neft hasilatında tarixi rekord!",
+      "summary_az": "Energetika və Təbii Sərvətlər Nazirliyinin açıqlamasına görə, Türkiyənin Gəbər bölgəsində gündəlik neft istehsalı 86 min 600 barili keçərək yeni rekorda imza atıb. Ölkənin enerji müstəqilliyi istiqamətində atılan bu addımlar sürətlə davam edir.",
+      "category": "İqtisadiyyat",
+      "region": "tr",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "gabar-oil-production-record",
+      "source_indices": [
+        15
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/ekonomi/gabarda-gunluk-petrol-uretiminde-rekor-kirildi-968670.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2026-12-31T17:00:50.954511+00:00"
+    },
     {
       "headline_az": "Türkiyə hərbi aviasiyasını gücləndirir: \"Eurofighter\" addımı",
       "summary_az": "Türkiyənin milli müdafiə naziri Yaşar Güler mövcud hərbi təyyarə parkının modernizasiya edildiyini və yeni hava platformalarının, o cümlədən \"Eurofighter Typhoon\" qırıcılarının alınması istiqamətində səylərin davam etdiyini açıqlayıb.",
