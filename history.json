@@ -9701,7 +9701,37 @@
     "9e0bc17980d9f195": "2026-12-31T14:00:53.609990+00:00",
     "ae11cf436a4af5b7": "2026-12-31T14:00:53.609990+00:00",
     "168ba8164a337da7": "2026-12-31T14:00:53.609990+00:00",
-    "a18cc773a9534272": "2026-12-31T14:00:53.609990+00:00"
+    "a18cc773a9534272": "2026-12-31T14:00:53.609990+00:00",
+    "0f036c3fb6755f1e": "2026-12-31T15:00:47.157458+00:00",
+    "5cc1216cabd40343": "2026-12-31T15:00:47.157458+00:00",
+    "8d89d26d61b0bb41": "2026-12-31T15:00:47.157458+00:00",
+    "62a2547bc89b8f80": "2026-12-31T15:00:47.157458+00:00",
+    "c0345d20d2f5b768": "2026-12-31T15:00:47.157458+00:00",
+    "4819e56447af97e2": "2026-12-31T15:00:47.157458+00:00",
+    "223482eb349ae8f3": "2026-12-31T15:00:47.157458+00:00",
+    "666e707f4444ea40": "2026-12-31T15:00:47.157458+00:00",
+    "b3e6ab5d2b480ceb": "2026-12-31T15:00:47.157458+00:00",
+    "d124370aca05e3b8": "2026-12-31T15:00:47.157458+00:00",
+    "7a58510719548e1c": "2026-12-31T15:00:47.157458+00:00",
+    "4009be341e12f772": "2026-12-31T15:00:47.157458+00:00",
+    "0a00f80c3805313e": "2026-12-31T15:00:47.157458+00:00",
+    "31323808a1e9dca9": "2026-12-31T15:00:47.157458+00:00",
+    "f6bfcaee801639b3": "2026-12-31T15:00:47.157458+00:00",
+    "48bbc7113c7e2171": "2026-12-31T15:00:47.157458+00:00",
+    "55a65dec4e81df21": "2026-12-31T15:00:47.157458+00:00",
+    "e1b49f80e9d1a622": "2026-12-31T15:00:47.157458+00:00",
+    "2d8d8075db197002": "2026-12-31T15:00:47.157458+00:00",
+    "467f951d774852ba": "2026-12-31T15:00:47.157458+00:00",
+    "371acb8010836ec4": "2026-12-31T15:00:47.157458+00:00",
+    "c17d5d058b76742e": "2026-12-31T15:00:47.157458+00:00",
+    "a94055e3d1374f66": "2026-12-31T15:00:47.157458+00:00",
+    "593601da6b888a05": "2026-12-31T15:00:47.157458+00:00",
+    "9e693b87e464bd9f": "2026-12-31T15:00:47.157458+00:00",
+    "5eb89dd1a2801584": "2026-12-31T15:00:47.157458+00:00",
+    "8d89cdfc34ed3bb5": "2026-12-31T15:00:47.157458+00:00",
+    "51be93d646d77fd1": "2026-12-31T15:00:47.157458+00:00",
+    "0ed21b206abe693c": "2026-12-31T15:00:47.157458+00:00",
+    "e1a62b7e86ddf158": "2026-12-31T15:00:47.157458+00:00"
   },
   "published_stories": [
     {
@@ -11650,9 +11680,40 @@
       "sources": [
         "TRT Haber"
       ]
+    },
+    {
+      "published_at": "2026-12-31T15:00:48.156668+00:00",
+      "headline_az": "Hürmüz boğazında gərginlik: İki tanker mayına çırpılaraq alovlandı",
+      "summary_az": "İran ordusunun yaydığı məlumata görə, Hürmüz Boğazının şərqindəki qadağan olunmuş zonalara daxil olan iki neft tankeri dəniz mayınına çırpılaraq yanıb. Hadisə bölgədə gərginliyi daha da artırıb.",
+      "topic_key": "hormuz-strait-tanker-blast",
+      "sources": [
+        "TRT Haber"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Türkiyə hərbi aviasiyasını gücləndirir: \"Eurofighter\" addımı",
+      "summary_az": "Türkiyənin milli müdafiə naziri Yaşar Güler mövcud hərbi təyyarə parkının modernizasiya edildiyini və yeni hava platformalarının, o cümlədən \"Eurofighter Typhoon\" qırıcılarının alınması istiqamətində səylərin davam etdiyini açıqlayıb.",
+      "category": "Türkiyə",
+      "region": "tr",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "turkey-eurofighter-procurement",
+      "source_indices": [
+        6
+      ],
+      "sources": [
+        {
+          "name": "AzerNews",
+          "url": "https://www.azernews.az/region/270222.html"
+        }
+      ],
+      "importance": 8,
+      "image_url": "https://www.azernews.az/media/2026/12/31/6543rref.webp",
+      "queued_at": "2026-12-31T15:00:47.154084+00:00"
+    },
     {
       "headline_az": "Milli Muharip Uçak KAAN bir həftədə ikinci dəfə göylərdə",
       "summary_az": "Türkiyənin qürur mənbəyi olan Milli Muharip Uçak KAAN-ın yeni prototipi uğurlu sınaq uçuşlarını davam etdirir. 24 dekabrdakı ilk uçuşdan dərhal sonra təyyarə bir həftə ərzində ikinci dəfə uğurla səmaya qalxıb.",
