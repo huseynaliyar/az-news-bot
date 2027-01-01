@@ -1,35 +1,5 @@
 {
   "seen_urls": {
-    "cb40c3e7d20eab28": "2026-12-18T05:00:43.595959+00:00",
-    "3c7c18c4f20ea257": "2026-12-18T05:00:43.595959+00:00",
-    "e81d3e37f39af081": "2026-12-18T05:00:43.595959+00:00",
-    "de37c612fdb56480": "2026-12-18T05:00:43.595959+00:00",
-    "0ea9720f5685d628": "2026-12-18T05:00:43.595959+00:00",
-    "10d378c98947ad39": "2026-12-18T05:00:43.595959+00:00",
-    "ecff6bb6683bbe27": "2026-12-18T05:00:43.595959+00:00",
-    "8d7ebea96d293f3d": "2026-12-18T05:00:43.595959+00:00",
-    "9dabd67672d3b302": "2026-12-18T05:00:43.595959+00:00",
-    "f6ec22e801b13684": "2026-12-18T05:00:43.595959+00:00",
-    "8369e113a8cdc4e8": "2026-12-18T05:00:43.595959+00:00",
-    "ad48519f70338aaa": "2026-12-18T05:00:43.595959+00:00",
-    "7250fb4eb355bd02": "2026-12-18T05:00:43.595959+00:00",
-    "48d2d844b79e5844": "2026-12-18T05:00:43.595959+00:00",
-    "fd8952fd75487b2e": "2026-12-18T05:00:43.595959+00:00",
-    "3587e2541dc12a4a": "2026-12-18T05:00:43.595959+00:00",
-    "b155416b20a0b5e7": "2026-12-18T05:00:43.595959+00:00",
-    "d2ea2ad78c45a83d": "2026-12-18T05:00:43.595959+00:00",
-    "4e1894ad1cfe0141": "2026-12-18T05:00:43.595959+00:00",
-    "528c07afe0942bb1": "2026-12-18T05:00:43.595959+00:00",
-    "4ac5cbe33def8eac": "2026-12-18T05:00:43.595959+00:00",
-    "d18de86c220d1552": "2026-12-18T05:00:43.595959+00:00",
-    "ace30cae40137ca2": "2026-12-18T05:00:43.595959+00:00",
-    "bb1bb2fc11cf54ec": "2026-12-18T05:00:43.595959+00:00",
-    "f4f40da55c7d3d10": "2026-12-18T05:00:43.595959+00:00",
-    "525551744f35db75": "2026-12-18T05:00:43.595959+00:00",
-    "d0b643b8b09429ff": "2026-12-18T05:00:43.595959+00:00",
-    "f1d5c25ad79a48c1": "2026-12-18T05:00:43.595959+00:00",
-    "44e1be65a73ef1b5": "2026-12-18T05:00:43.595959+00:00",
-    "947f812718ef59ac": "2026-12-18T05:00:43.595959+00:00",
     "d63a5dc6c47d8d81": "2026-12-18T06:00:48.884274+00:00",
     "05b06760ab8818d9": "2026-12-18T06:00:48.884274+00:00",
     "c352f32da6b500db": "2026-12-18T06:00:48.884274+00:00",
@@ -9647,18 +9617,28 @@
     "7cdbbe305960b1d7": "2027-01-01T04:00:51.314956+00:00",
     "ecb7b9c247eedbd4": "2027-01-01T04:00:51.314956+00:00",
     "3cffe88b402c3b72": "2027-01-01T04:00:51.314956+00:00",
-    "be511d9c9876c94c": "2027-01-01T04:00:51.314956+00:00"
+    "be511d9c9876c94c": "2027-01-01T04:00:51.314956+00:00",
+    "1cded66d79fa9dad": "2027-01-01T05:00:45.692209+00:00",
+    "7ba7319454ff5775": "2027-01-01T05:00:45.692209+00:00",
+    "9eb1ec82d13d0730": "2027-01-01T05:00:45.692209+00:00",
+    "9062daf06f9dd8f3": "2027-01-01T05:00:45.692209+00:00",
+    "05d073c796577d95": "2027-01-01T05:00:45.692209+00:00",
+    "6f39824e9a3ccf91": "2027-01-01T05:00:45.692209+00:00",
+    "689d0c1434c658e3": "2027-01-01T05:00:45.692209+00:00",
+    "ad2b07a20520e8e7": "2027-01-01T05:00:45.692209+00:00",
+    "b77b4ca1f40ae01e": "2027-01-01T05:00:45.692209+00:00",
+    "ebfca8bed2e7d129": "2027-01-01T05:00:45.692209+00:00",
+    "11ed69495ac7e2f6": "2027-01-01T05:00:45.692209+00:00",
+    "68ab6c3e0b1090ef": "2027-01-01T05:00:45.692209+00:00",
+    "f2243ef7b0899fc8": "2027-01-01T05:00:45.692209+00:00",
+    "f1eba3fdb6ff4e18": "2027-01-01T05:00:45.692209+00:00",
+    "7ff8cd372e2af024": "2027-01-01T05:00:45.692209+00:00",
+    "35830ab4ed39c835": "2027-01-01T05:00:45.692209+00:00",
+    "07a0fb0979972549": "2027-01-01T05:00:45.692209+00:00",
+    "03666514f60ee3f3": "2027-01-01T05:00:45.692209+00:00",
+    "d9f25ebc4f4b4b72": "2027-01-01T05:00:45.692209+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-12-18T05:00:44.408228+00:00",
-      "headline_az": "Rumıniyada şok: Rusىya bağlantılı təxribat cəhdlerinin qarşısı alındı",
-      "summary_az": "Rumıniya Müdafiə Nazirliyi ölkə ərazisində mühüm NATO aviabazasına, həmçinin enerji və hərbi obyektlərə qarşı planlaşdırılan kütləvi təxribat cəhdlərinin deşifrə edilərək önləndiyini açıqlayıb.",
-      "topic_key": "romania-foiled-sabotage-attempts",
-      "sources": [
-        "Al Jazeera"
-      ]
-    },
     {
       "published_at": "2026-12-18T06:00:51.645884+00:00",
       "headline_az": "Stanford Universitetinin siyahısı: 45 azərbaycanlı alim dünyanın nüfuzlu reytinqində",
@@ -11592,7 +11572,39 @@
       "sources": [
         "TRT Haber"
       ]
+    },
+    {
+      "published_at": "2027-01-01T05:00:46.106783+00:00",
+      "headline_az": "Avropa İttifaqından Rusiya qazına şok qadağa",
+      "summary_az": "Avropa İttifaqı 2027-ci il yanvarın 1-dən etibarən rus mayeləşdirilmiş təbii qazının (LNG) idxalını tamamilə qadağan edib. Brüsselin bu qərarı qlobal enerji bazarında yeni balansların yaranmasına səbəb olacaq.",
+      "topic_key": "eu-russian-lng-import-ban-2027",
+      "sources": [
+        "Google News AZ"
+      ]
     }
   ],
-  "pending_queue": []
+  "pending_queue": [
+    {
+      "headline_az": "Alperen Şengün 2026-cı ilin ən yaxşı avropalı basketbolçusu seçildi",
+      "summary_az": "NBA-də \"Houston Rockets\"in heyətində parlaq oyun sərgiləyən milli basketbolçumuz Alperen Şengün FIBA tərəfindən ilin ən yaxşı Avropa oyunçusu elan edilib. 24 yaşlı ulduz basketbolçu bu uğuru ilə adını dünya basketbol tarixinə yazdırıb.",
+      "category": "Dünya",
+      "region": "tr",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "alperen-sengun-best-european-player-2026",
+      "source_indices": [
+        14
+      ],
+      "sources": [
+        {
+          "name": "CNN Türk",
+          "url": "https://www.cnnturk.com/spor/nba/alperen-sengun-nbade-zirveye-cikti-fiba-resmen-acikladi-3519182"
+        }
+      ],
+      "importance": 8,
+      "image_url": "",
+      "queued_at": "2027-01-01T05:00:45.686513+00:00"
+    }
+  ]
 }
