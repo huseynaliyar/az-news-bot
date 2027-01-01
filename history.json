@@ -1,142 +1,5 @@
 {
   "seen_urls": {
-    "1bfec97aacc984fd": "2026-12-17T19:00:54.321181+00:00",
-    "5c2cf0ff76cca1ba": "2026-12-17T19:00:54.321181+00:00",
-    "df6681f6e2098cdd": "2026-12-17T19:00:54.321181+00:00",
-    "8049948aec918698": "2026-12-17T19:00:54.321181+00:00",
-    "f8bbf1b23fbcc4bc": "2026-12-17T19:00:54.321181+00:00",
-    "3f4dcc3ebe62a8b9": "2026-12-17T19:00:54.321181+00:00",
-    "07ac6e974a04fdc2": "2026-12-17T19:00:54.321181+00:00",
-    "a553542444e3b4ac": "2026-12-17T19:00:54.321181+00:00",
-    "32023d789d4636da": "2026-12-17T19:00:54.321181+00:00",
-    "964e9fee49091c78": "2026-12-17T19:00:54.321181+00:00",
-    "87dd65f28a321920": "2026-12-17T19:00:54.321181+00:00",
-    "ebd2fa0ec4ea6f83": "2026-12-17T19:00:54.321181+00:00",
-    "0bfe10368375a1e6": "2026-12-17T19:00:54.321181+00:00",
-    "3784d81f15d4ced4": "2026-12-17T19:00:54.321181+00:00",
-    "317d8fce0af9b7db": "2026-12-17T19:00:54.321181+00:00",
-    "aee35b3234569248": "2026-12-17T19:00:54.321181+00:00",
-    "2aa1a8f531d65eea": "2026-12-17T19:00:54.321181+00:00",
-    "6a23f3ce9bb4734d": "2026-12-17T19:00:54.321181+00:00",
-    "8ad79d6bb1035441": "2026-12-17T19:00:54.321181+00:00",
-    "01f5ace1845ce5e1": "2026-12-17T19:00:54.321181+00:00",
-    "ecfbaab7cee50203": "2026-12-17T19:00:54.321181+00:00",
-    "c248aa90bda847da": "2026-12-17T19:00:54.321181+00:00",
-    "ef1950fd9670f617": "2026-12-17T19:00:54.321181+00:00",
-    "e6cb8e0b4c51ec66": "2026-12-17T19:00:54.321181+00:00",
-    "c47c0591aefe19b8": "2026-12-17T19:00:54.321181+00:00",
-    "38e5efc14c86b8b7": "2026-12-17T19:00:54.321181+00:00",
-    "dd88f38e213b1046": "2026-12-17T19:00:54.321181+00:00",
-    "fa4fe6f1d0157298": "2026-12-17T19:00:54.321181+00:00",
-    "c5a093e7cb1bfb6e": "2026-12-17T19:00:54.321181+00:00",
-    "5b22c12081187622": "2026-12-17T19:00:54.321181+00:00",
-    "26bf876358f1e7ad": "2026-12-17T19:00:54.321181+00:00",
-    "a862f1c6b90bf8fe": "2026-12-17T19:00:54.321181+00:00",
-    "06f80a5cb4cc9ae9": "2026-12-17T19:00:54.321181+00:00",
-    "aa0c34c933976b2d": "2026-12-18T04:00:46.202748+00:00",
-    "5866fba9dc3034a2": "2026-12-18T04:00:46.202748+00:00",
-    "e74a8444d7865710": "2026-12-18T04:00:46.202748+00:00",
-    "22d90cde59eeb07f": "2026-12-18T04:00:46.202748+00:00",
-    "000884332f058705": "2026-12-18T04:00:46.202748+00:00",
-    "bb1a2da85b75fa1c": "2026-12-18T04:00:46.202748+00:00",
-    "bb11244cda27530b": "2026-12-18T04:00:46.202748+00:00",
-    "37e80468cf4eecfb": "2026-12-18T04:00:46.202748+00:00",
-    "a7652a1aede16ba5": "2026-12-18T04:00:46.202748+00:00",
-    "07f793dea2b630a6": "2026-12-18T04:00:46.202748+00:00",
-    "ee24c0991018c7df": "2026-12-18T04:00:46.202748+00:00",
-    "613c7c1feea13999": "2026-12-18T04:00:46.202748+00:00",
-    "e391ba2da6918388": "2026-12-18T04:00:46.202748+00:00",
-    "d9c11bea9a141ade": "2026-12-18T04:00:46.202748+00:00",
-    "707cde54b63a5954": "2026-12-18T04:00:46.202748+00:00",
-    "60ac62ed3e8b16c4": "2026-12-18T04:00:46.202748+00:00",
-    "72679fa531dcd421": "2026-12-18T04:00:46.202748+00:00",
-    "3de156961f4494f9": "2026-12-18T04:00:46.202748+00:00",
-    "bc9a35bea44f5584": "2026-12-18T04:00:46.202748+00:00",
-    "54532aa55cccc983": "2026-12-18T04:00:46.202748+00:00",
-    "6519d75be71608c4": "2026-12-18T04:00:46.202748+00:00",
-    "17ad38dc1575ebeb": "2026-12-18T04:00:46.202748+00:00",
-    "156d84fbd2d4ae94": "2026-12-18T04:00:46.202748+00:00",
-    "d6c47b973a56dd0b": "2026-12-18T04:00:46.202748+00:00",
-    "217e459dd02dd710": "2026-12-18T04:00:46.202748+00:00",
-    "d29c228ee85bf14a": "2026-12-18T04:00:46.202748+00:00",
-    "35870baafcf0de43": "2026-12-18T04:00:46.202748+00:00",
-    "3bceeb3fd4d2c80b": "2026-12-18T04:00:46.202748+00:00",
-    "61054ccb0aba3e51": "2026-12-18T04:00:46.202748+00:00",
-    "28046d5bde69a24a": "2026-12-18T04:00:46.202748+00:00",
-    "586b91c31dc71bc5": "2026-12-18T04:00:46.202748+00:00",
-    "1c076a7329ee36af": "2026-12-18T04:00:46.202748+00:00",
-    "ddfa8cb123b92e28": "2026-12-18T04:00:46.202748+00:00",
-    "930cd93b65c07c14": "2026-12-18T04:00:46.202748+00:00",
-    "cd40493bdd1022fa": "2026-12-18T04:00:46.202748+00:00",
-    "0c446e9278b8570d": "2026-12-18T04:00:46.202748+00:00",
-    "55b32d48aff44b7f": "2026-12-18T04:00:46.202748+00:00",
-    "24336bb63b3be940": "2026-12-18T04:00:46.202748+00:00",
-    "b01f18d25c61eae5": "2026-12-18T04:00:46.202748+00:00",
-    "a867dde4be15ddbf": "2026-12-18T04:00:46.202748+00:00",
-    "cf2909145d2c067b": "2026-12-18T04:00:46.202748+00:00",
-    "2944c5ff0e939027": "2026-12-18T04:00:46.202748+00:00",
-    "66d04ba2ac7fd44b": "2026-12-18T04:00:46.202748+00:00",
-    "5a8e8f3919899ad4": "2026-12-18T04:00:46.202748+00:00",
-    "b09cb96bbf6eda1a": "2026-12-18T04:00:46.202748+00:00",
-    "d8067eac628165e2": "2026-12-18T04:00:46.202748+00:00",
-    "5e5fcca5eb495740": "2026-12-18T04:00:46.202748+00:00",
-    "9c6744c01262b2a3": "2026-12-18T04:00:46.202748+00:00",
-    "fc4eec59049231af": "2026-12-18T04:00:46.202748+00:00",
-    "c3b3de301092ad17": "2026-12-18T04:00:46.202748+00:00",
-    "8b76c9ab02743720": "2026-12-18T04:00:46.202748+00:00",
-    "e53cf84bf1adf7cd": "2026-12-18T04:00:46.202748+00:00",
-    "00829b1abdf4ece1": "2026-12-18T04:00:46.202748+00:00",
-    "1ca92453e84336ae": "2026-12-18T04:00:46.202748+00:00",
-    "4714d82d9bdef996": "2026-12-18T04:00:46.202748+00:00",
-    "e5e3a0a74812713b": "2026-12-18T04:00:46.202748+00:00",
-    "c58faa26cbe3ad90": "2026-12-18T04:00:46.202748+00:00",
-    "1326559ef5801f1d": "2026-12-18T04:00:46.202748+00:00",
-    "bc83aea6579c523e": "2026-12-18T04:00:46.202748+00:00",
-    "74b9b2522bd10c14": "2026-12-18T04:00:46.202748+00:00",
-    "460e07b557bc5b4a": "2026-12-18T04:00:46.202748+00:00",
-    "1a93492f1be86d27": "2026-12-18T04:00:46.202748+00:00",
-    "9c80b3b9f3607f6a": "2026-12-18T04:00:46.202748+00:00",
-    "23e1750b3d911bbd": "2026-12-18T04:00:46.202748+00:00",
-    "dbf5bdde0310509d": "2026-12-18T04:00:46.202748+00:00",
-    "c11fa8b4c0b4d7b3": "2026-12-18T04:00:46.202748+00:00",
-    "2a479877d2b07d12": "2026-12-18T04:00:46.202748+00:00",
-    "019c9b4a2a8a02e5": "2026-12-18T04:00:46.202748+00:00",
-    "80cc93c197182272": "2026-12-18T04:00:46.202748+00:00",
-    "7229c1f3964c7c45": "2026-12-18T04:00:46.202748+00:00",
-    "f60ed10f0dc91186": "2026-12-18T04:00:46.202748+00:00",
-    "1b4a1f6b47e4e7e4": "2026-12-18T04:00:46.202748+00:00",
-    "5956159c363735e0": "2026-12-18T04:00:46.202748+00:00",
-    "7c15b92f8f920c91": "2026-12-18T04:00:46.202748+00:00",
-    "73e1e7dda6881f0a": "2026-12-18T04:00:46.202748+00:00",
-    "e721a6d3cb7ca8b8": "2026-12-18T04:00:46.202748+00:00",
-    "9f85da13e9371d8e": "2026-12-18T04:00:46.202748+00:00",
-    "91969b34ea7fca89": "2026-12-18T04:00:46.202748+00:00",
-    "12dee5560a34cf2c": "2026-12-18T04:00:46.202748+00:00",
-    "ddd84a515280649b": "2026-12-18T04:00:46.202748+00:00",
-    "638de0d7619431d1": "2026-12-18T04:00:46.202748+00:00",
-    "67e19ec4d6aafe2d": "2026-12-18T04:00:46.202748+00:00",
-    "561f0ce88a436fec": "2026-12-18T04:00:46.202748+00:00",
-    "10b5460ef58a222e": "2026-12-18T04:00:46.202748+00:00",
-    "51428014c3641108": "2026-12-18T04:00:46.202748+00:00",
-    "cfe1c3eacc531239": "2026-12-18T04:00:46.202748+00:00",
-    "3700cf9c63ac307d": "2026-12-18T04:00:46.202748+00:00",
-    "566fdc19f89876d4": "2026-12-18T04:00:46.202748+00:00",
-    "55cf260db69df501": "2026-12-18T04:00:46.202748+00:00",
-    "bcb68dddeda88255": "2026-12-18T04:00:46.202748+00:00",
-    "75fb4b750d631bac": "2026-12-18T04:00:46.202748+00:00",
-    "4894c1b13a1de9d1": "2026-12-18T04:00:46.202748+00:00",
-    "f8b3a3c5db2472f8": "2026-12-18T04:00:46.202748+00:00",
-    "b3aae5078275b932": "2026-12-18T04:00:46.202748+00:00",
-    "320fe1ea071fae18": "2026-12-18T04:00:46.202748+00:00",
-    "eb83a61167b21ed5": "2026-12-18T04:00:46.202748+00:00",
-    "79f8e3e78639b120": "2026-12-18T04:00:46.202748+00:00",
-    "e62a07fa3c0a074a": "2026-12-18T04:00:46.202748+00:00",
-    "d9267e0b73446090": "2026-12-18T04:00:46.202748+00:00",
-    "67260b2397355200": "2026-12-18T04:00:46.202748+00:00",
-    "df74ad2e0936f0ca": "2026-12-18T04:00:46.202748+00:00",
-    "2d7a1ad2f6ef3cb3": "2026-12-18T04:00:46.202748+00:00",
-    "4f8ebc40c232703a": "2026-12-18T04:00:46.202748+00:00",
-    "4f1b388cc8102300": "2026-12-18T04:00:46.202748+00:00",
     "cb40c3e7d20eab28": "2026-12-18T05:00:43.595959+00:00",
     "3c7c18c4f20ea257": "2026-12-18T05:00:43.595959+00:00",
     "e81d3e37f39af081": "2026-12-18T05:00:43.595959+00:00",
@@ -9698,30 +9561,95 @@
     "5a28d154ead5ce94": "2026-12-31T19:00:46.785895+00:00",
     "109619fe92956097": "2026-12-31T19:00:46.785895+00:00",
     "4384cab9ab74d76b": "2026-12-31T19:00:46.785895+00:00",
-    "6f5e2c34cf859e83": "2026-12-31T19:00:46.785895+00:00"
+    "6f5e2c34cf859e83": "2026-12-31T19:00:46.785895+00:00",
+    "7278719e640bcdaa": "2027-01-01T04:00:51.314956+00:00",
+    "1c45aa9332746f7c": "2027-01-01T04:00:51.314956+00:00",
+    "3aef8fea2f6125c6": "2027-01-01T04:00:51.314956+00:00",
+    "83d4a8da0c9e476d": "2027-01-01T04:00:51.314956+00:00",
+    "dc0e8cefe98dbe07": "2027-01-01T04:00:51.314956+00:00",
+    "c44d4c933f594d0f": "2027-01-01T04:00:51.314956+00:00",
+    "b07642d6f04a0258": "2027-01-01T04:00:51.314956+00:00",
+    "c012cc47659ee214": "2027-01-01T04:00:51.314956+00:00",
+    "0db4be2e5642e008": "2027-01-01T04:00:51.314956+00:00",
+    "4b153c6b90fd1742": "2027-01-01T04:00:51.314956+00:00",
+    "2f755407648ca8e6": "2027-01-01T04:00:51.314956+00:00",
+    "ecf8c5ce285319c8": "2027-01-01T04:00:51.314956+00:00",
+    "7dec2278522445e6": "2027-01-01T04:00:51.314956+00:00",
+    "b0dc32fccaaa436b": "2027-01-01T04:00:51.314956+00:00",
+    "e98012769f8db87b": "2027-01-01T04:00:51.314956+00:00",
+    "56d0167b87cc6f8a": "2027-01-01T04:00:51.314956+00:00",
+    "1408fa0dd9a54491": "2027-01-01T04:00:51.314956+00:00",
+    "0c033d03f25c82e8": "2027-01-01T04:00:51.314956+00:00",
+    "0b57f57b31ecd62f": "2027-01-01T04:00:51.314956+00:00",
+    "a446daa53c47ba4d": "2027-01-01T04:00:51.314956+00:00",
+    "c0ad9669b693189e": "2027-01-01T04:00:51.314956+00:00",
+    "9db4b1f9bc91f1ac": "2027-01-01T04:00:51.314956+00:00",
+    "7f1a481b195c8ff8": "2027-01-01T04:00:51.314956+00:00",
+    "d036bcab384c9885": "2027-01-01T04:00:51.314956+00:00",
+    "2a757dc95a3d13b1": "2027-01-01T04:00:51.314956+00:00",
+    "f03285d33d020eeb": "2027-01-01T04:00:51.314956+00:00",
+    "268d9affde7d9166": "2027-01-01T04:00:51.314956+00:00",
+    "e72b8e424bdd487e": "2027-01-01T04:00:51.314956+00:00",
+    "4dce00f3052be61a": "2027-01-01T04:00:51.314956+00:00",
+    "14e7a22e3bf8d1c7": "2027-01-01T04:00:51.314956+00:00",
+    "c74f6483a0f5aa16": "2027-01-01T04:00:51.314956+00:00",
+    "829f1de5a2d34f02": "2027-01-01T04:00:51.314956+00:00",
+    "a908038542e7362c": "2027-01-01T04:00:51.314956+00:00",
+    "384406cc08796cf1": "2027-01-01T04:00:51.314956+00:00",
+    "5078fba9f9b05f7a": "2027-01-01T04:00:51.314956+00:00",
+    "55a32e9cb7ae2398": "2027-01-01T04:00:51.314956+00:00",
+    "19b5d85c909f9cf9": "2027-01-01T04:00:51.314956+00:00",
+    "42f1a37620eb57ee": "2027-01-01T04:00:51.314956+00:00",
+    "eac6c30730b5d478": "2027-01-01T04:00:51.314956+00:00",
+    "a1f97c5d5c0215de": "2027-01-01T04:00:51.314956+00:00",
+    "6891c59fc5d24f39": "2027-01-01T04:00:51.314956+00:00",
+    "dfa16b70fcb0b414": "2027-01-01T04:00:51.314956+00:00",
+    "1aa3b93e6a740087": "2027-01-01T04:00:51.314956+00:00",
+    "d98519ce36906207": "2027-01-01T04:00:51.314956+00:00",
+    "9f22cb6250402cb2": "2027-01-01T04:00:51.314956+00:00",
+    "0b2b34fd9ab343b4": "2027-01-01T04:00:51.314956+00:00",
+    "e21ed41ebfaa1e13": "2027-01-01T04:00:51.314956+00:00",
+    "da96fea1a269d797": "2027-01-01T04:00:51.314956+00:00",
+    "174385392d9621a8": "2027-01-01T04:00:51.314956+00:00",
+    "15372f75db46864e": "2027-01-01T04:00:51.314956+00:00",
+    "7f0306afe8793d1c": "2027-01-01T04:00:51.314956+00:00",
+    "e683747af9ea2d33": "2027-01-01T04:00:51.314956+00:00",
+    "8b578f75cf3c4ecd": "2027-01-01T04:00:51.314956+00:00",
+    "f5c3bd0675389c9e": "2027-01-01T04:00:51.314956+00:00",
+    "b19d56cbc55823b4": "2027-01-01T04:00:51.314956+00:00",
+    "171bf564a935b9ff": "2027-01-01T04:00:51.314956+00:00",
+    "f947cb4054a2aec1": "2027-01-01T04:00:51.314956+00:00",
+    "c54d7acafd4e3fe4": "2027-01-01T04:00:51.314956+00:00",
+    "842ff9aa4fb603b6": "2027-01-01T04:00:51.314956+00:00",
+    "2d19e942093a1908": "2027-01-01T04:00:51.314956+00:00",
+    "9fd483965572d118": "2027-01-01T04:00:51.314956+00:00",
+    "7fed634079d33746": "2027-01-01T04:00:51.314956+00:00",
+    "3979216f31c438d1": "2027-01-01T04:00:51.314956+00:00",
+    "89d0d71b1d145a2a": "2027-01-01T04:00:51.314956+00:00",
+    "e1c4ebbf072dc232": "2027-01-01T04:00:51.314956+00:00",
+    "7c4de608bee4b7cb": "2027-01-01T04:00:51.314956+00:00",
+    "7e52ab0f5b871f10": "2027-01-01T04:00:51.314956+00:00",
+    "6667398bcbeea8eb": "2027-01-01T04:00:51.314956+00:00",
+    "025908423c928420": "2027-01-01T04:00:51.314956+00:00",
+    "237c0d8cab8bafb0": "2027-01-01T04:00:51.314956+00:00",
+    "b1d456fe35737cb4": "2027-01-01T04:00:51.314956+00:00",
+    "1b8c5ced9b3e87c5": "2027-01-01T04:00:51.314956+00:00",
+    "0a9da094656c9387": "2027-01-01T04:00:51.314956+00:00",
+    "b7a8ebb1a76e555e": "2027-01-01T04:00:51.314956+00:00",
+    "e06b7746fe5d9ecf": "2027-01-01T04:00:51.314956+00:00",
+    "d0e0faaa7683d9da": "2027-01-01T04:00:51.314956+00:00",
+    "6551b89aa58907dc": "2027-01-01T04:00:51.314956+00:00",
+    "0ce18873c23c11e0": "2027-01-01T04:00:51.314956+00:00",
+    "a96e7f2870202932": "2027-01-01T04:00:51.314956+00:00",
+    "bb767ecd59da9c3c": "2027-01-01T04:00:51.314956+00:00",
+    "07c90da3e3b6ffe8": "2027-01-01T04:00:51.314956+00:00",
+    "0de4a4ed80714a83": "2027-01-01T04:00:51.314956+00:00",
+    "7cdbbe305960b1d7": "2027-01-01T04:00:51.314956+00:00",
+    "ecb7b9c247eedbd4": "2027-01-01T04:00:51.314956+00:00",
+    "3cffe88b402c3b72": "2027-01-01T04:00:51.314956+00:00",
+    "be511d9c9876c94c": "2027-01-01T04:00:51.314956+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-12-17T19:00:57.519898+00:00",
-      "headline_az": "Trampın Epstein vetosu Konqresdə dağıldı: Sənədlər açılır!",
-      "summary_az": "ABŞ Nümayəndələr Palatası Prezident Donald Trampın Ceffri Epşteyn işi üzrə istintaq materiallarının açıqlanmasına qoyduğu vetonu böyük səs çoxluğu ilə ləğv edib. 200-dən çox respublikaçının da dəstəklədiyi qərarla məxfi sənədlərin ictimaiyyətə təqdim olun yol açılıb.",
-      "topic_key": "trump-epstein-veto-crisis",
-      "sources": [
-        "Oxu.az",
-        "NTV Dünya",
-        "CNN Türk",
-        "Al Jazeera"
-      ]
-    },
-    {
-      "published_at": "2026-12-18T04:00:46.811046+00:00",
-      "headline_az": "BYD-dən sürət rekordu: Elektrik superkarı \"Porsche\"ni geridə qoydu",
-      "summary_az": "BYD konserninin premium markasının hazırladığı \"Denza Z Racing\" elektrik superkarı əfsanəvi \"Nürburqrinq\" trekində seriyalı elektromobillər arasında yeni rekorda imza atıb. Çin istehsalı olan avtomobil mühəndislik sahəsindəki gücünü bir daha nümayiş etdirdi.",
-      "topic_key": "byd-denza-nurburgring-record",
-      "sources": [
-        "Oxu.az"
-      ]
-    },
     {
       "published_at": "2026-12-18T05:00:44.408228+00:00",
       "headline_az": "Rumıniyada şok: Rusىya bağlantılı təxribat cəhdlerinin qarşısı alındı",
@@ -11655,169 +11583,16 @@
       "sources": [
         "TRT Haber"
       ]
+    },
+    {
+      "published_at": "2027-01-01T04:00:52.195515+00:00",
+      "headline_az": "İngiltərədə gənclər üçün ömürlük siqaret qadağası qüvvəyə mindi",
+      "summary_az": "İngiltərədə 1 yanvar 2009-cu ildən sonra doğulan şəxslərə tütün məmulatlarının satışı qəti şəkildə qadağan edilib. Yeni qanun gənc nəslin ümumiyyətlə siqarette qapılmasının qarşısını almağı hədəfləyir.",
+      "topic_key": "uk-lifetime-smoking-ban",
+      "sources": [
+        "TRT Haber"
+      ]
     }
   ],
-  "pending_queue": [
-    {
-      "headline_az": "Gəbər yatağında gündəlik neft hasilatında tarixi rekord!",
-      "summary_az": "Energetika və Təbii Sərvətlər Nazirliyinin açıqlamasına görə, Türkiyənin Gəbər bölgəsində gündəlik neft istehsalı 86 min 600 barili keçərək yeni rekorda imza atıb. Ölkənin enerji müstəqilliyi istiqamətində atılan bu addımlar sürətlə davam edir.",
-      "category": "İqtisadiyyat",
-      "region": "tr",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "gabar-oil-production-record",
-      "source_indices": [
-        15
-      ],
-      "sources": [
-        {
-          "name": "TRT Haber",
-          "url": "https://www.trthaber.com/haber/ekonomi/gabarda-gunluk-petrol-uretiminde-rekor-kirildi-968670.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-31T17:00:50.954511+00:00"
-    },
-    {
-      "headline_az": "Türkiyə hərbi aviasiyasını gücləndirir: \"Eurofighter\" addımı",
-      "summary_az": "Türkiyənin milli müdafiə naziri Yaşar Güler mövcud hərbi təyyarə parkının modernizasiya edildiyini və yeni hava platformalarının, o cümlədən \"Eurofighter Typhoon\" qırıcılarının alınması istiqamətində səylərin davam etdiyini açıqlayıb.",
-      "category": "Türkiyə",
-      "region": "tr",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "turkey-eurofighter-procurement",
-      "source_indices": [
-        6
-      ],
-      "sources": [
-        {
-          "name": "AzerNews",
-          "url": "https://www.azernews.az/region/270222.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "https://www.azernews.az/media/2026/12/31/6543rref.webp",
-      "queued_at": "2026-12-31T15:00:47.154084+00:00"
-    },
-    {
-      "headline_az": "Milli Muharip Uçak KAAN bir həftədə ikinci dəfə göylərdə",
-      "summary_az": "Türkiyənin qürur mənbəyi olan Milli Muharip Uçak KAAN-ın yeni prototipi uğurlu sınaq uçuşlarını davam etdirir. 24 dekabrdakı ilk uçuşdan dərhal sonra təyyarə bir həftə ərzində ikinci dəfə uğurla səmaya qalxıb.",
-      "category": "Türkiyə",
-      "region": "tr",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "kaan-fighter-jet-second-flight",
-      "source_indices": [
-        15
-      ],
-      "sources": [
-        {
-          "name": "TRT Haber",
-          "url": "https://www.trthaber.com/haber/gundem/milli-muharip-ucak-kaandan-bir-haftada-2-ucus-968640.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-31T14:00:53.603104+00:00"
-    },
-    {
-      "headline_az": "Yaxın Şərqdəki gərginlik fonunda neft qiymətləri sürətlə bahalaşdı",
-      "summary_az": "ABŞ-nin İrana qarşı yeni hərbi addımları və enerji infrastrukturuna edilən hücumlar qlobal bazarlara təsir edib. Artan tədarük narahatlıqları səbəbindən neft qiymətləri bir anda 5 faiz yüksəlib.",
-      "category": "İqtisadiyyat",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "oil-prices-rise-middle-east",
-      "source_indices": [
-        17
-      ],
-      "sources": [
-        {
-          "name": "TRT Haber",
-          "url": "https://www.trthaber.com/haber/ekonomi/petrol-fiyatlari-orta-doguda-artan-arz-endiseleriyle-yuzde-5-yukseldi-968638.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-31T14:00:53.603104+00:00"
-    },
-    {
-      "headline_az": "Ərzurumdakı dəhşətli qəza ilə bağlı şokeedici iddia: Sürücünün 31 cəza xalı olub",
-      "summary_az": "Erzurumda 23 nəfərin həyatına son qoyan turizm avtobusu qəzasından sonra yeni təfərrüatlar üzə çıxıb. Sağ qurtulan sərnişinlər sürücünün sürət həddini aşdığını bildiriblər, həmçinin onun 31 cəza xalının olduğu iddia edilir.",
-      "category": "Türkiyə",
-      "region": "tr",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": true,
-      "topic_key": "erzurum-bus-accident-2026",
-      "source_indices": [
-        10,
-        19,
-        20,
-        21
-      ],
-      "sources": [
-        {
-          "name": "AzerNews",
-          "url": "https://www.azernews.az/region/270216.html"
-        },
-        {
-          "name": "NTV Gündem",
-          "url": "https://www.ntv.com.tr/turkiye/video-erzurumdaki-kaza-sonrasi-ilk-goruntuler-ortaya-cikti-1758159"
-        }
-      ],
-      "importance": 8,
-      "image_url": "https://www.azernews.az/media/2026/12/31/wrwe5345234.webp",
-      "queued_at": "2026-12-31T12:00:45.486539+00:00"
-    },
-    {
-      "headline_az": "Keşmirdə çığ fəlakəti: Ölənlərin sayı 65-i keçdi",
-      "summary_az": "Hindistanın nəzarətində olan Cammu Keşmir bölgəsində kəndə düşən nəhəng çığın fəsadları ağır olaraq qalır. Təbii fəlakət nəticəsində həyatını itirənlərin sayı 65 nəfəri ötüb.",
-      "category": "Dünya",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": true,
-      "topic_key": "kashmir-avalanche-disaster",
-      "source_indices": [
-        18
-      ],
-      "sources": [
-        {
-          "name": "TRT Haber",
-          "url": "https://www.trthaber.com/haber/dunya/cammu-kesmirde-cig-altinda-kalan-koyde-can-kaybi-65i-gecti-968614.html"
-        }
-      ],
-      "importance": 8,
-      "image_url": "",
-      "queued_at": "2026-12-31T12:00:45.486539+00:00"
-    },
-    {
-      "headline_az": "ABŞ-dən sərt qərar: Tramp Somaliyə pul köçürmələrini qadağan etdi",
-      "summary_az": "ABŞ Prezidenti Donald Tramp ölkə üzərindən Somaliyə edilən bütün pul köçürmələrini qadağan edən fərman imzalayıb. Ağ Ev bu addımın terrorun maliyyələşdirilməsinin qarşısını almaq məqsədi daşıdığını açıqlayıb.",
-      "category": "Siyasət",
-      "region": "world",
-      "verified": true,
-      "verification_note": "Təsdiqlənmiş",
-      "is_update": false,
-      "topic_key": "trump-somali-money-transfer-ban",
-      "source_indices": [
-        23
-      ],
-      "sources": [
-        {
-          "name": "NTV Dünya",
-          "url": "https://www.ntv.com.tr/dunya/el-kaideye-gidiyor-dedi-trump-somaliye-para-transferini-yasakladi-1758149"
-        }
-      ],
-      "importance": 8,
-      "image_url": "https://images.ntv.com.tr/images/L6WUSDZR7VNITHDGZFWMP3KVLA-873714.jpg",
-      "queued_at": "2026-12-31T12:00:45.486539+00:00"
-    }
-  ]
+  "pending_queue": []
 }
