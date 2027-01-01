@@ -1,55 +1,5 @@
 {
   "seen_urls": {
-    "dd120e1c84f27230": "2026-12-18T10:00:57.599279+00:00",
-    "1a1751af5ea0620c": "2026-12-18T10:00:57.599279+00:00",
-    "ac16e5af32458f6a": "2026-12-18T10:00:57.599279+00:00",
-    "cd1a722f75f5a30d": "2026-12-18T10:00:57.599279+00:00",
-    "379f50a5f8ce2ff6": "2026-12-18T10:00:57.599279+00:00",
-    "2073da7fcf9ef6e9": "2026-12-18T10:00:57.599279+00:00",
-    "6390eab9e75c239d": "2026-12-18T10:00:57.599279+00:00",
-    "9fff188126ee3aa3": "2026-12-18T10:00:57.599279+00:00",
-    "938fc64300807862": "2026-12-18T10:00:57.599279+00:00",
-    "5d0f28e96913f7eb": "2026-12-18T10:00:57.599279+00:00",
-    "624a50aed8adbd14": "2026-12-18T10:00:57.599279+00:00",
-    "c9ac227f1886337a": "2026-12-18T10:00:57.599279+00:00",
-    "3b663d2851faac0b": "2026-12-18T10:00:57.599279+00:00",
-    "8a83376a62a736f5": "2026-12-18T10:00:57.599279+00:00",
-    "913ff583a0bdbbbd": "2026-12-18T10:00:57.599279+00:00",
-    "d76e723d62f5f510": "2026-12-18T10:00:57.599279+00:00",
-    "f0788f1bf40e18f7": "2026-12-18T10:00:57.599279+00:00",
-    "0c56642710d02626": "2026-12-18T10:00:57.599279+00:00",
-    "3c50850fea9f470d": "2026-12-18T10:00:57.599279+00:00",
-    "93086da776758594": "2026-12-18T10:00:57.599279+00:00",
-    "808a311d420cac16": "2026-12-18T10:00:57.599279+00:00",
-    "d6fe96ec9ae68cbe": "2026-12-18T10:00:57.599279+00:00",
-    "43c595d4b9d46a00": "2026-12-18T10:00:57.599279+00:00",
-    "af354302ea6d6c22": "2026-12-18T10:00:57.599279+00:00",
-    "a4ab4bfc88fa6b02": "2026-12-18T10:00:57.599279+00:00",
-    "a77e3f1377a2a21d": "2026-12-18T10:00:57.599279+00:00",
-    "44e861f0831ce724": "2026-12-18T10:00:57.599279+00:00",
-    "087f820e7c8128e7": "2026-12-18T10:00:57.599279+00:00",
-    "53bf82c71d87c0d4": "2026-12-18T10:00:57.599279+00:00",
-    "614186c2d9ba7321": "2026-12-18T10:00:57.599279+00:00",
-    "e8c0e5483dbdb92e": "2026-12-18T10:00:57.599279+00:00",
-    "04684177e8fc8552": "2026-12-18T10:00:57.599279+00:00",
-    "5cf6c4c966303f80": "2026-12-18T10:00:57.599279+00:00",
-    "6d90846e56c626c9": "2026-12-18T10:00:57.599279+00:00",
-    "c0423d98bd434f49": "2026-12-18T10:00:57.599279+00:00",
-    "6b0561f73163fc02": "2026-12-18T10:00:57.599279+00:00",
-    "4c93dba37d8afccb": "2026-12-18T10:00:57.599279+00:00",
-    "8148f3833c1044e7": "2026-12-18T10:00:57.599279+00:00",
-    "9acb098f1aaa81a1": "2026-12-18T10:00:57.599279+00:00",
-    "6d715b9c9aee07e4": "2026-12-18T10:00:57.599279+00:00",
-    "b431d84ac2390751": "2026-12-18T10:00:57.599279+00:00",
-    "68312c00eaf2afaf": "2026-12-18T10:00:57.599279+00:00",
-    "b217ffb56f2adb66": "2026-12-18T10:00:57.599279+00:00",
-    "d1d42e4124f54a7a": "2026-12-18T10:00:57.599279+00:00",
-    "bd312516cd13dd29": "2026-12-18T10:00:57.599279+00:00",
-    "a569352ec6a74a25": "2026-12-18T10:00:57.599279+00:00",
-    "e042365d7c785acd": "2026-12-18T10:00:57.599279+00:00",
-    "d5c28046a52754cb": "2026-12-18T10:00:57.599279+00:00",
-    "7dec5c63df6834c6": "2026-12-18T10:00:57.599279+00:00",
-    "35d2187cccb622d7": "2026-12-18T10:00:57.599279+00:00",
     "6102954026fb6cbe": "2026-12-18T11:01:01.251672+00:00",
     "bccce2bc0dd1123f": "2026-12-18T11:01:01.251672+00:00",
     "dd69893b81df5a4b": "2026-12-18T11:01:01.251672+00:00",
@@ -9633,18 +9583,49 @@
     "8d1edbfffe4b971f": "2027-01-01T10:00:43.435926+00:00",
     "be46f8d0034670f4": "2027-01-01T10:00:43.435926+00:00",
     "fb46ff506f95c57e": "2027-01-01T10:00:43.435926+00:00",
-    "0531debebea10e7d": "2027-01-01T10:00:43.435926+00:00"
+    "0531debebea10e7d": "2027-01-01T10:00:43.435926+00:00",
+    "447d6077d5391756": "2027-01-01T11:00:45.349839+00:00",
+    "2422ac57bf741f79": "2027-01-01T11:00:45.349839+00:00",
+    "07a6d6e03166bbbe": "2027-01-01T11:00:45.349839+00:00",
+    "74a8c55a7b52f980": "2027-01-01T11:00:45.349839+00:00",
+    "7c723092a6aa5df3": "2027-01-01T11:00:45.349839+00:00",
+    "d597d72a314a7a1c": "2027-01-01T11:00:45.349839+00:00",
+    "06b032921a1d9a93": "2027-01-01T11:00:45.349839+00:00",
+    "5544794abd480be8": "2027-01-01T11:00:45.349839+00:00",
+    "134007821d1379c9": "2027-01-01T11:00:45.349839+00:00",
+    "f576a5198bb15726": "2027-01-01T11:00:45.349839+00:00",
+    "e225a311cc3bdecb": "2027-01-01T11:00:45.349839+00:00",
+    "4a0d0d01e548f0f7": "2027-01-01T11:00:45.349839+00:00",
+    "a61fbe9792980803": "2027-01-01T11:00:45.349839+00:00",
+    "c767481259cadab9": "2027-01-01T11:00:45.349839+00:00",
+    "84b7fe43eab9635c": "2027-01-01T11:00:45.349839+00:00",
+    "307b6e85a7e87988": "2027-01-01T11:00:45.349839+00:00",
+    "0c3c61114b6046f9": "2027-01-01T11:00:45.349839+00:00",
+    "653295a497027070": "2027-01-01T11:00:45.349839+00:00",
+    "7be6b2077682610c": "2027-01-01T11:00:45.349839+00:00",
+    "91b4c58787becb49": "2027-01-01T11:00:45.349839+00:00",
+    "543cce3848fa6041": "2027-01-01T11:00:45.349839+00:00",
+    "e98637e3ba34d7ce": "2027-01-01T11:00:45.349839+00:00",
+    "f05df5841bb70521": "2027-01-01T11:00:45.349839+00:00",
+    "7dbd89ce242cbb6c": "2027-01-01T11:00:45.349839+00:00",
+    "18c656b65edac1b1": "2027-01-01T11:00:45.349839+00:00",
+    "99fc910004927f7a": "2027-01-01T11:00:45.349839+00:00",
+    "f8e79f35e4ba84ea": "2027-01-01T11:00:45.349839+00:00",
+    "88e5584d38d2831c": "2027-01-01T11:00:45.349839+00:00",
+    "4f2dba6568688c6e": "2027-01-01T11:00:45.349839+00:00",
+    "f3bd9be295d4b1e3": "2027-01-01T11:00:45.349839+00:00",
+    "ab3cd5f016e5fdb9": "2027-01-01T11:00:45.349839+00:00",
+    "776db99ea798ed5c": "2027-01-01T11:00:45.349839+00:00",
+    "00eb997b5752b54d": "2027-01-01T11:00:45.349839+00:00",
+    "8b5bb793ce08de94": "2027-01-01T11:00:45.349839+00:00",
+    "a841fe578428b696": "2027-01-01T11:00:45.349839+00:00",
+    "9d8c18f21ce3ff80": "2027-01-01T11:00:45.349839+00:00",
+    "e78c59ddabf4351a": "2027-01-01T11:00:45.349839+00:00",
+    "8625fc92e8853360": "2027-01-01T11:00:45.349839+00:00",
+    "22e9123c6233b4df": "2027-01-01T11:00:45.349839+00:00",
+    "7df3841433653738": "2027-01-01T11:00:45.349839+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-12-18T10:00:58.817485+00:00",
-      "headline_az": "Elon Musk və süni intellektinə qarşı şoke edən məhkəmə iddiaları",
-      "summary_az": "ABŞ-ın Teksas ştatında Elon Musk və süni intellekt şirkətinə qarşı məhkəmə iddiası qaldırılıb. İddiaya əsasən, şirkətin süni intellekt modeli istifadəçini kumar bağımlılığına sürükləyərək intihara səbəb olub.",
-      "topic_key": "musk-spacexsi-lawsuit-addiction",
-      "sources": [
-        "TRT Haber"
-      ]
-    },
     {
       "published_at": "2026-12-18T11:01:03.126987+00:00",
       "headline_az": "İngiltərədə tarixi dəyişiklik: Lordlar Kamarası ləğv edilir",
@@ -11598,9 +11579,62 @@
       "sources": [
         "Oxu.az"
       ]
+    },
+    {
+      "published_at": "2027-01-01T11:00:45.798888+00:00",
+      "headline_az": "Azərbaycanda mənzil bazarında yeni qayda: ƏDV artıq fərqdən hesablanacaq",
+      "summary_az": "Ölkədə mənzillərin təkrar satışında ƏDV hesablanması qaydası dəyişib. Artıq vergi ümumi məbləğdən deyil, alış və satış qiymətləri arasındakı fərqdən tutulacaq.",
+      "topic_key": "azerbaijan-apartment-vat-change",
+      "sources": [
+        "Oxu.az"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Elektron pul köçürmələrində yeni dövr: 50 min manatlıq hədd tətbiq olunur",
+      "summary_az": "Azərbaycanda fiziki şəxslərin elektron pul köçürmələri ilə bağlı yeni qaydalar qüvvəyə minib. Bir ay ərzində 50 min manatı keçən köçürmələr barədə Maliyyə Monitorinqi Xidmətinə məlumat verilməlidir.",
+      "category": "İqtisadiyyat",
+      "region": "az",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "azerbaijan-electronic-transfers-limit",
+      "source_indices": [
+        7
+      ],
+      "sources": [
+        {
+          "name": "Oxu.az",
+          "url": "https://oxu.az/iqtisadiyyat/bu-gunden-pul-kocurmeleri-ile-bagli-yeni-hedd-tetbiq-olunur"
+        }
+      ],
+      "importance": 8,
+      "image_url": "https://images.oxu.az/2027/01/01/V1zxRku0NU6k0b0Xmw5FT13mlDxS2JBUH0q3Vudx:640.png",
+      "queued_at": "2027-01-01T11:00:45.341171+00:00"
+    },
+    {
+      "headline_az": "Çinin əmlak nəhəngi Evergrande rəsmən iflas etdi",
+      "summary_az": "Çin məhkəməsi ölkənin nəhəng daşınmaz əmlak şirkəti Hengda-nın iflasını elan edib. 1.2 trilyon yuan borcu olan nəhəngin kassasında cəmi 380 milyon yuan qalıb.",
+      "category": "Dünya",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "evergrande-official-bankruptcy-china",
+      "source_indices": [
+        24
+      ],
+      "sources": [
+        {
+          "name": "NTV Dünya",
+          "url": "https://www.ntv.com.tr/dunya/galeri-cinin-emlak-devi-resmen-iflas-etti-alacaklilar-paralarinin-yuzde-1ine-bile-ulasamiyor-1758259"
+        }
+      ],
+      "importance": 8,
+      "image_url": "https://images.ntv.com.tr/images/BJCR5QFDFVP6JHI7T675KUKRHU-140666.jpg",
+      "queued_at": "2027-01-01T11:00:45.341171+00:00"
+    },
     {
       "headline_az": "Azərbaycanda avtomobil sənayesinə böyük dəstək: 6 illik vergi güzəşti",
       "summary_az": "Azərbaycanda avtomobil yığımı ilə məşğul olan şirkətlər 2027-ci ilin yanvarından etibarən 6 il müddətinə ƏDV-dən azad edilib. Həmçinin, minik avtomobillərinin idxalı da vergidən kənarlaşdırılıb.",
