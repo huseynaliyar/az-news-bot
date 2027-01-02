@@ -1,42 +1,5 @@
 {
   "seen_urls": {
-    "0c70ce191b3d13b9": "2026-12-19T08:00:44.770870+00:00",
-    "9867f53e71283a3b": "2026-12-19T08:00:44.770870+00:00",
-    "84f30c7d689ef8dc": "2026-12-19T08:00:44.770870+00:00",
-    "d635c34db5f372e4": "2026-12-19T08:00:44.770870+00:00",
-    "bbc8c1a30f1d5a73": "2026-12-19T08:00:44.770870+00:00",
-    "756f9efbf390ffae": "2026-12-19T08:00:44.770870+00:00",
-    "2b9725b13eb4b58c": "2026-12-19T08:00:44.770870+00:00",
-    "6964877d810132b3": "2026-12-19T08:00:44.770870+00:00",
-    "7af4803ec3520b9c": "2026-12-19T08:00:44.770870+00:00",
-    "a83f925ecd0f0dff": "2026-12-19T08:00:44.770870+00:00",
-    "158dcdf187085008": "2026-12-19T08:00:44.770870+00:00",
-    "488cfcd6560a699e": "2026-12-19T08:00:44.770870+00:00",
-    "a66366ce16268c5c": "2026-12-19T08:00:44.770870+00:00",
-    "7a6b5f886871d285": "2026-12-19T08:00:44.770870+00:00",
-    "81b536e71b554e27": "2026-12-19T08:00:44.770870+00:00",
-    "e87f2dc67235d710": "2026-12-19T08:00:44.770870+00:00",
-    "c98b0804c5620a26": "2026-12-19T08:00:44.770870+00:00",
-    "32f17c7791568d7b": "2026-12-19T08:00:44.770870+00:00",
-    "ce6eff1ba25a598e": "2026-12-19T08:00:44.770870+00:00",
-    "77d843093eedde03": "2026-12-19T08:00:44.770870+00:00",
-    "a0618391b937006b": "2026-12-19T08:00:44.770870+00:00",
-    "7582e6043049893b": "2026-12-19T08:00:44.770870+00:00",
-    "8f96f2a791383a3d": "2026-12-19T08:00:44.770870+00:00",
-    "83d2114c81780ace": "2026-12-19T08:00:44.770870+00:00",
-    "fb2d91771aea33cd": "2026-12-19T08:00:44.770870+00:00",
-    "4d05bb9a717e0f19": "2026-12-19T08:00:44.770870+00:00",
-    "bd46ab70e4b303f4": "2026-12-19T08:00:44.770870+00:00",
-    "6a7bfea31ac3721f": "2026-12-19T08:00:44.770870+00:00",
-    "dddd8a5296f613ff": "2026-12-19T08:00:44.770870+00:00",
-    "139774214bb43260": "2026-12-19T08:00:44.770870+00:00",
-    "983ec407ede6b25c": "2026-12-19T08:00:44.770870+00:00",
-    "9825f7bbc077e078": "2026-12-19T08:00:44.770870+00:00",
-    "9f1d4a6496233738": "2026-12-19T08:00:44.770870+00:00",
-    "645945b7673a1b46": "2026-12-19T08:00:44.770870+00:00",
-    "15f407c920a8cb59": "2026-12-19T08:00:44.770870+00:00",
-    "9270efec6badc265": "2026-12-19T08:00:44.770870+00:00",
-    "841e3fad842bd647": "2026-12-19T08:00:44.770870+00:00",
     "0a5a3546f13d7a8d": "2026-12-19T09:01:00.036523+00:00",
     "75fcc463991d8b9c": "2026-12-19T09:01:00.036523+00:00",
     "130839715b7b7586": "2026-12-19T09:01:00.036523+00:00",
@@ -9591,19 +9554,62 @@
     "cf0f1be3abd7d94f": "2027-01-02T08:00:42.093044+00:00",
     "2225f4b9b769ca2b": "2027-01-02T08:00:42.093044+00:00",
     "059eac865759ebf8": "2027-01-02T08:00:42.093044+00:00",
-    "9af460939e6d4eb8": "2027-01-02T08:00:42.093044+00:00"
+    "9af460939e6d4eb8": "2027-01-02T08:00:42.093044+00:00",
+    "d644331bfb4f5aa3": "2027-01-02T09:00:45.918056+00:00",
+    "4950841fb1a88d47": "2027-01-02T09:00:45.918056+00:00",
+    "48eaa4959f667a2b": "2027-01-02T09:00:45.918056+00:00",
+    "ad6ee2367116c4b5": "2027-01-02T09:00:45.918056+00:00",
+    "68b0ba60814421a1": "2027-01-02T09:00:45.918056+00:00",
+    "c915191d49d8a7f5": "2027-01-02T09:00:45.918056+00:00",
+    "72dfaf3690b64aaa": "2027-01-02T09:00:45.918056+00:00",
+    "0adf407eec780e22": "2027-01-02T09:00:45.918056+00:00",
+    "3a20d87019decb7d": "2027-01-02T09:00:45.918056+00:00",
+    "376eca93bbb37585": "2027-01-02T09:00:45.918056+00:00",
+    "5cbc3ad5304ac508": "2027-01-02T09:00:45.918056+00:00",
+    "a8370616a5d33fca": "2027-01-02T09:00:45.918056+00:00",
+    "19c5de6b8f81b469": "2027-01-02T09:00:45.918056+00:00",
+    "4501ade1d463e7fc": "2027-01-02T09:00:45.918056+00:00",
+    "4c71df66deaba3c8": "2027-01-02T09:00:45.918056+00:00",
+    "2ae6c3b53eca9800": "2027-01-02T09:00:45.918056+00:00",
+    "122f9701b3d93503": "2027-01-02T09:00:45.918056+00:00",
+    "fbdfd61367da9e5e": "2027-01-02T09:00:45.918056+00:00",
+    "713566b8e31fcabe": "2027-01-02T09:00:45.918056+00:00",
+    "d65683d48ac79a17": "2027-01-02T09:00:45.918056+00:00",
+    "7572df2f0b8fd75c": "2027-01-02T09:00:45.918056+00:00",
+    "c9c070a972cafafb": "2027-01-02T09:00:45.918056+00:00",
+    "945921a603c266c8": "2027-01-02T09:00:45.918056+00:00",
+    "e54dac2ab51a8e6f": "2027-01-02T09:00:45.918056+00:00",
+    "8833bd1477804087": "2027-01-02T09:00:45.918056+00:00",
+    "b1ff2e91acf3bf6a": "2027-01-02T09:00:45.918056+00:00",
+    "cbe4f742252f7882": "2027-01-02T09:00:45.918056+00:00",
+    "45fbd660afe1c077": "2027-01-02T09:00:45.918056+00:00",
+    "bda1739ebb369ceb": "2027-01-02T09:00:45.918056+00:00",
+    "9ef0a3c19079adbf": "2027-01-02T09:00:45.918056+00:00",
+    "7b65da738aafcb62": "2027-01-02T09:00:45.918056+00:00",
+    "d953ad5bb2fc0ab3": "2027-01-02T09:00:45.918056+00:00",
+    "9e9df10ecda54dbe": "2027-01-02T09:00:45.918056+00:00",
+    "defe7c713782ca62": "2027-01-02T09:00:45.918056+00:00",
+    "dcdacbc919903f1e": "2027-01-02T09:00:45.918056+00:00",
+    "595a3eef4ed3eb70": "2027-01-02T09:00:45.918056+00:00",
+    "b40dd46f6ec7d789": "2027-01-02T09:00:45.918056+00:00",
+    "7a26facc17e42a00": "2027-01-02T09:00:45.918056+00:00",
+    "b4a28344a906a476": "2027-01-02T09:00:45.918056+00:00",
+    "a9b7d78cb44c438f": "2027-01-02T09:00:45.918056+00:00",
+    "ea58672f1da41bb8": "2027-01-02T09:00:45.918056+00:00",
+    "088d46c0766af561": "2027-01-02T09:00:45.918056+00:00",
+    "879957ab3eaf717d": "2027-01-02T09:00:45.918056+00:00",
+    "3b9a0b0d45d6840f": "2027-01-02T09:00:45.918056+00:00",
+    "d0b13bfac150ea33": "2027-01-02T09:00:45.918056+00:00",
+    "5a705a97525c15c8": "2027-01-02T09:00:45.918056+00:00",
+    "0c06829ecef4596c": "2027-01-02T09:00:45.918056+00:00",
+    "7b1c6a4a55a8e7e5": "2027-01-02T09:00:45.918056+00:00",
+    "23ac1330aa21d3ef": "2027-01-02T09:00:45.918056+00:00",
+    "ff7fb89f9c38f18e": "2027-01-02T09:00:45.918056+00:00",
+    "9d97ac4645466811": "2027-01-02T09:00:45.918056+00:00",
+    "21026db8840688b1": "2027-01-02T09:00:45.918056+00:00",
+    "108638f49d5e3d69": "2027-01-02T09:00:45.918056+00:00"
   },
   "published_stories": [
-    {
-      "published_at": "2026-12-19T08:00:45.614665+00:00",
-      "headline_az": "ASELSAN-ın yeni nəsil akıllı mühimmatı dörd hədəfi eyni anda vurdu",
-      "summary_az": "Türkiyənin müdafiə sənayesi nəhəngi ASELSAN tərəfindən hazırlanan yeni nəsil \"TOLUN F\" akıllı mühimmatı uğurlu sınaqdan keçib. F-16 qırıcı təyyarəsindən atılan dördlü salvo atışı nəticəsində təyin olunan dörd hədəf dəqiq şəkildə məhv edilib.",
-      "topic_key": "aselsan-tolun-f-successful-test",
-      "sources": [
-        "TRT Haber",
-        "NTV Gündem"
-      ]
-    },
     {
       "published_at": "2026-12-19T09:01:01.308922+00:00",
       "headline_az": "Moody's-dən Azərbaycan iqtisadiyyatına yüksək qiymət",
@@ -11549,9 +11555,46 @@
       "sources": [
         "Oxu.az"
       ]
+    },
+    {
+      "published_at": "2027-01-02T09:00:47.637455+00:00",
+      "headline_az": "Bağdad və Ər-Riyaddakı ABŞ səfirlikləri PUA hədəfi oldu",
+      "summary_az": "Regionda gərginliyin pik həddə çatdığı bir vaxtda İraqın paytaxtındakı ABŞ səfirliyinə pilotsuz uçuş aparatları ilə beş dəfə hücum edilib. Hadisə fonunda İraq və Suriya təhlükəsizlik səbəbindən hava məkanını müvəqqəti bağlayıb.",
+      "topic_key": "us-embassy-baghdad-drone-attacks",
+      "sources": [
+        "Oxu.az",
+        "AzerNews"
+      ]
     }
   ],
   "pending_queue": [
+    {
+      "headline_az": "Volqoqradda dəhşətli yanğın: 7-si uşaq olmaqla 8 nəfər həlak oldu",
+      "summary_az": "Rusiya Federasiyasının Volqoqrad vilayətində fərdi yaşayış evində baş verən güclü yanğın faciə ilə nəticələnib. Hadisə nəticəsində yeddi azyaşlı və bir yetkin şəxs həyatını itirib, faktla bağlı cinayət işi başlanıb.",
+      "category": "Dünya",
+      "region": "world",
+      "verified": true,
+      "verification_note": "Təsdiqlənmiş",
+      "is_update": false,
+      "topic_key": "volgograd-house-fire-tragedy",
+      "source_indices": [
+        8,
+        18
+      ],
+      "sources": [
+        {
+          "name": "Oxu.az",
+          "url": "https://oxu.az/dunya/volqoqradda-evde-yangin-7-si-usaq-olmaqla-8-nefer-oldu"
+        },
+        {
+          "name": "Google News AZ",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbWJhTGxYdGZxb3B0UXlUR2dyalpMQnJENktJT2ZGREtXalZuekIxSjVSdC1TMFZzZnc1eDFFdnlkRzFkWW1VUk4zekZCcnkwRnBHNVN6NGEtV2pMcDljckxPV2ZHWDJiZGFGUFVyUlZqRnBycHR6ajdYRWY4VU5jSF82ZjlGRnlOZkU2Ti1JTUdnaGp4NW96dEowQnBycXc0ajN0U9IBqgFBVV95cUxPR1FVUWNLSS1JOFdqaUZaX0xvZk5ZUWh2Ry1BMlZ3Z18tdUdiUDJYeVVmWHp6NzhWMXQtY3NBWWtlQXNUbmhqeFhjdEZ3cWNYSnlSM294c0V1eDVsT3pGWURaZUJjakMtNTNjZDZKd1E2cFdaM05mSFVkUVd6bGh2V181T3pOaG01WmF6NVlla1dTT2VzR2NHTlZiMDlWY1V4WVdKSS1LZWQxUQ?oc=5"
+        }
+      ],
+      "importance": 8,
+      "image_url": "https://images.oxu.az/2027/01/02/5I1bAVUnstVMCmfCN92233c09UI8LwBAjn4nsuuQ:640.jpg",
+      "queued_at": "2027-01-02T09:00:45.913819+00:00"
+    },
     {
       "headline_az": "Bayraktar AKINCI yeni güdüm kiti ilə rekord vuruş həyata keçirdi",
       "summary_az": "Türkiyənin PUA sahəsindəki növbəti uğuru olaraq, Bayraktar AKINCI ASELSAN-ın istehsalı olan jet motorlu yeni nəsil \"MORFOZ XR\" güdüm kiti ilə ilk atışlı testini uğurla başa vurub. PUA 113 kilometr məsafədən hədəfi tam isabetlə məhv edib.",
